@@ -8,7 +8,7 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-11-28T12:45:32.898Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-11-29T13:01:55.065Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
 		"title": "¡Behemoth! Una vida. En piezas",
