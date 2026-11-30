@@ -44,6 +44,8 @@ test('protege títulos numéricos y palabras entre comillas', () => {
 	assert.equal(engine.search('1984').parsed.minYear, null);
 	assert.equal(engine.search('1984 en Netflix').parsed.minYear, null);
 	assert.equal(engine.search('1984 en Netflix').parsed.text, '1984');
+	assert.equal(engine.search('desde 1984 en Netflix').parsed.minYear, 1984);
+	assert.equal(engine.search('entre 1980 y 1984 en Netflix').parsed.maxYear, 1984);
 	assert.equal(engine.search('"terror"').parsed.genres.length, 0);
 	assert.deepEqual(search('"2001: Odisea del espacio"'), ['space']);
 });

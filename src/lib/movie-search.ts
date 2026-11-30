@@ -3,7 +3,7 @@ import type { HomeMovieRecord } from '../types/home-catalog';
 import { matchesAnyFilterValue, matchesCatalogGenre } from './catalog-filters.ts';
 
 export const normalizeQuery = (value: string): string => value.toLowerCase().normalize('NFD')
-	.replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}+<>=.,"\s-]/gu, ' ').replace(/\s+/g, ' ').trim();
+	.replace(/[\u0300-\u036f]/g, '').replace(/[–—]/g, '-').replace(/[^\p{L}\p{N}+<>=.,"\s-]/gu, ' ').replace(/\s+/g, ' ').trim();
 const words = (value: string): string[] => value.match(/[\p{L}\p{N}]+/gu) ?? [];
 const characterTerms = (credit: { character: string; variants?: string[] }): string[] => [credit.character, ...credit.character.split(' / ').map((name) => name.trim()), ...(credit.variants ?? [])];
 const stopWords = new Set('pelicula peliculas peli pelis filme filmes cine una un el la los las de del en con por para que sea sean quiero ver buscar buscame mostrar mostrame algo y o'.split(' '));
@@ -40,6 +40,9 @@ const aliases: Alias[] = Object.entries({ genres: genreAliases, subgenres: subge
 	.flatMap(([kind, values]) => Object.entries(values).flatMap(([value, phrases]) => phrases.map((phrase) => ({ phrase, value, kind: kind as FacetKind }))))
 	.sort((a, b) => b.phrase.length - a.phrase.length);
 const escapeRegex = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const aliasesByPhrase = new Map(aliases.map((alias) => [alias.phrase, alias]));
+const exactFacetPattern = new RegExp(`(^|[\\s,.])(?:(sin|excepto)\\s+)?(${aliases.map(({ phrase }) => escapeRegex(phrase)).join('|')})(?=$|[\\s,.])`, 'g');
+const typoFacetAliases = aliases.filter(({ phrase }) => phrase.length >= 5 && !phrase.includes(' '));
 const numberPattern = '(10|[0-9](?:[.,][0-9])?)(?![0-9])';
 
 export interface ParsedMovieQuery {
@@ -94,7 +97,8 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	for (let i = 0; i < tokens.length; i++) {
 		for (let end = tokens.length; end > i; end--) {
 			const phrase = tokens.slice(i, end).join(' ');
-			const numericTitleWithPlatform = /^\d{4}$/.test(phrase) && tokens[end] === 'en' && (i === 0 || !/^(de|del|ano)$/.test(tokens[i - 1]));
+			const numericTitleWithPlatform = /^\d{4}$/.test(phrase) && tokens[end] === 'en' &&
+				tokens.slice(0, i).every((token) => stopWords.has(token)) && !/^(de|del)$/.test(tokens[i - 1] ?? '');
 			if ((titles.has(phrase) && (end - i > 1 || tokens.length === 1 || numericTitleWithPlatform)) || (end - i > 1 && names?.has(phrase))) {
 				tokens.splice(i, end - i, protect(phrase).trim());
 				break;
@@ -119,49 +123,43 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	query = query.replace(new RegExp(`\\b(?:score|puntaje|puntuacion|nota)(?: de)? ${numberPattern}(?:\\s*puntos?)?\\b`, 'g'), (_, value: string) => {
 		scores(score(value), score(value)); return ' ';
 	});
-	query = query.replace(/\bentre ((?:18|19|20)\d{2}) y ((?:18|19|20)\d{2})\b/g, (_, low: string, high: string) => {
-		years(Number(low), Number(high)); return ' ';
+	query = query.replace(/\b(?:entre ((?:18|19|20)\d{2}) y |(?:(?:de|desde) )?((?:18|19|20)\d{2})(?: +(?:a|hasta) +| *- *))((?:18|19|20)\d{2})\b/g, (_, between: string, from: string, high: string) => {
+		years(Number(between ?? from), Number(high)); return ' ';
 	});
 	const decadeNames: Record<string, number> = { veinte: 2020, treinta: 1930, cuarenta: 1940, cincuenta: 1950, sesenta: 1960, setenta: 1970, ochenta: 1980, noventa: 1990 };
 	query = query.replace(/\b(?:de )?(?:los |anos )?(veinte|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa)\b/g, (_, decade: string) => {
 		years(decadeNames[decade], decadeNames[decade] + 9); return ' ';
 	});
-	query = query.replace(/\b(?:de (?:la )?decada (?:de|del)|(?:de )?los) ['’]?((?:(?:19|20)\d{2})|\d{2})\b|\b((?:19|20)?\d{2})s\b/g, (_, decade: string, suffix: string) => {
+	query = query.replace(/\b(?:de (?:la )?decada (?:de|del)|(?:de )?(?:los(?: anos)?|anos)) ((?:(?:19|20)\d{2})|\d{2})\b|\b((?:19|20)?\d{2})s\b/g, (_, decade: string, suffix: string) => {
 		const n = Number(decade ?? suffix);
 		const year = n < 100 ? (n <= 20 ? 2000 : 1900) + n : n;
 		const start = Math.floor(year / 10) * 10;
 		years(start, start + 9); return ' ';
 	});
-	query = query.replace(/\b(?:antes de|anterior(?:es)? a|despues de|posterior(?:es)? a) ((?:18|19|20)\d{2})\b/g, (phrase: string, year: string) => {
-		if (/^(antes|anterior)/.test(phrase)) years(null, Number(year) - 1);
-		else years(Number(year) + 1, null);
+	query = query.replace(/\b(antes de|anterior(?:es)? a|despues de|posterior(?:es)? a|desde|a partir de|hasta)(?: el ano)? ((?:18|19|20)\d{2})\b/g, (_, operator: string, year: string) => {
+		const value = Number(year);
+		if (/^(antes|anterior)/.test(operator)) years(null, value - 1);
+		else if (operator === 'hasta') years(null, value);
+		else years(value + (/^(despues|posterior)/.test(operator) ? 1 : 0), null);
 		return ' ';
 	});
 	query = query.replace(/\b(?:viejas?|antiguas?|clasicas?|clasicos?)\b/g, () => { years(null, 1999); return ' '; });
 	query = query.replace(/\b(?:del? (?:ano )?|ano )?((?:18|19|20)\d{2})\b/g, (_, year: string) => {
 		years(Number(year), Number(year)); return ' ';
 	});
+	const exclusions = { genres: parsed.excludedGenres, subgenres: parsed.excludedSubgenres, platforms: parsed.excludedPlatforms };
+	const addFacet = (alias: Alias, negate: boolean): string => {
+		const target = negate ? exclusions[alias.kind] : parsed[alias.kind];
+		if (!target.includes(alias.value)) target.push(alias.value);
+		return ' ';
+	};
 	// Longest phrases first keeps "comedia romántica" and CINE.AR intact.
-	for (const alias of aliases) {
-		query = query.replace(new RegExp(`\\b(?:sin|excepto)\\s+${escapeRegex(alias.phrase)}(?=\\s|$|[,.])`, 'g'), () => {
-			const target = alias.kind === 'genres' ? parsed.excludedGenres : alias.kind === 'subgenres' ? parsed.excludedSubgenres : parsed.excludedPlatforms;
-			if (!target.includes(alias.value)) target.push(alias.value);
-			return ' ';
-		});
-		query = query.replace(new RegExp(`(^|\\s)${escapeRegex(alias.phrase)}(?=\\s|$|[,.])`, 'g'), () => {
-			if (!parsed[alias.kind].includes(alias.value)) parsed[alias.kind].push(alias.value);
-			return ' ';
-		});
-	}
-	query = query.split(/\s+/).map((token) => {
-		if (token.length < 5 || /\d/.test(token)) return token;
-		const candidates = aliases.filter((alias) => !alias.phrase.includes(' ') && alias.phrase.length >= 5 && oneTypo(token, alias.phrase));
+	query = query.replace(exactFacetPattern, (_, _boundary: string, negation: string, phrase: string) => addFacet(aliasesByPhrase.get(phrase)!, Boolean(negation)));
+	query = query.replace(/(^|[\s,.])(?:(sin|excepto)\s+)?(\p{L}{5,})(?=$|[\s,.])/gu, (original, _boundary: string, negation: string, token: string) => {
+		const candidates = typoFacetAliases.filter((alias) => oneTypo(token, alias.phrase));
 		const unique = new Map(candidates.map((alias) => [`${alias.kind}:${alias.value}`, alias]));
-		if (unique.size !== 1) return token;
-		const alias = [...unique.values()][0];
-		if (!parsed[alias.kind].includes(alias.value)) parsed[alias.kind].push(alias.value);
-		return '';
-	}).join(' ');
+		return unique.size === 1 ? addFacet(candidates[0], Boolean(negation)) : original;
+	});
 	query = query.replace(/\b(?:dirigida|dirigidas|dirigido|dirigidos|director|directora)(?: por)?\b/g, () => { parsed.role = 'searchDirector'; return ' '; });
 	query = query.replace(/\b(?:protagonizada|protagonizadas|protagonizado|protagonizados|actor|actriz)(?: por)?\b/g, () => { parsed.role = 'searchCast'; return ' '; });
 	parsed.text = query.replace(/[.,]+/g, ' ').split(/\s+/).filter((token) => token && !stopWords.has(token)).join(' ')
@@ -251,6 +249,13 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 			if (cached && query === lastQuery) return cached;
 			lastQuery = query;
 			const parsed = parseMovieQuery(query, titles, protectedNames);
+			const creditTerms = words(parsed.text);
+			if (!creditTerms.length && (parsed.role || !parsed.labels.length)) {
+				const explanation = parsed.role === 'searchDirector' ? 'Agregá el nombre de quien dirigió la película.' :
+					parsed.role === 'searchCast' ? 'Agregá el nombre de un actor o una actriz.' : '';
+				cached = { ranks: new Map(), parsed, explanation, characterMatches: new Map() };
+				return cached;
+			}
 			let person = names.has(parsed.text) ? parsed.text : '';
 			if (!person && parsed.text.length >= 5 && !titles.has(parsed.text)) {
 				const candidates = [-1, 0, 1].flatMap((offset) => namesByLength.get(parsed.text.length + offset) ?? []).filter((name) => oneTypo(name, parsed.text));
@@ -263,7 +268,6 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 			const fields = parsed.role ? [parsed.role] : titleQuery ? ['normalizedTitle', 'normalizedOriginalTitle', 'searchAliases'] : person ? ['searchDirector', 'searchCast'] : undefined;
 			const characterQuery = !parsed.role && characterNames.has(normalizeQuery(parsed.text));
 			const personPattern = person && fields && !titleQuery ? new RegExp(`(^|[^\\p{L}])${escapeRegex(person)}($|[^\\p{L}])`, 'u') : null;
-			const creditTerms = words(parsed.text);
 			const phraseTitles = parsed.phrases.map(normalizeTitle);
 			const eligible = records.filter((entry) => matchesParsedQuery(entry, parsed) &&
 				(!parsed.phrases.length || parsed.phrases.every((phrase, i) => entry.searchable.includes(phrase) || recordTitles.get(entry.slug)?.includes(phraseTitles[i]) || (entry.searchCharacters ?? []).some((credit) => characterTerms(credit).some((name) => normalizeQuery(name) === phrase)))) &&

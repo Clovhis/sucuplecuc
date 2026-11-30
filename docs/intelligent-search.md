@@ -28,8 +28,8 @@ El enriquecimiento es aditivo: conserva los alias anteriores, reutiliza respuest
 
 1. `createHomeMovieRecord` arma los registros desde los datos canónicos y agrega los alias cuyo slug **y año** coinciden.
 2. `home-search-codec.ts` codifica un JSON versionado: filas de campos conocidos y un diccionario de presentaciones de cards repetidas. No transmite nuevamente título y metadata normalizados; el cliente los deriva una vez. La aplicación sigue trabajando con objetos con nombres de campos. El decodificador también lee el formato anterior para snapshots y pruebas.
-3. `home-search-data.ts` genera `search-index-v2.json` y su versión hash. `search-index.json` conserva el array anterior para páginas cacheadas y herramientas existentes; la home nueva sólo descarga la versión compacta. El cliente descarga y decodifica una vez, y no vuelve a serializar el catálogo dentro del DOM. Antes se retenía allí otra cadena de aproximadamente 3,5 millones de caracteres.
-4. MiniSearch indexa sólo títulos, originales, alias, dirección y reparto. La sinopsis sigue disponible para coincidencias **literales**, y para términos literales combinados cuando no hay resultados de títulos o créditos. Se eliminó el índice fuzzy de sinopsis para reducir memoria y resultados incidentales.
+3. `home-search-data.ts` genera `search-index-v3.json` y su versión hash. `search-index-v2.json` y `search-index.json` conservan la compatibilidad con páginas cacheadas y herramientas existentes. La home descarga y decodifica el índice compacto una vez.
+4. MiniSearch indexa títulos, originales, alias, dirección, reparto y nombres de personajes verificados. Los personajes requieren coincidencia exacta. La sinopsis se consulta para coincidencias literales y para combinaciones de términos cuando no hay resultados de títulos o créditos.
 5. El índice se prepara en bloques de 200 registros. Las doce fichas iniciales permanecen renderizadas en HTML y utilizables mientras se habilitan los controles. Se mantienen páginas de 36 cards, seis sugerencias, debounce de 175 ms y cancelación de consultas obsoletas.
 6. Las métricas de fetch, decodificación y construcción quedan en User Timing (`cineposta:index-*`). No se muestran detalles técnicos en la interfaz.
 
@@ -39,7 +39,7 @@ La elección original de [MiniSearch](https://lucaong.github.io/minisearch/) sig
 
 ## Precisión e interpretación
 
-La batería versionada en `scripts/search-acceptance-cases.mjs` contiene **107 consultas**. Para títulos se exige el resultado esperado en primer lugar; para facetas y personas se compara el conjunto completo con predicados sobre metadatos canónicos, independientes del parser. Los casos vacíos deben devolver cero. No es una estimación de precisión sobre cualquier consulta posible.
+La batería versionada en `scripts/search-acceptance-cases.mjs` comprueba el primer resultado para títulos y compara el conjunto completo con los metadatos canónicos para facetas y personas. Los casos vacíos deben devolver cero.
 
 El MVP anterior aprobó 68/107 y la versión auditada 107/107. El detalle por consulta está en `reports/search-production-audit-2026-11-08/queries-before.json` y `queries-after.json`. Incluyen títulos en español e inglés, originales no latinos, errores, actores y directores, décadas, puntajes, plataformas, negaciones simples y combinaciones. El primer experimento de 85 consultas se conserva como evidencia histórica.
 
@@ -47,12 +47,13 @@ Cambios de precisión:
 
 - Un título conocido busca en títulos, originales y alias: Alien no coincide por accidente con valiente ni Psycho con una etiqueta psicológica. Los fragmentos amplios siguen teniendo búsqueda literal. Títulos y alias exactos antes de menciones en sinopsis; los alias cortos cercanos ganan sobre títulos largos que comparten una palabra en búsquedas aproximadas.
 - Conservación de letras no latinas: una consulta desconocida ya no desaparece y devuelve todo el catálogo. También permite buscar originales como パプリカ o 紅の豚 cuando constan en los metadatos.
-- Años explícitos (`año 1984`), décadas escritas (`los ochenta`) y títulos numéricos conocidos.
+- Años explícitos (`año 1984`), décadas (`años 80`, `los ochenta`), rangos (`de 1980 a 1989`, `1980–1989`) y límites inclusivos (`desde 2020`, `hasta 2010`). Los títulos numéricos conocidos se pueden buscar solos o con un filtro de plataforma.
 - Comparaciones estrictas e inclusivas: `más de 8` exige 9 o 10; `al menos 8` incluye 8. Las películas sin puntaje nunca satisfacen restricciones numéricas.
 - Los límites acumulados de años y puntajes se intersectan: `de los 80 antes de 2000` conserva 1980–1989. Una condición posterior no amplía la anterior; las contradicciones devuelven cero y una interpretación visible de límites incompatibles.
-- `sin` y `excepto` para géneros, subgéneros y plataformas conocidos. No es un lenguaje booleano arbitrario.
+- `sin` y `excepto` excluyen géneros, subgéneros y plataformas conocidos. Si una errata tiene una única corrección posible, se conserva la exclusión (`sin Netflx`).
 - La disponibilidad y el resto de restricciones se aplican también antes de decidir si hace falta fuzzy; una coincidencia en otra plataforma no impide corregir una errata dentro del conjunto solicitado.
 - Los nombres reconocidos se contrastan con créditos. Los roles explícitos no pueden armar una persona combinando el nombre de un actor y el apellido de otro.
+- Las consultas de reparto o dirección sin nombre piden que se complete la búsqueda. Los términos vacíos después de interpretar la consulta devuelven cero fichas.
 - `de Spielberg` puede interpretarse como dirección cuando los créditos de dirección dominan claramente en el catálogo. Para personas con doble rol se conserva una filmografía más amplia; `director`, `dirigida por`, `actor`, `actriz` o `protagonizada por` desambiguan.
 - Las comillas conservan frases literales y protegen números/facetas dentro de títulos. Los títulos conocidos toleran variaciones de puntuación.
 

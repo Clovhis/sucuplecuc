@@ -130,6 +130,17 @@ test('real catalog: typos, original titles and aliases resolve to the same films
 	await expect(page.locator('[data-movie-search-interpretation]')).toBeHidden();
 });
 
+test('incomplete credit searches prompt for a name and recover when it is entered', async ({ page }) => {
+	const records = await openHome(page);
+	await expectResults(page, 'terror dirigida por', []);
+	await expect(page.locator('[data-movie-search-interpretation]')).toHaveText('Agregá el nombre de quien dirigió la película.');
+	await page.getByRole('button', { name: 'Editar búsqueda', exact: true }).click();
+	await expect(page.locator(field)).toBeFocused();
+	await expectResults(page, 'terror dirigida por Stanley Kubrick', records.filter((entry) =>
+		entry.primaryGenre === 'terror' && entry.searchDirector.includes('stanley kubrick')));
+	await expect(page.locator('[data-movie-search-interpretation]')).toContainText('dirección');
+});
+
 test('query constraints intersect manual filters, survive reload, and clear without stale state', async ({ page }) => {
 	const records = await openHome(page);
 	await page.locator('[data-home-advanced-filters] summary').click();

@@ -49,6 +49,14 @@ export const SEARCH_ACCEPTANCE_CASES = [
 	set('actor Robert de Niro', { cast: 'robert de niro' }),
 	set('dirigida por Guillermo del Toro', { director: 'guillermo del toro' }),
 	set('terror de los 80', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
+	set('terror años 80', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
+	set('terror de los años 80', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
+	set('terror de 1980 a 1989', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
+	set('terror 1980–1989', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
+	set('comedia desde 2020', { genre: 'comedia', minYear: 2020 }),
+	set('comedia hasta 2010', { genre: 'comedia', maxYear: 2010 }),
+	set('comedia a partir de 2020', { genre: 'comedia', minYear: 2020 }),
+	set('desde 1984 en Netflix', { platforms: ['netflix'], minYear: 1984 }),
 	set('terror de la década del 80', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
 	set('terror 1980s', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
 	set('terror de los ochenta', { genre: 'terror', minYear: 1980, maxYear: 1989 }),
@@ -74,6 +82,9 @@ export const SEARCH_ACCEPTANCE_CASES = [
 	set('comedia romántica en Netflix', { subgenre: 'romcom', platforms: ['netflix'] }),
 	set('terror sin gore', { genre: 'terror', excludeSubgenre: 'gore' }),
 	set('terror sin Netflix', { genre: 'terror', excludePlatforms: ['netflix'] }),
+	set('terror sin Netflx', { genre: 'terror', excludePlatforms: ['netflix'] }),
+	set('suspenso, excepto Netflx', { genre: 'thriller', excludePlatforms: ['netflix'] }),
+	set('suspenso,Netflix', { genre: 'thriller', platforms: ['netflix'] }),
 	set('terror sin gore en Max', { genre: 'terror', excludeSubgenre: 'gore', platforms: ['hbo max'] }),
 	set('actor Brad Pitt en Max', { cast: 'brad pitt', platforms: ['hbo max'] }),
 	set('terror en Netflix o Max', { genre: 'terror', platforms: ['netflix', 'hbo max'] }),
@@ -81,6 +92,8 @@ export const SEARCH_ACCEPTANCE_CASES = [
 	set('dirigida por Brad Pitt', { director: 'brad pitt' }),
 	{ query: 'zzzzdesconocidoxxxx', kind: 'empty' }, { query: '東京物語ZZZZ', kind: 'empty' },
 	{ query: '不存在的電影', kind: 'empty' },
+	{ query: 'terror dirigida por', kind: 'empty' }, { query: 'actor', kind: 'empty' },
+	{ query: '...', kind: 'empty' },
 ];
 
 export function expectedRecords(records, where) {

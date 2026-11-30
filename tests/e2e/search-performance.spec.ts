@@ -1,5 +1,5 @@
 import { readHomeSearchRecords, broadSearchQuery } from './home-search-index';
-import { decodeHomeSearchIndex } from '../../src/lib/home-search-codec';
+import { decodeHomeSearchIndex, encodeHomeSearchIndex } from '../../src/lib/home-search-codec';
 import { expect, test, type Page } from '@playwright/test';
 
 const grid = '[data-movie-search-grid]';
@@ -102,13 +102,14 @@ test('returning from a movie restores its result page without changing URLs', as
 
 for (const size of [5000, 10000]) {
 	test(`search scales to ${size} records with bounded cards and preprocessed strings`, async ({ page }) => {
-		await page.route('**/search-index-v2.json?*', async (route) => {
+		await page.route('**/search-index-v3.json?*', async (route) => {
 			const response = await route.fetch();
 			const source = decodeHomeSearchIndex(await response.json());
 			const records = Array.from({ length: size }, (_, i) => ({ ...source[i % source.length], slug: i < source.length ? source[i].slug : `scale-${i}` }));
-			await route.fulfill({ response, json: records });
+			await route.fulfill({ response, json: encodeHomeSearchIndex(records) });
 		});
 		await openHome(page);
+		await expect(page.locator(grid)).toHaveAttribute('data-movie-total-count', String(size));
 		await page.evaluate(() => {
 			const original = String.prototype.normalize;
 			(window as any).__normalizations = 0;
