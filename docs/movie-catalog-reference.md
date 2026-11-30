@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-11-28. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-11-30. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2697
+Total de peliculas: 2700
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -106,6 +106,7 @@ Total de peliculas: 2697
 | 2026 | El Huésped Oculto | el-huesped-oculto-2026 | Thriller | HBO Max | +16 |
 | 2026 | El intercambio navideño | el-intercambio-navideno-2026 | Comedia | Netflix | +16 |
 | 2026 | El Momento | el-momento-2026 | Comedia | HBO Max + Apple TV | +17 |
+| 2026 | El niño | el-nino-2026 | Drama | Netflix | +16 |
 | 2026 | El paraíso | el-paraiso-2026 | Accion | Netflix | +16 |
 | 2026 | El partido | el-partido-2026 | Documental | Otras plataformas | ATP |
 | 2026 | El pasajero del diablo | el-pasajero-del-diablo-2026 | Terror | Paramount Plus + Apple TV | +17 |
@@ -305,6 +306,7 @@ Total de peliculas: 2697
 | 2026 | Puedes verlo todo | puedes-verlo-todo-2026 | Documental | Cine | +17 |
 | 2026 | Puella Magi Madoka Magica: Walpurgisnacht Rising | puella-magi-madoka-magica-walpurgisnacht-rising-2026 | Anime | Otras plataformas | +13 |
 | 2026 | Pulp: ¿Qué harías por una canción más? | pulp-que-harias-por-una-cancion-mas-2026 | Documental | Apple TV + Prime Video | +13 |
+| 2026 | Quasimodo, el alma de París | quasimodo-el-alma-de-paris-2026 | Drama | Netflix | +16 |
 | 2026 | Que Dios perdona a todos | que-dios-perdona-a-todos-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Quiero tu sexo | quiero-tu-sexo-2026 | Comedia | Otras plataformas | +17 |
 | 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Cine | +13 |
@@ -683,6 +685,7 @@ Total de peliculas: 2697
 | 2024 | Sonic 3: La película | sonic-3-la-pelicula-2024 | Accion | Paramount Plus + Netflix | +13 |
 | 2024 | Sueños en Oslo | suenos-de-oslo-2024 | Drama | Otras plataformas | +13 |
 | 2024 | Super/Man: La Historia De Christopher Reeve | super-man-the-christopher-reeve-story-2024 | Documental | HBO Max | +13 |
+| 2024 | Tarot de la muerte | tarot-de-la-muerte-2024 | Terror | Netflix | +16 |
 | 2024 | Terrifier 3 | terrifier-3-2024 | Gore | Otras plataformas | +18 |
 | 2024 | The Apprentice (La historia de Trump) | the-apprentice-2024 | Historia | Otras plataformas | +17 |
 | 2024 | The Beekeeper | the-beekeeper-2024 | Accion | Prime Video + HBO Max | +16 |
@@ -955,7 +958,7 @@ Total de peliculas: 2697
 | 2020 | Rifkin's Festival | rifkin-s-festival-2020 | Comedia | Otras plataformas | +13 |
 | 2020 | Shirley | shirley-2020 | Drama | Prime Video | +16 |
 | 2020 | Siberia | siberia-2020 | Drama | Prime Video | +17 |
-| 2020 | Sonic: La película | sonic-la-pelicula-2020 | Accion | Paramount Plus | ATP |
+| 2020 | Sonic: La película | sonic-la-pelicula-2020 | Accion | Paramount Plus + Netflix | ATP |
 | 2020 | Soul | soul-2020 | Animacion | Disney Plus | ATP |
 | 2020 | Tenet | tenet-2020 | Ciencia ficcion | HBO Max + DGO | +13 |
 | 2020 | The New Mutants | the-new-mutants-2020 | Accion | Disney Plus | +13 |

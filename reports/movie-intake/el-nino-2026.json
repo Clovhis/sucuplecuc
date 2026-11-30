@@ -1,0 +1,479 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-nino-2026",
+	"title": "El niño",
+	"year": 2026,
+	"reviewedOn": "2026-11-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1506401/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-11-30",
+			"fullCredits": true,
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/81780038",
+			"kind": "Selección de la plataforma argentina y ficha del mismo título",
+			"checkedOn": "2026-11-30"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt36823912/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-11-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Mariano Barroso",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/932363",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0057819/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2xqV0RNAmJXr4datEBA0dW7CpAX.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mariano-barroso-tmdb-932363.jpg"
+			}
+		},
+		{
+			"name": "Belén Cuesta",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Mariaje",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1423493",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3177382/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/caDd0J8smaQMvVjgJsDYabe4dzk.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/belen-cuesta-tmdb-1423493.jpg"
+			}
+		},
+		{
+			"name": "Karra Elejalde",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Nicasio",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24977",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0253216/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/kHODqgc2c7RaZz9Sp7cedgadvzG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/karra-elejalde-nm0253216.jpg"
+			}
+		},
+		{
+			"name": "Pep Ambròs",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "José Miguel",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1592955",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3314114/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/8UxnLUFclF4wF3B97fZlhqQ5uki.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/pep-ambros-tmdb-1592955.jpg"
+			}
+		},
+		{
+			"name": "Raquel Ferri",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Garbiñe",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2619585",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.netflix.com/ar/title/81780038",
+					"fact": "Los créditos de la distribuidora identifican a la misma persona y su participación."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3FFSGjynBBtXlgj0tCFSKrNK1ry.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/raquel-ferri-tmdb-2619585.jpg"
+			}
+		},
+		{
+			"name": "Joan Solé Martí",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Richi (as Joan Solé)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4576256",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4411865/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/vBrjhb8msj8We4Ply1wMY1qbvFz.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/joan-sole-marti-tmdb-4576256.jpg"
+			}
+		},
+		{
+			"name": "Iñigo Azpitarte",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Josetxo",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Josetxo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Karlos Aurrekoetxea",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Francisco",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Francisco. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tania Medina",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Lourdes",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Lourdes. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ainhoa Artetxe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Arantxa",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Arantxa. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Karmele Larrinaga",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Chusa",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Chusa. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joaquín Notario",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Txema",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Txema. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Helena Dueñas",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Asun",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Asun. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leyre Berrocal",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Lupe",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Lupe. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Asier Tartás",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Electricista",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Electricista. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alfonso Torregrosa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Obispo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Obispo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Naiara Carmona",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Profesora",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Profesora. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Javier Sarobe",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Ander",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ander. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lander Otaola",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Josu",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Josu. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Álex Infantes",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Nuco",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5316345",
+					"fact": "El crédito de TMDB vincula a Álex Infantes con el personaje Nuco en la película 1506401."
+				},
+				{
+					"url": "https://www.imdb.com/es-es/title/tt36823912/",
+					"fact": "El reparto de El niño acredita públicamente a Alex Infantes como Nuco."
+				}
+			],
+			"portraitException": {
+				"category": "child-privacy",
+				"reason": "Netflix identifica al intérprete como un niño. Los perfiles consultados y el material de rodaje disponible no aportan un retrato individual apropiado.",
+				"subjectStatus": {
+					"isMinor": true,
+					"sourceUrl": "https://about.netflix.com/es_es/news/netflix-unveils-the-official-trailer-for-the-child",
+					"fact": "Netflix identifica a Alex Infantes como intérprete infantil en el comunicado de lanzamiento."
+				},
+				"sourcesSearched": [
+					{
+						"url": "https://www.themoviedb.org/person/5316345",
+						"result": "El perfil del intérprete carece de imagen de perfil."
+					},
+					{
+						"url": "https://www.imdb.com/es-es/title/tt36823912/",
+						"result": "El reparto confirma Nuco. Las imágenes de la película no se usan como retrato."
+					},
+					{
+						"url": "https://about.netflix.com/es_es/news/netflix-unveils-the-official-trailer-for-the-child",
+						"result": "El comunicado ofrece material de la película, no un retrato personal independiente."
+					}
+				]
+			}
+		},
+		{
+			"name": "Ian Iglesias",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Aitor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Aitor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ramón Merlo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Trabajador 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Trabajador 1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Elena Sáenz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Enfermera",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Enfermera. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marco Ibarra",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Sargento GC",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Sargento GC. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gorka Mínguez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Cura Entierro José Miguel",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Cura Entierro José Miguel. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Aitor Lazkano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Camarero Ioritz",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Camarero Ioritz. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ander Azurmendi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Santi",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Santi. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Eguzki Zubia",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Vecina Portal",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Vecina Portal. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Daniel Chamorro",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Hombre Caos Colegio (as Dani Chamorro)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hombre Caos Colegio (as Dani Chamorro). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Enriqueta Vega",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Mujer Caos Colegio",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mujer Caos Colegio. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Milo Taboada",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Policía Municipal",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Policía Municipal. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alfonso López",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1506401/cast",
+			"screenRole": "Hombre Mirador",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hombre Mirador. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Iñigo Azpitarte",
+				"role": "performer"
+			},
+			{
+				"name": "Karlos Aurrekoetxea",
+				"role": "performer"
+			},
+			{
+				"name": "Tania Medina",
+				"role": "performer"
+			},
+			{
+				"name": "Ainhoa Artetxe",
+				"role": "performer"
+			}
+		]
+	}
+}

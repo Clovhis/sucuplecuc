@@ -1,0 +1,388 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tarot-de-la-muerte-2024",
+	"title": "Tarot de la muerte",
+	"year": 2024,
+	"reviewedOn": "2026-11-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/719221/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-11-30",
+			"fullCredits": true,
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/81691511",
+			"kind": "Selección de la plataforma argentina y ficha del mismo título",
+			"checkedOn": "2026-11-30"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt14088510/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-11-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Spenser Cohen",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1651531",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3079735/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lEoJJcHUz3dPxyERQKJgR07on4T.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/spenser-cohen-tmdb-1651531.jpg"
+			}
+		},
+		{
+			"name": "Anna Halberg",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2093324",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1484245/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pLObowRMNx7ZMRYFWFcQHCfEVvp.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anna-halberg-tmdb-2093324.jpg"
+			}
+		},
+		{
+			"name": "Harriet Slater",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Haley",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2480853",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm9980137/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harriet%20Slater%20by%20Gage%20Skidmore.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/harriet-slater-nm9980137.jpg"
+			}
+		},
+		{
+			"name": "Wolfgang Novogratz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Lucas",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1849954",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4402890/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/naqtzTgDS2QtrCo6CUgqOPLyb8x.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/wolfgang-novogratz-tmdb-1849954.jpg"
+			}
+		},
+		{
+			"name": "Adain Bradley",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Grant",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2120814",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4817510/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qPe2AgBrIIOOv4uLK984dxgGzxE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/adain-bradley-tmdb-2120814.jpg"
+			}
+		},
+		{
+			"name": "Avantika",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Paige",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2749024",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7297268/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4kASmotHYtrwkIMGmyArKLvaQOz.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/avantika-vandanapu-tmdb-2749024.jpg"
+			}
+		},
+		{
+			"name": "Jacob Batalon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Paxton",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1649152",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8188622/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Batalon%20(28035642754)%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/jacob-batalon-nm8188622.jpg"
+			}
+		},
+		{
+			"name": "Humberly González",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Madeline",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1847915",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8744341/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9tsJlFkKMZP02w4GPjlQedegWxf.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/humberly-gonzalez-tmdb-1847915.jpg"
+			}
+		},
+		{
+			"name": "Larsen Thompson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Elise",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2388831",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5866217/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xZCPujHOieKHgKBSgPxtL8RvQUQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/larsen-thompson-tmdb-2388831.jpg"
+			}
+		},
+		{
+			"name": "Olwen Fouéré",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Alma",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/933272",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0288260/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jvBLYkqqEdZGGcg4YVUZhBl6or4.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/olwen-fouere-tmdb-933272.jpg"
+			}
+		},
+		{
+			"name": "Sunčica Milanović",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Astrologer",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Astrologer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alan Wells",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Hanson",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hanson. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joss Carter",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "The Devil",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Devil. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James Swanton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "The Hermit / The Magician",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Hermit / The Magician. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Staša Nikolić",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "The Countess",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Countess. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Anna Halberg",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Wells",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Wells. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Cavin Cornwall",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Death",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Death. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lucy Ridley",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "The High Priestess",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The High Priestess. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Felix Leech",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "The Fool / The Hanged Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Fool / The Hanged Man. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vahidin Prelić",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Count",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Count. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dunja Pavlović",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Astrologer's Daughter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Astrologer's Daughter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Višnja Obradović",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/719221/cast",
+			"screenRole": "Haley's Mother",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Haley's Mother. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Sunčica Milanović",
+				"role": "performer"
+			}
+		]
+	}
+}

@@ -1,0 +1,277 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "quasimodo-el-alma-de-paris-2026",
+	"title": "Quasimodo, el alma de París",
+	"year": 2026,
+	"reviewedOn": "2026-11-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1480665/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-11-30",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82013434",
+			"kind": "Selección de la plataforma argentina y ficha del mismo título",
+			"checkedOn": "2026-11-30"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt37267166/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-11-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jean-François Richet",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58324",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0724938/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/21xIr5FKmP3QEyXsQodmGMszAQd.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jean-francois-richet-nm0724938.jpg"
+			}
+		},
+		{
+			"name": "Vincent Cassel",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Quasimodo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1925",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001993/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/vincent-cassel-1925.jpg"
+			}
+		},
+		{
+			"name": "Karim Leklou",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Coco-Lacour",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/587142",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3588254/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bgOpQ2WAwvxLFoRYFsPRAT0esAh.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/karim-leklou-tmdb-587142.jpg"
+			}
+		},
+		{
+			"name": "Daphné Patakia",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Agnès / Esméralda",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1527148",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7346682/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/vpk284xJs2TfPvA1BLrfOpiZ3oX.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/daphne-patakia-tmdb-1527148.jpg"
+			}
+		},
+		{
+			"name": "Benjamin Voisin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Doctor Gaspard de Tournier de Vaillac",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1871464",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8308968/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/oe37Uv6isNH7p9uwGunQj11Iy4R.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/benjamin-voisin-tmdb-1871464.jpg"
+			}
+		},
+		{
+			"name": "Noémie Lvovsky",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Camille Rewinds",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/49168",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0527852/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rCAE48eQMBRxLGksTdbjTjeiPbP.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/noemie-lvovsky-tmdb-49168.jpg"
+			}
+		},
+		{
+			"name": "Sébastien Pouderoux",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "D'Artagnan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1318257",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3540169/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3TOhTuoDJMQJQ8GYL0Y9dVvqSAW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sebastien-pouderoux-tmdb-1318257.jpg"
+			}
+		},
+		{
+			"name": "Eli Nachmani",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Gavroche",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Gavroche. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alexis Rosenstiehl",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Armel",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Armel. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Julie Nicola",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Lucienne",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Lucienne. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Olivier Bayart",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Le Bourgeois",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Le Bourgeois. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Quentin D'Hainaut",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Le Carrier",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Le Carrier. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Loly Toublanc",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Bonne sœur",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bonne sœur. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alexandre Poole",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1480665/cast",
+			"screenRole": "Victor Hugo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Victor Hugo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Eli Nachmani",
+				"role": "performer"
+			},
+			{
+				"name": "Alexis Rosenstiehl",
+				"role": "performer"
+			},
+			{
+				"name": "Julie Nicola",
+				"role": "performer"
+			}
+		]
+	}
+}
