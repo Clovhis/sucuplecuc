@@ -1418,6 +1418,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "good-night-and-good-luck-2025",
+			"bufferPostId": "6b0ce40ff3fb6202568ed7cc",
+			"dueAt": "2026-11-30T22:00:00.000Z",
+			"scheduledAt": "2026-11-30T02:48:47.924Z",
+			"copyStyle": {
+				"opening": 2867288943,
+				"availability": 3288072254,
+				"editorial": 2054363254,
+				"verdict": 2705293438,
+				"link": 3775403665
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/good-night-and-good-luck",
+				"checkedAt": "2026-11-30T02:48:47.220Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
