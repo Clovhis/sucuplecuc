@@ -1440,6 +1440,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "quasimodo-el-alma-de-paris-2026",
+			"bufferPostId": "6b0e9b0211bcced234c8da11",
+			"dueAt": "2026-12-01T22:00:00.000Z",
+			"scheduledAt": "2026-12-01T10:01:38.383Z",
+			"copyStyle": {
+				"opening": 2033663778,
+				"availability": 3926781605,
+				"editorial": 3469662943,
+				"verdict": 1152938827,
+				"link": 3970675058
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/quasimodo-el-alma-de-paris",
+				"checkedAt": "2026-12-01T10:01:37.273Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
