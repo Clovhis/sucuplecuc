@@ -25,6 +25,7 @@ export function createHomeMovieRecord(movie: Movie): HomeMovieRecord {
 		slug: movie.slug,
 		title: movie.title,
 		year: String(movie.year),
+		runtimeMinutes: movie.runtimeMinutes,
 		// Preserve every field that the original MovieCard search included, including synopsis.
 		searchable: normalizeSearchText([
 			movie.title, movie.originalTitle, movie.synopsis, String(movie.year), movie.category,

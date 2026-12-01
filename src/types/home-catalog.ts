@@ -1,5 +1,6 @@
 // Only searchable/filterable fields and the small card presentation cross to the browser.
 export interface HomeMovieRecord {
+	runtimeMinutes?: number;
 	slug: string;
 	title: string;
 	year: string;

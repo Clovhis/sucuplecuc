@@ -80,6 +80,15 @@ export const SEARCH_ACCEPTANCE_CASES = [
 	set('terror de culto', { genre: 'terror', editorial: 'culto' }),
 	set('musical de los 80', { genre: 'musical', minYear: 1980, maxYear: 1989 }),
 	set('comedia romántica en Netflix', { subgenre: 'romcom', platforms: ['netflix'] }),
+	set('terror con 8 puntos o más', { genre: 'terror', minScore: 8 }),
+	set('pelis con 7 puntos o menos', { maxScore: 7 }),
+	set('terror sin gore ni comedia', { genre: 'terror', excludeSubgenre: 'gore', excludeGenre: 'comedia' }),
+	set('comedias sin Netflix ni Prime Video', { genre: 'comedia', excludePlatforms: ['netflix', 'prime video'] }),
+	set('películas dirigidas por Nolan con Christian Bale', { director: 'christopher nolan', cast: 'christian bale' }),
+	set('pelis de Nolan con Christian Bale', { director: 'christopher nolan', cast: 'christian bale' }),
+	set('terror de menos de 90 minutos', { genre: 'terror', maxMinutes: 89 }),
+	set('comedias en Netflix de hasta una hora y media', { genre: 'comedia', platforms: ['netflix'], maxMinutes: 90 }),
+	set('pelis de más de dos horas', { minMinutes: 121 }),
 	set('terror sin gore', { genre: 'terror', excludeSubgenre: 'gore' }),
 	set('terror sin Netflix', { genre: 'terror', excludePlatforms: ['netflix'] }),
 	set('terror sin Netflx', { genre: 'terror', excludePlatforms: ['netflix'] }),
@@ -104,6 +113,9 @@ export function expectedRecords(records, where) {
 		(!where.genre || (where.genre === 'musical' ? r.genres.includes('musical') : r.primaryGenre === where.genre)) &&
 		(!where.editorial || r.genres.includes(where.editorial)) &&
 		(!where.subgenre || r.subgenres.includes(where.subgenre)) &&
+		(!where.excludeGenre || r.primaryGenre !== where.excludeGenre) &&
+		(where.minMinutes == null || (r.runtimeMinutes > 0 && r.runtimeMinutes >= where.minMinutes)) &&
+		(where.maxMinutes == null || (r.runtimeMinutes > 0 && r.runtimeMinutes <= where.maxMinutes)) &&
 		(!where.excludeSubgenre || !r.subgenres.includes(where.excludeSubgenre)) &&
 		(!where.platforms || where.platforms.some((p) => r.platforms.includes(p))) &&
 		(!where.excludePlatforms || !where.excludePlatforms.some((p) => r.platforms.includes(p))) &&

@@ -8,6 +8,7 @@ export interface HomeSearchPayload {
 	version: 2 | 3;
 	cards: HomeMovieRecord['card'][];
 	movies: WireValue[][];
+	runtimeMinutes?: (number | null)[];
 }
 const normalize = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 
@@ -20,7 +21,7 @@ export function encodeHomeSearchIndex(records: HomeMovieRecord[]): HomeSearchPay
 		if (cardId === undefined) { cardId = cards.length; cards.push(record.card); cardIds.set(key, cardId); }
 		return [...fields.map((field) => record[field]), cardId];
 	});
-	return { version: 3, cards, movies };
+	return { version: 3, cards, movies, runtimeMinutes: records.map((record) => record.runtimeMinutes ?? null) };
 }
 
 export function decodeHomeSearchIndex(payload: unknown): HomeMovieRecord[] {
@@ -28,12 +29,13 @@ export function decodeHomeSearchIndex(payload: unknown): HomeMovieRecord[] {
 	if (Array.isArray(payload)) return payload as HomeMovieRecord[];
 	const data = payload as HomeSearchPayload;
 	if (![2, 3].includes(data?.version) || !Array.isArray(data.cards) || !Array.isArray(data.movies)) throw new Error('Unsupported search index');
-	return data.movies.map((sourceRow) => {
+	return data.movies.map((sourceRow, index) => {
 		const row = data.version === 2 && Array.isArray(sourceRow) ? [...sourceRow.slice(0, 8), [], ...sourceRow.slice(8)] : sourceRow;
 		if (!Array.isArray(row) || row.length !== fields.length + 1) throw new Error('Invalid search index row');
 		const record = Object.fromEntries(fields.map((field, i) => [field, row[i]])) as unknown as HomeMovieRecord;
 		const cardId = row[fields.length];
 		if (!Number.isInteger(cardId) || !data.cards[Number(cardId)] || typeof record.title !== 'string' || typeof record.meta !== 'string' || typeof record.cast !== 'string') throw new Error('Invalid search card');
-		return { ...record, normalizedTitle: normalize(record.title), normalizedMeta: normalize(`${record.meta} ${record.cast}`), card: data.cards[Number(cardId)] };
+		const runtimeMinutes = data.runtimeMinutes?.[index];
+		return { ...record, ...(typeof runtimeMinutes === 'number' && runtimeMinutes > 0 ? { runtimeMinutes } : {}), normalizedTitle: normalize(record.title), normalizedMeta: normalize(`${record.meta} ${record.cast}`), card: data.cards[Number(cardId)] };
 	});
 }

@@ -112,6 +112,18 @@ test('decodifica sin perder campos y rechaza formatos o referencias inválidas',
 	assert.throws(() => decodeHomeSearchIndex(invalid));
 });
 
+test('la duración viaja en el índice y distingue límites inclusivos de exclusivos', async () => {
+	const source = records.slice(0, 3).map((entry, i) => ({
+		...entry, runtimeMinutes: [89, 90, undefined][i], card: {}, meta: '', cast: '',
+	}));
+	const payload = encodeHomeSearchIndex(source);
+	const search = await createMovieSearch(decodeHomeSearchIndex(JSON.parse(JSON.stringify(payload))));
+	assert.deepEqual([...search.search('menos de una hora y media').ranks.keys()], ['shining']);
+	assert.deepEqual([...search.search('hasta 90 minutos').ranks.keys()], ['shining', 'space']);
+	delete payload.runtimeMinutes;
+	assert.ok(decodeHomeSearchIndex(payload).every((entry) => entry.runtimeMinutes === undefined));
+});
+
 test('las altas semanales entran por título y original sin exigir alias ni cambiar el motor', async () => {
 	const added = movie('weekly-fixture', 'Película semanal', 2026, 'Directora nueva', 'Actriz nueva', ['drama'], ['netflix'], 7, { normalizedOriginalTitle: 'weekly release', searchable: 'pelicula semanal weekly release directora nueva actriz nueva' });
 	const search = await createMovieSearch([...records, added]);

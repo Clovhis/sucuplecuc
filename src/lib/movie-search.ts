@@ -41,7 +41,7 @@ const aliases: Alias[] = Object.entries({ genres: genreAliases, subgenres: subge
 	.sort((a, b) => b.phrase.length - a.phrase.length);
 const escapeRegex = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const aliasesByPhrase = new Map(aliases.map((alias) => [alias.phrase, alias]));
-const exactFacetPattern = new RegExp(`(^|[\\s,.])(?:(sin|excepto)\\s+)?(${aliases.map(({ phrase }) => escapeRegex(phrase)).join('|')})(?=$|[\\s,.])`, 'g');
+const exactFacetPattern = new RegExp(`(^|[\\s,.])(?:(sin|excepto|ni)\\s+)?(${aliases.map(({ phrase }) => escapeRegex(phrase)).join('|')})(?=$|[\\s,.])`, 'g');
 const typoFacetAliases = aliases.filter(({ phrase }) => phrase.length >= 5 && !phrase.includes(' '));
 const numberPattern = '(10|[0-9](?:[.,][0-9])?)(?![0-9])';
 
@@ -51,6 +51,9 @@ export interface ParsedMovieQuery {
 	editorialFilters: string[];
 	subgenres: string[];
 	platforms: string[];
+	castMember: string;
+	minMinutes: number | null;
+	maxMinutes: number | null;
 	minYear: number | null;
 	maxYear: number | null;
 	minScore: number | null;
@@ -79,10 +82,10 @@ function oneTypo(a: string, b: string): boolean {
 	return shorter.slice(i) === longer.slice(i + 1);
 }
 
-export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new Set(), names?: ReadonlySet<string>): ParsedMovieQuery {
+export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new Set(), names?: ReadonlySet<string>, directors?: ReadonlySet<string>): ParsedMovieQuery {
 	let query = normalizeQuery(raw.slice(0, 300));
-	const parsed: ParsedMovieQuery = { text: '', genres: [], editorialFilters: [], subgenres: [], platforms: [], minYear: null, maxYear: null, minScore: null, maxScore: null, role: null, labels: [], excludedGenres: [], excludedSubgenres: [], excludedPlatforms: [], phrases: [] };
-	const intersectRange = (minKey: 'minYear' | 'minScore', maxKey: 'maxYear' | 'maxScore', min: number | null, max: number | null): void => {
+	const parsed: ParsedMovieQuery = { text: '', castMember: '', minMinutes: null, maxMinutes: null, genres: [], editorialFilters: [], subgenres: [], platforms: [], minYear: null, maxYear: null, minScore: null, maxScore: null, role: null, labels: [], excludedGenres: [], excludedSubgenres: [], excludedPlatforms: [], phrases: [] };
+	const intersectRange = (minKey: 'minYear' | 'minScore' | 'minMinutes', maxKey: 'maxYear' | 'maxScore' | 'maxMinutes', min: number | null, max: number | null): void => {
 		if (min !== null) parsed[minKey] = Math.max(parsed[minKey] ?? min, min);
 		if (max !== null) parsed[maxKey] = Math.min(parsed[maxKey] ?? max, max);
 	};
@@ -107,6 +110,21 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	}
 	query = tokens.join(' ');
 	const score = (value: string): number => Number(value.replace(',', '.'));
+	// Consume explicit time units before a small number can be read as a score.
+	query = query.replace(/\b(menos de|mas de|hasta|al menos|como maximo|como minimo|de)?\s*\b(\d+(?:[.,]\d+)?|una?|dos|tres) (minutos?|mins?|horas?)( y media)?\b/g, (_, operator: string, amount: string, unit: string, half: string) => {
+		const value = ({ una: 1, un: 1, dos: 2, tres: 3 }[amount] ?? score(amount));
+		const minutes = unit.startsWith('hora') ? value * 60 + (half ? 30 : 0) : value;
+		const lower = operator === 'mas de' ? Math.floor(minutes) + 1 : Math.ceil(minutes);
+		const upper = operator === 'menos de' ? Math.ceil(minutes) - 1 : Math.floor(minutes);
+		intersectRange('minMinutes', 'maxMinutes',
+			['menos de', 'hasta', 'como maximo'].includes(operator) ? null : lower,
+			['mas de', 'al menos', 'como minimo'].includes(operator) ? null : upper);
+		return ' ';
+	});
+	query = query.replace(new RegExp(`\\b${numberPattern} puntos? o (mas|menos)\\b`, 'g'), (_, value: string, direction: string) => {
+		scores(direction === 'mas' ? score(value) : null, direction === 'menos' ? score(value) : null);
+		return ' ';
+	});
 	query = query.replace(new RegExp(`\\bentre ${numberPattern} y ${numberPattern} (?:puntos?|estrellas?)\\b`, 'g'), (_, low: string, high: string) => {
 		scores(score(low), score(high)); return ' ';
 	});
@@ -155,11 +173,24 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	};
 	// Longest phrases first keeps "comedia romántica" and CINE.AR intact.
 	query = query.replace(exactFacetPattern, (_, _boundary: string, negation: string, phrase: string) => addFacet(aliasesByPhrase.get(phrase)!, Boolean(negation)));
-	query = query.replace(/(^|[\s,.])(?:(sin|excepto)\s+)?(\p{L}{5,})(?=$|[\s,.])/gu, (original, _boundary: string, negation: string, token: string) => {
+	query = query.replace(/(^|[\s,.])(?:(sin|excepto|ni)\s+)?(\p{L}{5,})(?=$|[\s,.])/gu, (original, _boundary: string, negation: string, token: string) => {
 		const candidates = typoFacetAliases.filter((alias) => oneTypo(token, alias.phrase));
 		const unique = new Map(candidates.map((alias) => [`${alias.kind}:${alias.value}`, alias]));
 		return unique.size === 1 ? addFacet(candidates[0], Boolean(negation)) : original;
 	});
+	// Keep the actor as an independent constraint when another clause names the director.
+	const restoreName = (token: string) => token.replace(/^zprotected(\d+)z$/, (_, i: string) => protectedText[Number(i)] ?? token);
+	const explicitDirection = /\b(?:dirigid[oa]s?(?: por)?|directora?)\b/.test(query);
+	const implicitDirection = !explicitDirection && Array.from(query.matchAll(/\bde (\S+)/g)).some(([, token]) => directors?.has(restoreName(token)));
+	if (explicitDirection || implicitDirection) {
+		query = query.replace(/\b(?:con (?:el actor |la actriz )?|protagonizad[oa]s? por )(\S+)/, (clause, token: string) => {
+			const name = restoreName(token);
+			if (!names?.has(name)) return clause;
+			parsed.castMember = name;
+			return ' ';
+		});
+		if (parsed.castMember && implicitDirection) parsed.role = 'searchDirector';
+	}
 	query = query.replace(/\b(?:dirigida|dirigidas|dirigido|dirigidos|director|directora)(?: por)?\b/g, () => { parsed.role = 'searchDirector'; return ' '; });
 	query = query.replace(/\b(?:protagonizada|protagonizadas|protagonizado|protagonizados|actor|actriz)(?: por)?\b/g, () => { parsed.role = 'searchCast'; return ' '; });
 	parsed.text = query.replace(/[.,]+/g, ' ').split(/\s+/).filter((token) => token && !stopWords.has(token)).join(' ')
@@ -172,6 +203,11 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	parsed.labels.push(...[...parsed.excludedGenres, ...parsed.excludedSubgenres, ...parsed.excludedPlatforms].map((value) => `Sin ${label(value)}`));
 	if (parsed.minYear !== null || parsed.maxYear !== null) parsed.labels.push(parsed.minYear !== null && parsed.maxYear !== null && parsed.minYear > parsed.maxYear ? 'Años incompatibles' : parsed.minYear === parsed.maxYear ? `${parsed.minYear}` : parsed.minYear === null ? `Anterior a ${parsed.maxYear! + 1}` : parsed.maxYear === null ? `Desde ${parsed.minYear}` : `${parsed.minYear}–${parsed.maxYear}`);
 	if (parsed.minScore !== null || parsed.maxScore !== null) parsed.labels.push(parsed.minScore !== null && parsed.maxScore !== null && parsed.minScore > parsed.maxScore ? 'Puntajes incompatibles' : parsed.minScore === parsed.maxScore ? `Score = ${parsed.minScore}` : parsed.minScore === null ? `Score ≤ ${parsed.maxScore}` : parsed.maxScore === null ? `Score ≥ ${parsed.minScore}` : `Score ${parsed.minScore}–${parsed.maxScore}`);
+	if (parsed.castMember) parsed.labels.push(`Reparto: ${parsed.castMember}`);
+	if (parsed.minMinutes !== null || parsed.maxMinutes !== null) {
+		const { minMinutes: min, maxMinutes: max } = parsed;
+		parsed.labels.push(min === max ? `${min} min` : min === null ? `Hasta ${max} min` : max === null ? `Desde ${min} min` : `${min}–${max} min`);
+	}
 	if (parsed.role) parsed.labels.push(parsed.role === 'searchDirector' ? 'dirección' : 'reparto');
 	return parsed;
 }
@@ -181,6 +217,9 @@ export function matchesParsedQuery(entry: HomeMovieRecord, parsed: ParsedMovieQu
 		matchesAnyFilterValue(parsed.platforms, entry.platforms) &&
 		!parsed.excludedGenres.some((genre) => editorialGenreIds.has(genre) ? entry.genres.includes(genre) : matchesCatalogGenre([genre], entry)) &&
 		!parsed.excludedSubgenres.some((value) => entry.subgenres.includes(value)) && !parsed.excludedPlatforms.some((value) => entry.platforms.includes(value)) &&
+		(!parsed.castMember || entry.searchCast.split(' | ').some((name) => name === parsed.castMember || words(name).at(-1) === parsed.castMember)) &&
+		(parsed.minMinutes === null || (entry.runtimeMinutes !== undefined && entry.runtimeMinutes >= parsed.minMinutes)) &&
+		(parsed.maxMinutes === null || (entry.runtimeMinutes !== undefined && entry.runtimeMinutes <= parsed.maxMinutes)) &&
 		(parsed.minYear === null || Number(entry.year) >= parsed.minYear) && (parsed.maxYear === null || Number(entry.year) <= parsed.maxYear) &&
 		(parsed.minScore === null || (entry.score !== null && entry.score >= parsed.minScore)) &&
 		(parsed.maxScore === null || (entry.score !== null && entry.score <= parsed.maxScore));
@@ -248,7 +287,7 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 			const query = normalizeQuery(raw.slice(0, 300));
 			if (cached && query === lastQuery) return cached;
 			lastQuery = query;
-			const parsed = parseMovieQuery(query, titles, protectedNames);
+			const parsed = parseMovieQuery(query, titles, protectedNames, directors);
 			const creditTerms = words(parsed.text);
 			if (!creditTerms.length && (parsed.role || !parsed.labels.length)) {
 				const explanation = parsed.role === 'searchDirector' ? 'Agregá el nombre de quien dirigió la película.' :
