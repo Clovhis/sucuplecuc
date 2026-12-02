@@ -1462,6 +1462,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "allen-2026",
+			"bufferPostId": "6b104d15c7377e040197e5fd",
+			"dueAt": "2026-12-02T22:00:00.000Z",
+			"scheduledAt": "2026-12-02T16:53:41.470Z",
+			"copyStyle": {
+				"opening": 123215215,
+				"availability": 3969181918,
+				"editorial": 3381743004,
+				"verdict": 3041098948,
+				"link": 3507089987
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/allen",
+				"checkedAt": "2026-12-02T16:53:40.723Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
