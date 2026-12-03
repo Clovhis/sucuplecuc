@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-11-28. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-03. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5100
+Total de vínculos de películas del catálogo: 5106
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -102,7 +102,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Billy Wilder | `billy-wilder` | /personas/billy-wilder/ | Director | 5 | 5 |
 | Bob Hoskins | `bob-hoskins` | /personas/bob-hoskins/ | Actor | 6 | 3 |
 | Bong Joon-ho | `bong-joon-ho` | /personas/bong-joon-ho/ | Director | 3 | 6 |
-| Brad Bird | `brad-bird` | /personas/brad-bird/ | Director | 5 | 5 |
+| Brad Bird | `brad-bird` | /personas/brad-bird/ | Director | 6 | 5 |
 | Brad Dourif | `brad-dourif` | /personas/brad-dourif/ | Actor | 8 | 7 |
 | Brad Pitt | `brad-pitt` | /personas/brad-pitt/ | Actor / Productor | 22 | 6 |
 | Bradley Cooper | `bradley-cooper` | /personas/bradley-cooper/ | Actor | 9 | 7 |
@@ -568,7 +568,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Michael Peña | `michael-pena` | /personas/michael-pena/ | Actor | 9 | 5 |
 | Michael Shannon | `michael-shannon` | /personas/michael-shannon/ | Actor | 6 | 5 |
 | Michelle Pfeiffer | `michelle-pfeiffer` | /personas/michelle-pfeiffer/ | Actriz / Productora | 13 | 6 |
-| Michelle Rodriguez | `michelle-rodriguez` | /personas/michelle-rodriguez/ | Actriz | 10 | 3 |
+| Michelle Rodriguez | `michelle-rodriguez` | /personas/michelle-rodriguez/ | Actriz | 11 | 3 |
 | Michelle Williams | `michelle-williams` | /personas/michelle-williams/ | Actriz | 8 | 6 |
 | Michelle Yeoh | `michelle-yeoh` | /personas/michelle-yeoh/ | Actriz | 3 | 4 |
 | Miguel Cohan | `miguel-cohan` | /personas/miguel-cohan/ | Director / Guionista | 2 | 5 |
@@ -616,7 +616,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Pablo Rago | `pablo-rago` | /personas/pablo-rago/ | Actor | 2 | 4 |
 | Pablo Razuk | `pablo-razuk` | /personas/pablo-razuk/ | Actor | 1 | 5 |
 | Pablo Trapero | `pablo-trapero` | /personas/pablo-trapero/ | Director / Guionista / Productor | 6 | 5 |
-| Pablo Yotich | `pablo-yotich` | /personas/pablo-yotich/ | Actor / Director / Guionista / Productor | 1 | 5 |
+| Pablo Yotich | `pablo-yotich` | /personas/pablo-yotich/ | Actor / Director / Guionista / Productor | 2 | 5 |
 | Pamela Anderson | `pamela-anderson` | /personas/pamela-anderson/ | Actriz | 1 | 7 |
 | Patricia Arquette | `patricia-arquette` | /personas/patricia-arquette/ | Actriz | 6 | 7 |
 | Patricia Clarkson | `patricia-clarkson` | /personas/patricia-clarkson/ | Actriz | 5 | 6 |
@@ -633,7 +633,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Paul Walker | `paul-walker` | /personas/paul-walker/ | Actor | 6 | 7 |
 | Paula Hernández | `paula-hernandez` | /personas/paula-hernandez/ | Directora / Guionista | 1 | 2 |
 | Pedro Almodóvar | `pedro-almodovar` | /personas/pedro-almodovar/ | Director / Guionista / Productor | 6 | 6 |
-| Pedro Pascal | `pedro-pascal` | /personas/pedro-pascal/ | Actor | 4 | 7 |
+| Pedro Pascal | `pedro-pascal` | /personas/pedro-pascal/ | Actor | 5 | 7 |
 | Penélope Cruz | `penelope-cruz` | /personas/penelope-cruz/ | Actriz | 12 | 7 |
 | Pepe Soriano | `pepe-soriano` | /personas/pepe-soriano/ | Actor / Director / Guionista | 2 | 5 |
 | Peter Jackson | `peter-jackson` | /personas/peter-jackson/ | Director / Guionista / Productor | 5 | 6 |
@@ -698,7 +698,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Sam Mendes | `sam-mendes` | /personas/sam-mendes/ | Director | 6 | 7 |
 | Sam Neill | `sam-neill` | /personas/sam-neill/ | Actor | 6 | 3 |
 | Sam Raimi | `sam-raimi` | /personas/sam-raimi/ | Director | 8 | 6 |
-| Sam Rockwell | `sam-rockwell` | /personas/sam-rockwell/ | Actor | 12 | 5 |
+| Sam Rockwell | `sam-rockwell` | /personas/sam-rockwell/ | Actor | 13 | 5 |
 | Sam Worthington | `sam-worthington` | /personas/sam-worthington/ | Actor | 5 | 7 |
 | Samara Weaving | `samara-weaving` | /personas/samara-weaving/ | Actriz | 2 | 7 |
 | Samuel L. Jackson | `samuel-l-jackson` | /personas/samuel-l-jackson/ | Actor | 22 | 7 |
@@ -707,7 +707,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Santiago Mitre | `santiago-mitre` | /personas/santiago-mitre/ | Director | 2 | 7 |
 | Santiago Segura | `santiago-segura` | /personas/santiago-segura/ | Director / Actor / Guionista / Productor | 2 | 7 |
 | Sarah Paulson | `sarah-paulson` | /personas/sarah-paulson/ | Actriz | 5 | 6 |
-| Scarlett Johansson | `scarlett-johansson` | /personas/scarlett-johansson/ | Actriz | 18 | 6 |
+| Scarlett Johansson | `scarlett-johansson` | /personas/scarlett-johansson/ | Actriz | 19 | 6 |
 | Sean Astin | `sean-astin` | /personas/sean-astin/ | Actor / Director / Productor | 6 | 5 |
 | Sean Baker | `sean-baker` | /personas/sean-baker/ | Director | 2 | 6 |
 | Sean Connery | `sean-connery` | /personas/sean-connery/ | Actor | 5 | 5 |

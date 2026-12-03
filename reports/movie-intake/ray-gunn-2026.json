@@ -1,0 +1,486 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "ray-gunn-2026",
+	"title": "Ray Gunn",
+	"year": 2026,
+	"reviewedOn": "2026-12-03",
+	"createdOn": "2026-12-03",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/940009/cast",
+			"kind": "Créditos completos de TMDB cotejados con Watchmode, IMDb y fuentes de producción o distribución",
+			"fullCredits": true,
+			"checkedOn": "2026-12-03",
+			"relevantCreditCount": 12
+		},
+		{
+			"url": "https://www.imdb.com/title/tt18270542/fullcredits/",
+			"kind": "Contraste de reparto, dirección e identidad",
+			"checkedOn": "2026-12-03"
+		},
+		{
+			"url": "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
+			"kind": "Fuente de producción, festival o distribución",
+			"checkedOn": "2026-12-03"
+		}
+	],
+	"credits": [
+		{
+			"name": "Brad Bird",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7087",
+					"fact": "Brad Bird figura en la filmografía con el crédito de dirección de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0083348/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Brad Bird."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Brad_bird_cropped_2009.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sam Rockwell",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6807",
+					"fact": "Sam Rockwell figura en la filmografía con el crédito de Raymond Gunn (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005377/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Sam Rockwell."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Rockwell%20(51492)%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Scarlett Johansson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1245",
+					"fact": "Scarlett Johansson figura en la filmografía con el crédito de Venus Nova / Red (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0424060/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Scarlett Johansson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett%20Johansson-8588.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Waits",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2887",
+					"fact": "Tom Waits figura en la filmografía con el crédito de Eye-Ra (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001823/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Tom Waits."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Waits%20(1974%E2%80%9375%20Asylum%20publicity%20photo%20-%20with%20cigarette).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bobby Cannavale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21127",
+					"fact": "Bobby Cannavale figura en la filmografía con el crédito de Arnold Dom (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0134072/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Bobby Cannavale."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobby%20Cannavale%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alan Tudyk",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21088",
+					"fact": "Alan Tudyk figura en la filmografía con el crédito de Barry Vogel (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0876138/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Alan Tudyk."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Matt Berry",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1488236",
+					"fact": "Matt Berry figura en la filmografía con el crédito de Francis 'Slugsy' Xavier (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1546196/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Matt Berry."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michelle Rodriguez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17647",
+					"fact": "Michelle Rodriguez figura en la filmografía con el crédito de Roz Dexler (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0735442/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Michelle Rodriguez."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Rodriguez%202010%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kathryn Hunter",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72309",
+					"fact": "Kathryn Hunter figura en la filmografía con el crédito de Vanzine Kaluta (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0402898/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Kathryn Hunter."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ni98cNE8kOAj6kcpEVmIfi8iAsw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Faruq Tauheed",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1365114",
+					"fact": "Faruq Tauheed figura en la filmografía con el crédito de Lou Blevins (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0420841/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Faruq Tauheed."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2sxcnKVozWucSaltY2XF8RYSYUW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Chernus",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87070",
+					"fact": "Michael Chernus figura en la filmografía con el crédito de Sam Stelfreeze (voice) de Ray Gunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1985974/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Michael Chernus."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brad Bird",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Se acredita por separado como director. Sus dos voces corresponden a apariciones menores de Gunsol y Musker."
+		},
+		{
+			"name": "Patton Oswalt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Orderly / Board Member / Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "John Ratzenberger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Board Member Howard Jaffe (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Jamie Costa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Nathan (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Kether Donohue",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Levity Love (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Aasif Mandvi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Emory Lutz (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Matt Jones",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Fazeli (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Justin Peck",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Dennis (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Buck Chavez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Floyd Merkerson (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Jeff Bennett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Rock la Rod (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Rich Moore",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Board Member Bill (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Carrie Armstrong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Board Member / Stage Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Nicholas Bird",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Board Member (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Terence Mathews",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Board Member (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Ava Acres",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Uber Venus Fan (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Marcella Lentz-Pope",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Vogel’s Assistant (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Scott Menville",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Repo Guy (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Shane Sweet",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Repo Guy (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Jon Bruno",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Michael Corbett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Eddie Frierson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Elisa Gabrielli",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Michael Godere",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Holo-Ad Announcer (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Beanie Bird",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/940009/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Sparky (voice) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La selección de la ficha conserva la dirección y los intérpretes con mayor participación narrativa. El crédito completo documenta roles menores, secundarios y juveniles revisados.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Patton Oswalt"
+			}
+		]
+	}
+}

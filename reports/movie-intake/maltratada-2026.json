@@ -1,0 +1,210 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "maltratada-2026",
+	"title": "Maltratada",
+	"year": 2026,
+	"reviewedOn": "2026-12-03",
+	"createdOn": "2026-12-03",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1787995/cast",
+			"kind": "Billing cotejado entre TMDB, IMDb, la productora, Prime Video y el elenco complementario de FilmAffinity",
+			"fullCredits": true,
+			"checkedOn": "2026-12-03",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.imdb.com/title/tt47739645/fullcredits/",
+			"kind": "Contraste de reparto, dirección e identidad",
+			"checkedOn": "2026-12-03"
+		},
+		{
+			"url": "https://avanzaproducciones.com/",
+			"kind": "Fuente de producción, festival o distribución",
+			"checkedOn": "2026-12-03"
+		},
+		{
+			"url": "https://www.filmaffinity.com/es/film943289.html",
+			"kind": "Contraste de elenco más amplio con prensa local",
+			"checkedOn": "2026-12-03"
+		}
+	],
+	"credits": [
+		{
+			"name": "Daniel Silveira",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6266973",
+					"fact": "Daniel Silveira figura en la filmografía con el crédito de dirección de Maltratada."
+				},
+				{
+					"url": "https://avanzaproducciones.com/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Daniel Silveira."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://avanzaproducciones.com/wp-content/uploads/2026/03/Proyecto-nuevo-70.webp",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Matías Alé",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1598922",
+					"fact": "Matías Alé figura en la filmografía con el crédito de Diego de Maltratada."
+				},
+				{
+					"url": "https://avanzaproducciones.com/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Matías Alé."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/yqCikJD3g6YivGhaBOsmWHuLOZz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julieta Iara Presutto",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6524580",
+					"fact": "Julieta Iara Presutto figura en la filmografía con el crédito de Florencia de Maltratada."
+				},
+				{
+					"url": "https://avanzaproducciones.com/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Julieta Iara Presutto."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/dPpjKQi5Bhk1HwNaW0gEdXOestI.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pablo Yotich",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1175884",
+					"fact": "Pablo Yotich figura en la filmografía con el crédito de Javier de Maltratada."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1928412/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Pablo Yotich."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/10GIXTuBDADt0wMnaVREbsU3gEK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Raúl Rizzo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1084326",
+					"fact": "Raúl Rizzo figura en la filmografía con el crédito de dirección de Maltratada."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0729918/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Raúl Rizzo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xNCUTwkt6QDXFOEGOHJPjHg9NqR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Flor Moyano",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La cobertura del estreno menciona su actuación. No precisa el personaje ni su peso en la historia frente al trío protagonista anunciado por la productora."
+		},
+		{
+			"name": "Camila Sebio",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La cobertura del estreno menciona su actuación sin personaje confirmado ni indicación de un rol principal en el material de Avanza."
+		},
+		{
+			"name": "Camila Vaccarini",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Figura en IMDb y en la ficha de Prime Video, sin personaje confirmado ni identificación como protagonista en el material de Avanza."
+		},
+		{
+			"name": "Ariel Ottaviani",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Aparece en el reparto de FilmAffinity sin rol especificado; queda fuera del recorte de los créditos principales identificados."
+		},
+		{
+			"name": "Macarena Maderna",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1787995/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La ficha de FilmAffinity registra su actuación sin personaje; no figura en el elenco principal anunciado por Avanza."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se preserva el trío protagonista anunciado por la productora y el rol de Javier que identifica Watchmode. Se cotejaron los créditos secundarios sin personaje o peso comprobable.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Flor Moyano"
+			},
+			{
+				"role": "performer",
+				"name": "Camila Sebio"
+			},
+			{
+				"role": "performer",
+				"name": "Camila Vaccarini"
+			},
+			{
+				"role": "performer",
+				"name": "Ariel Ottaviani"
+			},
+			{
+				"role": "performer",
+				"name": "Macarena Maderna"
+			}
+		]
+	}
+}

@@ -1,0 +1,397 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-pequena-hermana-2025",
+	"title": "La pequeña hermana",
+	"year": 2025,
+	"reviewedOn": "2026-12-03",
+	"createdOn": "2026-12-03",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/961077/cast",
+			"kind": "Créditos completos de TMDB cotejados con Watchmode, IMDb y fuentes de producción o distribución",
+			"fullCredits": true,
+			"checkedOn": "2026-12-03",
+			"relevantCreditCount": 13
+		},
+		{
+			"url": "https://www.imdb.com/title/tt28326501/fullcredits/",
+			"kind": "Contraste de reparto, dirección e identidad",
+			"checkedOn": "2026-12-03"
+		},
+		{
+			"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+			"kind": "Fuente de producción, festival o distribución",
+			"checkedOn": "2026-12-03"
+		}
+	],
+	"credits": [
+		{
+			"name": "Hafsia Herzi",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54338",
+					"fact": "Hafsia Herzi figura en la filmografía con el crédito de dirección de La pequeña hermana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2082567/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Hafsia Herzi."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/byx2NjdptzQtmt5kWZc7hf6Kqj9.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nadia Melliti",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5375369",
+					"fact": "Nadia Melliti figura en la filmografía con el crédito de Fatima de La pequeña hermana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm17206345/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Nadia Melliti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cuuwXDvLXWroFlOhfB1Xf2eYamw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Park Ji-min",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3748717",
+					"fact": "Park Ji-min figura en la filmografía con el crédito de Ji-Na de La pequeña hermana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm13973657/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Park Ji-min."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1gpAlvvsfpjX3TuAjvn35xbpYA1.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amina Ben Mohamed",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "El papel figura en el reparto. Las fuentes de la película no aportaron un retrato individual atribuible para acompañarlo.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/5375376",
+					"result": "La ficha no ofrece un retrato individual comprobable."
+				},
+				{
+					"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+					"result": "La fuente de la película documenta el elenco sin retrato individual atribuible para este crédito."
+				}
+			]
+		},
+		{
+			"name": "Rita Benmannana",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3498773",
+					"fact": "Rita Benmannana figura en la filmografía con el crédito de Dounia de La pequeña hermana."
+				},
+				{
+					"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+					"fact": "El perfil o el material de distribución identifica públicamente a Rita Benmannana."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6verDBJXb8wm1RWPZbz7R6TRtv6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Melissa Guers",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2244768",
+					"fact": "Melissa Guers figura en la filmografía con el crédito de Nour de La pequeña hermana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm9497380/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Melissa Guers."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/evoFvzK91mkZvnZh1twlJ3yT6im.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Razzak Ridha",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "El papel figura en el reparto. Las fuentes de la película no aportaron un retrato individual atribuible para acompañarlo.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/5375389",
+					"result": "La ficha no ofrece un retrato individual comprobable."
+				},
+				{
+					"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+					"result": "La fuente de la película documenta el elenco sin retrato individual atribuible para este crédito."
+				}
+			]
+		},
+		{
+			"name": "Louis Memmi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2104529",
+					"fact": "Louis Memmi figura en la filmografía con el crédito de Benjamin de La pequeña hermana."
+				},
+				{
+					"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+					"fact": "El perfil o el material de distribución identifica públicamente a Louis Memmi."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rXPASrPPQFcIzPkiXwuQrwn0XFD.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anouar Kardellas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3502418",
+					"fact": "Anouar Kardellas figura en la filmografía con el crédito de Nacer de La pequeña hermana."
+				},
+				{
+					"url": "https://es.unifrance.org/pelicula/59967/la-hija-pequena",
+					"fact": "El perfil o el material de distribución identifica públicamente a Anouar Kardellas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9hCAZTQxIYJvsD6w8bpDdaZrLrC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Waniss Chaouki",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Tarik queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Madi Dembele",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Madi queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Mahamadou Sacko",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Rayan queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Ahmed Kheloufi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Adel queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Pascal Chanez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Professor Prévost queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Sophie Garagnon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Ingrid queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Némo Schiffman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Yann queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Victorien Bonnet",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hugo queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Vincent Pasdermadjian",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Vincent queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Gabriel Donzelli",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Nino queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Mouna Soualem",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Cassandra queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Jade Fehlmann",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Jade queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Gioia Farisano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Gabrielle queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Julie Chaintron",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de High school teacher queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Ahmet İnsel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de University professor queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Abdelali Mamoun",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Imam queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Claude-Emmanuelle Gajan-Maull",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/961077/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Claude DJ queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La selección de la ficha conserva la dirección y los intérpretes con mayor participación narrativa. El crédito completo documenta roles menores, secundarios y juveniles revisados.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Amina Ben Mohamed"
+			},
+			{
+				"role": "performer",
+				"name": "Razzak Ridha"
+			},
+			{
+				"role": "performer",
+				"name": "Waniss Chaouki"
+			},
+			{
+				"role": "performer",
+				"name": "Madi Dembele"
+			},
+			{
+				"role": "performer",
+				"name": "Mahamadou Sacko"
+			},
+			{
+				"role": "performer",
+				"name": "Ahmed Kheloufi"
+			}
+		]
+	}
+}

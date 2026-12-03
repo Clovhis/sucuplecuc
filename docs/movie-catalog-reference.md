@@ -1,12 +1,13 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-11-30. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-03. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2700
+Total de peliculas: 2706
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
 | 2026 | ¡Ay, mi perro! | ay-mi-perro-2026 | Drama | Netflix | +13 |
+| 2026 | ¡Behemoth! Una vida. En piezas | behemoth-una-vida-en-piezas-2026 | Drama | Cine | +17 |
 | 2026 | ¡Llama a mi agente!: La película | llama-a-mi-agente-la-pelicula-2026 | Comedia | Netflix | +13 |
 | 2026 | ¿Cuál es el precio de la dignidad? | cual-es-el-precio-de-la-dignidad-2026 | Drama | Netflix | +13 |
 | 2026 | ¿Por qué me casé, entonces? | por-que-me-case-entonces-2026 | Comedia | Netflix | +16 |
@@ -182,7 +183,7 @@ Total de peliculas: 2700
 | 2026 | Kijsada Paradise | kijsada-paradise-2026 | Terror | Netflix | +16 |
 | 2026 | La ambición de los Savage | la-ambicion-de-los-savage-2026 | Comedia | Apple TV | +16 |
 | 2026 | La apuesta más alta | la-apuesta-mas-alta-2026 | Thriller | Paramount Plus | +17 |
-| 2026 | La asistente de la morgue | la-asistente-de-la-morgue-2026 | Terror | Cine | +17 |
+| 2026 | La asistente de la morgue | la-asistente-de-la-morgue-2026 | Terror | Apple TV + Prime Video | +17 |
 | 2026 | La Bestia del Pantano | la-bestia-del-pantano-2026 | Terror | Prime Video + Apple TV | +16 |
 | 2026 | La Boca del Diablo | la-boca-del-diablo-2026 | Terror | Prime Video | +16 |
 | 2026 | La caída de la ballena | la-caida-de-la-ballena-2026 | Thriller | Otras plataformas | +13 |
@@ -204,6 +205,7 @@ Total de peliculas: 2700
 | 2026 | La Odisea | la-odisea-2026 | Aventura | Cine | +13 |
 | 2026 | La posesión de la momia | la-posesion-de-la-momia-2026 | Terror | HBO Max | +16 |
 | 2026 | La princesa Kaguya del cosmos | la-princesa-kaguya-del-cosmos-2026 | Anime | Netflix | +13 |
+| 2026 | La Psicópata | la-psicopata-2026 | Terror | Cine | +17 |
 | 2026 | La razón de estar contigo: Una Navidad perfecta | la-razon-de-estar-contigo-una-navidad-perfecta-2026 | Drama | Netflix | +13 |
 | 2026 | La tierra explota | la-tierra-explota-2026 | Documental | Otras plataformas | ATP |
 | 2026 | La tormenta | la-tormenta-2026 | Comedia | Netflix | +16 |
@@ -241,6 +243,7 @@ Total de peliculas: 2700
 | 2026 | Madre siniestra | madre-siniestra-2026 | Terror | Cine | +13 |
 | 2026 | Main Vaapas Aaunga | main-vaapas-aaunga-2026 | Drama | Netflix | +13 |
 | 2026 | Making Marie Antoinette | making-marie-antoinette-2026 | Documental | MUBI | +15 |
+| 2026 | Maltratada | maltratada-2026 | Drama | Cine | +17 |
 | 2026 | Mandaadi | mandaadi-2026 | Acción | Netflix | +13 |
 | 2026 | Máquina de guerra | war-machine-2026 | Accion | Netflix | +16 |
 | 2026 | Marea oscura | marea-oscura-2026 | Thriller | Prime Video | +16 |
@@ -309,7 +312,8 @@ Total de peliculas: 2700
 | 2026 | Quasimodo, el alma de París | quasimodo-el-alma-de-paris-2026 | Drama | Netflix | +16 |
 | 2026 | Que Dios perdona a todos | que-dios-perdona-a-todos-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Quiero tu sexo | quiero-tu-sexo-2026 | Comedia | Otras plataformas | +17 |
-| 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Cine | +13 |
+| 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Otras plataformas | +13 |
+| 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Cine | ATP |
 | 2026 | Red de mentiras | red-de-mentiras-2026 | Thriller | Apple TV | +16 |
 | 2026 | Relajadas y muy peligrosas | relajadas-y-muy-peligrosas-2026 | Comedia | Prime Video + Apple TV | +13 |
 | 2026 | Remarkably Bright Creatures | remarkably-bright-creatures-2026 | Drama | Netflix | +13 |
@@ -329,6 +333,7 @@ Total de peliculas: 2700
 | 2026 | Secretos del deporte: Mr. T | secretos-del-deporte-mr-t-2026 | Documental | Netflix | +16 |
 | 2026 | Send Help | send-help-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | Sensatez y sentimiento | sensatez-y-sentimiento-2026 | Drama | Cine | ATP |
+| 2026 | Shaun, el cordero: El monstruo de Mossy Bottom | shaun-el-cordero-el-monstruo-de-mossy-bottom-2026 | Animacion | Cine | ATP |
 | 2026 | Shelter: El protector | shelter-2026 | Thriller | Prime Video + Apple TV | +13 |
 | 2026 | Siendo Heumann | siendo-heumann-2026 | Drama | Apple TV | +16 |
 | 2026 | Sniper: En tierra de nadie | sniper-en-tierra-de-nadie-2026 | Accion | HBO Max + Prime Video | +17 |
@@ -337,7 +342,7 @@ Total de peliculas: 2700
 | 2026 | Sólo por una noche | solo-por-una-noche-2026 | Comedia romántica | Otras plataformas | +13 |
 | 2026 | Solterísima también | solterisima-tambien-2026 | Comedia | Netflix | +13 |
 | 2026 | Soulm8te | soulm8te-2026 | Terror | Disney Plus | +16 |
-| 2026 | Spider-Man: Un Nuevo Día | spider-man-brand-new-day-2026 | Accion | HBO Max | +13 |
+| 2026 | Spider-Man: Un Nuevo Día | spider-man-brand-new-day-2026 | Accion | Cine + HBO Max | +13 |
 | 2026 | Stavros Halkias: Uncle Stav | stavros-halkias-uncle-stav-2026 | Comedia | Netflix | +16 |
 | 2026 | Stray Kids: The dominATE Experience | stray-kids-the-dominate-experience-2026 | Documental | HBO Max + Apple TV | ATP |
 | 2026 | Street Fighter | street-fighter-2026 | Accion | Otras plataformas | +13 |
@@ -447,7 +452,7 @@ Total de peliculas: 2700
 | 2025 | El ritual | el-ritual-2025 | Terror | Apple TV + Prime Video | +16 |
 | 2025 | El secreto del orfebre | el-secreto-del-orfebre-2025 | Drama | Prime Video | +13 |
 | 2025 | El sol nace para todos | el-sol-nace-para-todos-2025 | Drama | Apple TV + Prime Video | +16 |
-| 2025 | El sonido al caer | el-sonido-al-caer-2025 | Drama | Cine | +17 |
+| 2025 | El sonido al caer | el-sonido-al-caer-2025 | Drama | Otras plataformas | +17 |
 | 2025 | Elio | elio-2025 | Animacion | Disney Plus | ATP |
 | 2025 | Ella y su hijo | ella-y-su-hijo-2025 | Drama | Otras plataformas | +13 |
 | 2025 | En la ruta del crimen | en-la-ruta-del-crimen-2025 | Accion | Paramount Plus | +13 |
@@ -489,6 +494,7 @@ Total de peliculas: 2700
 | 2025 | La larga marcha | la-larga-marcha-2025 | Thriller | Prime Video | +16 |
 | 2025 | La Máquina: The Smashing Machine | la-maquina-the-smashing-machine-2025 | Drama | Prime Video | +16 |
 | 2025 | La negociación | la-negociacion-2025 | Drama | Prime Video | +13 |
+| 2025 | La pequeña hermana | la-pequena-hermana-2025 | Drama | Cine | +13 |
 | 2025 | La única opción | la-unica-opcion-2025 | Comedia | MUBI | +13 |
 | 2025 | La Venganza de Sweeney Todd | la-venganza-de-sweeney-todd-2025 | Terror | Prime Video | +16 |
 | 2025 | La vida de Chuck | la-vida-de-chuck-2025 | Drama | Prime Video | +13 |
@@ -1789,7 +1795,7 @@ Total de peliculas: 2700
 | 2003 | Locos de ira | anger-management-2003 | Comedia | Apple TV + HBO Max | +13 |
 | 2003 | Love Actually | love-actually-2003 | Drama | Otras plataformas | +16 |
 | 2003 | Memories of Murder (Crónica de un asesino en serie) | memories-of-murder-cronica-de-un-asesino-en-serie-2003 | Crimen | Otras plataformas | +18 |
-| 2003 | Oldboy | oldboy-2003 | Thriller | Otras plataformas | +18 |
+| 2003 | Oldboy | oldboy-2003 | Thriller | Cine | +18 |
 | 2003 | Ong Bak: El guerrero Muay Thai | ong-bak-el-guerrero-muay-thai-2003 | Accion | Otras plataformas | +16 |
 | 2003 | Pacto de justicia | pacto-de-justicia-2003 | Western | Otras plataformas | +16 |
 | 2003 | Pirates of the Caribbean: The Curse of the Black Pearl | pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003 | Aventura | Disney Plus | ATP |

@@ -725,6 +725,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "memories-of-murder-cronica-de-un-asesino-en-serie-2003"
   ],
   "brad-bird": [
+    "ray-gunn-2026",
     "los-increibles-2-2018",
     "mission-impossible-ghost-protocol-2011",
     "ratatouille-2007",
@@ -4625,6 +4626,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "grease-2-1982"
   ],
   "michelle-rodriguez": [
+    "ray-gunn-2026",
     "calabozos-dragones-honor-entre-ladrones-2023",
     "fast-x-2023",
     "f9-the-fast-saga-2021",
@@ -4939,7 +4941,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "mundo-grua-1999"
   ],
   "pablo-yotich": [
-    "hasta-que-la-verdad-los-separe-2026"
+    "hasta-que-la-verdad-los-separe-2026",
+    "maltratada-2026"
   ],
   "pamela-anderson": [
     "y-donde-esta-el-policia-2025"
@@ -5056,6 +5059,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "todo-sobre-mi-madre-1999"
   ],
   "pedro-pascal": [
+    "behemoth-una-vida-en-piezas-2026",
     "the-mandalorian-and-grogu-2026",
     "the-fantastic-four-first-steps-2025",
     "gladiator-ii-2024",
@@ -5686,6 +5690,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "sam-rockwell": [
     "buena-suerte-diviertete-no-mueras-2026",
     "caballo-salvaje-nueve-2026",
+    "ray-gunn-2026",
     "los-tipos-malos-2-2025",
     "los-tipos-malos-2022",
     "trolls-2-gira-mundial-2020",
@@ -5771,6 +5776,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "carol-2015"
   ],
   "scarlett-johansson": [
+    "ray-gunn-2026",
     "jurassic-world-rebirth-2025",
     "transformers-one-2024",
     "black-widow-2021",

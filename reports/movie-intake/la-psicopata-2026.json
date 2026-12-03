@@ -1,0 +1,333 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-psicopata-2026",
+	"title": "La Psicópata",
+	"year": 2026,
+	"reviewedOn": "2026-12-03",
+	"createdOn": "2026-12-03",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1379486/cast",
+			"kind": "Créditos completos de TMDB cotejados con Watchmode, IMDb y fuentes de producción o distribución",
+			"fullCredits": true,
+			"checkedOn": "2026-12-03",
+			"relevantCreditCount": 13
+		},
+		{
+			"url": "https://www.imdb.com/title/tt34374553/fullcredits/",
+			"kind": "Contraste de reparto, dirección e identidad",
+			"checkedOn": "2026-12-03"
+		},
+		{
+			"url": "https://www.festival-cannes.com/en/f/victorian-psycho/",
+			"kind": "Fuente de producción, festival o distribución",
+			"checkedOn": "2026-12-03"
+		}
+	],
+	"credits": [
+		{
+			"name": "Zachary Wigon",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1288707",
+					"fact": "Zachary Wigon figura en la filmografía con el crédito de dirección de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3122113/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Zachary Wigon."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/couDZYgEmVJDRBbG25bivlJscfT.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Maika Monroe",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1094091",
+					"fact": "Maika Monroe figura en la filmografía con el crédito de Winifred Notty de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2140860/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Maika Monroe."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maika%20Monroe%20June%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Thomasin McKenzie",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1356758",
+					"fact": "Thomasin McKenzie figura en la filmografía con el crédito de Miss Lamb de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5057169/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Thomasin McKenzie."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/WOpnEFG5Q8LWxP81MtUrskmVox.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ruth Wilson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/47720",
+					"fact": "Ruth Wilson figura en la filmografía con el crédito de Mrs. Pounds de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2235721/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Ruth Wilson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fdFVatb9pt5dfT9tDK8tikKWafS.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Isaacs",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11355",
+					"fact": "Jason Isaacs figura en la filmografía con el crédito de Mr. Pounds de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005042/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Jason Isaacs."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason_Isaacs-45%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Evie Templeton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Crédito juvenil secundario identificado en el reparto completo, fuera de la selección de retratos del catálogo."
+		},
+		{
+			"name": "Jacobi Jupe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Crédito juvenil secundario identificado en el reparto completo, fuera de la selección de retratos del catálogo."
+		},
+		{
+			"name": "Amy De Bhrún",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1188325",
+					"fact": "Amy De Bhrún figura en la filmografía con el crédito de Mrs. Fancey de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2381142/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Amy De Bhrún."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cN5ep9TcNHmJcK6uO0wMUtvgIOx.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Katherine Moran",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "El papel figura en el reparto. Las fuentes de la película no aportaron un retrato individual atribuible para acompañarlo.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/3172071",
+					"result": "La ficha no ofrece un retrato individual comprobable."
+				},
+				{
+					"url": "https://www.festival-cannes.com/en/f/victorian-psycho/",
+					"result": "La fuente de la película documenta el elenco sin retrato individual atribuible para este crédito."
+				}
+			]
+		},
+		{
+			"name": "Dagmar Döring",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/232942",
+					"fact": "Dagmar Döring figura en la filmografía con el crédito de Mrs. Prim de La Psicópata."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2330647/",
+					"fact": "El perfil o el material de distribución identifica públicamente a Dagmar Döring."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rqr5R0q0Gfh5pXoDW2wZFb4Sqpl.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kate Brady",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Amelia queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Elishka Lane",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Disgruntled Maid queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Guillaume Doradoux",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Peasant queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Barry O'Connor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Mr. Finch queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Paul Reid",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Mr. Fishal queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Alan Devally",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Puppeteer queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Simon Coury",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Simon Coury queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Tom Mordell",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Footman queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "Simon Brencher",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Cook queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		},
+		{
+			"name": "David Brady",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1379486/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Police Officer (uncredited) queda registrado; el recorte de la ficha prioriza los intérpretes con más peso en los vínculos centrales."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La selección de la ficha conserva la dirección y los intérpretes con mayor participación narrativa. El crédito completo documenta roles menores, secundarios y juveniles revisados.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Evie Templeton"
+			},
+			{
+				"role": "performer",
+				"name": "Jacobi Jupe"
+			},
+			{
+				"role": "performer",
+				"name": "Katherine Moran"
+			},
+			{
+				"role": "performer",
+				"name": "Kate Brady"
+			},
+			{
+				"role": "performer",
+				"name": "Elishka Lane"
+			},
+			{
+				"role": "performer",
+				"name": "Guillaume Doradoux"
+			}
+		]
+	}
+}
