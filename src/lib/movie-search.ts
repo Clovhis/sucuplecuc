@@ -29,7 +29,7 @@ const platformAliases: Record<string, string[]> = {
 	netflix: ['netflix'], 'hbo max': ['hbo max', 'hbo', 'max'],
 	'disney plus': ['disney plus', 'disney+', 'disney'], 'prime video': ['amazon prime video', 'amazon prime', 'prime video', 'prime'],
 	'paramount plus': ['paramount plus', 'paramount+', 'paramount'], 'apple tv': ['apple tv+', 'apple tv', 'apple'],
-	'mercado play': ['mercado play'], 'cine.ar': ['cine ar', 'cine.ar'], cine: ['en cines', 'en salas'],
+	'mercado play': ['mercado play'], 'cine.ar': ['cine ar', 'cine.ar', 'en cine ar', 'en cine.ar'], cine: ['en el cine', 'en cine', 'en cines', 'en salas', 'en cartelera'],
 	flow: ['personal flow', 'flow'], mubi: ['mubi'], crunchyroll: ['crunchyroll'], 'otras plataformas': ['otras plataformas'],
 };
 
@@ -44,6 +44,7 @@ const aliasesByPhrase = new Map(aliases.map((alias) => [alias.phrase, alias]));
 const exactFacetPattern = new RegExp(`(^|[\\s,.])(?:(sin|excepto|ni)\\s+)?(${aliases.map(({ phrase }) => escapeRegex(phrase)).join('|')})(?=$|[\\s,.])`, 'g');
 const typoFacetAliases = aliases.filter(({ phrase }) => phrase.length >= 5 && !phrase.includes(' '));
 const numberPattern = '(10|[0-9](?:[.,][0-9])?)(?![0-9])';
+const premierePattern = /\b(?:estrenos?(?: recientes?)?|recien estrenad[oa]s?|que se estreno)\b(?: (?:de|del|en)(?: (?:el|las))? (cartelera|cines?|salas|plataformas?|streaming)\b(?![. ]ar\b))?/g;
 
 export interface ParsedMovieQuery {
 	text: string;
@@ -51,6 +52,8 @@ export interface ParsedMovieQuery {
 	editorialFilters: string[];
 	subgenres: string[];
 	platforms: string[];
+	recentPremiere: boolean;
+	premiereVenue: 'cine' | 'streaming' | null;
 	castMember: string;
 	minMinutes: number | null;
 	maxMinutes: number | null;
@@ -84,7 +87,7 @@ function oneTypo(a: string, b: string): boolean {
 
 export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new Set(), names?: ReadonlySet<string>, directors?: ReadonlySet<string>): ParsedMovieQuery {
 	let query = normalizeQuery(raw.slice(0, 300));
-	const parsed: ParsedMovieQuery = { text: '', castMember: '', minMinutes: null, maxMinutes: null, genres: [], editorialFilters: [], subgenres: [], platforms: [], minYear: null, maxYear: null, minScore: null, maxScore: null, role: null, labels: [], excludedGenres: [], excludedSubgenres: [], excludedPlatforms: [], phrases: [] };
+	const parsed: ParsedMovieQuery = { text: '', castMember: '', minMinutes: null, maxMinutes: null, genres: [], editorialFilters: [], subgenres: [], platforms: [], recentPremiere: false, premiereVenue: null, minYear: null, maxYear: null, minScore: null, maxScore: null, role: null, labels: [], excludedGenres: [], excludedSubgenres: [], excludedPlatforms: [], phrases: [] };
 	const intersectRange = (minKey: 'minYear' | 'minScore' | 'minMinutes', maxKey: 'maxYear' | 'maxScore' | 'maxMinutes', min: number | null, max: number | null): void => {
 		if (min !== null) parsed[minKey] = Math.max(parsed[minKey] ?? min, min);
 		if (max !== null) parsed[maxKey] = Math.min(parsed[maxKey] ?? max, max);
@@ -109,6 +112,12 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 		}
 	}
 	query = tokens.join(' ');
+	query = query.replace(premierePattern, (_, venue?: string) => {
+		parsed.recentPremiere = true;
+		if (venue) parsed.premiereVenue = /^(?:plataforma|streaming)/.test(venue) ? 'streaming' : 'cine';
+		return ' ';
+	});
+	query = query.replace(/\bque (?:peliculas? )?(?:hay(?: para ver)?|puedo ver|estan dando) (?=en (?:cartelera|salas|cines?|el cine)\b)/g, ' ');
 	const score = (value: string): number => Number(value.replace(',', '.'));
 	// Consume explicit time units before a small number can be read as a score.
 	query = query.replace(/\b(menos de|mas de|hasta|al menos|como maximo|como minimo|de)?\s*\b(\d+(?:[.,]\d+)?|una?|dos|tres) (minutos?|mins?|horas?)( y media)?\b/g, (_, operator: string, amount: string, unit: string, half: string) => {
@@ -197,9 +206,10 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 		.replace(/zprotected(\d+)z/g, (_, index: string) => protectedText[Number(index)]).trim();
 	parsed.editorialFilters = parsed.genres.filter((genre) => editorialGenreIds.has(genre));
 	parsed.genres = parsed.genres.filter((genre) => !editorialGenreIds.has(genre));
-	const displayLabels: Record<string, string> = { accion: 'Acción', comedia: 'Comedia', terror: 'Terror', documental: 'Documentales', drama: 'Drama', thriller: 'Suspenso', animacion: 'Animación', musical: 'Musical', romance: 'Romance', crimen: 'Crimen', aventura: 'Aventura', culto: 'De culto', gore: 'Gore', romcom: 'Comedia romántica', psychological: 'Psicológico', supernatural: 'Sobrenatural', heist: 'Robos', 'sci-fi': 'Ciencia ficción', 'pelicula-nacional': 'Cine nacional', 'hbo max': 'HBO Max', netflix: 'Netflix', 'disney plus': 'Disney+', 'prime video': 'Prime Video', 'apple tv': 'Apple TV', 'paramount plus': 'Paramount+', mubi: 'MUBI', 'cine.ar': 'CINE.AR' };
+	const displayLabels: Record<string, string> = { accion: 'Acción', comedia: 'Comedia', terror: 'Terror', documental: 'Documentales', drama: 'Drama', thriller: 'Suspenso', animacion: 'Animación', musical: 'Musical', romance: 'Romance', crimen: 'Crimen', aventura: 'Aventura', culto: 'De culto', gore: 'Gore', romcom: 'Comedia romántica', psychological: 'Psicológico', supernatural: 'Sobrenatural', heist: 'Robos', 'sci-fi': 'Ciencia ficción', 'pelicula-nacional': 'Cine nacional', 'hbo max': 'HBO Max', netflix: 'Netflix', 'disney plus': 'Disney+', 'prime video': 'Prime Video', 'apple tv': 'Apple TV', 'paramount plus': 'Paramount+', mubi: 'MUBI', 'cine.ar': 'CINE.AR', cine: 'En cartelera' };
 	const label = (value: string): string => displayLabels[value] ?? value.replaceAll('-', ' ');
 	parsed.labels = [...parsed.genres, ...parsed.editorialFilters, ...parsed.subgenres, ...parsed.platforms].map(label);
+	if (parsed.recentPremiere) parsed.labels.unshift(parsed.premiereVenue === 'cine' ? 'Estrenos recientes en cine' : parsed.premiereVenue === 'streaming' ? 'Estrenos recientes en plataformas' : 'Estrenos recientes');
 	parsed.labels.push(...[...parsed.excludedGenres, ...parsed.excludedSubgenres, ...parsed.excludedPlatforms].map((value) => `Sin ${label(value)}`));
 	if (parsed.minYear !== null || parsed.maxYear !== null) parsed.labels.push(parsed.minYear !== null && parsed.maxYear !== null && parsed.minYear > parsed.maxYear ? 'Años incompatibles' : parsed.minYear === parsed.maxYear ? `${parsed.minYear}` : parsed.minYear === null ? `Anterior a ${parsed.maxYear! + 1}` : parsed.maxYear === null ? `Desde ${parsed.minYear}` : `${parsed.minYear}–${parsed.maxYear}`);
 	if (parsed.minScore !== null || parsed.maxScore !== null) parsed.labels.push(parsed.minScore !== null && parsed.maxScore !== null && parsed.minScore > parsed.maxScore ? 'Puntajes incompatibles' : parsed.minScore === parsed.maxScore ? `Score = ${parsed.minScore}` : parsed.minScore === null ? `Score ≤ ${parsed.maxScore}` : parsed.maxScore === null ? `Score ≥ ${parsed.minScore}` : `Score ${parsed.minScore}–${parsed.maxScore}`);
@@ -214,6 +224,9 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 
 export function matchesParsedQuery(entry: HomeMovieRecord, parsed: ParsedMovieQuery): boolean {
 	return matchesCatalogGenre(parsed.genres, entry) && matchesAnyFilterValue(parsed.editorialFilters, entry.genres) && matchesAnyFilterValue(parsed.subgenres, entry.subgenres) &&
+		(!parsed.recentPremiere || entry.recentPremiere) &&
+		(parsed.premiereVenue !== 'cine' || entry.platforms.includes('cine')) &&
+		(parsed.premiereVenue !== 'streaming' || entry.platforms.some((platform) => platform !== 'cine' && platform !== 'otras plataformas')) &&
 		matchesAnyFilterValue(parsed.platforms, entry.platforms) &&
 		!parsed.excludedGenres.some((genre) => editorialGenreIds.has(genre) ? entry.genres.includes(genre) : matchesCatalogGenre([genre], entry)) &&
 		!parsed.excludedSubgenres.some((value) => entry.subgenres.includes(value)) && !parsed.excludedPlatforms.some((value) => entry.platforms.includes(value)) &&

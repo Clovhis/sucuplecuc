@@ -93,6 +93,26 @@ test('el ranking antepone un título exacto a una sinopsis, y cachea al cambiar 
 	assert.equal(engine.search('Alien'), result);
 });
 
+test('los estrenos combinan novedad, lugar y proveedor sin perder títulos exactos', async () => {
+	const source = [
+		movie('salas', 'En la sala', 2026, '', '', ['terror'], ['cine'], 8, { recentPremiere: true }),
+		movie('mixta', 'En ambos', 2026, '', '', ['terror'], ['cine', 'netflix'], 7, { recentPremiere: true }),
+		movie('proveedor', 'En casa', 2026, '', '', ['terror'], ['netflix'], 8, { recentPremiere: true }),
+		movie('generica', 'Sin confirmar', 2026, '', '', ['terror'], ['otras plataformas'], 7, { recentPremiere: true }),
+		movie('clasica', 'Una película clásica', 1980, '', '', ['terror'], ['cine.ar'], 9),
+	];
+	const engine = await createMovieSearch(source);
+	const hits = (query) => [...engine.search(query).ranks.keys()].sort();
+	assert.deepEqual(hits('estrenos en cines'), ['mixta', 'salas']);
+	assert.deepEqual(hits('estrenos de plataforma'), ['mixta', 'proveedor']);
+	assert.deepEqual(hits('estrenos de cine en Netflix'), ['mixta']);
+	assert.deepEqual(hits('estrenos de terror en Netflix con 8 puntos o más'), ['proveedor']);
+	assert.deepEqual(hits('estrenos en CINE.AR'), []);
+	const titleEngine = await createMovieSearch([movie('titulo', 'Estrenos de cine', 1980, '', '', ['terror'], ['cine.ar'], 9)]);
+	assert.deepEqual([...titleEngine.search('Estrenos de cine').ranks.keys()], ['titulo']);
+	assert.deepEqual([...titleEngine.search('"Estrenos de cine"').ranks.keys()], ['titulo']);
+});
+
 test('un título conocido no coincide por accidente con otra palabra o una etiqueta', async () => {
 	const source = [...records, movie('brave', 'Valiente', 2012, '', '', ['animacion'], ['disney plus'], 7)];
 	const engine = await createMovieSearch(source);

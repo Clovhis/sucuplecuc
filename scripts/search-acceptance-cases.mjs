@@ -76,6 +76,17 @@ export const SEARCH_ACCEPTANCE_CASES = [
 	set('documentales en MUBI', { genre: 'documental', platforms: ['mubi'] }),
 	set('animación en Netflix', { genre: 'animacion', platforms: ['netflix'] }),
 	set('suspenso en Flow', { genre: 'thriller', platforms: ['flow'] }),
+	set('estrenos', { recentPremiere: true }),
+	set('estrenos de cine', { recentPremiere: true, platforms: ['cine'] }),
+	set('películas recién estrenadas en salas', { recentPremiere: true, platforms: ['cine'] }),
+	set('estrenos de plataforma', { recentPremiere: true, confirmedStreaming: true }),
+	set('estrenos en plataformas sin Netflix', { recentPremiere: true, confirmedStreaming: true, excludePlatforms: ['netflix'] }),
+	set('estrenos en streaming', { recentPremiere: true, confirmedStreaming: true }),
+	set('¿qué se estrenó en Netflix?', { recentPremiere: true, platforms: ['netflix'] }),
+	set('estrenos de terror en Netflix con 7 puntos o más', { recentPremiere: true, genre: 'terror', platforms: ['netflix'], minScore: 7 }),
+	set('qué hay en cartelera', { platforms: ['cine'] }),
+	set('qué están dando en el cine', { platforms: ['cine'] }),
+	set('estrenos en CINE.AR', { recentPremiere: true, platforms: ['cine.ar'] }),
 	set('películas nacionales', { editorial: 'pelicula-nacional' }),
 	set('terror de culto', { genre: 'terror', editorial: 'culto' }),
 	set('musical de los 80', { genre: 'musical', minYear: 1980, maxYear: 1989 }),
@@ -113,6 +124,8 @@ export function expectedRecords(records, where) {
 		(!where.genre || (where.genre === 'musical' ? r.genres.includes('musical') : r.primaryGenre === where.genre)) &&
 		(!where.editorial || r.genres.includes(where.editorial)) &&
 		(!where.subgenre || r.subgenres.includes(where.subgenre)) &&
+		(!where.recentPremiere || r.recentPremiere === true) &&
+		(!where.confirmedStreaming || r.platforms.filter((p) => p !== 'cine' && p !== 'otras plataformas').length > 0) &&
 		(!where.excludeGenre || r.primaryGenre !== where.excludeGenre) &&
 		(where.minMinutes == null || (r.runtimeMinutes > 0 && r.runtimeMinutes >= where.minMinutes)) &&
 		(where.maxMinutes == null || (r.runtimeMinutes > 0 && r.runtimeMinutes <= where.maxMinutes)) &&
