@@ -1484,6 +1484,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "avedon-2026",
+			"bufferPostId": "6b11d905359f13dc958b7127",
+			"dueAt": "2026-12-03T22:00:00.000Z",
+			"scheduledAt": "2026-12-03T21:03:01.938Z",
+			"copyStyle": {
+				"opening": 3310212550,
+				"availability": 2415773665,
+				"editorial": 235893509,
+				"verdict": 3942380593,
+				"link": 2459080084
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/avedon",
+				"checkedAt": "2026-12-03T21:03:01.135Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
