@@ -8,56 +8,8 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-01T22:18:46.189Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-03T03:30:14.468Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
-	{
-		"title": "¡Behemoth! Una vida. En piezas",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10676--behemoth-una-vida-en-piezas/",
-		"slug": "cines-argentinos-10676",
-		"videoUrl": "https://www.youtube.com/watch?v=p0dTx_S9PCs",
-		"thumbnailUrl": "https://i.ytimg.com/vi/p0dTx_S9PCs/hqdefault.jpg"
-	},
-	{
-		"title": "Spider-Man: Un Nuevo Día (Versión Extendida)",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10675-spider-man-un-nuevo-dia-version-extendida-/",
-		"slug": "cines-argentinos-10675",
-		"videoUrl": "https://www.youtube.com/watch?v=TpPwT331bik",
-		"thumbnailUrl": "https://i.ytimg.com/vi/TpPwT331bik/hqdefault.jpg"
-	},
-	{
-		"title": "La Psicópata",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10677-la-psicopata/",
-		"slug": "cines-argentinos-10677",
-		"videoUrl": "https://www.youtube.com/watch?v=DwlyKbkkuuM",
-		"thumbnailUrl": "https://i.ytimg.com/vi/DwlyKbkkuuM/hqdefault.jpg"
-	},
-	{
-		"title": "Shaun, el cordero: El monstruo de Mossy Bottom",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10681-shaun-el-cordero-el-monstruo-de-mossy-bottom/",
-		"slug": "cines-argentinos-10681",
-		"videoUrl": "https://www.youtube.com/watch?v=UIL2Fg3BOPk",
-		"thumbnailUrl": "https://i.ytimg.com/vi/UIL2Fg3BOPk/hqdefault.jpg"
-	},
-	{
-		"title": "Maltratada",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10680-maltratada/",
-		"slug": "cines-argentinos-10680",
-		"videoUrl": "https://www.youtube.com/watch?v=A2ae2z8w4nQ",
-		"thumbnailUrl": "https://i.ytimg.com/vi/A2ae2z8w4nQ/hqdefault.jpg"
-	},
-	{
-		"title": "One Piece: Doble aventura",
-		"releaseDate": "2026-12-03",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10674-one-piece-doble-aventura/",
-		"slug": "cines-argentinos-10674",
-		"videoUrl": "https://www.youtube.com/watch?v=hP4kQFVFzeg",
-		"thumbnailUrl": "https://i.ytimg.com/vi/hP4kQFVFzeg/hqdefault.jpg"
-	},
 	{
 		"title": "Avengers: Doomsday",
 		"releaseDate": "2026-12-17",
@@ -89,5 +41,21 @@ export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 		"slug": "cines-argentinos-10208",
 		"videoUrl": "https://www.youtube.com/watch?v=XaSkYbItiKk",
 		"thumbnailUrl": "https://i.ytimg.com/vi/XaSkYbItiKk/hqdefault.jpg"
+	},
+	{
+		"title": "Gatto",
+		"releaseDate": "2027-03-04",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10206-gatto/",
+		"slug": "cines-argentinos-10206",
+		"videoUrl": "https://www.youtube.com/watch?v=eqz9Cl83i3E",
+		"thumbnailUrl": "https://i.ytimg.com/vi/eqz9Cl83i3E/hqdefault.jpg"
+	},
+	{
+		"title": "Godzilla x Kong: Supernova",
+		"releaseDate": "2027-03-25",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10603-godzilla-x-kong-supernova/",
+		"slug": "cines-argentinos-10603",
+		"videoUrl": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
+		"thumbnailUrl": "https://i.ytimg.com/vi/pa3nW0EYYcQ/hqdefault.jpg"
 	}
 ];
