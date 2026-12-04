@@ -2,7 +2,7 @@
 
 Generado automaticamente el 2026-12-04. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2706
+Total de peliculas: 2715
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Total de peliculas: 2706
 | 2026 | Apex | apex-2026 | Accion | Netflix | +16 |
 | 2026 | Apocalipsis Z: Nuevo mundo | apocalipsis-z-nuevo-mundo-2026 | Terror | Prime Video | +16 |
 | 2026 | ATEEZ: LIGHT THE WAY IN CINEMAS | ateez-light-the-way-in-cinemas-2026 | Documental | Otras plataformas | ATP |
+| 2026 | Atrapada en las vacaciones | atrapada-en-las-vacaciones-2026 | Romance | Netflix | +13 |
 | 2026 | Avatar: La leyenda de Aang | avatar-la-leyenda-de-aang-2026 | Animacion | Paramount Plus | ATP |
 | 2026 | Avedon | avedon-2026 | Documental | Netflix | +16 |
 | 2026 | Azul oscuro, azul celeste | azul-oscuro-azul-celeste-2026 | Documental | Prime Video + Apple TV | +13 |
@@ -109,9 +110,10 @@ Total de peliculas: 2706
 | 2026 | El Momento | el-momento-2026 | Comedia | HBO Max | +17 |
 | 2026 | El niño | el-nino-2026 | Drama | Netflix | +16 |
 | 2026 | El paraíso | el-paraiso-2026 | Accion | Netflix | +16 |
-| 2026 | El partido | el-partido-2026 | Documental | Otras plataformas | ATP |
+| 2026 | El partido | el-partido-2026 | Documental | Disney Plus | ATP |
 | 2026 | El pasajero del diablo | el-pasajero-del-diablo-2026 | Terror | Paramount Plus | +17 |
 | 2026 | El pequeño ninja: El origen | el-pequeno-ninja-el-origen-2026 | Animacion | Otras plataformas | ATP |
+| 2026 | El peso de la libertad | el-peso-de-la-libertad-2026 | Suspenso | Prime Video | +18 |
 | 2026 | El pez pucheros | el-pez-pucheros-2026 | Animacion | HBO Max | ATP |
 | 2026 | El poder de la red | el-poder-de-la-red-2026 | Drama | Otras plataformas | ATP |
 | 2026 | El tren fluvial | el-tren-fluvial-2026 | Drama | Otras plataformas | +13 |
@@ -189,7 +191,7 @@ Total de peliculas: 2706
 | 2026 | La caída de la ballena | la-caida-de-la-ballena-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | La caja azul | la-caja-azul-2026 | Thriller | Prime Video | +16 |
 | 2026 | La caja del demonio | la-caja-del-demonio-2026 | Terror | Otras plataformas | +17 |
-| 2026 | La canción de mi padre 2 | la-cancion-de-mi-padre-2-2026 | Drama | Prime Video + Apple TV | ATP |
+| 2026 | La canción de mi padre 2 | la-cancion-de-mi-padre-2-2026 | Drama | HBO Max | ATP |
 | 2026 | La casaca de Dios | la-casaca-de-dios-2026 | Comedia | CINE.AR + Prime Video | +13 |
 | 2026 | La guerra de los últimos | la-guerra-de-los-ultimos-2026 | Ciencia ficción | Disney Plus | +17 |
 | 2026 | La heroína del lazo | la-heroina-del-lazo-2026 | Anime | Netflix | +13 |
@@ -261,6 +263,7 @@ Total de peliculas: 2706
 | 2026 | Midnight Girls | midnight-girls-2026 | Drama | Netflix | +13 |
 | 2026 | Minions & Monstruos | minions-monstruos-2026 | Animacion | Prime Video + Apple TV | ATP |
 | 2026 | Minotauro | minotauro-2026 | Drama | Cine | +13 |
+| 2026 | Misión Bolsa Mágica | mision-bolsa-magica-2026 | Comedia | Prime Video | ATP |
 | 2026 | Moana (Live Action) | moana-live-action-2026 | Aventura | Disney Plus | ATP |
 | 2026 | Modha Rathri | modha-rathri-2026 | Comedia | Netflix | +13 |
 | 2026 | Momentos decisivos: Generación 11-S | momentos-decisivos-generacion-11-s-2026 | Documental | Netflix | +16 |
@@ -667,6 +670,7 @@ Total de peliculas: 2706
 | 2024 | Madame Web | madame-web-2024 | Accion | Prime Video | +13 |
 | 2024 | Malas lenguas | malas-lenguas-2024 | Comedia | Prime Video | +17 |
 | 2024 | Marianela y el cadáver | marianela-y-el-cadaver-2024 | Comedia | Otras plataformas | +13 |
+| 2024 | MaXXXine | maxxxine-2024 | Terror | Netflix | +16 |
 | 2024 | Médium | medium-2024 | Terror | Prime Video | +13 |
 | 2024 | Megalopolis | megalopolis-2024 | Drama | MUBI | +13 |
 | 2024 | Moana 2 | moana-2-2024 | Animacion | Disney Plus | ATP |
@@ -706,7 +710,7 @@ Total de peliculas: 2706
 | 2024 | Touch | touch-2024 | Drama | Netflix | +13 |
 | 2024 | Transformers Uno | transformers-one-2024 | Acción | Paramount Plus | ATP |
 | 2024 | Turtles All the Way Down | turtles-all-the-way-down-2024 | Drama | HBO Max | +13 |
-| 2024 | Twisters | twisters-2024 | Accion | Netflix | +13 |
+| 2024 | Twisters | twisters-2024 | Accion | HBO Max + Netflix | +13 |
 | 2024 | Umamusume: Pretty derby | umamusume-pretty-derby-2024 | Anime | Otras plataformas | ATP |
 | 2024 | Un trago de infierno | un-trago-de-infierno-2024 | Terror | Otras plataformas | +17 |
 | 2024 | Venom: The Last Dance | venom-the-last-dance-2024 | Accion | Prime Video | +13 |
@@ -976,6 +980,7 @@ Total de peliculas: 2706
 | 2019 | Aladdín | aladdin-2019 | Fantasía | Disney Plus | +13 |
 | 2019 | Alerta roja | alerta-roja-2019 | Accion | Disney Plus | +13 |
 | 2019 | Avengers: Endgame | avengers-endgame-2019 | Accion | Disney Plus | +13 |
+| 2019 | Battle Angel: La última guerrera | battle-angel-la-ultima-guerrera-2019 | Ciencia ficción | Netflix + Disney Plus | +16 |
 | 2019 | Boda sangrienta | boda-sangrienta-2019 | Terror | Disney Plus | +16 |
 | 2019 | Captain Marvel | captain-marvel-2019 | Accion | Disney Plus | +13 |
 | 2019 | Cats | cats-2019 | Musical | Apple TV | ATP |
@@ -1009,6 +1014,7 @@ Total de peliculas: 2706
 | 2019 | Los dos Papas | los-dos-papas-2019 | Drama | Netflix | +13 |
 | 2019 | Los muertos no mueren | los-muertos-no-mueren-2019 | Terror | Disney Plus | +16 |
 | 2019 | Los sonámbulos | los-sonambulos-2019 | Drama | Otras plataformas | +16 |
+| 2019 | Mi amigo Enzo | mi-amigo-enzo-2019 | Drama | Netflix + Disney Plus | +7 |
 | 2019 | Mi nombre es Dolemite | mi-nombre-es-dolemite-2019 | Comedia | Netflix | +18 |
 | 2019 | Midsommar: El terror no espera la noche | midsommar-el-terror-no-espera-la-noche-2019 | Terror | Apple TV | +16 |
 | 2019 | Misterio a bordo | murder-mystery-2019 | Comedia | Netflix | +13 |
@@ -1042,6 +1048,7 @@ Total de peliculas: 2706
 | 2018 | Aquaman | aquaman-2018 | Accion | HBO Max | +13 |
 | 2018 | Avengers: Infinity War | avengers-infinity-war-2018 | Accion | Disney Plus | +13 |
 | 2018 | Black Panther | black-panther-2018 | Accion | Disney Plus | +13 |
+| 2018 | Bohemian Rhapsody: La historia de Freddie Mercury | bohemian-rhapsody-la-historia-de-freddie-mercury-2018 | Drama | Paramount Plus + Prime Video | +16 |
 | 2018 | Bumblebee | bumblebee-2018 | Accion | Paramount Plus | +13 |
 | 2018 | Burning | burning-2018 | Drama | Prime Video | +16 |
 | 2018 | Climax | climax-2018 | Drama | Otras plataformas | +18 |
@@ -1066,6 +1073,7 @@ Total de peliculas: 2706
 | 2018 | La noche de 12 años | la-noche-de-12-anos-2018 | Drama | Otras plataformas | +16 |
 | 2018 | La noche de Halloween | halloween-2018 | Terror | Netflix | +16 |
 | 2018 | La peor semana | the-week-of-2018 | Comedia | Netflix | +13 |
+| 2018 | Locamente millonarios | locamente-millonarios-2018 | Romance | HBO Max | +13 |
 | 2018 | Los Increíbles 2 | los-increibles-2-2018 | Animacion | Disney Plus | ATP |
 | 2018 | Mandy | mandy-2018 | Terror | Apple TV | +16 |
 | 2018 | Mi obra maestra | mi-obra-maestra-2018 | Comedia | Disney Plus | +13 |
@@ -1097,7 +1105,7 @@ Total de peliculas: 2706
 | 2017 | El reverendo | el-reverendo-2017 | Drama | Apple TV | +16 |
 | 2017 | El ritual | el-ritual-2017 | Terror | Apple TV | +16 |
 | 2017 | El sacrificio de un ciervo sagrado | el-sacrificio-de-un-ciervo-sagrado-2017 | Terror | Apple TV | +16 |
-| 2017 | Ferdinand | ferdinand-2017 | Animacion | Disney Plus | ATP |
+| 2017 | Ferdinand | ferdinand-2017 | Animacion | Netflix + Disney Plus | ATP |
 | 2017 | Fireworks | fireworks-2017 | Anime | Otras plataformas | +13 |
 | 2017 | Game of Death | game-of-death-2017 | Terror | Prime Video | +17 |
 | 2017 | Good Time: Viviendo al límite | good-time-viviendo-al-limite-2017 | Thriller | Prime Video | +16 |
@@ -1118,7 +1126,7 @@ Total de peliculas: 2706
 | 2017 | Los Meyerowitz: La familia no se elige | the-meyerowitz-stories-2017 | Drama | Netflix | +13 |
 | 2017 | Mary and the Witch's Flower | mary-and-the-witch-s-flower-2017 | Anime | Prime Video + Apple TV | ATP |
 | 2017 | Más fuerte que el destino | mas-fuerte-que-el-destino-2017 | Drama | Apple TV | +17 |
-| 2017 | Mi villano favorito 3 | mi-villano-favorito-3-2017 | Animacion | HBO Max | ATP |
+| 2017 | Mi villano favorito 3 | mi-villano-favorito-3-2017 | Animacion | Prime Video + Disney Plus | ATP |
 | 2017 | Nunca estarás a salvo | nunca-estaras-a-salvo-2017 | Thriller | Otras plataformas | +16 |
 | 2017 | Pequeña gran vida | pequena-gran-vida-2017 | Ciencia ficcion | Paramount Plus | +17 |
 | 2017 | Pirates of the Caribbean: Dead Men Tell No Tales | pirates-of-the-caribbean-dead-men-tell-no-tales-2017 | Aventura | Disney Plus | +13 |
@@ -1229,7 +1237,7 @@ Total de peliculas: 2706
 | 2015 | Langosta | langosta-2015 | Ciencia ficcion | Apple TV | +13 |
 | 2015 | Los Juegos del Hambre: Sinsajo Parte 2 | los-juegos-del-hambre-sinsajo-parte-2-2015 | Ciencia ficcion | Prime Video | +13 |
 | 2015 | Mad Max: Fury Road | mad-max-fury-road-2015 | Accion | HBO Max | +16 |
-| 2015 | Minions | minions-2015 | Animacion | HBO Max | ATP |
+| 2015 | Minions | minions-2015 | Animacion | Prime Video + Disney Plus | ATP |
 | 2015 | Misión rescate | mision-rescate-2015 | Ciencia ficcion | Disney Plus | +13 |
 | 2015 | Mission: Impossible - Rogue Nation | mission-impossible-rogue-nation-2015 | Accion | Disney Plus | +13 |
 | 2015 | Pixels | pixels-2015 | Ciencia ficcion | HBO Max | ATP |
@@ -1263,11 +1271,12 @@ Total de peliculas: 2706
 | 2014 | Dawn of the Planet of the Apes | dawn-of-the-planet-of-the-apes-2014 | Accion | Disney Plus | +13 |
 | 2014 | El código enigma | el-codigo-enigma-2014 | Drama | Prime Video | ATP |
 | 2014 | El debate de los 50 años | the-50-year-argument-2014 | Documental | Otras plataformas | ATP |
-| 2014 | El libro de la vida | el-libro-de-la-vida-2014 | Animacion | Disney Plus | ATP |
+| 2014 | El libro de la vida | el-libro-de-la-vida-2014 | Animacion | Netflix + Disney Plus | ATP |
 | 2014 | El patrón, radiografía de un crimen | el-patron-radiografia-de-un-crimen-2014 | Drama | Netflix | +16 |
 | 2014 | El recuerdo de Marnie | el-recuerdo-de-marnie-2014 | Anime | Netflix | ATP |
 | 2014 | Ex Machina | ex-machina-2014 | Ciencia ficcion | HBO Max | +13 |
 | 2014 | Extraterrestrial | extraterrestrial-2014 | Terror | Prime Video | +17 |
+| 2014 | Foxcatcher | foxcatcher-2014 | Drama | Netflix | +14 |
 | 2014 | Guardians of the Galaxy | guardians-of-the-galaxy-2014 | Accion | Disney Plus | +13 |
 | 2014 | Hombres, mujeres y niños | men-women-and-children-2014 | Drama | Apple TV + Prime Video | +16 |
 | 2014 | How to Train Your Dragon 2 | how-to-train-your-dragon-2-2014 | Animacion | Netflix | ATP |
@@ -1288,7 +1297,7 @@ Total de peliculas: 2706
 | 2014 | Primicia mortal | primicia-mortal-2014 | Thriller | Prime Video | +17 |
 | 2014 | Redada Asesina 2 | redada-asesina-2-2014 | Accion | Apple TV | +18 |
 | 2014 | Relatos salvajes | relatos-salvajes-2014 | Thriller | HBO Max | +16 |
-| 2014 | Río 2 | rio-2-2014 | Animacion | Disney Plus | ATP |
+| 2014 | Río 2 | rio-2-2014 | Animacion | Netflix + Disney Plus | ATP |
 | 2014 | The Amazing Spider-Man 2 | the-amazing-spider-man-2-2014 | Accion | Disney Plus | +13 |
 | 2014 | The Grand Budapest Hotel | the-grand-budapest-hotel-2014 | Comedia | Disney Plus | +13 |
 | 2014 | Tonto y retonto 2 | tonto-y-retonto-2-2014 | Comedia | Otras plataformas | +13 |
@@ -1328,12 +1337,12 @@ Total de peliculas: 2706
 | 2013 | La maldición de Chucky | curse-of-chucky-2013 | Terror | HBO Max | +17 |
 | 2013 | La noche de la expiación | la-noche-de-la-expiacion-2013 | Terror | HBO Max | +16 |
 | 2013 | Lluvia de hamburguesas 2 | lluvia-de-hamburguesas-2-2013 | Animacion | Prime Video + HBO Max | ATP |
-| 2013 | Los Croods | los-croods-2013 | Animacion | Prime Video | ATP |
+| 2013 | Los Croods | los-croods-2013 | Animacion | HBO Max + Prime Video | ATP |
 | 2013 | Los Juegos del Hambre: En llamas | los-juegos-del-hambre-en-llamas-2013 | Ciencia ficcion | Prime Video | +13 |
 | 2013 | Malavita | malavita-2013 | Comedia | Apple TV | +16 |
 | 2013 | Mamá | mama-2013 | Terror | HBO Max | +13 |
 | 2013 | Man of Steel | man-of-steel-2013 | Accion | HBO Max | +13 |
-| 2013 | Mi villano favorito 2 | mi-villano-favorito-2-2013 | Animacion | HBO Max | ATP |
+| 2013 | Mi villano favorito 2 | mi-villano-favorito-2-2013 | Animacion | Prime Video + Disney Plus | ATP |
 | 2013 | Monsters University | monsters-university-2013 | Animacion | Disney Plus | ATP |
 | 2013 | Oblivion | oblivion-2013 | Ciencia ficcion | Netflix + HBO Max | +13 |
 | 2013 | Plan en Las Vegas | plan-en-las-vegas-2013 | Comedia | Apple TV | +13 |
@@ -1437,7 +1446,7 @@ Total de peliculas: 2706
 | 2011 | Pirates of the Caribbean: On Stranger Tides | pirates-of-the-caribbean-on-stranger-tides-2011 | Aventura | Disney Plus | +13 |
 | 2011 | Rango | rango-2011 | Animacion | Netflix + Prime Video | ATP |
 | 2011 | Redada asesina (The Raid) | redada-asesina-the-raid-2011 | Accion | Apple TV | +13 |
-| 2011 | Río | rio-2011 | Animacion | Disney Plus | ATP |
+| 2011 | Río | rio-2011 | Animacion | Netflix + Disney Plus | ATP |
 | 2011 | Rise of the Planet of the Apes | rise-of-the-planet-of-the-apes-2011 | Accion | Disney Plus | +13 |
 | 2011 | Scream 4: grita de nuevo | scream-4-2011 | Terror | Prime Video | +17 |
 | 2011 | Sin identidad | sin-identidad-2011 | Thriller | HBO Max | +13 |
@@ -1449,7 +1458,7 @@ Total de peliculas: 2706
 | 2011 | Un dios salvaje | un-dios-salvaje-2011 | Comedia | Otras plataformas | +13 |
 | 2011 | Un golpe de altura | un-golpe-de-altura-2011 | Comedia | Netflix | +13 |
 | 2011 | Un lugar donde quedarse | un-lugar-donde-quedarse-2011 | Drama | Prime Video | +13 |
-| 2011 | Un zoológico en casa | un-zoologico-en-casa-2011 | Drama | Disney Plus | ATP |
+| 2011 | Un zoológico en casa | un-zoologico-en-casa-2011 | Drama | Netflix + Disney Plus | ATP |
 | 2011 | Una esposa de mentira | just-go-with-it-2011 | Comedia | HBO Max | +17 |
 | 2011 | War Horse (Caballo de batalla) | war-horse-2011 | Drama | Otras plataformas | +13 |
 | 2011 | Winnie the Pooh | winnie-the-pooh-2011 | Animacion | Disney Plus | ATP |
@@ -1482,7 +1491,7 @@ Total de peliculas: 2706
 | 2010 | Los otros dos | los-otros-dos-2010 | Comedia | HBO Max | +17 |
 | 2010 | Machete | machete-2010 | Accion | Otras plataformas | +18 |
 | 2010 | Megamente | megamente-2010 | Animacion | Prime Video + HBO Max | ATP |
-| 2010 | Mi villano favorito | mi-villano-favorito-2010 | Animacion | HBO Max | ATP |
+| 2010 | Mi villano favorito | mi-villano-favorito-2010 | Animacion | Prime Video + Disney Plus | ATP |
 | 2010 | Pesadilla en Elm Street: El origen | a-nightmare-on-elm-street-2010 | Terror | HBO Max | +17 |
 | 2010 | Robin Hood | robin-hood-2010 | Drama | Netflix | +13 |
 | 2010 | Saw 3D | saw-3d-2010 | Gore | Otras plataformas | +18 |
@@ -1632,7 +1641,7 @@ Total de peliculas: 2706
 | 2007 | Saw IV | saw-iv-2007 | Gore | Otras plataformas | +18 |
 | 2007 | Seduciendo a un extraño | seduciendo-a-un-extrano-2007 | Thriller | Prime Video | +16 |
 | 2007 | Shooter: El tirador | shooter-el-tirador-2007 | Accion | Mercado Play | +17 |
-| 2007 | Shrek tercero | shrek-tercero-2007 | Animacion | Netflix + Prime Video | ATP |
+| 2007 | Shrek tercero | shrek-tercero-2007 | Animacion | HBO Max + Netflix | ATP |
 | 2007 | Sin lugar para los débiles | no-country-for-old-men-2007 | Crimen | Netflix | +13 |
 | 2007 | Soy leyenda | soy-leyenda-2007 | Ciencia ficcion | Prime Video | +16 |
 | 2007 | Spider-Man 3 | spider-man-3-2007 | Accion | HBO Max | +13 |
@@ -1845,7 +1854,7 @@ Total de peliculas: 2706
 | 2002 | La habitación del pánico | la-habitacion-del-panico-2002 | Thriller | HBO Max | +13 |
 | 2002 | La herencia del Sr. Deeds | mr-deeds-2002 | Comedia | HBO Max | +16 |
 | 2002 | Lilo & Stitch | lilo-stitch-2002 | Animacion | Disney Plus | ATP |
-| 2002 | Minority Report | minority-report-2002 | Ciencia ficcion | Mercado Play | +13 |
+| 2002 | Minority Report | minority-report-2002 | Ciencia ficcion | Disney Plus + Apple TV | +13 |
 | 2002 | Noches blancas (Insomnia) | insomnia-2002 | Thriller | Otras plataformas | +13 |
 | 2002 | Ocho noches de locura | eight-crazy-nights-2002 | Animación | Apple TV | +13 |
 | 2002 | Resident Evil: El huésped maldito | resident-evil-el-huesped-maldito-2002 | Accion | HBO Max | +18 |
@@ -2043,7 +2052,7 @@ Total de peliculas: 2706
 | 1997 | Good Will Hunting | good-will-hunting-1997 | Drama | Paramount Plus | +17 |
 | 1997 | Gummo | gummo-1997 | Drama | Otras plataformas | +18 |
 | 1997 | Hércules | hercules-1997 | Animacion | Disney Plus | ATP |
-| 1997 | Hombres de negro | hombres-de-negro-1997 | Ciencia ficcion | HBO Max | +13 |
+| 1997 | Hombres de negro | hombres-de-negro-1997 | Ciencia ficcion | Apple TV + HBO Max | +13 |
 | 1997 | Horizonte final | horizonte-final-1997 | Terror | Prime Video + Apple TV | +18 |
 | 1997 | Jackie Brown | jackie-brown-1997 | Crimen | Otras plataformas | +17 |
 | 1997 | Kundun | kundun-1997 | Drama | Otras plataformas | +13 |

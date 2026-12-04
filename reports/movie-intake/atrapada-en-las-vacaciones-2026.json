@@ -1,0 +1,559 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "atrapada-en-las-vacaciones-2026",
+	"title": "Atrapada en las vacaciones",
+	"year": 2026,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1588626/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/81901411",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt34691287/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Tiffany Paulsen",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64731",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0667330/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2WqoCcdlwNrFgc9oOg1zVv7eV2V.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/tiffany-paulsen-tmdb-64731.jpg"
+			}
+		},
+		{
+			"name": "Maddie Ziegler",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Mae",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1483976",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4675650/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/vtTtXjXdVbovbC64VxROQ6ltHU9.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/maddie-ziegler-tmdb-1483976.jpg"
+			}
+		},
+		{
+			"name": "Graham Phillips",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Andrew",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27103",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1775177/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/graham-phillips-tmdb-27103.jpg"
+			}
+		},
+		{
+			"name": "Rob Lowe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Benny",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2879",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000507/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rob-lowe-tmdb-2879.jpg"
+			}
+		},
+		{
+			"name": "Elias Kacavas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Theo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3411159",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10094535/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/elias-kacavas-tmdb-3411159.jpg"
+			}
+		},
+		{
+			"name": "Patton Oswalt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Dan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10872",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0652663/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/patton-oswalt-nm0652663.jpg"
+			}
+		},
+		{
+			"name": "Jackie Sandler",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Elyse",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/60959",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0864490/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jackie-sandler-nm0864490.jpg"
+			}
+		},
+		{
+			"name": "Gil Bellows",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Ricky",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6575",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004743/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gil-bellows-tmdb-6575.jpg"
+			}
+		},
+		{
+			"name": "Andrea Anders",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Rita",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1216355",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1627969/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrea-anders-tmdb-1216355.jpg"
+			}
+		},
+		{
+			"name": "Christopher Shyer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Simon",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/83777",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0796125/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/svguxf1N6xDWNAA4hSyQrn7OM0A.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/christopher-shyer-tmdb-83777.jpg"
+			}
+		},
+		{
+			"name": "Samer Salem",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Julien",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Julien. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Luke Roessler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Myles",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Myles. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Milana Wan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Zuzu",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Zuzu. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Meredith Salenger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Summer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Summer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Yoshie Bancroft",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Flight Attendant",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Flight Attendant. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joelle Farrow",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Astrid",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Astrid. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Greydon Reid",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Therapist",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Therapist. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lauren McGibbon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Waitress",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Waitress. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jacob Tazelaar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Tattoo Artist",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tattoo Artist. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Stephen Tobolowsky",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Pilot (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Pilot (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Queen Throngkumpol",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Mother on Plane",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mother on Plane. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Carlo Yu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Father",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Father. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jason Burkart",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Santa Hat",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Santa Hat. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rina Pellerin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Singing Mother",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Singing Mother. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jacob Woike",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Singing Father",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Singing Father. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ezra Everest Aro",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Toddler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Toddler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ian Billye Lambert",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Singing Kid #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Singing Kid #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Miles Haggis",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Singing Kid #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Singing Kid #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Eric Jin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Caroller #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroller #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Giuliana Kim",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Caroller #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroller #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Diba Bogzaran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Caroller #3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroller #3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Myles Hemy-Bain",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Caroller #4",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroller #4. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Aliyah McLachlan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Young Mae",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Mae. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nolan Raitt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Young Andrew",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Andrew. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sébastien Duncan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Young Theo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Theo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Charles Jarman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Husband",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Husband. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michelle Russell",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Wife",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Wife. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Danyella Angel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Shopper #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Shopper #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Callum Gow",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Shopper #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Shopper #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Sandler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1588626/cast",
+			"screenRole": "Victor (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Victor (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	]
+}

@@ -1,0 +1,656 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "foxcatcher-2014",
+	"title": "Foxcatcher",
+	"year": 2014,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/87492/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/foxcatcher",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt1100089/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Bennett Miller",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5345",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0587955/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/r1XGBl8TYNuCm7APjWN8npP4DEw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bennett-miller-nm0587955.jpg"
+			}
+		},
+		{
+			"name": "Steve Carell",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "John du Pont",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4495",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0136797/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sSxw69G0znJuettMYGDCAXfSwSY.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/steve-carell-nm0136797.jpg"
+			}
+		},
+		{
+			"name": "Channing Tatum",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Mark Schultz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/38673",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1475594/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/channing-tatum-nm1475594.jpg"
+			}
+		},
+		{
+			"name": "Mark Ruffalo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "David Schultz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/103",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0749263/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mark-ruffalo-nm0749263.jpg"
+			}
+		},
+		{
+			"name": "Sienna Miller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Nancy Schultz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/23459",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1092227/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lq2mEeDbL98bSz0H7xcHA3F2Rrb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sienna-miller-nm1092227.jpg"
+			}
+		},
+		{
+			"name": "Vanessa Redgrave",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Jean du Pont",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13333",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000603/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hBsjc7cW1DA0V6APwe3A7ESH3Lv.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/vanessa-redgrave-tmdb-13333.jpg"
+			}
+		},
+		{
+			"name": "Anthony Michael Hall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Jack",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1904",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001309/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nLthzoCuNxxd3KteIrnnMg1066G.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anthony-michael-hall-nm0001309.jpg"
+			}
+		},
+		{
+			"name": "Guy Boyd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Henry Beck",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19752",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0101777/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/naVCBAb6GRUmYCXVreEECUetHYv.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/guy-boyd-tmdb-19752.jpg"
+			}
+		},
+		{
+			"name": "Brett Rice",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Fred Cole",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Fred Cole. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jackson Frazer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Alexander Schultz",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Alexander Schultz. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Samara Lee",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Danielle Schultz",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Danielle Schultz. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Francis J. Murphy III",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Wayne Kendall",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Wayne Kendall. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jane Mowder",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Rosie",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Rosie. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "David Bennett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Documentary Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Documentary Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lee Perkins",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Corporal",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Corporal. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Robert Haramia",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Banquet Guest",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Banquet Guest. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Daniel Hilt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Roberto Garcia",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Roberto Garcia. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Bryan Cook",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Ben Langer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ben Langer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "David Zabriskie",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Dan Bane",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dan Bane. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Zach Rey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Foxcatcher Wrestler #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Foxcatcher Wrestler #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Reece Humphrey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Foxcatcher Wrestler #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Foxcatcher Wrestler #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "J.D. Bergman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Foxcatcher Wrestler #3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Foxcatcher Wrestler #3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Corey Jantzen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Foxcatcher Wrestler #4",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Foxcatcher Wrestler #4. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Frederick Feeney",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Seoul Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Seoul Referee. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Mark Schultz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Weigh-in Official #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Weigh-in Official #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lee Kemp",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Weigh-in Official #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Weigh-in Official #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jake Herbert",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Mark's Opponent at Trials",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mark's Opponent at Trials. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Donald Modrick",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Front Gate Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Front Gate Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gabrielle Burton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "School Secretary",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica School Secretary. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kevin Cooke",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Photographer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Photographer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Richard E. Chapla Jr.",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Broiler Hut Cashier",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Broiler Hut Cashier. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Bill Ehrin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Broiler Hut Patron",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Broiler Hut Patron. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Roger Callard",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Helicopter Pilot",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Helicopter Pilot. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dan Anders",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "General",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica General. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Barry Vlanich",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "D.C. Partygoer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica D.C. Partygoer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sam Brehm",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Hank Church",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hank Church. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Stan Dziedzic",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "USA Wrestling Rep #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica USA Wrestling Rep #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "David Miller",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "USA Wrestling Rep #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica USA Wrestling Rep #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brian Baumgartner",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "USA Wrestling Rep #3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica USA Wrestling Rep #3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joe Russo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Olympic Trials Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Olympic Trials Referee. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ken Williams",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Coach Ken",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Coach Ken. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gene Mills",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Worlds Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Worlds Referee. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "John C. Baxter",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Worlds Announcer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Worlds Announcer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rick Steigerwald",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Wexler Trainer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Wexler Trainer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marc Snider",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "MMA Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica MMA Referee. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jaz Securo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "MMA Announcer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica MMA Announcer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Corey Walker",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "MMA Backstage Official",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica MMA Backstage Official. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alan Oppenheimer",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Du Pont Dynasty Narrator (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Du Pont Dynasty Narrator (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joe Fishel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Trainer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Trainer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jackson Nunn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Spectator (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Spectator (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lou Consolo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87492/cast",
+			"screenRole": "Fight Manager (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Fight Manager (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Brett Rice",
+				"role": "performer"
+			},
+			{
+				"name": "Jackson Frazer",
+				"role": "performer"
+			}
+		]
+	}
+}

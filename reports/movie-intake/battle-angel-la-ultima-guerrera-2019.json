@@ -1,0 +1,645 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "battle-angel-la-ultima-guerrera-2019",
+	"title": "Battle Angel: La última guerrera",
+	"year": 2019,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/399579/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/alita-angel-de-combate",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt0437086/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Robert Rodriguez",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2294",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001675/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4Cwsa3PqeGRGtsgKoYOyxql0uUy.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/robert-rodriguez-nm0001675.jpg"
+			}
+		},
+		{
+			"name": "Rosa Salazar",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Alita",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/973667",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4023073/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/f8MITeVNUrP9mMiXcPnCEZTIW56.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rosa-salazar-tmdb-973667.jpg"
+			}
+		},
+		{
+			"name": "Christoph Waltz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Dr. Dyson Ido",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27319",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0910607/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jMvLGCVXLaBqjRLf5olyvEucZob.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/christoph-waltz-nm0910607.jpg"
+			}
+		},
+		{
+			"name": "Jennifer Connelly",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Chiren",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6161",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000124/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jennifer-connelly-tmdb-6161.jpg"
+			}
+		},
+		{
+			"name": "Mahershala Ali",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Vector",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/932967",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0991810/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mahershala-ali-tmdb-932967.jpg"
+			}
+		},
+		{
+			"name": "Ed Skrein",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Zapan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1047649",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4534098/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/btJvbQbWf3ciYM4SM5tMWSJEkXX.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ed-skrein-tmdb-1047649.jpg"
+			}
+		},
+		{
+			"name": "Jackie Earle Haley",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Grewishka",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17183",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0355097/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xDPeiyklN8f9Ilowsti4lGVbioj.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jackie-earle-haley-tmdb-17183.jpg"
+			}
+		},
+		{
+			"name": "Keean Johnson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Hugo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1448516",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5277107/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/A5xHzoyMWtcKLDNarhSV6zQn5N.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/keean-johnson-tmdb-1448516.jpg"
+			}
+		},
+		{
+			"name": "Lana Condor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Koyomi",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1452046",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7093076/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/vWn27Fk2GLwH7o9fBG9hBWZI6OR.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lana-condor-nm7093076.jpg"
+			}
+		},
+		{
+			"name": "Jorge Lendeborg Jr.",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Tanji",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Tanji. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Eiza Gonzalez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Nyssiana",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nyssiana. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jeff Fahey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "McTeague",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica McTeague. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Idara Victor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Nurse Gerhad",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nurse Gerhad. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rick Yune",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Master Clive Lee",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Master Clive Lee. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Derek Mears",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Romo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Romo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leonard Wu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Kinuba",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kinuba. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Racer Rodriguez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Claymore",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Claymore. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marko Zaror",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Ajakutty",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ajakutty. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Hugo Perez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Jacked Cyborg",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jacked Cyborg. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Casper Van Dien",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Amok",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Amok. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Billy Blair",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Zapan's Cronie #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Zapan's Cronie #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jamie Landau",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Zapan's Cronie #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Zapan's Cronie #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dimitrius Pulido",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Cyborg Jacking Victim",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Cyborg Jacking Victim. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Patrick Gathron",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Antioch",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Antioch. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Elle LaMont",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Screwhead",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Screwhead. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alex Livinalli",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Blue Wingman",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Blue Wingman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Neal Kodinsky",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Red Wingman",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Red Wingman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Anthony Bandmann",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Mace",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mace. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alan Trong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Kumaza",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kumaza. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sam Medina",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Stinger",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Stinger. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tod Junker",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Exploder",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Exploder. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "John Wirt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Cyborg Factory Worker",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Cyborg Factory Worker. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Darcel Danielle",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Young Factory Worker",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Factory Worker. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Emma Lindsey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Ido's Daughter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ido's Daughter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Garrett Warren",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Barkeep",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Barkeep. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tony LaThanh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Hunter Warrior #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hunter Warrior #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jorge A. Jimenez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Hunter Warrior #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hunter Warrior #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vincent Fuentes",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Ed",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ed. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ibrahima Thiam",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Guitarist",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Guitarist. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Paul de Sousa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Heckler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Heckler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gregg Berger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Deckman",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Deckman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "David Sobolov",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Centurion (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Centurion (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jeff Bottoms",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Motorball Announcer (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Motorball Announcer (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michelle Rodriguez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Gelda (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Gelda (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jai Courtney",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Jashugan (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jashugan (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Edward Norton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Nova (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nova (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michael Love Toliver",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Resident (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Resident (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marcus J. Parker",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Vector Guard (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Vector Guard (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Evan King",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/399579/cast",
+			"screenRole": "Iron City Resident",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Iron City Resident. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Jorge Lendeborg Jr.",
+				"role": "performer"
+			}
+		]
+	}
+}

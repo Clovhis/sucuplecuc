@@ -1,0 +1,2611 @@
+{
+  "fecha": "2026-12-04",
+  "ventana": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "daily": [
+    {
+      "date": "2026-11-30",
+      "entries": 63,
+      "pages": 1
+    },
+    {
+      "date": "2026-12-01",
+      "entries": 582,
+      "pages": 6
+    },
+    {
+      "date": "2026-12-02",
+      "entries": 141,
+      "pages": 2
+    },
+    {
+      "date": "2026-12-03",
+      "entries": 282,
+      "pages": 3
+    },
+    {
+      "date": "2026-12-04",
+      "entries": 43,
+      "pages": 1
+    },
+    {
+      "date": "2026-12-05",
+      "entries": 0,
+      "pages": 1
+    },
+    {
+      "date": "2026-12-06",
+      "entries": 0,
+      "pages": 1
+    }
+  ],
+  "providerRows": [
+    {
+      "code": "nfx",
+      "byDate": [
+        [
+          "2026-11-30",
+          2,
+          1
+        ],
+        [
+          "2026-12-01",
+          35,
+          1
+        ],
+        [
+          "2026-12-02",
+          10,
+          1
+        ],
+        [
+          "2026-12-03",
+          8,
+          1
+        ],
+        [
+          "2026-12-04",
+          5,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "prv",
+      "byDate": [
+        [
+          "2026-11-30",
+          3,
+          1
+        ],
+        [
+          "2026-12-01",
+          154,
+          2
+        ],
+        [
+          "2026-12-02",
+          28,
+          1
+        ],
+        [
+          "2026-12-03",
+          19,
+          1
+        ],
+        [
+          "2026-12-04",
+          3,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "mxx",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          1,
+          1
+        ],
+        [
+          "2026-12-02",
+          17,
+          1
+        ],
+        [
+          "2026-12-03",
+          1,
+          1
+        ],
+        [
+          "2026-12-04",
+          2,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "dnp",
+      "byDate": [
+        [
+          "2026-11-30",
+          1,
+          1
+        ],
+        [
+          "2026-12-01",
+          17,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          1,
+          1
+        ],
+        [
+          "2026-12-04",
+          2,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "pmp",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          3,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "atp",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          2,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          1,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "cru",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          0,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "mgl",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          0,
+          1
+        ],
+        [
+          "2026-12-02",
+          1,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "mbi",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          0,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "cin",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          2,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "itu",
+      "byDate": [
+        [
+          "2026-11-30",
+          27,
+          1
+        ],
+        [
+          "2026-12-01",
+          4,
+          1
+        ],
+        [
+          "2026-12-02",
+          1,
+          1
+        ],
+        [
+          "2026-12-03",
+          13,
+          1
+        ],
+        [
+          "2026-12-04",
+          4,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "amz",
+      "byDate": [
+        [
+          "2026-11-30",
+          5,
+          1
+        ],
+        [
+          "2026-12-01",
+          5,
+          1
+        ],
+        [
+          "2026-12-02",
+          3,
+          1
+        ],
+        [
+          "2026-12-03",
+          21,
+          1
+        ],
+        [
+          "2026-12-04",
+          1,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "avp",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          21,
+          1
+        ],
+        [
+          "2026-12-02",
+          1,
+          1
+        ],
+        [
+          "2026-12-03",
+          7,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "amu",
+      "byDate": [
+        [
+          "2026-11-30",
+          0,
+          1
+        ],
+        [
+          "2026-12-01",
+          0,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          4,
+          1
+        ],
+        [
+          "2026-12-04",
+          3,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "app",
+      "byDate": [
+        [
+          "2026-11-30",
+          1,
+          1
+        ],
+        [
+          "2026-12-01",
+          3,
+          1
+        ],
+        [
+          "2026-12-02",
+          0,
+          1
+        ],
+        [
+          "2026-12-03",
+          6,
+          1
+        ],
+        [
+          "2026-12-04",
+          0,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "plx",
+      "byDate": [
+        [
+          "2026-11-30",
+          2,
+          1
+        ],
+        [
+          "2026-12-01",
+          2,
+          1
+        ],
+        [
+          "2026-12-02",
+          17,
+          1
+        ],
+        [
+          "2026-12-03",
+          6,
+          1
+        ],
+        [
+          "2026-12-04",
+          8,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "code": "vix",
+      "byDate": [
+        [
+          "2026-11-30",
+          7,
+          1
+        ],
+        [
+          "2026-12-01",
+          0,
+          1
+        ],
+        [
+          "2026-12-02",
+          28,
+          1
+        ],
+        [
+          "2026-12-03",
+          0,
+          1
+        ],
+        [
+          "2026-12-04",
+          8,
+          1
+        ],
+        [
+          "2026-12-05",
+          0,
+          1
+        ],
+        [
+          "2026-12-06",
+          0,
+          1
+        ]
+      ],
+      "errors": []
+    }
+  ],
+  "nuevas": [
+    {
+      "index": 0,
+      "slug": "foxcatcher-2014",
+      "title": "Foxcatcher",
+      "originalTitle": "Foxcatcher",
+      "year": 2014,
+      "date": "2026-11-30",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/foxcatcher",
+      "official": "https://www.justwatch.com/ar/pelicula/foxcatcher",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/87492",
+      "age": "+14",
+      "poster": "https://image.tmdb.org/t/p/original/w6Sl079QtUcQ9dVQ2RP6aN9NBXx.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Jhkj1TVITf8",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Drama, Deportes, Crimen y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/foxcatcher",
+        "metric": "Popcornmeter",
+        "raw": 66,
+        "sample": "50,000+ Ratings",
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "foxcatcher-2014",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/foxcatcher-2014.json",
+        "creditReviewPath": "reports/movie-intake/foxcatcher-2014.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 1,
+      "slug": "mi-amigo-enzo-2019",
+      "title": "Mi amigo Enzo",
+      "originalTitle": "The Art of Racing in the Rain",
+      "year": 2019,
+      "date": "2026-12-01",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/el-arte-de-vivir-bajo-la-lluvia",
+      "official": "https://qr.netflix.com/ar/title/81087734",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/522924",
+      "age": "+7",
+      "poster": "https://image.tmdb.org/t/p/original/mi5VN4ww0JZgRFJIaPxxTGKjUg7.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Dp2ufFO4QGg",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Drama, Deportes y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/the_art_of_racing_in_the_rain",
+        "metric": "Popcornmeter",
+        "raw": 96,
+        "sample": "5,000+ Verified Ratings",
+        "normalized": 10,
+        "published": 8,
+        "checkedOn": "2026-12-04",
+        "editorialCeiling": "8. El consenso de audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      },
+      "preflight": {
+        "slug": "el-arte-de-vivir-bajo-la-lluvia-2019",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/el-arte-de-vivir-bajo-la-lluvia-2019.json",
+        "creditReviewPath": "reports/movie-intake/el-arte-de-vivir-bajo-la-lluvia-2019.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 2,
+      "slug": "battle-angel-la-ultima-guerrera-2019",
+      "title": "Battle Angel: La última guerrera",
+      "originalTitle": "Alita: Battle Angel",
+      "year": 2019,
+      "date": "2026-12-01",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/alita-angel-de-combate",
+      "official": "https://qr.netflix.com/ar/title/80235021",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/399579",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+      "trailer": "https://www.youtube.com/watch?v=w7pYhpJaJW8",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Ciencia ficción, Acción, Aventura y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/alita_battle_angel",
+        "metric": "Popcornmeter",
+        "raw": 91,
+        "sample": "25,000+ Ratings",
+        "normalized": 9,
+        "published": 8,
+        "checkedOn": "2026-12-04",
+        "editorialCeiling": "8. El consenso de audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      },
+      "preflight": {
+        "slug": "alita-angel-de-combate-2019",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/alita-angel-de-combate-2019.json",
+        "creditReviewPath": "reports/movie-intake/alita-angel-de-combate-2019.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 3,
+      "slug": "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
+      "title": "Bohemian Rhapsody: La historia de Freddie Mercury",
+      "originalTitle": "Bohemian Rhapsody",
+      "year": 2018,
+      "date": "2026-12-01",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "Paramount Plus",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/bohemian-rhapsody",
+      "official": "https://www.primevideo.com/-/es/detail/0U486UZBDKV1YVPRE13TR97QK2?tr=ar",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/424694",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/lHu1wtNaczFPGFDTrjCSzeLPTKN.jpg",
+      "trailer": "https://www.youtube.com/watch?v=mP0VHJYFOAU",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Drama, Biográfica, Música y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/bohemian_rhapsody",
+        "metric": "Popcornmeter",
+        "raw": 85,
+        "sample": "25,000+ Ratings",
+        "normalized": 9,
+        "published": 8,
+        "checkedOn": "2026-12-04",
+        "editorialCeiling": "8. El consenso de audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      },
+      "preflight": {
+        "slug": "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/bohemian-rhapsody-la-historia-de-freddie-mercury-2018.json",
+        "creditReviewPath": "reports/movie-intake/bohemian-rhapsody-la-historia-de-freddie-mercury-2018.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 5,
+      "slug": "mision-bolsa-magica-2026",
+      "title": "Misión Bolsa Mágica",
+      "originalTitle": "The Man with the Bag",
+      "year": 2026,
+      "date": "2026-12-02",
+      "dateSource": "https://www.primevideo.com/-/es/detail/0KNW7EGFPTSTAD0R3T05LT9JVU?tr=ar",
+      "dateBasis": "anuncio de lanzamiento y detección AR",
+      "platform": "Prime Video",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/the-man-with-the-bag",
+      "official": "https://www.primevideo.com/-/es/detail/0KNW7EGFPTSTAD0R3T05LT9JVU?tr=ar",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/1137888",
+      "age": "ATP",
+      "poster": "https://image.tmdb.org/t/p/original/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Comedia, Acción, Fantasía y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/the_man_with_the_bag",
+        "metric": "Popcornmeter",
+        "raw": 58,
+        "sample": "100+ Ratings",
+        "normalized": 6,
+        "published": 6,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "mision-bolsa-magica-2026",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/mision-bolsa-magica-2026.json",
+        "creditReviewPath": "reports/movie-intake/mision-bolsa-magica-2026.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 8,
+      "slug": "atrapada-en-las-vacaciones-2026",
+      "title": "Atrapada en las vacaciones",
+      "originalTitle": "In a Holidaze",
+      "year": 2026,
+      "date": "2026-12-02",
+      "dateSource": "https://www.netflix.com/ar/title/81901411",
+      "dateBasis": "anuncio de lanzamiento y detección AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/in-a-holidaze",
+      "official": "https://www.netflix.com/ar/title/81901411",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/1588626",
+      "age": "+13",
+      "poster": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Romance, Comedia, Comedia romántica y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.justwatch.com/ar/pelicula/in-a-holidaze",
+        "metric": "IMDb usuarios reproducido por JustWatch AR",
+        "raw": 5.9,
+        "sample": 687,
+        "normalized": 6,
+        "rtAttempt": "https://www.rottentomatoes.com/m/in_a_holidaze",
+        "rtResult": "Fewer than 50 Ratings",
+        "published": 6,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "atrapada-en-las-vacaciones-2026",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/atrapada-en-las-vacaciones-2026.json",
+        "creditReviewPath": "reports/movie-intake/atrapada-en-las-vacaciones-2026.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 9,
+      "slug": "locamente-millonarios-2018",
+      "title": "Locamente millonarios",
+      "originalTitle": "Crazy Rich Asians",
+      "year": 2018,
+      "date": "2026-12-02",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "HBO Max",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/locamente-millonarios",
+      "official": "https://www.justwatch.com/ar/pelicula/locamente-millonarios",
+      "country": "HK, US",
+      "metadata": "https://www.themoviedb.org/movie/455207",
+      "age": "+13",
+      "poster": "https://image.tmdb.org/t/p/original/1XxL4LJ5WHdrcYcihEZUCgNCpAW.jpg",
+      "trailer": "https://www.youtube.com/watch?v=ZQ-YX-5bAs0",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Romance, Comedia, Comedia romántica y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/crazy_rich_asians",
+        "metric": "Popcornmeter",
+        "raw": 76,
+        "sample": "10,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "locamente-millonarios-2018",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/locamente-millonarios-2018.json",
+        "creditReviewPath": "reports/movie-intake/locamente-millonarios-2018.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 11,
+      "slug": "maxxxine-2024",
+      "title": "MaXXXine",
+      "originalTitle": "MaXXXine",
+      "year": 2024,
+      "date": "2026-12-03",
+      "dateSource": "https://www.justwatch.com/ar/nuevo",
+      "dateBasis": "detección en feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/maxxxine",
+      "official": "https://www.justwatch.com/ar/pelicula/maxxxine",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/1023922",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/ArvoFK6nlouZRxYmtIOUzKIrg90.jpg",
+      "trailer": "https://www.youtube.com/watch?v=zzw__YmU8f0",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Terror, Suspenso, Crimen y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/maxxxine",
+        "metric": "Popcornmeter",
+        "raw": 73,
+        "sample": "500+ Verified Ratings",
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "maxxxine-2024",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/maxxxine-2024.json",
+        "creditReviewPath": "reports/movie-intake/maxxxine-2024.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 16,
+      "slug": "el-peso-de-la-libertad-2026",
+      "title": "El peso de la libertad",
+      "originalTitle": "The Weight",
+      "year": 2026,
+      "date": "2026-12-03",
+      "dateSource": "https://www.justwatch.com/ar/pelicula/oro-sin-ley",
+      "dateBasis": "JustWatch AR anuncia Amazon Video para el 3 de diciembre. Los feeds de ambas tiendas registraron alquiler y compra el día 3.",
+      "platform": "Prime Video",
+      "offer": "RENT",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/oro-sin-ley",
+      "official": "https://tv.apple.com/ar/movie/el-peso-de-la-libertad/umc.cmc.1tcg4kjcm3liehzk4et1sh7lp",
+      "country": "DE, FR, US",
+      "metadata": "https://www.themoviedb.org/movie/1433583",
+      "age": "+18",
+      "poster": "https://image.tmdb.org/t/p/original/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "trailer": "https://www.youtube.com/watch?v=7YpuMymmiJ8",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Suspenso, Aventura, Western y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/the_weight_2026",
+        "metric": "Popcornmeter",
+        "raw": 83,
+        "sample": "250+ Verified Ratings",
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-04"
+      },
+      "preflight": {
+        "slug": "el-peso-de-la-libertad-2026",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/el-peso-de-la-libertad-2026.json",
+        "creditReviewPath": "reports/movie-intake/el-peso-de-la-libertad-2026.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      },
+      "also": "Apple TV Store (alquiler/compra)",
+      "providerDisplay": "La etiqueta Apple TV renderiza el logo Apple TV+. Se usa la etiqueta Prime Video para su tienda comprobada; la ficha y la guía indican la modalidad y ambas tiendas."
+    }
+  ],
+  "actualizadas": [
+    {
+      "slug": "el-partido-2026",
+      "title": "El partido",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/the-match-2026",
+      "platformEvent": {
+        "provider": "dnp",
+        "day": "2026-12-04",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "official": "https://prensa.disneylatino.com/novedades/de-la-pantalla-grande-al-streaming-cuatro-destacadas-pel%C3%ADculas-argentinas-llegan-a-disney%2B",
+      "releasePlatform": "Disney Plus",
+      "old": {
+        "releasePlatform": "Otras plataformas",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-235974a9-33b8-4923-95e7-4b47163b2edb",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-235974a9-33b8-4923-95e7-4b47163b2edb",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "IMDb usuarios reproducido por JustWatch AR",
+        "source": "https://www.justwatch.com/ar/pelicula/the-match-2026",
+        "raw": 8,
+        "sample": 547,
+        "rtAttempt": {
+          "source": "https://www.rottentomatoes.com/m/the_match_2026",
+          "result": "Fewer than 50 Ratings"
+        },
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      },
+      "dateBasis": "Disney Latinoamérica confirma 4 de diciembre. Se conserva el estreno histórico en salas del 21 de mayo."
+    },
+    {
+      "slug": "minority-report-2002",
+      "title": "Minority Report",
+      "year": 2002,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/minority-report",
+      "platformEvent": {
+        "provider": "dnp",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Disney Plus",
+      "releasePlatforms": [
+        "Disney Plus",
+        "Apple TV"
+      ],
+      "old": {
+        "releasePlatform": "Mercado Play",
+        "score": 8
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/minority-report-sentencia-previa/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/minority-report-sentencia-previa/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/minority-report-sentencia-previa/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/minority_report",
+        "raw": 80,
+        "sample": "250,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "hombres-de-negro-1997",
+      "title": "Hombres de negro",
+      "year": 1997,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/hombres-de-negro",
+      "platformEvent": {
+        "provider": "atp",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Apple TV",
+      "releasePlatforms": [
+        "Apple TV",
+        "HBO Max"
+      ],
+      "old": {
+        "releasePlatform": "HBO Max",
+        "releasePlatforms": [
+          "HBO Max"
+        ],
+        "score": 8
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/hombres-de-negro/umc.cmc.5blzgpf9anbm6xmrrsqnnai5e?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/hombres-de-negro/umc.cmc.5blzgpf9anbm6xmrrsqnnai5e?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://tv.apple.com/ar/movie/hombres-de-negro/umc.cmc.5blzgpf9anbm6xmrrsqnnai5e?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "package": {
+            "clearName": "Apple TV",
+            "shortName": "atp",
+            "technicalName": "appletvplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/1a67084e-9c2b-4c5a-b933-ce02847ca420?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/1a67084e-9c2b-4c5a-b933-ce02847ca420?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/men_in_black",
+        "raw": 80,
+        "sample": "250,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "un-zoologico-en-casa-2011",
+      "title": "Un zoológico en casa",
+      "year": 2011,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/un-lugar-para-sonar",
+      "platformEvent": {
+        "provider": "nfx",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Netflix",
+      "releasePlatforms": [
+        "Netflix",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "Disney Plus",
+        "score": 5
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70202131",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70202131",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-27e3b2da-5e4a-4dde-8cea-5835ae54eda7",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-27e3b2da-5e4a-4dde-8cea-5835ae54eda7",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/we_bought_a_zoo",
+        "raw": 71,
+        "sample": "100,000+ Ratings",
+        "normalized": 7,
+        "published": 7,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "rio-2011",
+      "title": "Río",
+      "year": 2011,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/rio",
+      "platformEvent": {
+        "provider": "nfx",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Netflix",
+      "releasePlatforms": [
+        "Netflix",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "Disney Plus",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70138804",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70138804",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-8f2b1ae4-13a8-4378-b853-01d928f45297",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-8f2b1ae4-13a8-4378-b853-01d928f45297",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-8f2b1ae4-13a8-4378-b853-01d928f45297",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/rio",
+        "raw": 71,
+        "sample": "50,000+ Ratings",
+        "normalized": 7,
+        "published": 7,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "rio-2-2014",
+      "title": "Río 2",
+      "year": 2014,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/rio-2",
+      "platformEvent": {
+        "provider": "nfx",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Netflix",
+      "releasePlatforms": [
+        "Netflix",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "Disney Plus",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70295666",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70295666",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-b97f20aa-510f-4d98-a538-2ae4242d688b",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-b97f20aa-510f-4d98-a538-2ae4242d688b",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/rio_2",
+        "raw": 58,
+        "sample": "100,000+ Ratings",
+        "normalized": 6,
+        "published": 6,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "mi-villano-favorito-2010",
+      "title": "Mi villano favorito",
+      "year": 2010,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/gru-mi-villano-favorito",
+      "platformEvent": {
+        "provider": "prv",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Prime Video",
+      "releasePlatforms": [
+        "Prime Video",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "HBO Max",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-bba6d837-053d-4bc6-8610-1e7ff718428d",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-bba6d837-053d-4bc6-8610-1e7ff718428d",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/despicable_me",
+        "raw": 83,
+        "sample": "250,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "minions-2015",
+      "title": "Minions",
+      "year": 2015,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/los-minions",
+      "platformEvent": {
+        "provider": "prv",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Prime Video",
+      "releasePlatforms": [
+        "Prime Video",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "HBO Max",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94f98717-d3de-47c2-980c-ea7af8b9fc4f",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94f98717-d3de-47c2-980c-ea7af8b9fc4f",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-425c04a9-2136-485d-970e-9a364f0a34eb",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-425c04a9-2136-485d-970e-9a364f0a34eb",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/fbfbab30-db58-4d1b-9a42-1c9cf1dc9714?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/fbfbab30-db58-4d1b-9a42-1c9cf1dc9714?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/minions",
+        "raw": 49,
+        "sample": "100,000+ Ratings",
+        "normalized": 5,
+        "published": 5,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "mi-villano-favorito-2-2013",
+      "title": "Mi villano favorito 2",
+      "year": 2013,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/gru-2-mi-villano-favorito",
+      "platformEvent": {
+        "provider": "prv",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Prime Video",
+      "releasePlatforms": [
+        "Prime Video",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "HBO Max",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f6cc-d37f-7c76-e234-22212a166ad2",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-545aa5f8-fdfb-482b-ba8d-1682f22cbc46",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-545aa5f8-fdfb-482b-ba8d-1682f22cbc46",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/22db3677-035f-4793-83b6-0d40643df12c?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/22db3677-035f-4793-83b6-0d40643df12c?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/despicable_me_2",
+        "raw": 85,
+        "sample": "250,000+ Ratings",
+        "normalized": 9,
+        "published": 8,
+        "date": "2026-12-04",
+        "editorialCeiling": "8. La audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      }
+    },
+    {
+      "slug": "mi-villano-favorito-3-2017",
+      "title": "Mi villano favorito 3",
+      "year": 2017,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/gru-3-mi-villano-favorito",
+      "platformEvent": {
+        "provider": "prv",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Prime Video",
+      "releasePlatforms": [
+        "Prime Video",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "HBO Max",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-78acab8f-d1c4-40ea-a448-2c64cf555189",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-78acab8f-d1c4-40ea-a448-2c64cf555189",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/1b358388-1855-474f-b617-f3c97c81bd59?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/1b358388-1855-474f-b617-f3c97c81bd59?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/despicable_me_3",
+        "raw": 53,
+        "sample": "50,000+ Ratings",
+        "normalized": 5,
+        "published": 5,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "el-libro-de-la-vida-2014",
+      "title": "El libro de la vida",
+      "year": 2014,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/el-libro-de-la-vida",
+      "platformEvent": {
+        "provider": "nfx",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Netflix",
+      "releasePlatforms": [
+        "Netflix",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "Disney Plus",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70305898",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70305898",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d24147df-8bb0-430b-a9a6-58cc60c5b2da",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d24147df-8bb0-430b-a9a6-58cc60c5b2da",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-d24147df-8bb0-430b-a9a6-58cc60c5b2da",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/the_book_of_life_2014",
+        "raw": 77,
+        "sample": "25,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "ferdinand-2017",
+      "title": "Ferdinand",
+      "year": 2017,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/ferdinand",
+      "platformEvent": {
+        "provider": "nfx",
+        "day": "2026-12-01",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "Netflix",
+      "releasePlatforms": [
+        "Netflix",
+        "Disney Plus"
+      ],
+      "old": {
+        "releasePlatform": "Disney Plus",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/80191879",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/80191879",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.disneyplus.com/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+          "package": {
+            "clearName": "Disney Plus",
+            "shortName": "dnp",
+            "technicalName": "disneyplus"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/ferdinand",
+        "raw": 53,
+        "sample": "5,000+ Ratings",
+        "normalized": 5,
+        "published": 5,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "los-croods-2013",
+      "title": "Los Croods",
+      "year": 2013,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/los-croods",
+      "platformEvent": {
+        "provider": "mxx",
+        "day": "2026-12-02",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "HBO Max",
+      "releasePlatforms": [
+        "HBO Max",
+        "Prime Video"
+      ],
+      "old": {
+        "releasePlatform": "Prime Video",
+        "score": 7
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/675a6647-aaa6-44d7-9c5d-39e2b900f982?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/675a6647-aaa6-44d7-9c5d-39e2b900f982?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/the_croods",
+        "raw": 77,
+        "sample": "100,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "shrek-tercero-2007",
+      "title": "Shrek tercero",
+      "year": 2007,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/shrek-tercero",
+      "platformEvent": {
+        "provider": "mxx",
+        "day": "2026-12-02",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "HBO Max",
+      "releasePlatforms": [
+        "HBO Max",
+        "Netflix"
+      ],
+      "old": {
+        "releasePlatform": "Netflix",
+        "releasePlatforms": [
+          "Netflix",
+          "Prime Video"
+        ],
+        "score": 5
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70047102",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/70047102",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96b0a842-31ac-eedd-78ab-546a83157070",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96b0a842-31ac-eedd-78ab-546a83157070",
+          "package": {
+            "clearName": "Amazon Prime Video",
+            "shortName": "prv",
+            "technicalName": "amazonprimevideo"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/fc38d2d7-72f8-448f-b4d3-35d30ead0460?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/fc38d2d7-72f8-448f-b4d3-35d30ead0460?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/shrek_the_third",
+        "raw": 52,
+        "sample": "250,000+ Ratings",
+        "normalized": 5,
+        "published": 5,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "slug": "twisters-2024",
+      "title": "Twisters",
+      "year": 2024,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/twisters",
+      "platformEvent": {
+        "provider": "mxx",
+        "day": "2026-12-02",
+        "types": [
+          "FLATRATE",
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "HBO Max",
+      "releasePlatforms": [
+        "HBO Max",
+        "Netflix"
+      ],
+      "old": {
+        "releasePlatform": "Netflix",
+        "score": 5
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/81786527",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://www.netflix.com/title/81786527",
+          "package": {
+            "clearName": "Netflix",
+            "shortName": "nfx",
+            "technicalName": "netflix"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/d500b4a3-1712-4be1-95a3-fb72d47ea2e2?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/d500b4a3-1712-4be1-95a3-fb72d47ea2e2?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/d500b4a3-1712-4be1-95a3-fb72d47ea2e2?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/twisters",
+        "raw": 90,
+        "sample": "10,000+ Verified Ratings",
+        "normalized": 9,
+        "published": 8,
+        "date": "2026-12-04",
+        "editorialCeiling": "8. La audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      }
+    },
+    {
+      "slug": "la-cancion-de-mi-padre-2-2026",
+      "title": "La canción de mi padre 2",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/i-can-only-imagine-2",
+      "platformEvent": {
+        "provider": "mxx",
+        "day": "2026-12-04",
+        "types": [
+          "FLATRATE",
+          "FLATRATE"
+        ]
+      },
+      "releasePlatform": "HBO Max",
+      "old": {
+        "releasePlatform": "Prime Video",
+        "releasePlatforms": [
+          "Prime Video",
+          "Apple TV"
+        ],
+        "score": 8
+      },
+      "providerOffers": [
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/6503f2cf-116a-45bd-bbab-110c464700ab?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        },
+        {
+          "monetizationType": "FLATRATE",
+          "standardWebURL": "https://play.hbomax.com/show/6503f2cf-116a-45bd-bbab-110c464700ab?utm_source=universal_search",
+          "package": {
+            "clearName": "HBO Max",
+            "shortName": "mxx",
+            "technicalName": "max"
+          }
+        }
+      ],
+      "score": {
+        "type": "Popcornmeter",
+        "source": "https://www.rottentomatoes.com/m/i_can_only_imagine_2",
+        "raw": 99,
+        "sample": "1,000+ Verified Ratings",
+        "normalized": 10,
+        "published": 8,
+        "date": "2026-12-04",
+        "editorialCeiling": "8. La audiencia supera el umbral numérico, pero no se documentó reconocimiento perdurable como obra maestra."
+      }
+    }
+  ],
+  "rolesVerificados": 76,
+  "medios": {
+    "url": "https://raw.githubusercontent.com/Clovhis/sucuplecuc/e1547e7c7c2021073e929087162eb5a8d807c5ed/media/2026-12-04-estrenos-mision-bolsa-magica-7ecaa0909cf5.jpg",
+    "sha256": "7ecaa0909cf593ec37816e7f903efc2c3c719f0a52fc7d148b0005fbc4939ec4",
+    "commit": "e1547e7c7c2021073e929087162eb5a8d807c5ed",
+    "source": "https://entertainment-focus.com/2026/11/02/the-man-with-the-bag-new-trailer-and-stills-released-for-arnold-schwarzenegger-and-alan-ritchsons-christmas-film/",
+    "original": "https://cdn.entertainment-focus.com/wp-content/uploads/2026/11/MWTB_UT_250221_ENOCLA_00347R2.jpg",
+    "captions": "https://streamingmovienight.com/movie/the-man-with-the-bag-2026/#stills",
+    "credit": "Clay Enos / Amazon MGM Studios",
+    "basis": "Distribución editorial de stills de Prime Video para el estreno, identificada por el archivo exacto con el mismo nombre en dos galerías de prensa. Se conservan encuadre y color; el crédito va en el texto. Publicación orgánica junto a la guía.",
+    "editorialLocalSources": [
+      "https://prensa.disneylatino.com/imagenes/el-partido",
+      "https://www.netflix.com/tudum/features/holiday-movies-2026"
+    ]
+  },
+  "historicalPortraits": [
+    {
+      "name": "Carlos Saldanha",
+      "tmdbId": 5714,
+      "previous": "/people/carlos-saldanha-nm0757858.jpg",
+      "source": "https://image.tmdb.org/t/p/original/qNoCPGQkrNX7dvGzPlgONRuOBJY.jpg",
+      "image": "/people/carlos-saldanha-tmdb-5714.jpg",
+      "originalDimensions": [
+        653,
+        979
+      ]
+    },
+    {
+      "name": "Anthony Anderson",
+      "tmdbId": 18471,
+      "previous": "/people/anthony-anderson-nm0026364.jpg",
+      "source": "https://image.tmdb.org/t/p/original/reO1OjwFdtXmiO4LMDaBj6eatzK.jpg",
+      "image": "/people/anthony-anderson-tmdb-18471.jpg",
+      "originalDimensions": [
+        341,
+        512
+      ]
+    },
+    {
+      "name": "Chris Sanders",
+      "tmdbId": 66193,
+      "previous": "/people/chris-sanders-nm0761498.jpg",
+      "source": "https://image.tmdb.org/t/p/original/mrUm1agSL9Kj6dhV6ABVJvrwlie.jpg",
+      "image": "/people/chris-sanders-tmdb-66193.jpg",
+      "originalDimensions": [
+        1000,
+        1500
+      ]
+    },
+    {
+      "name": "Colin Farrell",
+      "tmdbId": 72466,
+      "previous": "/people/colin-farrell-nm0268199.jpg",
+      "source": "https://image.tmdb.org/t/p/original/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg",
+      "image": "/people/colin-farrell-tmdb-72466.jpg",
+      "originalDimensions": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "name": "Samantha Morton",
+      "tmdbId": 2206,
+      "previous": "/people/samantha-morton-nm0608090.jpg",
+      "source": "https://image.tmdb.org/t/p/original/kHSfnDFbfeKah823y0Gr14lbt31.jpg",
+      "image": "/people/samantha-morton-tmdb-2206.jpg",
+      "originalDimensions": [
+        1289,
+        1933
+      ]
+    },
+    {
+      "name": "Max von Sydow",
+      "tmdbId": 2201,
+      "previous": "/people/max-von-sydow-nm0001884.jpg",
+      "source": "https://image.tmdb.org/t/p/original/u16BsGyT6v9yuO7wWAF62NayDth.jpg",
+      "image": "/people/max-von-sydow-tmdb-2201.jpg",
+      "originalDimensions": [
+        833,
+        1249
+      ]
+    },
+    {
+      "name": "Lee Isaac Chung",
+      "tmdbId": 931952,
+      "previous": "/people/lee-isaac-chung-nm1818032.jpg",
+      "source": "https://image.tmdb.org/t/p/original/fwiIh7jECjefCco3ZCdug6i3t9U.jpg",
+      "image": "/people/lee-isaac-chung-tmdb-931952.jpg",
+      "originalDimensions": [
+        759,
+        1139
+      ]
+    },
+    {
+      "name": "Glen Powell",
+      "tmdbId": 83271,
+      "previous": "/people/glen-powell-nm1412974.jpg",
+      "source": "https://image.tmdb.org/t/p/original/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg",
+      "image": "/people/glen-powell-tmdb-83271.jpg",
+      "originalDimensions": [
+        2000,
+        3000
+      ]
+    }
+  ],
+  "carousel": [
+    {
+      "width": 1440,
+      "cinemaCards": 25,
+      "streaming": [
+        {
+          "slug": "el-peso-de-la-libertad-2026",
+          "platform": "Prime Video",
+          "recent": true
+        },
+        {
+          "slug": "maxxxine-2024",
+          "platform": "Netflix",
+          "recent": true
+        },
+        {
+          "slug": "atrapada-en-las-vacaciones-2026",
+          "platform": "Netflix",
+          "recent": true
+        },
+        {
+          "slug": "locamente-millonarios-2018",
+          "platform": "HBO Max",
+          "recent": true
+        },
+        {
+          "slug": "mision-bolsa-magica-2026",
+          "platform": "Prime Video",
+          "recent": false
+        },
+        {
+          "slug": "battle-angel-la-ultima-guerrera-2019",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
+          "platform": "Paramount+",
+          "recent": false
+        },
+        {
+          "slug": "mi-amigo-enzo-2019",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "foxcatcher-2014",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "tarot-de-la-muerte-2024",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "dos-rubias-de-pelo-en-pecho-2004",
+          "platform": "HBO Max",
+          "recent": false
+        },
+        {
+          "slug": "el-nino-2026",
+          "platform": "Netflix",
+          "recent": false
+        }
+      ],
+      "guideLinks": 15,
+      "imagesDecoded": 4,
+      "featureOnHome": true
+    },
+    {
+      "width": 320,
+      "cinemaCards": 25,
+      "streaming": [
+        {
+          "slug": "el-peso-de-la-libertad-2026",
+          "platform": "Prime Video",
+          "recent": true
+        },
+        {
+          "slug": "maxxxine-2024",
+          "platform": "Netflix",
+          "recent": true
+        },
+        {
+          "slug": "atrapada-en-las-vacaciones-2026",
+          "platform": "Netflix",
+          "recent": true
+        },
+        {
+          "slug": "locamente-millonarios-2018",
+          "platform": "HBO Max",
+          "recent": true
+        },
+        {
+          "slug": "mision-bolsa-magica-2026",
+          "platform": "Prime Video",
+          "recent": false
+        },
+        {
+          "slug": "battle-angel-la-ultima-guerrera-2019",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
+          "platform": "Paramount+",
+          "recent": false
+        },
+        {
+          "slug": "mi-amigo-enzo-2019",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "foxcatcher-2014",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "tarot-de-la-muerte-2024",
+          "platform": "Netflix",
+          "recent": false
+        },
+        {
+          "slug": "dos-rubias-de-pelo-en-pecho-2004",
+          "platform": "HBO Max",
+          "recent": false
+        },
+        {
+          "slug": "el-nino-2026",
+          "platform": "Netflix",
+          "recent": false
+        }
+      ],
+      "guideLinks": 15,
+      "imagesDecoded": 4,
+      "featureOnHome": true
+    }
+  ]
+}

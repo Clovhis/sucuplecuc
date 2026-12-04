@@ -285,6 +285,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "puedes-verlo-todo-2026",
     "the-housemaid-2025",
     "mank-2020",
+    "mi-amigo-enzo-2019",
     "el-reverendo-2017",
     "epic-el-mundo-secreto-2013",
     "los-miserables-2012",
@@ -530,6 +531,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-robo-del-siglo-2020"
   ],
   "arnold-schwarzenegger": [
+    "mision-bolsa-magica-2026",
     "terminator-dark-fate-2019",
     "terminator-genisys-2015",
     "terminator-3-rise-of-the-machines-2003",
@@ -555,10 +557,12 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "elvis-2022"
   ],
   "awkwafina": [
+    "mision-bolsa-magica-2026",
     "kung-fu-panda-4-2024",
     "raya-y-el-ultimo-dragon-2021",
     "shang-chi-and-the-legend-of-the-ten-rings-2021",
-    "la-despedida-2019"
+    "la-despedida-2019",
+    "locamente-millonarios-2018"
   ],
   "ayo-edebiri": [
     "opus-2025",
@@ -1217,6 +1221,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "dracula-2025",
     "frankenstein-2025",
     "el-maestro-del-crimen-2024",
+    "battle-angel-la-ultima-guerrera-2019",
     "pequena-gran-vida-2017",
     "spectre-2015",
     "big-eyes-2014",
@@ -2035,6 +2040,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "fargo-secuestro-voluntario-1996"
   ],
   "ethan-hawke": [
+    "el-peso-de-la-libertad-2026",
     "el-hombre-del-norte-2022",
     "culpable-2021",
     "el-reverendo-2017",
@@ -3015,6 +3021,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "jennifer-connelly": [
     "jim-henson-idea-man-2024",
     "top-gun-maverick-2022",
+    "battle-angel-la-ultima-guerrera-2019",
     "noe-2014",
     "hulk-2003",
     "a-beautiful-mind-2001",
@@ -3439,7 +3446,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "jon-m-chu": [
     "wicked-for-good-2025",
-    "wicked-2024"
+    "wicked-2024",
+    "locamente-millonarios-2018"
   ],
   "jon-voight": [
     "la-leyenda-del-tesoro-perdido-2004",
@@ -3788,6 +3796,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "morir-todavia-1991"
   ],
   "kevin-bacon": [
+    "maxxxine-2024",
     "rio-mistico-2003",
     "apolo-13-1995",
     "algunos-hombres-buenos-1992",
@@ -3795,6 +3804,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "friday-the-13th-1980"
   ],
   "kevin-costner": [
+    "mi-amigo-enzo-2019",
     "mr-brooks-2007",
     "pacto-de-justicia-2003",
     "mensaje-en-una-botella-1999",
@@ -4100,6 +4110,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "mahershala-ali": [
     "jurassic-world-rebirth-2025",
+    "battle-angel-la-ultima-guerrera-2019",
     "green-book-2018",
     "moonlight-2016"
   ],
@@ -4202,6 +4213,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "thor-ragnarok-2017",
     "avengers-age-of-ultron-2015",
     "spotlight-2015",
+    "foxcatcher-2014",
     "the-avengers-2012",
     "shutter-island-2010",
     "zodiaco-2007",
@@ -4484,6 +4496,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "mia-goth": [
     "frankenstein-2025",
+    "maxxxine-2024",
     "piscina-infinita-2023",
     "pearl-2022",
     "la-cura-siniestra-2017"
@@ -4650,6 +4663,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "michelle-yeoh": [
     "everything-everywhere-all-at-once-2022",
+    "locamente-millonarios-2018",
     "sunshine-2007",
     "tigre-y-dragon-2000"
   ],
@@ -4658,6 +4672,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "betibu-2014"
   ],
   "mike-myers": [
+    "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
     "shrek-felices-para-siempre-2010",
     "shrek-tercero-2007",
     "shrek-2-2004",
@@ -5209,6 +5224,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "oppenheimer-2023",
     "no-time-to-die-2021",
     "pequenos-detalles-2021",
+    "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
     "the-master-2012"
   ],
   "raul-de-la-torre": [
@@ -5478,6 +5494,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "dos-hombres-y-un-destino-1969"
   ],
   "robert-rodriguez": [
+    "battle-angel-la-ultima-guerrera-2019",
     "machete-2010",
     "planet-terror-2007",
     "the-faculty-1998",
@@ -5586,6 +5603,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "harry-potter-and-the-sorcerers-stone-2001"
   ],
   "russell-crowe": [
+    "el-peso-de-la-libertad-2026",
     "el-ultimo-gran-golpe-2026",
     "unabomber-2026",
     "nuremberg-2025",
@@ -5982,6 +6000,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "mi-villano-favorito-3-2017",
     "cafe-society-2016",
     "la-gran-apuesta-2015",
+    "foxcatcher-2014",
     "el-increible-burt-wonderstone-2013",
     "mi-villano-favorito-2-2013",
     "loco-y-estupido-amor-2011",

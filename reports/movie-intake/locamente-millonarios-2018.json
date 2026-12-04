@@ -1,0 +1,779 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "locamente-millonarios-2018",
+	"title": "Locamente millonarios",
+	"year": 2018,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/455207/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/locamente-millonarios",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt3104988/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jon M. Chu",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54507",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0160840/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/85kOxm7w4nGRwyhquj9wtUM8KUW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jon-m-chu-tmdb-54507.jpg"
+			}
+		},
+		{
+			"name": "Constance Wu",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Rachel Chu",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/206444",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2090422/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7nT6QsetU2RCUwopPmq2NFSnLDL.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/constance-wu-tmdb-206444.jpg"
+			}
+		},
+		{
+			"name": "Henry Golding",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Nick Young",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1807132",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6525901/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zWZDvqMInsficgm4o3W2cRJ6tmn.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/henry-golding-tmdb-1807132.jpg"
+			}
+		},
+		{
+			"name": "Michelle Yeoh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Eleanor Young",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1620",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000706/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/michelle-yeoh-tmdb-1620.jpg"
+			}
+		},
+		{
+			"name": "Gemma Chan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Astrid Young Teo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/97576",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2110418/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/stTKj4iNauhqlVmZ6XAsFsvcMCY.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gemma-chan-tmdb-97576.jpg"
+			}
+		},
+		{
+			"name": "Lisa Lu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Ah Ma",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/86633",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0523734/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/8z1ZyQ8eRPpBU5wgSnmeajYPaXT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lisa-lu-tmdb-86633.jpg"
+			}
+		},
+		{
+			"name": "Awkwafina",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Peik Lin Goh",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1625558",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5377144/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/awkwafina-tmdb-1625558.jpg"
+			}
+		},
+		{
+			"name": "Harry Shum Jr.",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Charlie Wu",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/232499",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1484270/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xFQsThmdyuOk9jt3zgZL08ixf2b.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/harry-shum-jr-tmdb-232499.jpg"
+			}
+		},
+		{
+			"name": "Ken Jeong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Wye Mun Goh",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/83586",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0421822/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ken-jeong-tmdb-83586.jpg"
+			}
+		},
+		{
+			"name": "Sonoya Mizuno",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Araminta Lee",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1457238",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4420495/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/WVROOHuk6G6QgVe0pU8R2i1fsE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sonoya-mizuno-nm4420495.jpg"
+			}
+		},
+		{
+			"name": "Chris Pang",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Colin Khoo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Colin Khoo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jimmy O. Yang",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Bernard Tai",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bernard Tai. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ronny Chieng",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Eddie Cheng",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eddie Cheng. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Remy Hii",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Alistair Cheng",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Alistair Cheng. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nico Santos",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Oliver T'sien",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Oliver T'sien. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jing Lusi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Amanda Ling",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Amanda Ling. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Carmen Soo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Francesca",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Francesca. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Pierre Png",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Michael Teo",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Michael Teo. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Fiona Xie",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Kitty Pong",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kitty Pong. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Victoria Loke",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Fiona Cheng",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Fiona Cheng. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Janice Koh Yu-Mei",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Felicity Young",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Felicity Young. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Amy Cheng",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Jacqueline Ling",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jacqueline Ling. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Chieng Mun Koh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Neenah Goh",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Neenah Goh. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Calvin Wong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "P.T. Goh",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica P.T. Goh. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tan Kheng Hua",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Kerry Chu",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kerry Chu. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Constance Lau",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Celine",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Celine. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Selena Tan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Alix Young",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Alix Young. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nevan Koit",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Young Nick",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Nick. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Amanda Evans",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Young Astrid",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Astrid. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Hodgson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Clerk #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Clerk #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Anders Thage",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Clerk #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Clerk #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Daniel Jenkins",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Reginald Ormsby",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reginald Ormsby. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Carroll",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Lord Calthorpe",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Lord Calthorpe. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Deborah Yeo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "First Class Airport Greeter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica First Class Airport Greeter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Charles Grounds",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Curtis",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Curtis. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jessica Galetti",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Salesgirl",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Salesgirl. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Teo Swee Huat",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ronnie Kee",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Villain",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Villain. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Isaac Boon Chuon Lee",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Hero",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hero. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Roger Shak",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Eddie's Child 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eddie's Child 1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lee Zhi Jian",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Eddie's Child 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eddie's Child 2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lee Jun Wen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Eddie's Child 3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eddie's Child 3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Russel Wong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Russel Wong",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Russel Wong. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marcus Mok",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Jeweler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jeweler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jerrica Xufei Lai",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "First Class Flight Attendant",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica First Class Flight Attendant. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joe Ong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Cassian",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Cassian. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jasmine Chen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Jasmine Chen",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jasmine Chen. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Junji Delfino",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Astrid's Maid",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Astrid's Maid. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Beatrice Chien",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Ling Cheh",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ling Cheh. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tan En Yu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Goh Twin Girl #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Goh Twin Girl #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tan En Dong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Goh Twin Girl #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Goh Twin Girl #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kris Aquino",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Princess Intan",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Princess Intan. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lucinda Lew",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Little Girl in Jewelry Store",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Little Girl in Jewelry Store. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Susan Wong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Woman in Coach",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Woman in Coach. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tumurbaatar Enkhtungalag",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Nadine",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nadine. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Shuhei Kinoshita",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Groomsman",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Groomsman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kina Grannis",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Kina Grannis",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kina Grannis. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kevin Kwan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Texting Author",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Texting Author. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Stephanie Auyeung",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Texting Gossip Girl",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Texting Gossip Girl. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leong Chun Chong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Noodle Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Noodle Man. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ho Yan Xi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "7 Year Old Ice Kachang Seller",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica 7 Year Old Ice Kachang Seller. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jasmine Kaar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/455207/cast",
+			"screenRole": "Coffee Shop Girl (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Coffee Shop Girl (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	]
+}

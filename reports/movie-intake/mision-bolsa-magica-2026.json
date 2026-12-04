@@ -1,0 +1,729 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "mision-bolsa-magica-2026",
+	"title": "Misión Bolsa Mágica",
+	"year": 2026,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1137888/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.primevideo.com/-/es/detail/0KNW7EGFPTSTAD0R3T05LT9JVU?tr=ar",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt16995302/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Adam Shankman",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20739",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0788202/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6Eu0BNd8rMuXaIXkF7nPD7qYYW2.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/adam-shankman-nm0788202.jpg"
+			}
+		},
+		{
+			"name": "Alan Ritchson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Vance",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64295",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2024927/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/92YNEEpCyugkTzPprJwZpvVtvuK.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/alan-ritchson-nm2024927.jpg"
+			}
+		},
+		{
+			"name": "Arnold Schwarzenegger",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Kris / Santa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1100",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000216/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/arnold-schwarzenegger-nm0000216.jpg"
+			}
+		},
+		{
+			"name": "Awkwafina",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Swizzle",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1625558",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5377144/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/awkwafina-tmdb-1625558.jpg"
+			}
+		},
+		{
+			"name": "Michael Cyril Creighton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Tinker",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1325715",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1644112/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/michael-cyril-creighton-tmdb-1325715.jpg"
+			}
+		},
+		{
+			"name": "Liza Koshy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "JJ",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1700631",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7862639/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/liza-koshy-tmdb-1700631.jpg"
+			}
+		},
+		{
+			"name": "Kyle Mooney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Vinny",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1180698",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3324982/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kyle-mooney-tmdb-1180698.jpg"
+			}
+		},
+		{
+			"name": "Berkeley James",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Emma",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4074551",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm12206799/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9zbstt5C8lEMq148SutkTunxCDn.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/berkeley-james-tmdb-4074551.jpg"
+			}
+		},
+		{
+			"name": "Jesmille Darbouze",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Penelope",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1990646",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6647818/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/aGcliJHApiHwYkAH2pDTrwYldqE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jesmille-darbouze-tmdb-1990646.jpg"
+			}
+		},
+		{
+			"name": "Jane Krakowski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Self",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13636",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005105/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hT9IGSgsE8VoWllOTtxR9JAoiK.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jane-krakowski-tmdb-13636.jpg"
+			}
+		},
+		{
+			"name": "Ken Jeong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Tommy Choi",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tommy Choi. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Roger Bart",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Nutcracker Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nutcracker Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Shankman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Voice of Frau Perchta (voice) / Donation Santa",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Voice of Frau Perchta (voice) / Donation Santa. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Blair Ross",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Guest",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Guest. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Anita Sabherwal",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Guest",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Guest. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sara Gettelfinger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Katarina Popov",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Katarina Popov. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gabi Samels",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Waitress",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Waitress. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Karren Karagulian",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Viktor Popov",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Viktor Popov. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Benny Iler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michael Alix",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jameson Flynn Lopez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Party Kid",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Kid. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adrian Martinez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Marco",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Marco. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Socorro Santiago",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Mrs. Vasquez",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mrs. Vasquez. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "J. Harrison Ghee",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Park Royal Front Desk Agent",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Park Royal Front Desk Agent. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Noah Crider",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Bellhop",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bellhop. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James P. Rees",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Street Vendor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Street Vendor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vincent Giarratano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Maintenance Guy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Maintenance Guy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dimitri 'Vegas' Thivaios",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Park Royal Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Park Royal Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sergio Rizzuto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Park Royal Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Park Royal Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Garvin James",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Park Royal Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Park Royal Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Annie Gonzalez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Constance",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Constance. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Juan Carlos Hernández",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Park Royal Head of Security",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Park Royal Head of Security. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Howard Pinhasik",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Popov's Butler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Popov's Butler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Matty Cardarople",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Nutcracker Stage Manager",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nutcracker Stage Manager. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Snowden Grey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Nutcracker Girl",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nutcracker Girl. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Uschi Umscheid",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Nutcracker Girl",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nutcracker Girl. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Elliot Angsurat",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Prince Dancer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Prince Dancer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Theo Rochios",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Fritz Dancer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Fritz Dancer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Araceli Morales",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Sugar Plum Dancer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Sugar Plum Dancer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sydney Lieberman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Sugar Plum Dancer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Sugar Plum Dancer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Murray Hill",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Santa Bill",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Santa Bill. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jordan Betscher",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brooklyn Kae Bronson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jojo Carmichael",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jaclyn De Nicola",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Presley Gookin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alicia Holloway",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alexandra Landry",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alicia Lundgren",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Mindy Moeller",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alexis Payton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Christine Sienicki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Emily Willett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Royalette",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Royalette. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kelvin Moon Loh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Caroler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Paul Alexander Nolan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Caroler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Julie Reiber",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Caroler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lindsay Roberts Greene",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1137888/cast",
+			"screenRole": "Caroler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Caroler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	]
+}

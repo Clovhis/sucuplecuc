@@ -1,0 +1,529 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "maxxxine-2024",
+	"title": "MaXXXine",
+	"year": 2024,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1023922/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/maxxxine",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt22048412/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ti West",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/101542",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1488800/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/deib6etOMNLn1lhHEENYsRdcVGk.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ti-west-nm1488800.jpg"
+			}
+		},
+		{
+			"name": "Mia Goth",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Maxine Minx",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1137824",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5301405/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rwko7XVaKFcJH1dtAIIsrgLMzHb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mia-goth-nm5301405.jpg"
+			}
+		},
+		{
+			"name": "Elizabeth Debicki",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Elizabeth Bender",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1133349",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4456120/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/elizabeth-debicki-nm4456120.jpg"
+			}
+		},
+		{
+			"name": "Moses Sumney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Leon",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1746938",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6938015/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/m8dFAjxldXvUy1CfHnb0kU3OPe8.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/moses-sumney-tmdb-1746938.jpg"
+			}
+		},
+		{
+			"name": "Michelle Monaghan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Detective Williams",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11705",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1157358/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/michelle-monaghan-nm1157358.jpg"
+			}
+		},
+		{
+			"name": "Bobby Cannavale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Detective Torres",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21127",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0134072/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bobby-cannavale-nm0134072.jpg"
+			}
+		},
+		{
+			"name": "Halsey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Tabby Martin",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1997030",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7214498/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uVG1IVjKwoCAvl8z7axJjylrKQv.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/halsey-tmdb-1997030.jpg"
+			}
+		},
+		{
+			"name": "Lily Collins",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Molly Bennett",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/112561",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2934314/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5bhcp0CyTdHgfW8x45ZKewDnjMc.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lily-collins-nm2934314.jpg"
+			}
+		},
+		{
+			"name": "Giancarlo Esposito",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Teddy Knight, Esq.",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4808",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002064/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/giancarlo-esposito-nm0002064.jpg"
+			}
+		},
+		{
+			"name": "Kevin Bacon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "John Labat",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4724",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000102/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rjX2Oz3tCZMfSwOoIAyEhdtXnTE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kevin-bacon-nm0000102.jpg"
+			}
+		},
+		{
+			"name": "Charley Rowan McCain",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Maxine Miller",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Maxine Miller. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Simon Prast",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Ernest Miller",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ernest Miller. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Deborah Geffner",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Elaine Casting",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Elaine Casting. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Daniel Lench",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Producer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Producer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Chloe Farnworth",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Amber James",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Amber James. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brad Swanick",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Frankie Love",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Frankie Love. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Uli Latukefu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Shepard Turei",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Shepard Turei. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Susan Pingleton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Angel",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Angel. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Zachary Mooren",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Buster",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Buster. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ned Vaughn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "News Anchor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica News Anchor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marcus LaVoi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Jonas Day",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jonas Day. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sophie Thatcher",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "FX Artist",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica FX Artist. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Albert Kong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Rookie Cop",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Rookie Cop. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Toby Huss",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Coroner",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Coroner. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Taylor Kowalski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Taylor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Taylor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Pegah Rashti",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Maître D'",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Maître D'. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Larry Fessenden",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Security Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Security Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marlyn Ortiz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Dancer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dancer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alison Wonderland",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Club DJ",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Club DJ. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kristin Carey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Dianne Mattingly",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dianne Mattingly. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Cecilia Yesuil Kim",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Red Carpet Reporter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Red Carpet Reporter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Clayton Farris",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Assistant Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Assistant Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Melissa Kaye Bontempt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Hot Dog Vendor (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hot Dog Vendor (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Allen Waiserman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Charlie Chaplin Impersonator (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Charlie Chaplin Impersonator (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vera Myers",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Emma North (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Emma North (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James Hunter",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Dead Parishoner (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dead Parishoner (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brittany Snow",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1023922/cast",
+			"screenRole": "Bobby-Lynne - The Farmer’s Daughter (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bobby-Lynne - The Farmer’s Daughter (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	]
+}

@@ -1,0 +1,1269 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
+	"title": "Bohemian Rhapsody: La historia de Freddie Mercury",
+	"year": 2018,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/424694/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/bohemian-rhapsody",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt1727824/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Bryan Singer",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9032",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001741/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ts06thbCv9Ug2mNpcbcrmLGRL4Q.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bryan-singer-nm0001741.jpg"
+			}
+		},
+		{
+			"name": "Rami Malek",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie Mercury",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17838",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1785339/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/8ykTeTRSYd2MKF5uLBvD93X5KMJ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rami-malek-nm1785339.jpg"
+			}
+		},
+		{
+			"name": "Gwilym Lee",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Brian May",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1220123",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3152605/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/k6geayRL4wHLboFZpQYdkouQpvJ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gwilym-lee-nm3152605.jpg"
+			}
+		},
+		{
+			"name": "Ben Hardy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Roger Taylor",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1452045",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5228887/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qCV3G1OHTJgPHX9kbWEBbS9RwVJ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ben-hardy-nm5228887.jpg"
+			}
+		},
+		{
+			"name": "Joseph Mazzello",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "John Deacon",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4787",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001515/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/joseph-mazzello-tmdb-4787.jpg"
+			}
+		},
+		{
+			"name": "Lucy Boynton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Mary Austin",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/86232",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2377903/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/znBMEv0NmBewhZWHUopmzEIYVyY.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lucy-boynton-tmdb-86232.jpg"
+			}
+		},
+		{
+			"name": "Aidan Gillen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "John Reid",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/49735",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0318821/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fWWRgyJEGjOPcx43CaFiUCWMBLo.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/aidan-gillen-tmdb-49735.jpg"
+			}
+		},
+		{
+			"name": "Allen Leech",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Paul Prenter",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/85718",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1395602/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cJZSyKNUKwdNPEgkt2ocXohtUBH.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/allen-leech-tmdb-85718.jpg"
+			}
+		},
+		{
+			"name": "Tom Hollander",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Jim Beach",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2441",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0390903/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cqZiJsImFZ6TaeShRRg49AZ9TyT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/tom-hollander-nm0390903.jpg"
+			}
+		},
+		{
+			"name": "Mike Myers",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Ray Foster",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12073",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000196/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mike-myers-nm0000196.jpg"
+			}
+		},
+		{
+			"name": "Aaron McCusker",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Jim Hutton",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jim Hutton. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Meneka Das",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Jer Bulsara",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jer Bulsara. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ace Bhatti",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Bomi Bulsara",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bomi Bulsara. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Priya Blackburn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Kashmira Bulsara",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kashmira Bulsara. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Max Bennett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "David",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica David. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dermot Murphy",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Bob Geldof",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bob Geldof. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dickie Beau",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Kenny Everett",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kenny Everett. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jack Roth",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Tim Staffell",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tim Staffell. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Neil Fox-Roberts",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Mr. Austin",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mr. Austin. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jess Radomska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Cheryl",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Cheryl. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michelle Duncan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Shelley Stern",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Shelley Stern. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ross Green",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reporter 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter 1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Bruce Mackinnon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reporter 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter 2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joshua Higgott",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reporter 3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter 3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Pat Lally",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reporter 4",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter 4. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "William Owen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reporter 5",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter 5. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Philip Andrew Truempi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Reinhold Mack",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reinhold Mack. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tim Plester",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "RT Baker",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica RT Baker. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Felipe Bejarano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Brazilian Crewman",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Brazilian Crewman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kieran Hardcastle",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Heathrow Baggage Handler",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Heathrow Baggage Handler. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Martin Oelbermann",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "German TV Journalist",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica German TV Journalist. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ian Gabriel Dumdum",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Hospital Doctor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hospital Doctor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Matt Greenwood",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Young Man at Clinic",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Man at Clinic. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Royce Cronin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "TV Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica TV Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James MacLaren",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "A & R Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica A & R Man. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Andrew Bowerman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Smile Audience Member",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Smile Audience Member. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Drew P.",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Organiser",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Organiser. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Seren Gibson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Roger's Girlfriend 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Roger's Girlfriend 1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Honor Hellon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Roger's Girlfriend 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Roger's Girlfriend 2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rosy Benjamin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Dominique",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dominique. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leila Crerar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Chrissie",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Chrissie. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Katherine Newman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Veronica",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Veronica. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Rauf",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Young Farrokh Bulsara",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Young Farrokh Bulsara. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Howe",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Engineer at Studio",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Engineer at Studio. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "John Ottman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live TV Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live TV Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James Wallace",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Technical Director",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Technical Director. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Matthew Houston",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Larry Mullen, Jr. (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Larry Mullen, Jr. (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Scott Morrison Watson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Steve (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Steve (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Devlin Lloyd",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Floor Manager (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Floor Manager (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Stefan Kopiecki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Video Producer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Video Producer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Garry Summers",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Voice Doctor (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Voice Doctor (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Matthew Fredricks",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie's Lover (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Freddie's Lover (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ian Jareth Williamson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "NY Clubber / Freddie's Former Lover (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica NY Clubber / Freddie's Former Lover (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Lazarus",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Raver (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Raver (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Johanna Thea",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "VIP Party Guest (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica VIP Party Guest (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam Lambert",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Truck Driver (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Truck Driver (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Andreea Helen David",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Volunteer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Volunteer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adam James Johnston",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Adam Clayton (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Adam Clayton (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Charlotte Sharland",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Jenny - Ealing Art College Student (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jenny - Ealing Art College Student (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ray Andrew",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Sound Engineer in Truck (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Sound Engineer in Truck (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vincent Andriano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Meat Packer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Meat Packer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lasco Atkins",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "NYC Meat Packer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica NYC Meat Packer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michael Ballard",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Meat Packer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Meat Packer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Fiona Burt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "VIP Party Guest (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica VIP Party Guest (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kiana Chang Sigel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Crazy Drummer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Crazy Drummer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Milo Chang Sigel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Crazy Guitar Player (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Crazy Guitar Player (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jonathan Cheetham",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Kissing Gay Man (1985) (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Kissing Gay Man (1985) (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Michael Cobb",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Michael Cobb",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Michael Cobb. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Coe",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Club Doorman (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Club Doorman (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ellis Crewe-Candy",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "1970's Concert Fan (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica 1970's Concert Fan (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Adrian Danila",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Photographer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Photographer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rochelle De-Terville",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Passenger / Rio (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Passenger / Rio (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Steffan Donnelly",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Joe (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Joe (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Chris Ecob",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Crowd (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Crowd (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Amor Evans",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Girl in Pub (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Girl in Pub (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jesús Gallo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "VIP Backstage Guest (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica VIP Backstage Guest (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Carla Garratt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Mary Austin's Friend (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mary Austin's Friend (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Flora Grant",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Tour Bus Girl (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tour Bus Girl (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Shane Griffin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie's Friend (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Freddie's Friend (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rishi Gupta",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Metal Worker (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Metal Worker (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "James Hare",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ian Harrod",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Press at Live Aid (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Press at Live Aid (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leo Hunter",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie's Friend (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Freddie's Friend (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Timothy Christian Jansen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "1970's Concert Fan (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica 1970's Concert Fan (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sammy Johnston",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Crowd Member (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Crowd Member (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Mark Kempson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Wembley Security (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Wembley Security (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Doug Kirby",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie's Live Aid Cam Operator (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Freddie's Live Aid Cam Operator (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lex Lamprey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Madison Square Garden Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Madison Square Garden Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jorge Leon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Roadie (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Roadie (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ian Mansfield",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid TV Camera Operator (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid TV Camera Operator (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kas Meghani",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Pub Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Pub Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alicia Mencía Castaño",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Brazilian Maid (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Brazilian Maid (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Philips Nortey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Meat Packer Manager (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Meat Packer Manager (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jose Palma",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Party Guest (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Party Guest (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Richard Price",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Leather Fetish at MineShaft & Houseparty (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Leather Fetish at MineShaft & Houseparty (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jason Redshaw",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Graham J. Reeves",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Airline Passenger (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Airline Passenger (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jonathan Rushby-Taylor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Freddie's Lover (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Freddie's Lover (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Freddie Ryde",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Concert Guest (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Concert Guest (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Linus Scheithauer",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Paul's Friend (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Paul's Friend (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Bobby Shue",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Queen Fan (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Queen Fan (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lee Simmons",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Club Doorman (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Club Doorman (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dave Simon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Man in Pub (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Man in Pub (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Amanda Smith",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Winson Ting",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Mannequin (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mannequin (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Stuart Whelan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Aidan White",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Mel Smith (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mel Smith (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Sarah Woodruff",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "English Woman (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica English Woman (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Miroslav Zaruba",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Singing Russian Soldier (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Singing Russian Soldier (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Joanna Zwierzynska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Concert Girl (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Concert Girl (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Karl Farrer",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/424694/cast",
+			"screenRole": "Live Aid Concert Goer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Live Aid Concert Goer (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	]
+}

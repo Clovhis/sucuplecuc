@@ -1,0 +1,465 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "mi-amigo-enzo-2019",
+	"title": "Mi amigo Enzo",
+	"year": 2019,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/522924/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-arte-de-vivir-bajo-la-lluvia",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt1478839/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Simon Curtis",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/133502",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0193508/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7gQqZO7uoHNrHX6IZfCLCtXBDkU.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/simon-curtis-nm0193508.jpg"
+			}
+		},
+		{
+			"name": "Kevin Costner",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Enzo (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1269",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000126/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bykmxJHLfbFM3NT05RZXhx8YTzF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kevin-costner-nm0000126.jpg"
+			}
+		},
+		{
+			"name": "Milo Ventimiglia",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Denny Swift",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16501",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0893257/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9yFPsQCYi9sbPQ0xJGtoAF4Ar6v.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/milo-ventimiglia-tmdb-16501.jpg"
+			}
+		},
+		{
+			"name": "Amanda Seyfried",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Avery \"Eve\" Swift",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/71070",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1086543/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/amanda-seyfried-nm1086543.jpg"
+			}
+		},
+		{
+			"name": "Ryan Kiera Armstrong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Zoë Swift",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2072566",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8740834/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fBToPwwvEWHw9MhRzZP1packFDi.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ryan-kiera-armstrong-tmdb-2072566.jpg"
+			}
+		},
+		{
+			"name": "Lily Dodsworth-Evans",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "17-Year-Old Zoë",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1693439",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7510433/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/oaij4943rI7ro3mXfmDGQgffj8b.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lily-dodsworth-evans-tmdb-1693439.jpg"
+			}
+		},
+		{
+			"name": "Ian Lake",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Mike",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1461441",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4547530/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/f8FK8fiDSq7qUtITo2wdMjbB8c5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ian-lake-tmdb-1461441.jpg"
+			}
+		},
+		{
+			"name": "Martin Donovan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Maxwell",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/42993",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0233027/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wTCmpcmd8mcAbsX6Yc7zFs2J98Q.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/martin-donovan-tmdb-42993.jpg"
+			}
+		},
+		{
+			"name": "Kathy Baker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Trish",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1907",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000834/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/34zuI0qWTD5jdqmJRtPwaW70JcQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kathy-baker-nm0000834.jpg"
+			}
+		},
+		{
+			"name": "McKinley Belcher III",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Mark Finn",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Mark Finn. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Andres Joseph",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Tony",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tony. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gary Cole",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Don Kitch",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Don Kitch. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Al Sapienza",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Luca Pantoni",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Luca Pantoni. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Donald Heng",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Sean Wright",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Sean Wright. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marcus Hondro",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Mr. Spangle",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mr. Spangle. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jackie Minns",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Mrs. Spangle",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mrs. Spangle. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Ciuffa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Crew Chief",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Crew Chief. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Matthew Kevin Anderson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Fox Sports Reporter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Fox Sports Reporter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nicole Anthony",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Midwife",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Midwife. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ronald Patrick Thompson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Dad at Bus Stop",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dad at Bus Stop. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dan Quinn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Jogger",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Jogger. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brian Markinson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Mr. Ness",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mr. Ness. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Leo Chiang",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Officer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Officer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Patrick Roccas",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Officer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Officer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Vaughn Johseph",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Business News Presenter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Business News Presenter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Karen Holness",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Vet",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Vet. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Aliza Vellani",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Vet's Assistant",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Vet's Assistant. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Judith Maxie",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Judge. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "David James Lewis",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Prosecutor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Prosecutor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Giacomo Finn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Italian Boy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Italian Boy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Aias Dalman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/522924/cast",
+			"screenRole": "Friend of Zoë (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Friend of Zoë (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "McKinley Belcher III",
+				"role": "performer"
+			}
+		]
+	}
+}

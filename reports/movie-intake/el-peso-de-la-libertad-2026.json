@@ -1,0 +1,385 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-peso-de-la-libertad-2026",
+	"title": "El peso de la libertad",
+	"year": 2026,
+	"reviewedOn": "2026-12-04",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1433583/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-04",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://tv.apple.com/ar/movie/el-peso-de-la-libertad/umc.cmc.1tcg4kjcm3liehzk4et1sh7lp",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-04"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt10794054/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-04"
+		}
+	],
+	"credits": [
+		{
+			"name": "Padraic McKinley",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36619",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0571828/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zh9r6ByHZUyqFmMJVBdDYbgFn4s.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/padraic-mckinley-tmdb-36619.jpg"
+			}
+		},
+		{
+			"name": "Ethan Hawke",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Samuel Murphy",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/569",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000160/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tetqNmgcHmmtVjCag1clynK20F6.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ethan-hawke-nm0000160.jpg"
+			}
+		},
+		{
+			"name": "Russell Crowe",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Warden Clancy",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/934",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000128/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/russell-crowe-nm0000128.jpg"
+			}
+		},
+		{
+			"name": "Julia Jones",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Anna",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87310",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1247407/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sXxhcP2UyQUnNXXi20OMpVzxtBM.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/julia-jones-tmdb-87310.jpg"
+			}
+		},
+		{
+			"name": "Austin Amelio",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Rankin",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1552436",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3994184/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/y4QTXuSSmD99n8dinMiTRBkUnAp.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/austin-amelio-tmdb-1552436.jpg"
+			}
+		},
+		{
+			"name": "Avi Nash",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Singh",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1617697",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5696980/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xmdcJQVhrnFdTv9KkrU3EnBWFfV.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/avi-nash-tmdb-1617697.jpg"
+			}
+		},
+		{
+			"name": "Lucas Lynggaard Tønnesen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Olson",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1444453",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5455622/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6o57Pv3tjxB9loPEDZX60PpIsr.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lucas-lynggaard-t-nnesen-tmdb-1444453.jpg"
+			}
+		},
+		{
+			"name": "Sam Hazeldine",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Amis",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/563559",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1486831/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zyt5yR8hXMA9ZcwtL0yDadwvi4m.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sam-hazeldine-tmdb-563559.jpg"
+			}
+		},
+		{
+			"name": "George Burgess",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Letender",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2966859",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6067806/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fxTvtnpfjU5uKFKu4GoAVD1o7i0.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/george-burgess-tmdb-2966859.jpg"
+			}
+		},
+		{
+			"name": "Jeff Hallman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Big Prisoner",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Big Prisoner. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Alec Newman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Taggert",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Taggert. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Avy-Berry Worrall",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Penny",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Penny. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Cameron Brady",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "The Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Man. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Eric Ford",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Flat Nose",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Flat Nose. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Peter Lewys Preston",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Ed Akers",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Ed Akers. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Neil McGarry",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "The Pastor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica The Pastor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Dylan Page",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Mrs. Akers",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Mrs. Akers. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ben Plunkett-Reynolds",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Wiry Guy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Wiry Guy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Charlie Kessler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Skinny Prisoner",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Skinny Prisoner. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Caspar Steinbeck",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Joe Akers",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Joe Akers. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Daniel Gawlowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Armed Guard",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Armed Guard. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nils Lange",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Fat Guy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Fat Guy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Philipp Rafferty",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1433583/cast",
+			"screenRole": "Police Officer",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Police Officer. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Jeff Hallman",
+				"role": "performer"
+			}
+		]
+	}
+}
