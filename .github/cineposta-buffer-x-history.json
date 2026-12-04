@@ -1506,6 +1506,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "atrapada-en-las-vacaciones-2026",
+			"bufferPostId": "6b12993d12ffb28ae13c7953",
+			"dueAt": "2026-12-04T22:00:00.000Z",
+			"scheduledAt": "2026-12-04T10:43:09.131Z",
+			"copyStyle": {
+				"opening": 4166382785,
+				"availability": 521993156,
+				"editorial": 1176124030,
+				"verdict": 4074143210,
+				"link": 352950161
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/in-a-holidaze",
+				"checkedAt": "2026-12-04T10:43:08.474Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
