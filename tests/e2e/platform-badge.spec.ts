@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 test('two platform badges wrap inside technical credits on a narrow screen', async ({ page }) => {
 	await page.setViewportSize({ width: 320, height: 760 });
-	await page.goto('/peliculas/rebirth-home-sweet-home-2025/');
+	await page.goto('/peliculas/carancho-2010/');
 	const value = page.locator('.movie-detail__technical .movie-detail__platform-value');
 	const badges = value.locator('.platform-badge-group__item');
 	await expect(badges).toHaveCount(2);
