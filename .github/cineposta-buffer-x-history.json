@@ -1528,6 +1528,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "gospel-de-navidad-2026",
+			"bufferPostId": "6b137dbf7dfe7571aa218eb7",
+			"dueAt": "2026-12-05T22:00:00.000Z",
+			"scheduledAt": "2026-12-05T02:58:08.078Z",
+			"copyStyle": {
+				"opening": 3988113673,
+				"availability": 795188648,
+				"editorial": 3001469142,
+				"verdict": 1210386126,
+				"link": 3191965741
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/tyler-perrys-the-gospel-of-christmas",
+				"checkedAt": "2026-12-05T02:58:07.283Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
