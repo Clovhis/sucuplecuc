@@ -1550,6 +1550,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "casa-grande-2026",
+			"bufferPostId": "6b14c884b4760ec00e39ae07",
+			"dueAt": "2026-12-06T22:00:00.000Z",
+			"scheduledAt": "2026-12-06T02:29:24.302Z",
+			"copyStyle": {
+				"opening": 1480665254,
+				"availability": 931462393,
+				"editorial": 973386499,
+				"verdict": 2835287735,
+				"link": 1254635590
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/casa-grande-2026",
+				"checkedAt": "2026-12-06T02:29:23.457Z",
+				"kind": "transactional",
+				"platforms": [
+					"Apple TV"
+				]
+			}
 		}
 	]
 }
