@@ -1,0 +1,164 @@
+---
+import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
+---
+
+<aside id="analytics-preferences" aria-labelledby="analytics-heading" hidden>
+	<h2 id="analytics-heading" tabindex="-1">Cookies de estadísticas</h2>
+	<p>
+		Con tu permiso, usamos Google Analytics para conocer cómo se usa CinePosta. Si aceptás, autorizás que Google
+		procese estos datos de navegación en Estados Unidos y otros países donde opera. Podés cambiar tu elección
+		desde el pie de página. <a href={`${PRIVACY_PATH}#estadisticas`}>Política de privacidad</a>
+	</p>
+	<div class="analytics-actions">
+		<button type="button" data-analytics-choice="denied">Rechazar</button>
+		<button type="button" data-analytics-choice="granted">Aceptar estadísticas</button>
+	</div>
+</aside>
+
+<script is:inline define:vars={{ siteOrigin: SITE_URL }}>
+	(() => {
+		if (window.location.origin !== siteOrigin || window.cinepostaAnalyticsPreferences) return;
+		window.cinepostaAnalyticsPreferences = true;
+
+		const measurementId = 'G-8DS67D8JRQ';
+		const storageKey = 'cineposta.analytics-consent.v1';
+		const disableKey = 'ga-disable-' + measurementId;
+		const banner = document.getElementById('analytics-preferences');
+		const settings = document.querySelector('[data-analytics-settings]');
+		const canonical = new URL(document.querySelector('link[rel="canonical"]').href);
+		const adConsent = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+		let initialized = false;
+		let choice;
+
+		function storedChoice() {
+			try {
+				return localStorage.getItem(storageKey);
+			} catch {
+				return choice;
+			}
+		}
+
+		function applyChoice(nextChoice) {
+			const wasGranted = choice === 'granted';
+			choice = nextChoice;
+			const granted = choice === 'granted';
+			window[disableKey] = !granted;
+
+			if (!granted) {
+				if (wasGranted && initialized) window.gtag('consent', 'update', { ...adConsent, analytics_storage: 'denied' });
+				for (const name of ['_ga', '_ga_' + measurementId.slice(2)]) {
+					const expired = name + '=; Max-Age=0; Path=/; Secure';
+					document.cookie = expired;
+					// Also clear the parent-domain variant that Google uses by default.
+					document.cookie = expired + '; Domain=cineposta.com.ar';
+				}
+				return;
+			}
+
+			if (initialized) {
+				if (!wasGranted) window.gtag('consent', 'update', { ...adConsent, analytics_storage: 'granted' });
+				return;
+			}
+			initialized = true;
+			window.dataLayer = window.dataLayer || [];
+			window.gtag = function () { window.dataLayer.push(arguments); };
+			window.gtag('consent', 'default', { ...adConsent, analytics_storage: 'denied' });
+			window.gtag('consent', 'update', { ...adConsent, analytics_storage: 'granted' });
+			const pageContext = {
+				page_location: siteOrigin + canonical.pathname,
+				// A blank referrer falls back to document.referrer in the Google tag.
+				page_referrer: siteOrigin + '/',
+				ignore_referrer: true,
+			};
+			const cookieSettings = {
+				cookie_domain: 'none',
+				cookie_expires: 60 * 24 * 60 * 60,
+				cookie_update: false,
+				cookie_flags: 'SameSite=Lax;Secure',
+			};
+			window.gtag('set', { ...pageContext, ...cookieSettings });
+			window.gtag('js', new Date());
+			// One automatic page view per document. The stream disables history-based views.
+			window.gtag('config', measurementId, {
+				...pageContext,
+				...cookieSettings,
+				allow_google_signals: false,
+				allow_ad_personalization_signals: false,
+			});
+
+			const tag = document.createElement('script');
+			tag.async = true;
+			tag.referrerPolicy = 'no-referrer';
+			tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+			document.head.append(tag);
+		}
+
+		function syncPreference() {
+			applyChoice(storedChoice());
+			banner.hidden = choice === 'granted' || choice === 'denied';
+		}
+
+		settings.hidden = false;
+		settings.setAttribute('aria-controls', banner.id);
+		settings.addEventListener('click', () => {
+			banner.hidden = false;
+			banner.querySelector('h2').focus();
+		});
+		banner.querySelectorAll('[data-analytics-choice]').forEach(button => {
+			button.addEventListener('click', () => {
+				const nextChoice = button.dataset.analyticsChoice;
+				try {
+					localStorage.setItem(storageKey, nextChoice);
+				} catch {
+					// The choice still applies on this page if browser storage is unavailable.
+				}
+				applyChoice(nextChoice);
+				const focusWasInBanner = banner.contains(document.activeElement);
+				banner.hidden = true;
+				if (focusWasInBanner && settings.getClientRects().length) settings.focus({ preventScroll: true });
+			});
+		});
+		window.addEventListener('storage', event => {
+			if (event.key === storageKey || event.key === null) syncPreference();
+		});
+		window.addEventListener('pageshow', event => {
+			if (event.persisted) syncPreference();
+		});
+		syncPreference();
+	})();
+</script>
+
+<style>
+	aside {
+		position: fixed;
+		inset: auto 1rem max(1rem, env(safe-area-inset-bottom)) auto;
+		z-index: 30;
+		width: min(25rem, calc(100% - 2rem));
+		max-height: calc(100% - 2rem);
+		overflow: auto;
+		padding: 1rem;
+		border: 1px solid #555c68;
+		border-radius: .75rem;
+		background: #101318;
+		color: #f0eee8;
+		box-shadow: 0 .5rem 2rem #0008;
+	}
+	h2 { margin: 0; font-size: 1.05rem; }
+	p { margin: .5rem 0 .75rem; font-size: .875rem; line-height: 1.5; }
+	a { color: #e6b291; text-decoration: underline; }
+	.analytics-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+	button {
+		flex: 1 1 auto;
+		min-height: 44px;
+		padding: .45rem .65rem;
+		border: 1px solid #e6b291;
+		border-radius: .35rem;
+		background: transparent;
+		color: inherit;
+		font: inherit;
+		font-size: .875rem;
+		cursor: pointer;
+	}
+	button:hover { background: #272129; }
+	:is(a, button):focus-visible { outline: 2px solid #e6b291; outline-offset: 2px; }
+</style>

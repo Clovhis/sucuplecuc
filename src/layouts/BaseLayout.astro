@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/mobile.css';
 import SiteNavigation from '../components/SiteNavigation.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import {
 	SITE_LANGUAGE,
 	SITE_LOCALE,
@@ -118,5 +119,6 @@ const contentSecurityPolicy = [
 		<SiteNavigation />
 		<slot />
 		<SiteFooter />
+		{import.meta.env.PROD && !redirectUrl && <GoogleAnalytics />}
 	</body>
 </html>

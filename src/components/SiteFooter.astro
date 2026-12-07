@@ -72,6 +72,11 @@ const aboutLinks = [
         <summary>Sobre Cine Posta</summary>
         <div class="site-footer__about-links">
           {aboutLinks.map(link => <a class="site-footer__link" href={link.href}>{link.label}</a>)}
+          {import.meta.env.PROD &&
+            <button type="button" class="site-footer__link site-footer__privacy-settings" data-analytics-settings hidden>
+              Preferencias de cookies
+            </button>
+          }
         </div>
       </details>
     </nav>
@@ -135,6 +140,8 @@ const aboutLinks = [
   }
   .site-footer__explore { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1rem; }
   .site-footer__link { display: flex; align-items: center; min-width: 0; min-height: 44px; padding-block: .5rem; font-size: .85rem; line-height: 1.4; }
+  .site-footer__privacy-settings { padding-inline: 0; border: 0; background: none; color: var(--footer-muted); font-family: inherit; text-align: start; cursor: pointer; }
+  .site-footer__privacy-settings[hidden] { display: none; }
   .site-footer__about summary {
     display: flex; align-items: center; justify-content: space-between; gap: 1rem;
     min-height: 44px; padding-block: .5rem; cursor: pointer; list-style: none;
@@ -151,7 +158,7 @@ const aboutLinks = [
   }
   .site-footer a:hover { color: var(--footer-accent); }
   .site-footer__donate:hover { background: #1b222c; border-color: var(--footer-accent); }
-  .site-footer :is(a, summary):focus-visible { outline: 2px solid var(--footer-accent); outline-offset: 3px; }
+  .site-footer :is(a, summary, button):focus-visible { outline: 2px solid var(--footer-accent); outline-offset: 3px; }
   @media (max-width: 720px) {
     .site-footer { margin-top: 1.5rem; padding-block: 1.5rem; }
     .site-footer__inner { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
