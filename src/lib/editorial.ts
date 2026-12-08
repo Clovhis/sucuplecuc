@@ -18,6 +18,14 @@ const headingSchema = z.object({
   level: z.union([z.literal(2), z.literal(3)]),
   text: z.string().trim().min(1),
 });
+const rankedListSchema = z.object({
+  type: z.literal('rankedList'),
+  items: z.array(z.object({
+    rank: z.number().int().positive(),
+    label: z.string().trim().min(1),
+    count: z.number().int().positive(),
+  })).min(2),
+});
 const bioLinkSchema = z.object({
   type: z.literal('bioLink'),
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
@@ -51,6 +59,7 @@ const schema = z.object({
   content: z.array(z.discriminatedUnion('type', [
     z.object({ type: z.literal('paragraph'), text: z.string().trim().min(1) }),
     headingSchema,
+    rankedListSchema,
     bioLinkSchema,
     movieLinkSchema,
     youtubeSchema,
