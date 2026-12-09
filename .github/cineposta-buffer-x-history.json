@@ -1616,6 +1616,28 @@
 					"Disney Plus"
 				]
 			}
+		},
+		{
+			"slug": "un-buen-abogado-2026",
+			"bufferPostId": "6b18edc703621d507171de42",
+			"dueAt": "2026-12-09T22:00:00.000Z",
+			"scheduledAt": "2026-12-09T05:57:27.888Z",
+			"copyStyle": {
+				"opening": 1729212727,
+				"availability": 2094754166,
+				"editorial": 7335652,
+				"verdict": 2907025916,
+				"link": 3805996123
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/the-good-lawyer",
+				"checkedAt": "2026-12-09T05:57:27.230Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
