@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-04. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-10. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5125
+Total de vínculos de películas del catálogo: 5126
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -221,7 +221,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Demián Rugna | `demian-rugna` | /personas/demian-rugna/ | Director / Guionista | 1 | 4 |
 | Demián Salomón | `demian-salomon` | /personas/demian-salomon/ | Actor | 2 | 4 |
 | Denis Villeneuve | `denis-villeneuve` | /personas/denis-villeneuve/ | Director | 6 | 7 |
-| Dennis Quaid | `dennis-quaid` | /personas/dennis-quaid/ | Actor | 8 | 5 |
+| Dennis Quaid | `dennis-quaid` | /personas/dennis-quaid/ | Actor | 9 | 5 |
 | Denzel Washington | `denzel-washington` | /personas/denzel-washington/ | Actor / Director | 25 | 6 |
 | Dev Patel | `dev-patel` | /personas/dev-patel/ | Actor | 3 | 7 |
 | Diane Keaton | `diane-keaton` | /personas/diane-keaton/ | Actriz | 17 | 7 |

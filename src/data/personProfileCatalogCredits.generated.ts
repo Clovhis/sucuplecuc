@@ -1651,6 +1651,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "dennis-quaid": [
     "la-razon-de-estar-contigo-una-navidad-perfecta-2026",
+    "la-ultima-entrega-2026",
     "war-machine-2026",
     "the-substance-2024",
     "mundo-extrano-2022",

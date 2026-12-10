@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-04. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-10. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2715
+Total de peliculas: 2717
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Total de peliculas: 2715
 | 2026 | Casa Grande | casa-grande-2026 | Drama | Apple TV | +16 |
 | 2026 | Chris y Martina: El set decisivo | chris-y-martina-el-set-decisivo-2026 | Documental | Netflix | +18 |
 | 2026 | CIN3 FILI4 | cin3-fili4-2026 | Drama | Otras plataformas | ATP |
-| 2026 | Clayface | clayface-2026 | Terror | Otras plataformas | +18 |
+| 2026 | Clayface | clayface-2026 | Terror | Cine | +18 |
 | 2026 | Clika | clika-2026 | Drama | HBO Max | +16 |
 | 2026 | Código: Venganza | codigo-venganza-2026 | Accion | Apple TV | +13 |
 | 2026 | Colisión | colision-2026 | Thriller | Netflix | +16 |
@@ -90,6 +90,7 @@ Total de peliculas: 2715
 | 2026 | Drags to Riches | drags-to-riches-2026 | Comedia | Prime Video | +13 |
 | 2026 | Ebenezer: Los fantasmas de Navidad | ebenezer-los-fantasmas-de-navidad-2026 | Drama | Cine | ATP |
 | 2026 | El amor de tu vida | el-amor-de-tu-vida-2026 | Romance | Prime Video | +16 |
+| 2026 | El ángel guardián | el-angel-guardian-2026 | Accion | Cine | +13 |
 | 2026 | El árbol mágico | el-arbol-magico-2026 | Aventura | Otras plataformas | ATP |
 | 2026 | El Botin (The Rip) | el-botin-the-rip-2026 | Thriller | Netflix | +16 |
 | 2026 | El camino del pequeño guerrero | el-camino-del-pequeno-guerrero-2026 | Drama | Apple TV | +13 |
@@ -213,13 +214,14 @@ Total de peliculas: 2715
 | 2026 | La tormenta | la-tormenta-2026 | Comedia | Netflix | +16 |
 | 2026 | La última bala | la-ultima-bala-2026 | Acción | Apple TV | +16 |
 | 2026 | La última casa | la-ultima-casa-2026 | Terror | Netflix | +16 |
+| 2026 | La última entrega | la-ultima-entrega-2026 | Thriller | Cine | +13 |
 | 2026 | La última escena | la-ultima-escena-2026 | Romance | Disney Plus | +16 |
 | 2026 | La voluntad de Dios | la-voluntad-de-dios-2026 | Drama | Prime Video | +17 |
 | 2026 | Land of Crime | land-of-crime-2026 | Thriller | HBO Max | +16 |
 | 2026 | Las cartas de la vida | las-cartas-de-la-vida-2026 | Drama | Netflix | +16 |
 | 2026 | Las damas primero | las-damas-primero-2026 | Comedia | Netflix | +16 |
 | 2026 | Las disculpas de Vicentina | las-disculpas-de-vicentina-2026 | Drama | Netflix | +16 |
-| 2026 | Las nuevas desventuras de Cliff Booth | las-nuevas-desventuras-de-cliff-booth-2026 | Thriller | Cine | +16 |
+| 2026 | Las nuevas desventuras de Cliff Booth | las-nuevas-desventuras-de-cliff-booth-2026 | Thriller | Otras plataformas | +16 |
 | 2026 | Las ovejas detectives | las-ovejas-detectives-2026 | Comedia | Prime Video | +13 |
 | 2026 | Las redes sociales mataron a la estrella de cine | las-redes-sociales-mataron-a-la-estrella-de-cine-2026 | Documental | Prime Video | +13 |
 | 2026 | LEGO Friends: Heartlake el musical | lego-friends-heartlake-el-musical-2026 | Musical | Netflix | ATP |
@@ -242,7 +244,7 @@ Total de peliculas: 2715
 | 2026 | Lu & Pau | lu-pau-2026 | Crimen | Otras plataformas | +13 |
 | 2026 | Luchadores 2 | luchadores-2-2026 | Comedia | Netflix | +13 |
 | 2026 | Madden | madden-2026 | Drama | Prime Video | +16 |
-| 2026 | Madre siniestra | madre-siniestra-2026 | Terror | Otras plataformas | +13 |
+| 2026 | Madre siniestra | madre-siniestra-2026 | Terror | Cine | +13 |
 | 2026 | Main Vaapas Aaunga | main-vaapas-aaunga-2026 | Drama | Netflix | +13 |
 | 2026 | Making Marie Antoinette | making-marie-antoinette-2026 | Documental | MUBI | +15 |
 | 2026 | Maltratada | maltratada-2026 | Drama | Cine | +17 |
@@ -262,7 +264,7 @@ Total de peliculas: 2715
 | 2026 | Michael | michael-2026 | Drama | Prime Video + Apple TV | +13 |
 | 2026 | Midnight Girls | midnight-girls-2026 | Drama | Netflix | +13 |
 | 2026 | Minions & Monstruos | minions-monstruos-2026 | Animacion | Prime Video + Apple TV | ATP |
-| 2026 | Minotauro | minotauro-2026 | Drama | Cine | +13 |
+| 2026 | Minotauro | minotauro-2026 | Drama | Otras plataformas | +13 |
 | 2026 | Misión Bolsa Mágica | mision-bolsa-magica-2026 | Comedia | Prime Video | ATP |
 | 2026 | Moana (Live Action) | moana-live-action-2026 | Aventura | Disney Plus | ATP |
 | 2026 | Modha Rathri | modha-rathri-2026 | Comedia | Netflix | +13 |
@@ -316,7 +318,7 @@ Total de peliculas: 2715
 | 2026 | Que Dios perdona a todos | que-dios-perdona-a-todos-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Quiero tu sexo | quiero-tu-sexo-2026 | Comedia | Otras plataformas | +17 |
 | 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Otras plataformas | +13 |
-| 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Cine | ATP |
+| 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Otras plataformas | ATP |
 | 2026 | Red de mentiras | red-de-mentiras-2026 | Thriller | Prime Video | +16 |
 | 2026 | Relajadas y muy peligrosas | relajadas-y-muy-peligrosas-2026 | Comedia | Prime Video + Apple TV | +13 |
 | 2026 | Remarkably Bright Creatures | remarkably-bright-creatures-2026 | Drama | Netflix | +13 |
@@ -335,7 +337,7 @@ Total de peliculas: 2715
 | 2026 | Secretos del deporte: El testimonio de Vince Young | secretos-del-deporte-el-testimonio-de-vince-young-2026 | Documental | Netflix | +13 |
 | 2026 | Secretos del deporte: Mr. T | secretos-del-deporte-mr-t-2026 | Documental | Netflix | +16 |
 | 2026 | Send Help | send-help-2026 | Thriller | Disney Plus | +13 |
-| 2026 | Sensatez y sentimiento | sensatez-y-sentimiento-2026 | Drama | Otras plataformas | ATP |
+| 2026 | Sensatez y sentimiento | sensatez-y-sentimiento-2026 | Drama | Cine | ATP |
 | 2026 | Shaun, el cordero: El monstruo de Mossy Bottom | shaun-el-cordero-el-monstruo-de-mossy-bottom-2026 | Animacion | Cine | ATP |
 | 2026 | Shelter: El protector | shelter-2026 | Thriller | Prime Video | +13 |
 | 2026 | Siendo Heumann | siendo-heumann-2026 | Drama | Apple TV | +16 |
@@ -625,7 +627,7 @@ Total de peliculas: 2715
 | 2024 | Daniela Forever | daniela-forever-2024 | Ciencia ficcion | Prime Video + Apple TV | +16 |
 | 2024 | Deadpool & Wolverine | deadpool-and-wolverine-2024 | Accion | Disney Plus | +16 |
 | 2024 | Drive Back Home | drive-back-home-2024 | Drama | Prime Video | +14 |
-| 2024 | Dune: Part Two | dune-part-two-2024 | Accion | HBO Max | +13 |
+| 2024 | Dune: Part Two | dune-part-two-2024 | Accion | Cine + HBO Max | +13 |
 | 2024 | El Amigo | el-amigo-2024 | Drama | HBO Max | +17 |
 | 2024 | El astronauta | spaceman-2024 | Ciencia ficcion | Netflix | +16 |
 | 2024 | El eterno fin | omni-loop-2024 | Ciencia ficcion | Prime Video | +13 |
@@ -876,7 +878,7 @@ Total de peliculas: 2715
 | 2021 | Culpable | culpable-2021 | Thriller | Netflix | +17 |
 | 2021 | Don't Look Up | dont-look-up-2021 | Comedia | Netflix | +16 |
 | 2021 | Drive my car | drive-my-car-2021 | Drama | MUBI | +13 |
-| 2021 | Dune: Part One | dune-2021 | Acción | HBO Max | +13 |
+| 2021 | Dune: Part One | dune-2021 | Acción | Cine + HBO Max | +13 |
 | 2021 | El bar de las grandes esperanzas | el-bar-de-las-grandes-esperanzas-2021 | Drama | Prime Video | +16 |
 | 2021 | El Caballero Verde | el-caballero-verde-2021 | Fantasia | Prime Video + HBO Max | +18 |
 | 2021 | El conjuro 3: El diablo me obligó a hacerlo | el-conjuro-3-el-diablo-me-obligo-a-hacerlo-2021 | Terror | HBO Max | +13 |
@@ -1802,9 +1804,9 @@ Total de peliculas: 2715
 | 2003 | Las trillizas de Belleville | las-trillizas-de-belleville-2003 | Animacion | Otras plataformas | ATP |
 | 2003 | Legalmente rubia 2 | legalmente-rubia-2-2003 | Comedia | Prime Video + Apple TV | +13 |
 | 2003 | Locos de ira | anger-management-2003 | Comedia | HBO Max | +13 |
-| 2003 | Love Actually | love-actually-2003 | Drama | Prime Video | +16 |
+| 2003 | Love Actually | love-actually-2003 | Drama | Cine + Prime Video | +16 |
 | 2003 | Memories of Murder (Crónica de un asesino en serie) | memories-of-murder-cronica-de-un-asesino-en-serie-2003 | Crimen | Otras plataformas | +18 |
-| 2003 | Oldboy | oldboy-2003 | Thriller | Cine + MUBI | +18 |
+| 2003 | Oldboy | oldboy-2003 | Thriller | MUBI | +18 |
 | 2003 | Ong Bak: El guerrero Muay Thai | ong-bak-el-guerrero-muay-thai-2003 | Accion | Otras plataformas | +16 |
 | 2003 | Pacto de justicia | pacto-de-justicia-2003 | Western | Otras plataformas | +16 |
 | 2003 | Pirates of the Caribbean: The Curse of the Black Pearl | pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003 | Aventura | Disney Plus | ATP |
@@ -2339,7 +2341,7 @@ Total de peliculas: 2715
 | 1987 | RoboCop: El defensor del futuro | robocop-el-defensor-del-futuro-1987 | Accion | MUBI | +17 |
 | 1987 | Septiembre | september-1987 | Drama | Otras plataformas | +13 |
 | 1987 | Superman IV: The Quest for Peace | superman-iv-the-quest-for-peace-1987 | Accion | HBO Max | ATP |
-| 1987 | Terroríficamente muertos | terrorificamente-muertos-1987 | Comedia | Apple TV | +17 |
+| 1987 | Terroríficamente muertos | terrorificamente-muertos-1987 | Comedia | Cine + Apple TV | +17 |
 | 1987 | The Last Emperor | the-last-emperor-1987 | Drama | Otras plataformas | +13 |
 | 1987 | Wall Street | wall-street-1987 | Drama | Disney Plus | +16 |
 | 1986 | Aliens | aliens-1986 | Ciencia ficcion | Disney Plus | +17 |

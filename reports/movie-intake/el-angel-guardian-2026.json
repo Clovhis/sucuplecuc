@@ -1,0 +1,272 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-angel-guardian-2026",
+	"title": "El ángel guardián",
+	"year": 2026,
+	"reviewedOn": "2026-12-10",
+	"createdOn": "2026-12-10",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1562642/cast",
+			"kind": "Créditos completos de TMDB cotejados con Watchmode",
+			"fullCredits": true,
+			"checkedOn": "2026-12-10",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.imdb.com/title/tt38686316/fullcredits/",
+			"kind": "Contraste de reparto y dirección",
+			"checkedOn": "2026-12-10"
+		},
+		{
+			"url": "https://www.sonypictures.com/movies/ghostsoldier",
+			"kind": "Fuente de distribución o contraste de elenco principal",
+			"checkedOn": "2026-12-10"
+		}
+	],
+	"credits": [
+		{
+			"name": "William Eubank",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/125324",
+					"fact": "William Eubank figura en la filmografía con el crédito de dirección de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1827931/",
+					"fact": "Perfil público de William Eubank, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/u2px8MjeVsqk4WMqH6MSzSMqrZa.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jim Caviezel",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8767",
+					"fact": "Jim Caviezel figura en la filmografía con el crédito de Fitz de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001029/",
+					"fact": "Perfil público de Jim Caviezel, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/hVcUKAl8qc3jpWlpUfTeEcumOCW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cameron Gayden",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2786277",
+					"fact": "Cameron Gayden figura en la filmografía con el crédito de Jack Hernandez de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10589468/",
+					"fact": "Perfil público de Cameron Gayden, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/isDyNqUb8e2EflIxvQ1z7ebwfev.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Olivia Thirlby",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52442",
+					"fact": "Olivia Thirlby figura en la filmografía con el crédito de Heidi de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1880888/",
+					"fact": "Perfil público de Olivia Thirlby, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/x9ZlUX617wi9li2TJ5UuYpHzPfN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shea Whigham",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/74242",
+					"fact": "Shea Whigham figura en la filmografía con el crédito de Scott Peary de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0924154/",
+					"fact": "Perfil público de Shea Whigham, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Beau Knapp",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1078613",
+					"fact": "Beau Knapp figura en la filmografía con el crédito de Mirko de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3354041/",
+					"fact": "Perfil público de Beau Knapp, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6OWe75RIFETlY3iqvTjswcXRc33.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Ironside",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11086",
+					"fact": "Michael Ironside figura en la filmografía con el crédito de Garry de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000461/",
+					"fact": "Perfil público de Michael Ironside, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Ironside%20WOH-06%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Garret Dillahunt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/39520",
+					"fact": "Garret Dillahunt figura en la filmografía con el crédito de Graves de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0226813/",
+					"fact": "Perfil público de Garret Dillahunt, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garret%20Dillahunt.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carlos Gómez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5930965",
+					"fact": "Carlos Gómez figura en la filmografía con el crédito de Javier Hernandez de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt38686316/fullcredits/",
+					"fact": "Crédito de Carlos Gómez cotejado con el reparto del largometraje."
+				}
+			],
+			"omissionReason": "El padre de Jack aparece en el tramo familiar; la ficha conserva a Fitz y a Jack y el reparto de la trama principal.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Ricky Whittle",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/195675",
+					"fact": "Ricky Whittle figura en la filmografía con el crédito de McNeil de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1340638/",
+					"fact": "Perfil público de Ricky Whittle, cotejado con el crédito del largometraje."
+				}
+			],
+			"omissionReason": "McNeil integra el grupo operativo, con peso secundario frente al conflicto de Fitz y Jack.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Alexej Manvelov",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1562642/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1073425",
+					"fact": "Alexej Manvelov figura en la filmografía con el crédito de Ty Bell de Ghost Soldier."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt38686316/fullcredits/",
+					"fact": "Crédito de Alexej Manvelov cotejado con el reparto del largometraje."
+				}
+			],
+			"omissionReason": "Ty Bell es un crédito secundario de la trama de presión sobre el pueblo.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha conserva los protagonistas y los secundarios con mayor incidencia dramática en la línea principal del largometraje.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Carlos Gómez",
+				"role": "performer"
+			},
+			{
+				"name": "Ricky Whittle",
+				"role": "performer"
+			},
+			{
+				"name": "Alexej Manvelov",
+				"role": "performer"
+			}
+		]
+	}
+}

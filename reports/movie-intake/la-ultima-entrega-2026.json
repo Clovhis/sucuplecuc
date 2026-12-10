@@ -1,0 +1,293 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-ultima-entrega-2026",
+	"title": "La última entrega",
+	"year": 2026,
+	"reviewedOn": "2026-12-10",
+	"createdOn": "2026-12-10",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1476746/cast",
+			"kind": "Créditos completos de TMDB cotejados con Watchmode",
+			"fullCredits": true,
+			"checkedOn": "2026-12-10",
+			"relevantCreditCount": 12
+		},
+		{
+			"url": "https://www.imdb.com/title/tt33214716/fullcredits/",
+			"kind": "Contraste de reparto y dirección",
+			"checkedOn": "2026-12-10"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/the_florist_2026",
+			"kind": "Fuente de distribución o contraste de elenco principal",
+			"checkedOn": "2026-12-10"
+		}
+	],
+	"credits": [
+		{
+			"name": "Babak Najafi",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/132239",
+					"fact": "Babak Najafi figura en la filmografía con el crédito de dirección de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0619836/",
+					"fact": "Perfil público de Babak Najafi, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cY5WshSHPm8pRfmqgcze0nmF3ko.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dennis Quaid",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6065",
+					"fact": "Dennis Quaid figura en la filmografía con el crédito de Carl Rikker de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000598/",
+					"fact": "Perfil público de Dennis Quaid, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Quaid%202020%20by%20Glenn%20Francis.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jean Reno",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1003",
+					"fact": "Jean Reno figura en la filmografía con el crédito de Charlie de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000606/",
+					"fact": "Perfil público de Jean Reno, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Reno%20Cannes%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sky Katz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1827955",
+					"fact": "Sky Katz figura en la filmografía con el crédito de Layla de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8881548/",
+					"fact": "Perfil público de Sky Katz, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lOZ8yUzCBPmbnnFSECKI7tRfqfp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jim Klock",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/206624",
+					"fact": "Jim Klock figura en la filmografía con el crédito de Deckard de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1145617/",
+					"fact": "Perfil público de Jim Klock, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uP9BqJHWhtLmJ2UEmwSiRp4jpp6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leonidas Gulaptis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1367184",
+					"fact": "Leonidas Gulaptis figura en la filmografía con el crédito de Woodrock de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3402680/",
+					"fact": "Perfil público de Leonidas Gulaptis, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lj1wkVrWnGRaRjuBaRiHFuKAwQr.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Elsa Mollien",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/78333",
+					"fact": "Elsa Mollien figura en la filmografía con el crédito de Rebecca de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2308101/",
+					"fact": "Perfil público de Elsa Mollien, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bocp1Bcf3wZLNJezr086ahKehZF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gabriel 'G-Rod' Rodriguez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1757724",
+					"fact": "Gabriel 'G-Rod' Rodriguez figura en la filmografía con el crédito de Jason de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5225366/",
+					"fact": "Perfil público de Gabriel 'G-Rod' Rodriguez, cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/t7GOyMDDMYWRwnQveCEUFDSapk7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dominick LaRuffa Jr.",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1956114",
+					"fact": "Dominick LaRuffa Jr. figura en la filmografía con el crédito de Lloyd de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4224569/",
+					"fact": "Perfil público de Dominick LaRuffa Jr., cotejado con el crédito del largometraje."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jT7p3USLXvuQexPvEBfGJSTlJ0T.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anna Schafer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/984582",
+					"fact": "Anna Schafer figura en la filmografía con el crédito de interpretación de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3561158/",
+					"fact": "Perfil público de Anna Schafer, cotejado con el crédito del largometraje."
+				}
+			],
+			"omissionReason": "Crédito secundario acreditado sin personaje en los listados cotejados.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Dylan Flashner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2743359",
+					"fact": "Dylan Flashner figura en la filmografía con el crédito de Detective Hutton de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt33214716/fullcredits/",
+					"fact": "Crédito de Dylan Flashner cotejado con el reparto del largometraje."
+				}
+			],
+			"omissionReason": "El detective Hutton integra la línea policial secundaria; la ficha conserva a Deckard y Woodrock de esa trama.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Elle Haymond",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1476746/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5549022",
+					"fact": "Elle Haymond figura en la filmografía con el crédito de Jess de The Florist."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt33214716/fullcredits/",
+					"fact": "Crédito de Elle Haymond cotejado con el reparto del largometraje."
+				}
+			],
+			"omissionReason": "Jess es un personaje de apoyo fuera del eje de Carl, Charlie y Layla.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha conserva los protagonistas y los secundarios con mayor incidencia dramática en la línea principal del largometraje.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Anna Schafer",
+				"role": "performer"
+			},
+			{
+				"name": "Dylan Flashner",
+				"role": "performer"
+			},
+			{
+				"name": "Elle Haymond",
+				"role": "performer"
+			}
+		]
+	}
+}
