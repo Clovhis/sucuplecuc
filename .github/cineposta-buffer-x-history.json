@@ -1638,6 +1638,28 @@
 					"Netflix"
 				]
 			}
+		},
+		{
+			"slug": "el-nino-2026",
+			"bufferPostId": "6b1a75c31c984e8abe19bd0c",
+			"dueAt": "2026-12-10T22:00:00.000Z",
+			"scheduledAt": "2026-12-10T09:49:55.722Z",
+			"copyStyle": {
+				"opening": 752453133,
+				"availability": 3110739952,
+				"editorial": 2358451882,
+				"verdict": 1260616462,
+				"link": 2877430205
+			},
+			"availability": {
+				"country": "AR",
+				"source": "https://www.justwatch.com/ar/pelicula/el-nino-2026",
+				"checkedAt": "2026-12-10T09:49:54.584Z",
+				"kind": "subscription",
+				"platforms": [
+					"Netflix"
+				]
+			}
 		}
 	]
 }
