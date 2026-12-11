@@ -102,7 +102,7 @@ test('real catalog: natural language uses actual directors, decades, platforms a
 	const scenarios: Array<[string, (entry: HomeMovieRecord) => boolean]> = [
 		['película vieja de Kubrick', (entry) => entry.searchDirector.includes('kubrick') && Number(entry.year) < 2000],
 		['terror de los 80', (entry) => entry.primaryGenre === 'terror' && Number(entry.year) >= 1980 && Number(entry.year) <= 1989],
-		['Brad Pitt en Netflix', (entry) => entry.searchCast.includes('brad pitt') && entry.platforms.includes('netflix')],
+		['Brad Pitt en Max', (entry) => entry.searchCast.includes('brad pitt') && entry.platforms.includes('hbo max')],
 		['ciencia ficción con más de 8 puntos', (entry) => entry.primaryGenre === 'sci-fi' && entry.score !== null && entry.score > 8],
 		['terror en Max', (entry) => entry.primaryGenre === 'terror' && entry.platforms.includes('hbo max')],
 		['terror de culto', (entry) => entry.primaryGenre === 'terror' && entry.genres.includes('culto')],

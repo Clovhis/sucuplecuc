@@ -24,7 +24,7 @@
 		"Emma Stone",
 		"John Legend",
 		"Rosemarie DeWitt",
-		"J.K. Simmons"
+		"J. K. Simmons"
 	],
 	"productionCompany": "Summit Entertainment, Black Label Media, Gilbert Films, Marc Platt Productions, Impostor Pictures",
 	"cinepostaScore": 8,
@@ -87,5 +87,42 @@
 	"review": "La La Land propone un musical enamorado de Hollywood, pero no se queda en el decorado: usa el romance entre una actriz que busca su oportunidad y un pianista obsesivo para hablar de lo que cuesta sostener una vocación. Damien Chazelle filma Los Ángeles con movimiento, color y una energía que vuelve creíble que la gente se ponga a cantar en una autopista. Emma Stone lleva la parte emocional con mucha precisión; Ryan Gosling funciona por su sequedad y su humor. Algunas canciones no quedan tanto como las imágenes, pero el tramo final entiende exactamente dónde tiene que doler. Vale por su encanto y por la amargura que esconde.",
 	"isPremiere": false,
 	"premiereLabel": "",
-	"reviewPublishedAt": "2026-04-26"
+	"reviewPublishedAt": "2026-04-26",
+	"castCharacters": [
+		{
+			"actor": "Ryan Gosling",
+			"character": "Sebastian",
+			"tmdbMovieId": 313369,
+			"tmdbPersonId": 30614,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Emma Stone",
+			"character": "Mia",
+			"tmdbMovieId": 313369,
+			"tmdbPersonId": 54693,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "John Legend",
+			"character": "Keith",
+			"tmdbMovieId": 313369,
+			"tmdbPersonId": 113461,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Rosemarie DeWitt",
+			"character": "Laura",
+			"tmdbMovieId": 313369,
+			"tmdbPersonId": 14892,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "J. K. Simmons",
+			"character": "Bill",
+			"tmdbMovieId": 313369,
+			"tmdbPersonId": 18999,
+			"verifiedAt": "2026-12-11"
+		}
+	]
 }

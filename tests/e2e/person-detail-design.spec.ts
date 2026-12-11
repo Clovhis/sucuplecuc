@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 for (const person of [
 	{ slug: 'diego-cremonesi', name: 'Diego Cremonesi', count: 1 },
-	{ slug: 'adria-arjona', name: 'Adria Arjona', count: 2 },
+	{ slug: 'adria-arjona', name: 'Adria Arjona', count: 3 },
 	{ slug: 'brad-pitt', name: 'Brad Pitt' },
 	{ slug: 'steven-spielberg', name: 'Steven Spielberg' },
 ]) {

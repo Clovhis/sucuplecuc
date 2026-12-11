@@ -38,16 +38,13 @@ test('omite la línea de nacimiento cuando una persona no tiene ese dato', async
 	await expect(markSteger.locator('.movie-detail__person-origin')).toHaveText('Estadounidense');
 	await expect(markSteger).not.toContainText(/nacimiento\s+no\s+cargado|No confirmada|Edad no disponible/i);
 
-	const nameToOriginGap = await markSteger.locator('.movie-detail__person-origin').evaluate((origin) => {
-		const name = origin.parentElement?.querySelector<HTMLElement>('.movie-detail__person-name');
-		if (!name) {
-			return Number.POSITIVE_INFINITY;
-		}
-
-		return origin.getBoundingClientRect().top - name.getBoundingClientRect().bottom;
+	await expect(markSteger.locator('.movie-detail__person-character')).toHaveText('Como The Mimic');
+	const characterToOriginGap = await markSteger.locator('.movie-detail__person-character + .movie-detail__person-origin').evaluate((origin) => {
+		return origin.getBoundingClientRect().top - origin.previousElementSibling!.getBoundingClientRect().bottom;
 	});
 
-	expect(nameToOriginGap).toBeLessThan(8);
+	expect(characterToOriginGap).toBeGreaterThanOrEqual(0);
+	expect(characterToOriginGap).toBeLessThan(8);
 
 	const willaHolland = page.locator('.movie-detail__person-card').filter({ hasText: 'Willa Holland' });
 	await expect(willaHolland).toBeVisible();
