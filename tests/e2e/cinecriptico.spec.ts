@@ -6,7 +6,8 @@ test.beforeEach(async({page,baseURL})=>{
  if(url.protocol!=='http:'||!['127.0.0.1','localhost'].includes(url.hostname))return;
  await page.route(url.href,async route=>{const response=await route.fetch();await route.fulfill({response,body:(await response.text()).replace('; upgrade-insecure-requests','')});});
 });
-async function game(page:Page,{midnight=false,noProfile=false,movieSlug='vertigo-1958' as string|null,corruptPending=null as string|null,expiredSession=false,letters=7,longCopy=false,leakyLobby=false}={}) {
+async function game(page:Page,{midnight=false,noProfile=false,movieSlug='vertigo-1958' as string|null,corruptPending=null as string|null,expiredSession=false,letters=7,longCopy=false,leakyLobby=false,title=false}={}) {
+ const answer=title?'Butáca: 21':'FICCION';
  if(midnight)await page.clock.install({time:new Date('2026-11-15T02:59:59Z')});
  await page.addInitScript(({id,corruptPending,expiredSession})=>{
   const enc=(v:object)=>btoa(JSON.stringify(v)).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');
@@ -19,8 +20,8 @@ async function game(page:Page,{midnight=false,noProfile=false,movieSlug='vertigo
  let hold:Promise<void>|null=null,releaseHold=()=>{};const calls:any[]=[];
  let dashboardHold:Promise<void>|null=null,releaseDashboard=()=>{};
  const state=(owner=id)=>({day,available:true,serverNow:'2026-11-15T02:59:59Z',nextAt:midnight&&day==='2026-11-14'?'2026-11-15T03:00:00Z':'2026-11-16T03:00:00Z',game:owner===id?current:null,
-  ...(leakyLobby||(owner===id&&current)?{clue:'Una pista de prueba, construida sólo para comprobar la interfaz.'.repeat(longCopy?4:1),letters,difficulty:8}:{}),
-  ...(owner===id&&current&&current.phase!=='playing'?{reveal:{answer:'FICCION',explanation:'Esta explicación usa una respuesta sintética; nunca forma parte del banco real de soluciones.',reference:'Referencia sintética para pruebas.',referenceUrl:'https://example.org/test',movieSlug}}:{})});
+  ...(leakyLobby||(owner===id&&current)?{clue:'Una pista de prueba, construida sólo para comprobar la interfaz.'.repeat(longCopy?4:1),letters,difficulty:8,...(title?{answerFormat:'title'}:{})}:{}),
+  ...(owner===id&&current&&current.phase!=='playing'?{reveal:{answer,explanation:'Esta explicación usa una respuesta sintética; nunca forma parte del banco real de soluciones.',reference:'Referencia sintética para pruebas.',referenceUrl:'https://example.org/test',movieSlug}}:{})});
  await page.route('**/auth/v1/signup',async route=>{
   calls.push({fn:'signup'});const uid='22222222-2222-4222-8222-222222222222';
   const enc=(v:object)=>Buffer.from(JSON.stringify(v)).toString('base64url');
@@ -48,7 +49,7 @@ async function game(page:Page,{midnight=false,noProfile=false,movieSlug='vertigo
   if(hold){const wait=hold;hold=null;await wait;}
   if(p.p_action==='start'&&!current)current={id,phase:'playing',revision:0,mistakes:0,hintsUsed:0,score:0,hints:[],guesses:[]};
   if(p.p_action==='hint'){current.hintsUsed++;current.hints.push('Ayuda progresiva de prueba. '.repeat(longCopy?16:1));current.revision++;}
-  if(p.p_action==='guess'){current.guesses.push(p.p_guess);current.revision++;if(p.p_guess.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toUpperCase()==='FICCION'){current.phase='solved';current.score=1000-180*current.hintsUsed-100*current.mistakes;}else current.mistakes++;}
+  if(p.p_action==='guess'){current.guesses.push(p.p_guess);current.revision++;if(p.p_guess.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toUpperCase()===(title?'BUTACA 21':'FICCION')){current.phase='solved';current.score=1000-180*current.hintsUsed-100*current.mistakes;}else current.mistakes++;}
   if(p.p_action==='giveup'){current.phase='given_up';current.revision++;}
   if(dropResponse){dropResponse=false;return route.abort('failed');}
   await route.fulfill({json:state(owner)});
@@ -78,10 +79,10 @@ test('lobby and nickname form conceal the clue until the server starts the game'
  await loseSession(page);await expect(page.locator('body')).not.toContainText('Una pista de prueba');
 });
 
-test('longest calendar word and expanded hints fit narrow and desktop layouts',async({page})=>{
- await game(page,{letters:12,longCopy:true});await page.locator('[data-start]').click();
- await page.locator('#cryptic-word').fill('CONSTRUCCION');
- await expect(page.locator('[data-cells] span')).toHaveCount(12);
+test('longest supported title and expanded hints fit narrow and desktop layouts',async({page})=>{
+ await game(page,{letters:24,longCopy:true,title:true});await page.locator('[data-start]').click();
+ await page.locator('#cryptic-word').fill('UN TITULO LARGO DE PELICULA');
+ await expect(page.locator('[data-cells] span')).toHaveCount(24);
  await page.locator('[data-hint]').click();await expect(page.locator('[data-progress]')).toContainText('1/3');
  for(const width of [320,390,768,1440]){
   await page.setViewportSize({width,height:950});
@@ -92,6 +93,21 @@ test('longest calendar word and expanded hints fit narrow and desktop layouts',a
    const a=rects[i],b=rects[j];expect(a.right<=b.x||b.right<=a.x||a.bottom<=b.y||b.bottom<=a.y).toBe(true);
   }
  }
+});
+test('film round accepts a multiword answer with digits and reveals the catalog spelling',async({page})=>{
+ const mock=await game(page,{letters:8,title:true,leakyLobby:true});
+ await expect(page.locator('[data-length]')).not.toContainText('Título de película');
+ await page.locator('[data-start]').click();
+ await expect(page.locator('[data-length]')).toContainText('Título de película · 8 letras o números');
+ const answer=page.getByRole('textbox',{name:'Tu respuesta'});
+ await answer.fill('butaca@21');await answer.press('Enter');
+ expect(mock.calls.filter(c=>c.p_action==='guess')).toHaveLength(0);
+ await answer.fill('butáca 21');
+ await expect(page.locator('[data-cells]')).toHaveText('BUTACA21');
+ await answer.press('Enter');
+ await expect(page.getByRole('heading',{name:'Butáca: 21'})).toBeVisible();
+ await expect(page.locator('[data-result]')).toContainText('1.000');
+ await expect(page.locator('[data-x]')).not.toHaveAttribute('href',/but.ca/i);
 });
 test('shared session, game-scoped player, keyboard, hints, results and persistence',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));

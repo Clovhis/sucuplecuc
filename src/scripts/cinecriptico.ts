@@ -2,7 +2,7 @@ import { triviaSupabase as client } from '../lib/supabaseClient';
 import type { TriviaPlayer } from '../lib/trivia-player';
 import { isTriviaNicknameAllowed } from '../lib/trivia-nickname';
 interface Game { id:string; phase:'playing'|'solved'|'lost'|'given_up'; revision:number; mistakes:number; hintsUsed:number; score:number; guesses:string[]; hints:string[] }
-interface State { day:string; serverNow:string; nextAt:string; available:boolean; clue?:string; letters?:number; difficulty?:number; game:Game|null; notice?:string; reveal?:{answer:string; explanation:string; reference:string; referenceUrl:string; movieSlug:string|null} }
+interface State { day:string; serverNow:string; nextAt:string; available:boolean; clue?:string; letters?:number; difficulty?:number; answerFormat?:'word'|'title'; game:Game|null; notice?:string; reveal?:{answer:string; explanation:string; reference:string; referenceUrl:string; movieSlug:string|null} }
 interface Rank { rank:number; name:string; score:number }
 interface Dashboard { day:string; solvedToday:number; daily:Rank[]; historical:Rank[]; stats:{played:number;solved:number;totalScore:number;bestScore:number;averageHints:number;streak:number;bestStreak:number} }
 interface Pending { p_action:string; p_request_id:string; p_revision:number; p_guess:string|null; p_day:string }
@@ -18,7 +18,12 @@ function setup(root:HTMLElement) {
  let refreshCompletion:Promise<void>=Promise.resolve();
  let period:'daily'|'historical'='daily', uid='', pending:Pending|null=null;
  const format=(n:number)=>new Intl.NumberFormat('es-AR').format(n);
- const normalized=(s:string)=>s.trim().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+ const titleRound=()=>state?.game&&state.answerFormat==='title';
+ const normalized=(s:string)=>{
+  const value=s.trim().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+  return titleRound()?value.replace(/[- .,:;!?¿¡'’"…]/g,''):value;
+ };
+ const answerHint=()=>titleRound()?`Ingresá un título de ${state?.letters} caracteres sin contar espacios ni signos.`:`Ingresá una palabra de ${state?.letters} letras.`;
  function message(text:string,error=false) { node('status').textContent=text;node('status').classList.toggle('is-error',error); }
  const stale=(error:unknown)=>error instanceof Error&&error.message==='session changed';
  function authError(error:unknown) {
@@ -31,11 +36,11 @@ function setup(root:HTMLElement) {
   for(const name of ['answer-form','profile','reveal','confirm'])node(name).hidden=true;
   node('start').hidden=false;node('identity').textContent='';node('progress').textContent='';
   for(const name of ['hints','guesses','stats','ranking-list'])node(name).replaceChildren();
-  for(const name of ['explanation','reference','result'])node(name).textContent='';
+  for(const name of ['revealed-answer','explanation','reference','result'])node(name).textContent='';
   for(const name of ['movie','whatsapp','x'])node(name).removeAttribute('href');
   node('solved').textContent='—';node('stats-empty').hidden=false;
   node('dashboard-status').hidden=true;
-  node('orb-label').textContent='¿Qué ves?';node('orb-note').textContent='Tu palabra toma forma acá';cells('');
+  node('orb-label').textContent='¿Qué ves?';node('orb-note').textContent='Tu respuesta toma forma acá';cells('');
   renderClue();
  }
  function loseSession() {
@@ -72,7 +77,9 @@ function setup(root:HTMLElement) {
   node('clue').closest('.cryptic-clue')?.classList.toggle('is-locked',!unlocked);
   node('clue-label').textContent=unlocked?'La pista de hoy':'El misterio de hoy';
   node('clue').textContent=unlocked?(state?.clue??'Recuperando la pista de tu partida…'):'La pista espera del otro lado.';
-  node('length').textContent=unlocked?`${state?.letters} letras · dificultad ${state?.difficulty}/10 · una sola palabra`:state?.available===false?'Volvé más tarde. Tu historial está a salvo.':player?'Entrá al ritual para revelar el acertijo y comenzar tu partida.':'Elegí tu nick y entrá al ritual para revelar el acertijo.';
+  const length=titleRound()?`Título de película · ${state?.letters} letras o números`:`Una palabra · ${state?.letters} letras`;
+  node('length').textContent=unlocked?`${length} · dificultad ${state?.difficulty}/10`:state?.available===false?'Volvé más tarde. Tu historial está a salvo.':player?'Entrá al ritual para revelar el acertijo y comenzar tu partida.':'Elegí tu nick y entrá al ritual para revelar el acertijo.';
+  node('answer-help').textContent=titleRound()?'Escribí el título. Los espacios, los signos de puntuación y las tildes son opcionales.':'Escribí una palabra. Aceptamos tildes y mayúsculas.';
  }
  function apply(next:State,sent=performance.now()) {
   const previous=state, dayChanged=Boolean(previous&&previous.day!==next.day);
@@ -85,14 +92,15 @@ function setup(root:HTMLElement) {
   node('answer-form').hidden=!g||ended;
   node('reveal').hidden=!next.reveal;
   node('identity').textContent=player?`Jugás como ${player.name} en CineCríptico`:'Elegí tu nick para CineCríptico. Podés reutilizar el de otro juego.';
-  node('orb-label').textContent=ended?'La palabra revelada':'¿Qué ves?';
-  node('orb-note').textContent=ended?(g?.phase==='solved'?`${format(g.score)} puntos · misterio resuelto`:'El misterio también enseña'):'Tu palabra toma forma acá';
+  node('orb-label').textContent=ended?'La respuesta revelada':'¿Qué ves?';
+  node('orb-note').textContent=ended?(g?.phase==='solved'?`${format(g.score)} puntos · misterio resuelto`:'El misterio también enseña'):'Tu respuesta toma forma acá';
+  node('revealed-answer').textContent=next.reveal?.answer??'';
   node('progress').textContent=g?`${6-g.mistakes}/6 intentos disponibles · ${g.hintsUsed}/3 ayudas usadas${g.phase==='playing'?` · podés sumar ${Math.max(100,1000-180*g.hintsUsed-100*g.mistakes)} puntos`:''}`:'';
   node('hints').replaceChildren(...(g?.hints??[]).map(h=>{const li=document.createElement('li');li.textContent=h;return li;}));
   node('guesses').replaceChildren(...(g?.guesses??[]).map(h=>{const s=document.createElement('span');s.textContent=h;return s;}));
   if(dayChanged) { word.value='';profile.hidden=true;node('confirm').hidden=true;message('Ya es un nuevo día en Argentina. Hay otro misterio para vos.'); }
   if(previous?.game && g && previous.day===next.day && g.mistakes>previous.game.mistakes) {
-   word.value='';message(g.phase==='lost'?'Se agotaron los intentos. Mirá cómo se construía la palabra.':'Esa palabra no abrió el misterio. Todavía podés resolverlo.');animate('is-wrong');
+   word.value='';message(g.phase==='lost'?'Se agotaron los intentos. Mirá la explicación.':'Esa respuesta no abrió el misterio. Todavía podés resolverlo.');animate('is-wrong');
   }
   if(next.reveal) {
    cells(next.reveal.answer);
@@ -139,7 +147,7 @@ function setup(root:HTMLElement) {
    if(stale(e)||revision!==identityRevision)return;
    const msg=errorText(e);
    if(msg.includes('invalid word')||msg.includes('request conflict')||msg.includes('player required'))clearPending();
-   message(msg.includes('invalid word')?'Ingresá una sola palabra con la cantidad de letras indicada.':'No pudimos confirmar la jugada. Reconectá: recuperamos el estado sin duplicar intentos.',true);node('reconnect').hidden=false;
+   message(msg.includes('invalid word')?answerHint():'No pudimos confirmar la jugada. Reconectá: recuperamos el estado sin duplicar intentos.',true);node('reconnect').hidden=false;
   } finally {if(revision===identityRevision){busy=false;controls();}}
  }
  function errorText(e:unknown) {return e&&typeof e==='object'&&'message'in e?String(e.message):'';}
@@ -217,7 +225,8 @@ function setup(root:HTMLElement) {
  })();});
  function answer() {
   if(!ready||busy)return;
-  const guess=normalized(word.value);if(!/^[A-Z]+$/.test(guess)||guess.length!==state?.letters){word.setCustomValidity(`Ingresá una palabra de ${state?.letters} letras.`);word.reportValidity();return;}
+  const guess=normalized(word.value), allowed=titleRound()?/^[A-Z0-9]+$/:/^[A-Z]+$/;
+  if(!allowed.test(guess)||guess.length!==state?.letters){word.setCustomValidity(answerHint());word.reportValidity();return;}
   void mutate('guess',word.value);
  }
  node('answer-form').addEventListener('submit',event=>{event.preventDefault();answer();});
@@ -230,7 +239,7 @@ function setup(root:HTMLElement) {
  node('new-session').addEventListener('click',()=>void initialize(true));
  for(const tab of root.querySelectorAll<HTMLButtonElement>('[data-ranking]'))tab.addEventListener('click',()=>{period=tab.dataset.ranking as typeof period;for(const b of root.querySelectorAll('[data-ranking]'))b.setAttribute('aria-pressed',String(b===tab));renderDashboard();});
  function shareText() {const g=state?.game;return `🔮 CineCríptico · ${state?.day}\n${g?.phase==='solved'?`Descifrado · ${g.score}/1000 puntos`:'El misterio me ganó hoy'}\n${g?.mistakes??0} errores · ${g?.hintsUsed??0} ayudas\nSin spoilers. ¿Lo podés resolver?\n${new URL(`${root.dataset.base}juegos/cinecriptico/`,'https://cineposta.com.ar').href}`;}
- node('share').addEventListener('click',()=>{void(async()=>{try{if(navigator.share)await navigator.share({text:shareText()});else{await navigator.clipboard.writeText(shareText());message('Resultado copiado, sin revelar la palabra.');}}catch(e){if(!(e instanceof DOMException&&e.name==='AbortError'))message('Podés compartir con los enlaces de WhatsApp o X.');}})();});
+ node('share').addEventListener('click',()=>{void(async()=>{try{if(navigator.share)await navigator.share({text:shareText()});else{await navigator.clipboard.writeText(shareText());message('Resultado copiado, sin revelar la respuesta.');}}catch(e){if(!(e instanceof DOMException&&e.name==='AbortError'))message('Podés compartir con los enlaces de WhatsApp o X.');}})();});
  setInterval(()=>{if(!ready||document.hidden)return;const remaining=Math.max(0,deadline-performance.now());const total=Math.ceil(remaining/1000);node('clock').textContent=Number.isFinite(total)?[Math.floor(total/3600),Math.floor(total%3600/60),total%60].map(v=>String(v).padStart(2,'0')).join(':'):'--:--:--';if((!remaining||performance.now()-lastRefresh>=60000)&&performance.now()>=refreshAfter)void refresh();},1000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)void refresh();});
  window.addEventListener('online',()=>void refresh());window.addEventListener('pageshow',event=>{if(event.persisted)void refresh();});

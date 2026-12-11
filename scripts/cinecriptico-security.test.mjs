@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readdirSync,readFileSync} from 'node:fs';
 import {randomUUID} from 'node:crypto';
 import {PGlite} from '@electric-sql/pglite';
 
@@ -33,6 +33,9 @@ test('CineCríptico: ownership, private answers, authoritative score, replay, li
   await db.exec(readFileSync(new URL('../supabase/sql/cinecriptico_day_boundary.sql',import.meta.url),'utf8'));
   const gateSQL=readFileSync(new URL('../supabase/sql/cinecriptico_start_gate.sql',import.meta.url),'utf8');
   await db.exec(gateSQL);await db.exec(gateSQL);
+  const migrations=new URL('../supabase/migrations/',import.meta.url);
+  const titleMigration=readdirSync(migrations).find(name=>name.endsWith('_cinecriptico_movie_titles.sql'));
+  await db.exec(readFileSync(new URL(titleMigration,migrations),'utf8'));
   assert.deepEqual((await db.query('select row_to_json(g) as game from cinecriptico_private.games g where owner_id=$1',[legacy])).rows[0].game,legacyGame);
   await user(legacy);
   assert.equal((await db.query('select public.get_cinecriptico_player() as p')).rows[0].p.name,'ButacaLegada');
@@ -103,6 +106,16 @@ test('CineCríptico: ownership, private answers, authoritative score, replay, li
   dash=(await db.query('select public.cinecriptico_dashboard() as d')).rows[0].d;assert.equal(dash.stats.bestStreak,3);assert.equal(dash.stats.streak,0);assert.equal(dash.stats.totalScore,3000);
   // Empty day never leaks a later puzzle.
   await admin('delete from cinecriptico_private.games');await admin('delete from cinecriptico_private.puzzles where day=$1',[today]);await user(a);s=await call();assert.equal(s.available,false);assert.equal(s.clue,undefined);
+  await admin(`insert into cinecriptico_private.puzzles
+   select $1::date,clue,'Butáca: 21',8,hints,explanation,reference,reference_url,'fixture-2026',difficulty,'{"op":"film"}',reviewed_at
+   from cinecriptico_private.puzzles where day=$1::date+1`,[today]);
+  await user(a);assert.equal((await call()).answerFormat,undefined);
+  s=await call('start',0);assert.equal(s.answerFormat,'title');assert.equal(s.reveal,undefined);
+  await assert.rejects(call('guess',0,'Butaca@21'),/invalid word/);
+  s=await call('guess',0,'Otra XX 21');assert.equal(s.game.mistakes,1);assert.deepEqual(s.game.guesses,['Otra XX 21']);
+  await cooldown();s=await call('guess',1,'otraxx-21');assert.equal(s.game.mistakes,1);assert.equal(s.game.revision,1);
+  s=await call('guess',1,'BUTACA 21');assert.equal(s.game.score,900);assert.equal(s.reveal.answer,'Butáca: 21');
+  await admin('delete from cinecriptico_private.games');await admin('delete from cinecriptico_private.puzzles where day=$1',[today]);
   // Time advances across midnight while authorization waits for the owner's lock.
   await admin(`insert into cinecriptico_private.puzzles select $1::date,clue,answer,letters,hints,explanation,reference,reference_url,movie_slug,difficulty,proof,reviewed_at from cinecriptico_private.puzzles where day=$1::date+1`,[today]);
   await admin('create sequence public.cryptic_test_clock');
