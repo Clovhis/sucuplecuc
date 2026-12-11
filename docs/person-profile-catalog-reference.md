@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-10. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-11. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5126
+Total de vínculos de películas del catálogo: 5128
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -458,7 +458,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Kate Winslet | `kate-winslet` | /personas/kate-winslet/ | Actriz | 12 | 6 |
 | Kathryn Bigelow | `kathryn-bigelow` | /personas/kathryn-bigelow/ | Directora / Productora | 3 | 6 |
 | Kathryn Newton | `kathryn-newton` | /personas/kathryn-newton/ | Actriz | 3 | 7 |
-| Kathy Bates | `kathy-bates` | /personas/kathy-bates/ | Actriz | 7 | 6 |
+| Kathy Bates | `kathy-bates` | /personas/kathy-bates/ | Actriz | 8 | 6 |
 | Katia Szechtman | `katia-szechtman` | /personas/katia-szechtman/ | Actriz / Directora de casting / Productora | 1 | 5 |
 | Ke Huy Quan | `ke-huy-quan` | /personas/ke-huy-quan/ | Actor | 4 | 7 |
 | Keanu Reeves | `keanu-reeves` | /personas/keanu-reeves/ | Actor | 19 | 7 |
@@ -667,7 +667,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Richard Jenkins | `richard-jenkins` | /personas/richard-jenkins/ | Actor | 5 | 6 |
 | Ridley Scott | `ridley-scott` | /personas/ridley-scott/ | Director | 15 | 7 |
 | Rita Cortese | `rita-cortese` | /personas/rita-cortese/ | Actriz / Cantante | 2 | 5 |
-| Rob Reiner | `rob-reiner` | /personas/rob-reiner/ | Director / Actor / Productor | 9 | 5 |
+| Rob Reiner | `rob-reiner` | /personas/rob-reiner/ | Director / Actor / Productor | 10 | 5 |
 | Robert De Niro | `robert-de-niro` | /personas/robert-de-niro/ | Actor / Productor | 55 | 6 |
 | Robert Downey Jr. | `robert-downey-jr` | /personas/robert-downey-jr/ | Actor | 12 | 7 |
 | Robert Duvall | `robert-duvall` | /personas/robert-duvall/ | Actor / Productor | 12 | 5 |

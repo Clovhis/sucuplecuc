@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-10. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-11. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2717
+Total de peliculas: 2722
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Total de peliculas: 2717
 | 2026 | Band of Brothers: Legacy | band-of-brothers-legacy-2026 | Documental | HBO Max | +13 |
 | 2026 | Barreda | barreda-2026 | Drama | Prime Video | +18 |
 | 2026 | Baththa | baththa-2026 | Drama | Netflix | +13 |
-| 2026 | Batman: Knightfall - Part 1: Knightfall | batman-knightfall-part-1-knightfall-2026 | Animacion | Apple TV | +13 |
+| 2026 | Batman: Knightfall - Part 1: Knightfall | batman-knightfall-part-1-knightfall-2026 | Animacion | HBO Max | +13 |
 | 2026 | Besar es fácil | besar-es-facil-2026 | Comedia romantica | Netflix | +13 |
 | 2026 | Bichos del mar | bichos-del-mar-2026 | Documental | Cine | ATP |
 | 2026 | BLEACH : Thousand-Year Blood War – The Calamity | bleach-thousand-year-blood-war-the-calamity-2026 | Anime | Otras plataformas | ATP |
@@ -91,7 +91,7 @@ Total de peliculas: 2717
 | 2026 | Ebenezer: Los fantasmas de Navidad | ebenezer-los-fantasmas-de-navidad-2026 | Drama | Cine | ATP |
 | 2026 | El amor de tu vida | el-amor-de-tu-vida-2026 | Romance | Prime Video | +16 |
 | 2026 | El ángel guardián | el-angel-guardian-2026 | Accion | Cine | +13 |
-| 2026 | El árbol mágico | el-arbol-magico-2026 | Aventura | Otras plataformas | ATP |
+| 2026 | El árbol mágico | el-arbol-magico-2026 | Aventura | Prime Video | ATP |
 | 2026 | El Botin (The Rip) | el-botin-the-rip-2026 | Thriller | Netflix | +16 |
 | 2026 | El camino del pequeño guerrero | el-camino-del-pequeno-guerrero-2026 | Drama | Apple TV | +13 |
 | 2026 | El corazón de la bestia | el-corazon-de-la-bestia-2026 | Aventura | Cine + Prime Video | +13 |
@@ -133,7 +133,7 @@ Total de peliculas: 2717
 | 2026 | Enola Holmes 3 | enola-holmes-3-2026 | Aventura | Netflix | +13 |
 | 2026 | Enterrado vivo | enterrado-vivo-2026 | Thriller | Apple TV + Prime Video | +16 |
 | 2026 | Entrega al límite | entrega-al-limite-2026 | Accion | Otras plataformas | +13 |
-| 2026 | Escondida en mi cabeza | escondida-en-mi-cabeza-2026 | Comedia | Otras plataformas | +13 |
+| 2026 | Escondida en mi cabeza | escondida-en-mi-cabeza-2026 | Comedia | Disney Plus | +13 |
 | 2026 | Escuela de Monstruos | escuela-de-monstruos-2026 | Animacion | Otras plataformas | ATP |
 | 2026 | Esto, aquello y todo lo demás | esto-aquello-y-todo-lo-demas-2026 | Drama | Netflix | ATP |
 | 2026 | Eternidad | eternity-2026 | Romance | Apple TV | +13 |
@@ -160,7 +160,7 @@ Total de peliculas: 2717
 | 2026 | Hasta que la verdad los separe | hasta-que-la-verdad-los-separe-2026 | Comedia romantica | Flow | +13 |
 | 2026 | Heartland | heartland-2026 | Thriller | Netflix | +16 |
 | 2026 | Heartstopper para siempre | heartstopper-para-siempre-2026 | Romance | Netflix | +16 |
-| 2026 | Hechizo de Amor: La magia continúa | hechizo-de-amor-la-magia-continua-2026 | Fantasia | Apple TV | +13 |
+| 2026 | Hechizo de Amor: La magia continúa | hechizo-de-amor-la-magia-continua-2026 | Fantasia | HBO Max | +13 |
 | 2026 | Hechizo: Bienvenidos a Hexe | hechizo-bienvenidos-a-hexe-2026 | Animacion | Cine | ATP |
 | 2026 | Hermanastras | hermanastras-2026 | Animacion | Netflix | +7 |
 | 2026 | Hijo de nadie | hijo-de-nadie-2026 | Drama | Apple TV + Flow | +13 |
@@ -303,12 +303,13 @@ Total de peliculas: 2717
 | 2026 | Pinocho sin cuerdas | pinocho-sin-cuerdas-2026 | Terror | Otras plataformas | +17 |
 | 2026 | Poldi | poldi-2026 | Documental | Netflix | +13 |
 | 2026 | Portrait of an Artist: Stephen Curry | portrait-of-an-artist-stephen-curry-2026 | Documental | Disney Plus | +13 |
+| 2026 | Poseído | poseido-2026 | Terror | HBO Max | +16 |
 | 2026 | Póstumo | postumo-2026 | Drama | Apple TV + Prime Video | +18 |
 | 2026 | Pradhama Drishtiya Kuttakkar | pradhama-drishtiya-kuttakkar-2026 | Thriller | Netflix | +16 |
 | 2026 | Pretty Lethal | pretty-lethal-2026 | Thriller | Prime Video | +18 |
 | 2026 | Primate | primate-2026 | Terror | Netflix | +16 |
 | 2026 | Project Baby | project-baby-2026 | Comedia | Netflix | +13 |
-| 2026 | Protector | protector-2026 | Accion | Otras plataformas | +16 |
+| 2026 | Protector | protector-2026 | Accion | Disney Plus | +16 |
 | 2026 | Proyecto Salvación | project-hail-mary-2026 | Ciencia ficcion | Prime Video | +13 |
 | 2026 | Psycho Killer | psycho-killer-2026 | Terror | Disney Plus | +17 |
 | 2026 | Puedes verlo todo | puedes-verlo-todo-2026 | Documental | Cine | +17 |
@@ -400,6 +401,7 @@ Total de peliculas: 2717
 | 2026 | Verity: La sombra de un engaño | verity-la-sombra-de-un-engano-2026 | Thriller | Prime Video | +17 |
 | 2026 | Vértigo 2: Punto muerto | vertigo-2-punto-muerto-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | Vibe | vibe-2026 | Comedia | Prime Video | +18 |
+| 2026 | Viene y va | viene-y-va-2026 | Animacion | Netflix | +13 |
 | 2026 | Vigilante | vigilante-2026 | Acción | Prime Video | +18 |
 | 2026 | Warkop DKI: Viralin Doooong..!! | warkop-dki-viralin-doooong-2026 | Comedia | Netflix | +13 |
 | 2026 | We Bury the Dead | we-bury-the-dead-2026 | Terror | Disney Plus | +17 |
@@ -543,7 +545,7 @@ Total de peliculas: 2717
 | 2025 | Pillion | pillion-2025 | Drama | Prime Video | +18 |
 | 2025 | Playa de lobos | playa-de-lobos-2025 | Thriller | Disney Plus | +13 |
 | 2025 | Por el bien de Adam | por-el-bien-de-adam-2025 | Drama | Otras plataformas | +13 |
-| 2025 | Primavera | primavera-2025 | Drama | Prime Video | +13 |
+| 2025 | Primavera | primavera-2025 | Drama | Disney Plus | +13 |
 | 2025 | Protocolo de fuga | protocolo-de-fuga-2025 | Accion | Paramount Plus | +17 |
 | 2025 | Pruebas de amor | pruebas-de-amor-2025 | Drama | MUBI | +12 |
 | 2025 | Rastreado | rastreado-2025 | Acción | Paramount Plus | +17 |
@@ -596,6 +598,7 @@ Total de peliculas: 2717
 | 2025 | UnMarry | unmarry-2025 | Drama | Netflix | +13 |
 | 2025 | Until Dawn | until-dawn-2025 | Terror | Prime Video | +17 |
 | 2025 | Valor sentimental | valor-sentimental-2025 | Drama | MUBI | +13 |
+| 2025 | Virtuosas | virtuosas-2025 | Terror | Netflix | +16 |
 | 2025 | Volcán: Fuego Bajo Tierra | volcan-fuego-bajo-tierra-2025 | Thriller | Apple TV | +13 |
 | 2025 | Weapons | weapons-2025 | Terror | HBO Max | +16 |
 | 2025 | Wicked: For Good | wicked-for-good-2025 | Fantasia | HBO Max | ATP |
@@ -683,6 +686,7 @@ Total de peliculas: 2717
 | 2024 | No alimentes a los niños | no-alimentes-a-los-ninos-2024 | Terror | Paramount Plus | +17 |
 | 2024 | Nosferatu | nosferatu-2024 | Terror | Prime Video | +16 |
 | 2024 | OVERLORD: El Reino Sagrado | overlord-el-reino-sagrado-2024 | Anime | Netflix | +17 |
+| 2024 | Peques | peques-2024 | Comedia | Netflix | +16 |
 | 2024 | Pintor at Paraluman | pintor-at-paraluman-2024 | Romance | Prime Video | +13 |
 | 2024 | Plumas: Operación rescate | plumas-operacion-rescate-2024 | Animacion | Otras plataformas | ATP |
 | 2024 | Psycho Therapy | psycho-therapy-2024 | Comedia | Prime Video | +13 |
@@ -801,7 +805,7 @@ Total de peliculas: 2717
 | 2022 | Aftersun | aftersun-2022 | Drama | MUBI | +13 |
 | 2022 | All Quiet on the Western Front | all-quiet-on-the-western-front-2022 | Drama | Netflix | +16 |
 | 2022 | Ambulance: Plan de huida | ambulance-plan-de-huida-2022 | Acción | Otras plataformas | +17 |
-| 2022 | Ámsterdam | amsterdam-2022 | Comedia | Otras plataformas | +13 |
+| 2022 | Ámsterdam | amsterdam-2022 | Comedia | Prime Video | +13 |
 | 2022 | Argentina, 1985 | argentina-1985-2022 | Drama | Prime Video | +17 |
 | 2022 | Avatar: The Way of Water | avatar-the-way-of-water-2022 | Ciencia ficcion | Disney Plus | +13 |
 | 2022 | Barbarian | barbarian-2022 | Terror | Paramount Plus | +16 |
@@ -1060,7 +1064,7 @@ Total de peliculas: 2717
 | 2018 | El Ángel | el-angel-2018 | Crimen | Flow | +16 |
 | 2018 | El Grinch | el-grinch-2018 | Animacion | HBO Max | ATP |
 | 2018 | El pasajero | el-pasajero-2018 | Thriller | Apple TV + Prime Video | +13 |
-| 2018 | El primer hombre en la Luna | el-primer-hombre-en-la-luna-2018 | Drama | HBO Max | +13 |
+| 2018 | El primer hombre en la Luna | el-primer-hombre-en-la-luna-2018 | Drama | Netflix + HBO Max | +13 |
 | 2018 | El vicepresidente: Más allá del poder | el-vicepresidente-mas-alla-del-poder-2018 | Comedia | Otras plataformas | +17 |
 | 2018 | Fantastic Beasts: The Crimes of Grindelwald | fantastic-beasts-the-crimes-of-grindelwald-2018 | Fantasia | HBO Max | +13 |
 | 2018 | Green Book | green-book-2018 | Drama | Prime Video | +13 |
@@ -1645,7 +1649,7 @@ Total de peliculas: 2717
 | 2007 | Shooter: El tirador | shooter-el-tirador-2007 | Accion | Mercado Play | +17 |
 | 2007 | Shrek tercero | shrek-tercero-2007 | Animacion | HBO Max + Netflix | ATP |
 | 2007 | Sin lugar para los débiles | no-country-for-old-men-2007 | Crimen | Netflix | +13 |
-| 2007 | Soy leyenda | soy-leyenda-2007 | Ciencia ficcion | Prime Video | +16 |
+| 2007 | Soy leyenda | soy-leyenda-2007 | Ciencia ficcion | HBO Max + Prime Video | +16 |
 | 2007 | Spider-Man 3 | spider-man-3-2007 | Accion | HBO Max | +13 |
 | 2007 | Sunshine | sunshine-2007 | Ciencia ficcion | Disney Plus | +13 |
 | 2007 | Superbad | supersalidos-2007 | Comedia | HBO Max | +17 |
@@ -1709,7 +1713,7 @@ Total de peliculas: 2717
 | 2005 | Golpe bajo: El juego final | the-longest-yard-2005 | Comedia | HBO Max | +13 |
 | 2005 | Grizzly Man | grizzly-man-2005 | Documental | Otras plataformas | +13 |
 | 2005 | Harry Potter and the Goblet of Fire | harry-potter-and-the-goblet-of-fire-2005 | Aventura | HBO Max | +13 |
-| 2005 | Hostel | hostel-2005 | Gore | Otras plataformas | +18 |
+| 2005 | Hostel | hostel-2005 | Gore | HBO Max | +18 |
 | 2005 | Jarhead, el infierno espera | jarhead-el-infierno-espera-2005 | Drama | HBO Max | +17 |
 | 2005 | Johnny & June: Pasión y locura | johnny-june-pasion-y-locura-2005 | Biografica | Disney Plus | +13 |
 | 2005 | La balada de Jack y Rose | la-balada-de-jack-y-rose-2005 | Drama | Apple TV | +16 |
@@ -2258,6 +2262,7 @@ Total de peliculas: 2717
 | 1990 | La escalera de Jacob | la-escalera-de-jacob-1990 | Terror | Otras plataformas | +18 |
 | 1990 | Los rescatadores en Cangurolandia | los-rescatadores-en-cangurolandia-1990 | Animacion | Disney Plus | ATP |
 | 1990 | Mi pobre angelito | home-alone-1990 | Comedia | Disney Plus | ATP |
+| 1990 | Misery | misery-1990 | Suspenso | Prime Video | +16 |
 | 1990 | Muerte entre las flores | muerte-entre-las-flores-1990 | Drama | Disney Plus | +16 |
 | 1990 | Mujer bonita | mujer-bonita-1990 | Romance | Disney Plus | +13 |
 | 1990 | Muñeco diabólico 2 | child-s-play-2-1990 | Terror | Otras plataformas | +17 |
@@ -2423,7 +2428,7 @@ Total de peliculas: 2717
 | 1982 | Blade Runner | blade-runner-1982 | Ciencia ficcion | Prime Video | +17 |
 | 1982 | Comedia sexual de una noche de verano | a-midsummer-night-s-sex-comedy-1982 | Comedia | Prime Video | +13 |
 | 1982 | E.T., el extraterrestre | e-t-the-extra-terrestrial-1982 | Ciencia ficcion | HBO Max | ATP |
-| 1982 | El año que vivimos peligrosamente | el-ano-que-vivimos-peligrosamente-1982 | Drama | Apple TV | ATP |
+| 1982 | El año que vivimos peligrosamente | el-ano-que-vivimos-peligrosamente-1982 | Drama | HBO Max | ATP |
 | 1982 | El rey de la comedia | the-king-of-comedy-1982 | Comedia | Disney Plus | ATP |
 | 1982 | El secreto de NIMH | el-secreto-de-nimh-1982 | Animacion | Prime Video | +7 |
 | 1982 | El último unicornio | el-ultimo-unicornio-1982 | Animacion | Otras plataformas | +7 |

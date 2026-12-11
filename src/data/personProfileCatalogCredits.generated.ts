@@ -3728,6 +3728,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-waterboy-1998",
     "titanic-1997",
     "shadows-and-fog-1991",
+    "misery-1990",
     "arturo-el-millonario-seductor-2-1988"
   ],
   "katia-szechtman": [
@@ -5364,6 +5365,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-verano-de-sus-vidas-2012",
     "alex-y-emma-2003",
     "algunos-hombres-buenos-1992",
+    "misery-1990",
     "cuando-harry-encontro-a-sally-1989",
     "la-princesa-prometida-1987",
     "stand-by-me-1986",

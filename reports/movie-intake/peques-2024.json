@@ -1,0 +1,531 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "peques-2024",
+	"title": "Peques",
+	"year": 2024,
+	"reviewedOn": "2026-12-11",
+	"billingSources": [
+		{
+			"url": "https://www.rottentomatoes.com/m/babes",
+			"kind": "Fuente independiente de identidad y créditos",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.themoviedb.org/movie/999582/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-11",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/babes",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt21276958/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-11"
+		}
+	],
+	"credits": [
+		{
+			"name": "Pamela Adlon",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21063",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0781899/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5eIRHUbNOH7ibXa0IfUfFvj5I5L.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/pamela-adlon-tmdb-21063.jpg"
+			}
+		},
+		{
+			"name": "Ilana Glazer",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Eden",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1325716",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4477261/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/etW0YsMvj67bSRuJCsevpAOLsWf.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ilana-glazer-tmdb-1325716.jpg"
+			}
+		},
+		{
+			"name": "Michelle Buteau",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Dawn",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1475128",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2345104/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MichelleButeau-byPhilipRomano.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/michelle-buteau-nm2345104.jpg"
+			}
+		},
+		{
+			"name": "John Carroll Lynch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Dr. Morris",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3911",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002253/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Carroll%20Lynch%20Viennale%202017%2002.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/john-carroll-lynch-nm0002253.jpg"
+			}
+		},
+		{
+			"name": "Oliver Platt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Bernie",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17485",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001624/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver%20Platt%20(2010).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/oliver-platt-nm0001624.jpg"
+			}
+		},
+		{
+			"name": "Sandra Bernhard",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Dr. Shirley",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3664",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000928/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandra%20Bernhard%20crop.JPG?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/sandra-bernhard-nm0000928.jpg"
+			}
+		},
+		{
+			"name": "Stephan James",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Claude",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1388314",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4150847/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/itWiVFI7uE8s4QQjcQBbVO0hY7K.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/stephan-james-nm4150847.jpg"
+			}
+		},
+		{
+			"name": "Hasan Minhaj",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Marty",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/552252",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3653778/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6vHHhLnbKBCPmYc90qAV2Cde95F.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/hasan-minhaj-tmdb-552252.jpg"
+			}
+		},
+		{
+			"name": "Keith Lucas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Bobby",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Bobby. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kenneth Lucas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Benny",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Benny. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Caleb Mermelstein-Knox",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Tommy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Tommy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Elena Ouspenskaia",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Dragana",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dragana. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Josh Rabinowitz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Server",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Server. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Mario Polit",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "EMT",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica EMT. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Julia Scotti",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Julia in Elevator",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Julia in Elevator. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Crystal Finn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Nurse Sharon",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nurse Sharon. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Donna Glaesener",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Delivery Nurse",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Delivery Nurse. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Katy Grenfell",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Postpartum Nurse 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Postpartum Nurse 1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rosa Gilmore",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Lactation Leslie",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Lactation Leslie. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Whoopi Goldberg",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Dawn's Breasts",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Dawn's Breasts. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Nic Inglese",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Bou Jarmas (Ticket Salesperson)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Bou Jarmas (Ticket Salesperson). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Jo-Anne Lee",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Hostess",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Hostess. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Marie Faustin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Student. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Shola Adewusi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Nanny Dani",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nanny Dani. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Susanna Guzman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Nanny Ramona",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Nanny Ramona. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Holly Chou",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Carla",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Carla. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Simone Recasner",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Paula (Doula 1)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Paula (Doula 1). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Darren Criss",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Doula as a Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Doula as a Man. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rebecca Rose Bulnes",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Red Doula",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Red Doula. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Fareeha Khan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Greeter / Waiter",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Greeter / Waiter. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Kami Dimitrova",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Eden's Masseuse",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eden's Masseuse. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Tony Ray Rossi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Plumber",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Plumber. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Paul Borghese",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Other Actor",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Other Actor. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ken Jacowitz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Movie Theater Guy",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Movie Theater Guy. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Lisa Fleming-Griffith",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Eden's Delivery Nurse",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Eden's Delivery Nurse. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Andrea Ilene Shapiro",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Postpartum Nurse (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Postpartum Nurse (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Chasity Orr",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Claudette - Eden's Baby 1 (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Claudette - Eden's Baby 1 (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Charlize Orr",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/999582/cast",
+			"screenRole": "Charlette - Eden's Baby 2 (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Charlette - Eden's Baby 2 (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Keith Lucas",
+				"role": "performer"
+			},
+			{
+				"name": "Kenneth Lucas",
+				"role": "performer"
+			}
+		]
+	}
+}

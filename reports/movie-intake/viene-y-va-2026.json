@@ -1,0 +1,242 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "viene-y-va-2026",
+	"title": "Viene y va",
+	"year": 2026,
+	"reviewedOn": "2026-12-11",
+	"billingSources": [
+		{
+			"url": "https://www.semainedelacritique.com/fr/edition/2026/film/in-waves",
+			"kind": "Fuente independiente de identidad y créditos",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.themoviedb.org/movie/947502/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-11",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82946622",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt27672817/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-11"
+		}
+	],
+	"credits": [
+		{
+			"name": "Phuong Mai Nguyen",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1472017",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3494987/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wIAGKAyFgK2FhHemzWrgczOoZVq.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/phuong-mai-nguyen-tmdb-1472017.jpg"
+			}
+		},
+		{
+			"name": "Rio Vega",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "AJ (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1933747",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7404198/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lpYtXVBSVVvnLOgu2Fu2RWV99gl.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rio-vega-tmdb-1933747.jpg"
+			}
+		},
+		{
+			"name": "Lyna Khoudri",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Kristen (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1886168",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6891947/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jYnaHKrATeLl4GMlvhTDazkIr5o.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lyna-khoudri-tmdb-1886168.jpg"
+			}
+		},
+		{
+			"name": "Paul Kircher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Eon (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2674840",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1712515/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Kircher%20at%2081st%20Venice%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/paul-kircher-nm1712515.jpg"
+			}
+		},
+		{
+			"name": "Birane Ba",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Francisco (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2689723",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm9729714/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qGyxGJWINhKSStB3kbFQ3sJK7Zb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/birane-ba-tmdb-2689723.jpg"
+			}
+		},
+		{
+			"name": "Gauthier Battoue",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Jeff (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1309535",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3153293/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3PooWwDmyJMF5wP8LLajgWs4lwB.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gauthier-battoue-tmdb-1309535.jpg"
+			}
+		},
+		{
+			"name": "Taiana Tully",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "La princesse hawaienne (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2384808",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5874973/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/86qoudZZAgrmZaVuze4Vk7ykRWT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/taiana-tully-tmdb-2384808.jpg"
+			}
+		},
+		{
+			"name": "Amélia Ewu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "L'infirmière / L'amie de Kristen (voice)",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica L'infirmière / L'amie de Kristen (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Céline Ronté",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "La prof de dessin (voice)",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica La prof de dessin (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Clara Soares",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/947502/cast",
+			"screenRole": "Yvette (voice)",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Yvette (voice). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Amélia Ewu",
+				"role": "performer"
+			},
+			{
+				"name": "Céline Ronté",
+				"role": "performer"
+			},
+			{
+				"name": "Clara Soares",
+				"role": "performer"
+			}
+		]
+	}
+}

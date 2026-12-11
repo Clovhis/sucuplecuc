@@ -17,7 +17,7 @@
 	"poster": "assets/posters/2026/escondida-en-mi-cabeza-2026.webp",
 	"screenshots": [],
 	"trailerYoutubeId": "3kFtLMkRL04",
-	"releasePlatform": "Otras plataformas",
+	"releasePlatform": "Disney Plus",
 	"director": "Lucas Vivo García Lagos",
 	"mainCast": [
 		"Nicolás Furtado",
@@ -25,7 +25,7 @@
 		"Alejandra Flechner"
 	],
 	"productionCompany": "Navajo Films, 16:9 Cine, Buena Vista International",
-	"cinepostaScore": 5,
+	"cinepostaScore": 8,
 	"awards": {
 		"wins": []
 	},
@@ -49,5 +49,28 @@
 		}
 	},
 	"review": "Una fortuna inaccesible es un buen castigo para un tipo que sigue esperando que su vida se acomode sola. Escondida en mi cabeza cruza el despertar tardío de Erni con una búsqueda de contraseña que también lo obliga a reconocer qué perdió mientras el mundo avanzaba. Furtado aporta desorientación y Flechner vuelve materiales las deudas que el protagonista preferiría resolver con un golpe de suerte. El recorrido se apoya demasiado en encuentros convenientes y la maduración suele llegar explicada antes que vivida. Aun así, el contraste entre riqueza digital y problemas familiares de todos los días encuentra un terreno cercano para la comedia.",
-	"runtimeMinutes": 99
+	"runtimeMinutes": 99,
+	"castCharacters": [
+		{
+			"actor": "Nicolás Furtado",
+			"character": "Erni",
+			"tmdbMovieId": 1760646,
+			"tmdbPersonId": 1263585,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Agustina Suásquita",
+			"character": "Coni",
+			"tmdbMovieId": 1760646,
+			"tmdbPersonId": 3484435,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Alejandra Flechner",
+			"character": "Mamá de Erni",
+			"tmdbMovieId": 1760646,
+			"tmdbPersonId": 239252,
+			"verifiedAt": "2026-12-11"
+		}
+	]
 }

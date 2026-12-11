@@ -1,0 +1,302 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "misery-1990",
+	"title": "Misery",
+	"year": 1990,
+	"reviewedOn": "2026-12-11",
+	"billingSources": [
+		{
+			"url": "https://catalog.afi.com/Film/67797-MISERY",
+			"kind": "Fuente independiente de identidad y créditos",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.themoviedb.org/movie/1700/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-11",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/misery",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt0100157/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-11"
+		}
+	],
+	"credits": [
+		{
+			"name": "Rob Reiner",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3026",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001661/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rob%20Reiner%20MFF%202016.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/rob-reiner-nm0001661.jpg"
+			}
+		},
+		{
+			"name": "Kathy Bates",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Annie Wilkes",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8534",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000870/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SDCC%202015%20-%20Kathy%20Bates%20(19551149449)%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/kathy-bates-nm0000870.jpg"
+			}
+		},
+		{
+			"name": "James Caan",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Paul Sheldon",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3085",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001001/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Caan%20Guillaume%20Canet%20Cannes%202013%20cropped.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/james-caan-nm0001001.jpg"
+			}
+		},
+		{
+			"name": "Richard Farnsworth",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Buster",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5605",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002070/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zwomo8lekrM7dkJ00JmqsslwrIB.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/richard-farnsworth-tmdb-5605.jpg"
+			}
+		},
+		{
+			"name": "Lauren Bacall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Marcia Sindell",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7570",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000002/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lauren%20Bacall%20by%20L%C3%A1szl%C3%B3%20Willinger%2C%201946.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/lauren-bacall-nm0000002.jpg"
+			}
+		},
+		{
+			"name": "Frances Sternhagen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Virginia",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36926",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0827973/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/95zg4ses3DIBGBEBtVJnsedDgHE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/frances-sternhagen-tmdb-36926.jpg"
+			}
+		},
+		{
+			"name": "Graham Jarvis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Libby",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36927",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0419054/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bVwjPeo7mAvzqCulFE4Yhx6NYsa.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/graham-jarvis-tmdb-36927.jpg"
+			}
+		},
+		{
+			"name": "Jerry Potter",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Pete",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Pete. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Thomas Brunelle",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Anchorman",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Anchorman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "June Christopher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Anchorwoman",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Anchorwoman. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Julie Payne",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Reporter #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter #1. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Archie Hahn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Reporter #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter #2. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gregory Snegoff",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Reporter #3",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Reporter #3. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Wendy Bowers",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Waitress",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Waitress. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rob Reiner",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "Helicopter Pilot (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Helicopter Pilot (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "J. T. Walsh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1700/cast",
+			"screenRole": "State Trooper Sherman Douglas (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica State Trooper Sherman Douglas (uncredited). Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Jerry Potter",
+				"role": "performer"
+			},
+			{
+				"name": "Thomas Brunelle",
+				"role": "performer"
+			},
+			{
+				"name": "June Christopher",
+				"role": "performer"
+			}
+		]
+	}
+}

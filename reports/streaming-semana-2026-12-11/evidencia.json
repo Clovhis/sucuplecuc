@@ -1,0 +1,682 @@
+{
+  "loaded": [
+    {
+      "index": 0,
+      "slug": "viene-y-va-2026",
+      "title": "Viene y va",
+      "originalTitle": "In Waves",
+      "year": 2026,
+      "date": "2026-12-11",
+      "dateSource": "https://www.netflix.com/ar/title/82946622",
+      "dateBasis": "Estreno anunciado y evento FLATRATE AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/in-waves",
+      "official": "https://www.netflix.com/ar/title/82946622",
+      "country": "BE, FR",
+      "metadata": "https://www.themoviedb.org/movie/947502",
+      "age": "+13",
+      "poster": "https://image.tmdb.org/t/p/original/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+      "trailer": "https://www.youtube.com/watch?v=pzg0OkKku2M",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Animación, Drama, Romance, Deportes y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.imdb.com/title/tt27672817/ratings/",
+        "metric": "IMDb · audiencia",
+        "raw": 7.3,
+        "sample": 435,
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-11"
+      },
+      "preflight": {
+        "slug": "viene-y-va-2026",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/viene-y-va-2026.json",
+        "creditReviewPath": "reports/movie-intake/viene-y-va-2026.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      },
+      "castNote": "Voces francesas de la versión original acreditada por Cannes. Netflix AR distribuye la versión inglesa."
+    },
+    {
+      "index": 1,
+      "slug": "poseido-2026",
+      "title": "Poseído",
+      "originalTitle": "The Whistler",
+      "year": 2026,
+      "date": "2026-12-11",
+      "dateSource": "https://www.hbomax.com/ar/es/movie/c489dedb-7bb9-4baa-ba0c-d60571077a74",
+      "dateBasis": "Estreno anunciado y evento FLATRATE AR",
+      "platform": "HBO Max",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/poseido-2026",
+      "official": "https://www.hbomax.com/ar/es/movie/c489dedb-7bb9-4baa-ba0c-d60571077a74",
+      "country": "CO, US, VE",
+      "metadata": "https://www.themoviedb.org/movie/1280300",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/sX8tqkFR1aqZaLQ4Jgb8jEMB4RN.jpg",
+      "trailer": "https://www.youtube.com/watch?v=Mr0Ag1m0O9g",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Terror, Suspenso, Sobrenatural y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.imdb.com/title/tt1776340/",
+        "metric": "IMDb · audiencia",
+        "raw": 4.3,
+        "sample": 918,
+        "normalized": 4,
+        "published": 4,
+        "checkedOn": "2026-12-11"
+      },
+      "preflight": {
+        "slug": "poseido-2026",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/poseido-2026.json",
+        "creditReviewPath": "reports/movie-intake/poseido-2026.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 2,
+      "slug": "virtuosas-2025",
+      "title": "Virtuosas",
+      "originalTitle": "Virtuosas",
+      "year": 2025,
+      "date": "2026-12-10",
+      "dateSource": "https://www.netflix.com/ar/title/82752933",
+      "dateBasis": "Detección semanal en el feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/virtuosas",
+      "official": "https://www.netflix.com/ar/title/82752933",
+      "country": "BR",
+      "metadata": "https://www.themoviedb.org/movie/1419806",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+      "trailer": "https://www.youtube.com/watch?v=jjFiOwHfjHU",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Terror, Comedia, Drama y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.justwatch.com/ar/pelicula/virtuosas",
+        "metric": "IMDb · audiencia",
+        "raw": 6,
+        "sample": 99,
+        "normalized": 6,
+        "published": 6,
+        "checkedOn": "2026-12-11"
+      },
+      "preflight": {
+        "slug": "virtuosas-2025",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/virtuosas-2025.json",
+        "creditReviewPath": "reports/movie-intake/virtuosas-2025.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      },
+      "yearNote": "Première Brasil el 10/10/2025. JustWatch y TMDB ubican el lanzamiento comercial posterior en 2026."
+    },
+    {
+      "index": 6,
+      "slug": "peques-2024",
+      "title": "Peques",
+      "originalTitle": "Babes",
+      "year": 2024,
+      "date": "2026-12-07",
+      "dateSource": "https://www.justwatch.com/ar/pelicula/babes",
+      "dateBasis": "Detección semanal en el feed del proveedor AR",
+      "platform": "Netflix",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/babes",
+      "official": "https://www.justwatch.com/ar/pelicula/babes",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/999582",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/1Cg4G1iQpisGXmWqns5uo4I6fPk.jpg",
+      "trailer": "https://www.youtube.com/watch?v=g4mICRkuT00",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Comedia, Drama y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/babes",
+        "metric": "Popcornmeter",
+        "raw": 77,
+        "sample": "100+ verificadas",
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-11"
+      },
+      "preflight": {
+        "slug": "peques-2024",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/peques-2024.json",
+        "creditReviewPath": "reports/movie-intake/peques-2024.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    },
+    {
+      "index": 7,
+      "slug": "misery-1990",
+      "title": "Misery",
+      "originalTitle": "Misery",
+      "year": 1990,
+      "date": "2026-12-10",
+      "dateSource": "https://www.justwatch.com/ar/pelicula/misery",
+      "dateBasis": "Detección semanal en el feed del proveedor AR",
+      "platform": "Prime Video",
+      "offer": "FLATRATE",
+      "justwatch": "https://www.justwatch.com/ar/pelicula/misery",
+      "official": "https://www.justwatch.com/ar/pelicula/misery",
+      "country": "US",
+      "metadata": "https://www.themoviedb.org/movie/1700",
+      "age": "+16",
+      "poster": "https://image.tmdb.org/t/p/original/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg",
+      "trailer": "https://www.youtube.com/watch?v=9HU-RfV7QA0",
+      "musical": {
+        "value": false,
+        "reason": "La premisa y las escenas de adelanto corresponden a Suspenso, Terror, Drama y no se sostienen en números cantados o coreografiados."
+      },
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/misery",
+        "metric": "Popcornmeter",
+        "raw": 90,
+        "sample": "100.000+",
+        "normalized": 9,
+        "published": 9,
+        "masterpiece": "Rob Reiner y Kathy Bates convierten la negociación cotidiana y los movimientos mínimos dentro de un cuarto en un modelo duradero de suspenso. AFI integró a Annie Wilkes en su canon de villanos y AFI Silver sigue programando el film. El alcance cultural y la construcción formal respaldan 9.",
+        "masterpieceSources": [
+          "https://www.afi.com/afis-100-years-100-heroes-villians/",
+          "https://silver.afi.com/movies/detail/0100005489/"
+        ],
+        "checkedOn": "2026-12-11"
+      },
+      "preflight": {
+        "slug": "misery-1990",
+        "outputPath": "C:/WebsitePeliculas/src/data/movies/misery-1990.json",
+        "creditReviewPath": "reports/movie-intake/misery-1990.json",
+        "creditReviewStatus": "incomplete",
+        "duplicates": [],
+        "dryRun": true
+      }
+    }
+  ],
+  "updates": [
+    {
+      "slug": "hechizo-de-amor-la-magia-continua-2026",
+      "title": "Hechizo de Amor: La magia continúa",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/hechizo-de-amor-2",
+      "official": "https://www.hbomax.com/ar/es/movie/c0e46ef1-14b5-484b-b213-11c63a92ce43",
+      "event": [
+        "2026-12-11",
+        "mxx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Apple TV",
+        "cinepostaScore": 8
+      },
+      "next": [
+        "HBO Max"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/practical_magic_2",
+        "metric": "Popcornmeter",
+        "raw": 90,
+        "sample": "2,500+ Verified Ratings",
+        "normalized": 9,
+        "published": 8,
+        "checkedOn": "2026-12-11",
+        "masterpiece": "Tope 8. La recepción favorable de esta entrega reciente todavía no acredita reconocimiento perdurable."
+      },
+      "genre": "Fantasia",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "verifiedCharacters": 7
+    },
+    {
+      "slug": "escondida-en-mi-cabeza-2026",
+      "title": "Escondida en mi cabeza",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/escondida-en-mi-cabeza",
+      "official": "https://www.disneyplus.com/es-ar/browse/entity-eb3d8e1c-54cd-4eb0-9438-56f7aea1f18e",
+      "event": [
+        "2026-12-11",
+        "dnp",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Otras plataformas",
+        "cinepostaScore": 5
+      },
+      "next": [
+        "Disney Plus"
+      ],
+      "score": {
+        "source": "https://www.imdb.com/title/tt38973867/ratings/",
+        "metric": "IMDb · audiencia (valor y muestra del feed JustWatch AR)",
+        "raw": 7.8,
+        "sample": 14,
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-11",
+        "confidence": "Tope 8 por muestra temprana de 14 votos."
+      },
+      "genre": "Comedia",
+      "genres": [
+        "Comedia"
+      ],
+      "verifiedCharacters": 3,
+      "characterSources": [
+        "https://www.themoviedb.org/movie/1760646/cast",
+        "https://www.imdb.com/title/tt38973867/fullcredits",
+        "https://www.cinepolis.com.ar/peliculas/escondida-en-mi-cabeza"
+      ]
+    },
+    {
+      "slug": "batman-knightfall-part-1-knightfall-2026",
+      "title": "Batman: Knightfall - Part 1: Knightfall",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/batman-knightfall-part-1-knightfall",
+      "event": [
+        "2026-12-11",
+        "mxx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Apple TV",
+        "cinepostaScore": 5
+      },
+      "next": [
+        "HBO Max"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/batman_knightfall_part_1_knightfall",
+        "metric": "Popcornmeter",
+        "raw": 93,
+        "sample": "250+ Ratings",
+        "normalized": 9,
+        "published": 8,
+        "checkedOn": "2026-12-11",
+        "masterpiece": "Tope 8. La recepción favorable de esta entrega reciente todavía no acredita reconocimiento perdurable."
+      },
+      "genre": "Animacion",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Crimen",
+        "Drama"
+      ],
+      "verifiedCharacters": 4
+    },
+    {
+      "slug": "el-arbol-magico-2026",
+      "title": "El árbol mágico",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/el-arbol-muy-muy-lejano",
+      "event": [
+        "2026-12-11",
+        "prv",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Otras plataformas",
+        "cinepostaScore": 8
+      },
+      "next": [
+        "Prime Video"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/the_magic_faraway_tree",
+        "metric": "Popcornmeter",
+        "raw": 81,
+        "sample": "250+ Verified Ratings",
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Aventura",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Familia"
+      ],
+      "verifiedCharacters": 4
+    },
+    {
+      "slug": "protector-2026",
+      "title": "Protector",
+      "year": 2026,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/protector",
+      "event": [
+        "2026-12-11",
+        "dnp",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Otras plataformas",
+        "cinepostaScore": 2
+      },
+      "next": [
+        "Disney Plus"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/protector_2026",
+        "metric": "Popcornmeter",
+        "raw": 73,
+        "sample": "50+ Verified Ratings",
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Accion",
+      "genres": [
+        "Acción",
+        "Thriller"
+      ],
+      "verifiedCharacters": 3
+    },
+    {
+      "slug": "primavera-2025",
+      "title": "Primavera",
+      "year": 2025,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/primavera-2025",
+      "event": [
+        "2026-12-11",
+        "dnp",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Prime Video",
+        "cinepostaScore": 7
+      },
+      "next": [
+        "Disney Plus"
+      ],
+      "score": {
+        "source": "https://www.imdb.com/title/tt33586629/ratings/",
+        "metric": "IMDb · audiencia (valor y muestra del feed JustWatch AR)",
+        "raw": 7.1,
+        "sample": 2185,
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-11",
+        "confidence": "Muestra superior a 2.000 votos."
+      },
+      "genre": "Drama",
+      "genres": [
+        "Drama",
+        "Histórica",
+        "Música"
+      ],
+      "verifiedCharacters": 2
+    },
+    {
+      "slug": "el-primer-hombre-en-la-luna-2018",
+      "title": "El primer hombre en la Luna",
+      "year": 2018,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/first-man-el-primer-hombre",
+      "event": [
+        "2026-12-11",
+        "nfx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "HBO Max",
+        "cinepostaScore": 7
+      },
+      "next": [
+        "Netflix",
+        "HBO Max"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/first_man",
+        "metric": "Popcornmeter",
+        "raw": 68,
+        "sample": "5,000+ Ratings",
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Drama",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "verifiedCharacters": 5
+    },
+    {
+      "slug": "soy-leyenda-2007",
+      "title": "Soy leyenda",
+      "year": 2007,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/soy-leyenda",
+      "event": [
+        "2026-12-08",
+        "mxx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Prime Video",
+        "cinepostaScore": 7
+      },
+      "next": [
+        "HBO Max",
+        "Prime Video"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/i_am_legend",
+        "metric": "Popcornmeter",
+        "raw": 68,
+        "sample": "250,000+ Ratings",
+        "normalized": 7,
+        "published": 7,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Ciencia ficcion",
+      "genres": [
+        "Ciencia ficcion",
+        "Accion",
+        "Terror"
+      ],
+      "verifiedCharacters": 4
+    },
+    {
+      "slug": "amsterdam-2022",
+      "title": "Ámsterdam",
+      "year": 2022,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/amsterdam",
+      "event": [
+        "2026-12-10",
+        "prv",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Otras plataformas",
+        "cinepostaScore": 5
+      },
+      "next": [
+        "Prime Video"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/amsterdam_2022",
+        "metric": "Popcornmeter",
+        "raw": 61,
+        "sample": "500+ Verified Ratings",
+        "normalized": 6,
+        "published": 6,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Comedia",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Misterio",
+        "Historia"
+      ],
+      "verifiedCharacters": 4
+    },
+    {
+      "slug": "hostel-2005",
+      "title": "Hostel",
+      "year": 2005,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/hostel",
+      "event": [
+        "2026-12-09",
+        "mxx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Otras plataformas",
+        "cinepostaScore": 6
+      },
+      "next": [
+        "HBO Max"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/hostel",
+        "metric": "Popcornmeter",
+        "raw": 53,
+        "sample": "250,000+ Ratings",
+        "normalized": 5,
+        "published": 5,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Gore",
+      "genres": [
+        "Gore",
+        "Terror",
+        "Tortura",
+        "Thriller"
+      ],
+      "verifiedCharacters": 3
+    },
+    {
+      "slug": "el-ano-que-vivimos-peligrosamente-1982",
+      "title": "El año que vivimos peligrosamente",
+      "year": 1982,
+      "justwatch": "https://www.justwatch.com/ar/pelicula/el-ano-que-vivimos-peligrosamente",
+      "event": [
+        "2026-12-09",
+        "mxx",
+        [
+          "FLATRATE"
+        ]
+      ],
+      "observation": "FLATRATE",
+      "prior": {
+        "releasePlatform": "Apple TV",
+        "cinepostaScore": 7
+      },
+      "next": [
+        "HBO Max"
+      ],
+      "score": {
+        "source": "https://www.rottentomatoes.com/m/the_year_of_living_dangerously",
+        "metric": "Popcornmeter",
+        "raw": 77,
+        "sample": "5,000+ Ratings",
+        "normalized": 8,
+        "published": 8,
+        "checkedOn": "2026-12-11"
+      },
+      "genre": "Drama",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historia",
+        "Política"
+      ],
+      "verifiedCharacters": 4
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/aj-y-kristen.webp",
+      "srcSmall": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/aj-y-kristen-640.webp",
+      "width": 1280,
+      "height": 537,
+      "alt": "Dos jóvenes se miran de cerca en un parque, junto a un libro abierto.",
+      "caption": "AJ y Kristen en Viene y va. © Silex Films 2026.",
+      "source": "https://theamericanfrenchfilmfestival.org/stills-for-press-2026/",
+      "original": "https://theamericanfrenchfilmfestival.org/wp-content/uploads/2026/09/in-waves-1-silex-films-2026-scaled.jpg"
+    },
+    {
+      "src": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/en-el-agua.webp",
+      "srcSmall": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/en-el-agua-640.webp",
+      "width": 1280,
+      "height": 537,
+      "alt": "Una chica se desliza sobre el agua con una tabla, bajo un cielo rosado.",
+      "caption": "El surf en Viene y va. © Silex Films 2026.",
+      "source": "https://theamericanfrenchfilmfestival.org/stills-for-press-2026/",
+      "original": "https://theamericanfrenchfilmfestival.org/wp-content/uploads/2026/09/in-waves-3-silex-films-2026-scaled.jpg"
+    },
+    {
+      "src": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/al-atardecer.webp",
+      "srcSmall": "assets/editorial/estrenos-streaming-7-al-13-diciembre-2026/al-atardecer-640.webp",
+      "width": 1280,
+      "height": 536,
+      "alt": "Dos figuras sentadas miran una montaña rusa y palmeras al atardecer.",
+      "caption": "La costa de California según Viene y va. © Silex Films 2026.",
+      "source": "https://theamericanfrenchfilmfestival.org/stills-for-press-2026/",
+      "original": "https://theamericanfrenchfilmfestival.org/wp-content/uploads/2026/09/in-waves-4-silex-films-2026-scaled.jpg"
+    }
+  ],
+  "press": {
+    "type": "official-press-distribution",
+    "source": "https://theamericanfrenchfilmfestival.org/stills-for-press-2026/",
+    "credit": "© Silex Films 2026",
+    "scope": "Stills de alta resolución entregados a prensa para cubrir la película de apertura del festival. Uso editorial orgánico de la misma película, con mención de su recorrido de festivales. Imagen completa, sin recorte ni texto superpuesto.",
+    "hashes": {
+      "1": "937fcf783f81c87aae751fa5736794dd9d03e9b9c584129dc667e7185308bc65",
+      "3": "9f190f376dcf3f01ca5e7816ab64c1daad5edaccea3ff8f7067dd4f9c8379716",
+      "4": "06f8f792c0a228b6176eea38ad0293be366a4805ebd3522563d2e087a68b599c"
+    }
+  },
+  "social": {
+    "sha": "d03674c2d3e73058562493f487b653d3b3397e40",
+    "url": "https://raw.githubusercontent.com/Clovhis/sucuplecuc/d03674c2d3e73058562493f487b653d3b3397e40/media/estrenos-streaming-2026-12-11-725e0f17f157.jpg",
+    "sha256": "725e0f17f1577d4a4fe6ae02d9abc6ed7919a8dbd4a413bef0691021b9ca7ed1"
+  }
+}

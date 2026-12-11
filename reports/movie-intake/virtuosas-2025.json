@@ -1,0 +1,233 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "virtuosas-2025",
+	"title": "Virtuosas",
+	"year": 2025,
+	"reviewedOn": "2026-12-11",
+	"billingSources": [
+		{
+			"url": "https://www.festivaldorio.com.br/en/previous-editions/2025/films/virtuosas",
+			"kind": "Fuente independiente de identidad y créditos",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.themoviedb.org/movie/1419806/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-11",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82752933",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt33481268/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-11"
+		}
+	],
+	"credits": [
+		{
+			"name": "Cíntia Domit Bittar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1744240",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3911791/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/8OGTj8xoq9mKHZBHZozbtyLuXp1.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/cintia-domit-bittar-tmdb-1744240.jpg"
+			}
+		},
+		{
+			"name": "Bruna Linzmeyer",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Virgínia Heinzel",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1424873",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4343209/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zObE7QDZZDoK0iSDL6CNQLxytIc.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bruna-linzmeyer-tmdb-1424873.jpg"
+			}
+		},
+		{
+			"name": "Maria Galant",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Germina / Lúcia Ferreira",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1699997",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7231053/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/h4JEgQcWmycd0w6vAoq43M3BRn1.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/maria-galant-tmdb-1699997.jpg"
+			}
+		},
+		{
+			"name": "Juliana Lourenção",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Lorena Canolo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2838114",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6557544/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sx2v1BxeKmxqtEDDB0XKmdQEChE.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/juliana-lourencao-tmdb-2838114.jpg"
+			}
+		},
+		{
+			"name": "Sarah Motta",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Bárbara Rossi",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Bárbara Rossi. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Brisa Marques",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Gorete",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5188691",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm16550004/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tdCyo49VwcdrHAvyFpejeE0tuxy.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/brisa-marques-tmdb-5188691.jpg"
+			}
+		},
+		{
+			"name": "Nenê Borges",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Conceição",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Conceição. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Gabriel Godoy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Cleber",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1040907",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2006206/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5Mf3yM6HER3sixamVfTYFMejwku.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gabriel-godoy-tmdb-1040907.jpg"
+			}
+		},
+		{
+			"name": "Fernando Bispo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Neto",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Neto. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Henrique Dias",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1419806/cast",
+			"screenRole": "Bebê Joel",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Bebê Joel. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Sarah Motta",
+				"role": "performer"
+			},
+			{
+				"name": "Nenê Borges",
+				"role": "performer"
+			},
+			{
+				"name": "Fernando Bispo",
+				"role": "performer"
+			},
+			{
+				"name": "Henrique Dias",
+				"role": "performer"
+			}
+		]
+	}
+}

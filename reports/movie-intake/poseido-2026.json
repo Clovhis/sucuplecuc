@@ -1,0 +1,243 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "poseido-2026",
+	"title": "Poseído",
+	"year": 2026,
+	"reviewedOn": "2026-12-11",
+	"billingSources": [
+		{
+			"url": "https://thewhistlermovie.com/poseido/",
+			"kind": "Fuente independiente de identidad y créditos",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.themoviedb.org/movie/1280300/cast",
+			"kind": "Reparto completo de TMDB por identificador y personajes exactos",
+			"checkedOn": "2026-12-11",
+			"fullCredits": true,
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.hbomax.com/ar/es/movie/c489dedb-7bb9-4baa-ba0c-d60571077a74",
+			"kind": "Ficha argentina del mismo título y modalidad de la oferta",
+			"checkedOn": "2026-12-11"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt1776340/fullcredits/",
+			"kind": "Contraste por identificador IMDb del título",
+			"checkedOn": "2026-12-11"
+		}
+	],
+	"credits": [
+		{
+			"name": "Diego Velasco",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/937282",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0892264/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ftImRf8Nr4S97gKH2nzP1HyG8Gn.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/diego-velasco-tmdb-937282.jpg"
+			}
+		},
+		{
+			"name": "Juan Pablo Raba",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Sebastian Castillo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/937009",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0704696/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Pablo%20Raba%20(22510553372)%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/juan-pablo-raba-nm0704696.jpg"
+			}
+		},
+		{
+			"name": "Diane Guerrero",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Nicole Castillo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1010157",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4058898/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/suyRRuMIjBdAzTxdFM7U9zHMPTv.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/diane-guerrero-tmdb-1010157.jpg"
+			}
+		},
+		{
+			"name": "Indhira Serrano",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Petra",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1251531",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.hbomax.com/ar/es/movie/c489dedb-7bb9-4baa-ba0c-d60571077a74",
+					"fact": "Los créditos de la distribuidora identifican a la misma persona y su participación."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hYGrSMno8SqxKRCsvyoFcqxbobQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/indhira-serrano-tmdb-1251531.jpg"
+			}
+		},
+		{
+			"name": "Laureano Olivares",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Laureano Silverio Moré",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/985153",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0646570/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lIYm1xdL2MqGUiT8pW2UEqvkzo0.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/laureano-olivares-tmdb-985153.jpg"
+			}
+		},
+		{
+			"name": "Laura Sofía Domínguez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Greisy Moré",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Greisy Moré. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Diego Landaeta",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Nixon",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2090259",
+					"fact": "La filmografía de esta persona registra el mismo ID de película y el crédito cotejado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7486837/",
+					"fact": "El identificador de IMDb corresponde a la misma persona en su ficha de identidad."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hdDMEsqkJ60U8MptTrd5XtHE2cT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/diego-landaeta-tmdb-2090259.jpg"
+			}
+		},
+		{
+			"name": "Carlos Velasquez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Aroa",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Aroa. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Norberto Rivera",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Ruben",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Ruben. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Ernesto Campos",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Dario",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El reparto completo indica Dario. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		},
+		{
+			"name": "Rodrigo Valencia",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1280300/cast",
+			"screenRole": "Erwin",
+			"omissionCategory": "incidental",
+			"omissionReason": "El reparto completo indica Erwin. Papel secundario fuera del grupo que conduce la trama en esta ficha."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se revisó el orden del reparto y se conservaron dirección y roles principales. Cada omisión queda asentada junto al rol que publica el reparto completo.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Laura Sofía Domínguez",
+				"role": "performer"
+			},
+			{
+				"name": "Carlos Velasquez",
+				"role": "performer"
+			},
+			{
+				"name": "Norberto Rivera",
+				"role": "performer"
+			},
+			{
+				"name": "Ernesto Campos",
+				"role": "performer"
+			}
+		]
+	}
+}

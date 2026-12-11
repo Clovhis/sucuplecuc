@@ -1,0 +1,1074 @@
+{
+  "territory": "AR",
+  "cutoff": "2026-12-11",
+  "range": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "dates": [
+    {
+      "day": "2026-12-07",
+      "pages": 1,
+      "detections": 60
+    },
+    {
+      "day": "2026-12-08",
+      "pages": 1,
+      "detections": 41
+    },
+    {
+      "day": "2026-12-09",
+      "pages": 2,
+      "detections": 131
+    },
+    {
+      "day": "2026-12-10",
+      "pages": 2,
+      "detections": 118
+    },
+    {
+      "day": "2026-12-11",
+      "pages": 1,
+      "detections": 38
+    },
+    {
+      "day": "2026-12-12",
+      "pages": 1,
+      "detections": 0
+    },
+    {
+      "day": "2026-12-13",
+      "pages": 1,
+      "detections": 0
+    }
+  ],
+  "providers": {
+    "nfx": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 9
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 9
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "prv": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 21
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 7
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 3
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 22
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 4
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "mxx": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 3
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 11
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 9
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 7
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 5
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "dnp": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 10
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "pmp": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "atp": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "cru": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "mgl": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 4
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "mbi": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "cin": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "itu": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 25
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "amz": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 3
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 5
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 38
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 5
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "avp": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "amu": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 4
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "app": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "plx": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 1
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ],
+    "vix": [
+      {
+        "day": "2026-12-07",
+        "pages": 1,
+        "count": 2
+      },
+      {
+        "day": "2026-12-08",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-09",
+        "pages": 1,
+        "count": 4
+      },
+      {
+        "day": "2026-12-10",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-11",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "pages": 1,
+        "count": 0
+      },
+      {
+        "day": "2026-12-13",
+        "pages": 1,
+        "count": 0
+      }
+    ]
+  },
+  "unique": 375,
+  "decisions": {
+    "fuera de alcance": 26,
+    "existente": 15,
+    "pendiente": 318,
+    "alta": 5,
+    "actualizada": 11
+  },
+  "columns": [
+    "id",
+    "título",
+    "original",
+    "año",
+    "urlAR",
+    "fechasDetectadas",
+    "eventosLocalesPorPaquete",
+    "ofertasActuales",
+    "coincidencias",
+    "decisión",
+    "detalle"
+  ],
+  "titulos": [
+    ["tm2982496","Puedes verlo todo","You Can See Everything",2026,"https://www.justwatch.com/ar/pelicula/puedes-verlo-todo",["2026-12-07"],[],[],[["puedes-verlo-todo-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1265001","Spider-Man: Un nuevo día","Spider-Man: Brand New Day",2026,"https://www.justwatch.com/ar/pelicula/untitled-spider-man-sequel",["2026-12-07"],[],["mvp:FLATRATE","mvp:RENT","mxx:FLATRATE","amz:BUY","itu:BUY"],[["spider-man-brand-new-day-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1961078","Caballo Salvaje Nueve","Wild Horse Nine",2026,"https://www.justwatch.com/ar/pelicula/caballo-salvaje-nueve",["2026-12-07"],[],[],[["caballo-salvaje-nueve-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1497365","Los juegos del hambre: Amanecer en la cosecha","The Hunger Games: Sunrise on the Reaping",2026,"https://www.justwatch.com/ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",["2026-12-07"],[],[],[["los-juegos-del-hambre-amanecer-en-la-cosecha-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1238278","Vengadores: Doomsday","Avengers: Doomsday",2026,"https://www.justwatch.com/ar/pelicula/vengadores-la-dinastia-kang",["2026-12-07"],[],[],[],"fuera de alcance","Sin oferta de streaming vigente en las respuestas consultadas."],
+    ["tm1133934","Dune: Parte dos","Dune: Part Two",2024,"https://www.justwatch.com/ar/pelicula/duna-parte-dos",["2026-12-07","2026-12-10"],[],["mvp:FLATRATE","mvp:RENT","mxx:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["dune-part-two-2024","Cine",7]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm2893631","¡Behemoth!","Behemoth!",2026,"https://www.justwatch.com/ar/pelicula/behemoth-2026",["2026-12-07"],[],[],[["behemoth-una-vida-en-piezas-2026","Cine",7]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1504256","Greenland 2: Migration","Greenland 2: Migration",2026,"https://www.justwatch.com/ar/pelicula/greenland-migration",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["greenland-2-migration-2026","Prime Video",2]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm1954067","Yo Soy Rocky","I Play Rocky",2026,"https://www.justwatch.com/ar/pelicula/yo-soy-rocky",["2026-12-07"],[],[],[["yo-soy-rocky-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm57554","Salvar al soldado Ryan","Saving Private Ryan",1998,"https://www.justwatch.com/ar/pelicula/salvar-al-soldado-ryan",["2026-12-07"],[["2026-12-07","app",["FLATRATE"]]],["pmp:FLATRATE","mvp:FLATRATE","app:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["saving-private-ryan-1998","Paramount Plus",8]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1653267","Ahora los suegros son ellos","Focker In-Law",2026,"https://www.justwatch.com/ar/pelicula/focker-in-law",["2026-12-07"],[],[],[["la-nueva-focker-2026","Cine",7]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1482645","Dune: Parte tres","Dune: Part Three",2026,"https://www.justwatch.com/ar/pelicula/dune-part-three",["2026-12-07"],[],[],[],"fuera de alcance","Sin oferta de streaming vigente en las respuestas consultadas."],
+    ["tm222003","Spider-Man: Un nuevo universo","Spider-Man: Into the Spider-Verse",2018,"https://www.justwatch.com/ar/pelicula/spider-man-un-nuevo-universo",["2026-12-07"],[["2026-12-07","amz",["RENT","BUY"]]],["dnp:FLATRATE","mvp:RENT","mvp:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["spider-man-into-the-spider-verse-2018","Disney Plus",8]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm160815","Charlie y la fábrica de chocolate","Charlie and the Chocolate Factory",2005,"https://www.justwatch.com/ar/pelicula/charlie-y-la-fabrica-de-chocolate",["2026-12-07"],[["2026-12-07","mxx",["FLATRATE"]]],["nfx:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["charlie-and-the-chocolate-factory-2005","HBO Max",7]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm1899201","Scrooge y los fantasmas de la Navidad","Ebenezer",2026,"https://www.justwatch.com/ar/pelicula/scrooge-y-los-fantasmas-de-la-navidad",["2026-12-07"],[],[],[["ebenezer-los-fantasmas-de-navidad-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm2858987","La psicopata","Victorian Psycho",2026,"https://www.justwatch.com/ar/pelicula/la-psicopata",["2026-12-07"],[],[],[["la-psicopata-2026","Cine",6]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1114504","El Gato Con Sombrero","The Cat in the Hat",2026,"https://www.justwatch.com/ar/pelicula/the-cat-in-the-hat",["2026-12-07"],[],[],[["el-gato-con-sombrero-2026","Cine",7]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm15001","El guateque","The Party",1968,"https://www.justwatch.com/ar/pelicula/el-guateque",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm69926","Peso Pesado","Here Comes the Boom",2012,"https://www.justwatch.com/ar/pelicula/peso-pesado",["2026-12-07"],[["2026-12-07","nfx",["FLATRATE"]]],["nfx:FLATRATE","mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento Netflix AR del 7, RT 65% con 50.000+ votos. Faltó completar calificación de edad AR y auditoría de la ficha."],
+    ["tm1436207","Peques","Babes",2024,"https://www.justwatch.com/ar/pelicula/babes",["2026-12-07"],[["2026-12-07","nfx",["FLATRATE"]]],["nfx:FLATRATE","mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"alta","peques-2024"],
+    ["tm146939","Vida y amores de una diablesa","She-Devil",1989,"https://www.justwatch.com/ar/pelicula/vida-y-amores-de-una-diablesa",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm114815","La leyenda de Nicholas Nickleby","Nicholas Nickleby",2002,"https://www.justwatch.com/ar/pelicula/la-leyenda-de-nicholas-nickleby",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm21085","Supernova (El fin del universo)","Supernova",2000,"https://www.justwatch.com/ar/pelicula/supernova-el-fin-del-universo",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm127342","Mossegades perilloses","Once Bitten",1985,"https://www.justwatch.com/ar/pelicula/mordiscos-peligrosos",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","itu:RENT","itu:BUY"],[["mordiscos-peligrosos-1985","Prime Video",4]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm152025","Juntos y revueltos","Blended",2014,"https://www.justwatch.com/ar/pelicula/juntos-y-revueltos",["2026-12-07"],[["2026-12-07","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["blended-2014","HBO Max",5]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm3051372","Un fuerte por Navidad: Un corto de Bob's Burgers","On the Fort Day of Christmas: A Bob's Burgers Holiday Short",2026,"https://www.justwatch.com/ar/pelicula/un-fuerte-por-navidad-un-corto-de-bobs-burgers",["2026-12-07"],[["2026-12-07","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm127121","El juego del halcón","The Falcon and the Snowman",1985,"https://www.justwatch.com/ar/pelicula/el-juego-del-halcon",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm124795","La mujer del teniente francés","The French Lieutenant's Woman",1981,"https://www.justwatch.com/ar/pelicula/la-mujer-del-teniente-frances",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1651847","La oveja Shaun: Misión calabaza","Shaun the Sheep: The Beast of Mossy Bottom",2026,"https://www.justwatch.com/ar/pelicula/la-oveja-shaun-mision-calabaza",["2026-12-07"],[],[],[["shaun-el-cordero-el-monstruo-de-mossy-bottom-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm10863","El milagro de Ana Sullivan","The Miracle Worker",1962,"https://www.justwatch.com/ar/pelicula/el-milagro-de-ana-sullivan",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm15962","El primer gran asalto al tren","The First Great Train Robbery",1978,"https://www.justwatch.com/ar/pelicula/el-primer-gran-asalto-al-tren",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1970803","Revolución contra la muerte","The Revolution Against Death",2026,"https://www.justwatch.com/ar/pelicula/the-revolution-against-death",["2026-12-07"],[["2026-12-07","mbi",["FLATRATE"]]],["mbi:FLATRATE","amu:FLATRATE"],[],"pendiente","Detección MUBI del 7. Corto documental; TMDB 1645880 lista dirección sin participantes. Faltó completar el cotejo de créditos y oferta directa."],
+    ["tm119860","FX: Efectos mortales","F/X",1986,"https://www.justwatch.com/ar/pelicula/fx-efectos-mortales",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm113919","Marty","Marty",1955,"https://www.justwatch.com/ar/pelicula/marty",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["marty-1955","Prime Video",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm156940","Malas influencias","Bad Influence",1990,"https://www.justwatch.com/ar/pelicula/malas-influencias",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm122297","Chantaje en Broadway","Sweet Smell of Success",1957,"https://www.justwatch.com/ar/pelicula/chantaje-en-broadway",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["chantaje-en-broadway-1957","Prime Video",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm128432","El guerrero americano","American Ninja",1985,"https://www.justwatch.com/ar/pelicula/el-guerrero-americano",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1515602","Zuzubalandia: La película","Zuzubalândia: O Filme",2024,"https://www.justwatch.com/ar/pelicula/zuzubalandia",["2026-12-07"],[["2026-12-07","mxx",["FLATRATE"]]],["mxx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm373350","1985","1985",2018,"https://www.justwatch.com/ar/pelicula/1985",["2026-12-07"],[["2026-12-07","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm147592","Christmas, Again","Christmas, Again",2015,"https://www.justwatch.com/ar/pelicula/christmas-again",["2026-12-07"],[],["fmz:ADS","plx:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm109217","Satan al volante","The Fast and the Furious",1954,"https://www.justwatch.com/ar/pelicula/the-fast-and-the-furious",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","jfb:FREE","ctx:FLATRATE","plx:ADS","afx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm77092","¿Qué tal, Pussycat?","What's New Pussycat?",1965,"https://www.justwatch.com/ar/pelicula/que-tal-pussycat",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm148386","Libertad para morir","Death Warrant",1990,"https://www.justwatch.com/ar/pelicula/libertad-para-morir",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm75093","Hawai","Hawaii",1966,"https://www.justwatch.com/ar/pelicula/hawaii",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm135907","Cyborg","Cyborg",1989,"https://www.justwatch.com/ar/pelicula/cyborg",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm42175","Sobredosis de oro","I'm Gonna Git You Sucka",1988,"https://www.justwatch.com/ar/pelicula/sobredosis-de-oro",["2026-12-07"],[["2026-12-07","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm961958","Una Navidad Cubierta de Chocolate","Chocolate Covered Christmas",2020,"https://www.justwatch.com/ar/pelicula/una-navidad-cubierta-de-chocolate",["2026-12-07"],[],["prv:FLATRATE","ptv:ADS","plx:ADS","alo:FLATRATE","hml:FLATRATE","itu:RENT","amz:RENT","itu:BUY","amz:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1851449","Hechizo: Bienvenidos a Hexe","Hexed",2026,"https://www.justwatch.com/ar/pelicula/hexed",["2026-12-07"],[],[],[["hechizo-bienvenidos-a-hexe-2026","Cine",6]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1543467","Hermanados","Hermanados",2026,"https://www.justwatch.com/ar/pelicula/hermanados",["2026-12-07"],[],[],[],"fuera de alcance","Sin oferta de streaming vigente en las respuestas consultadas."],
+    ["tm1199013","Pacifiction","Pacifiction - Tourment sur les îles",2022,"https://www.justwatch.com/ar/pelicula/tourment-sur-les-iles",["2026-12-07"],[["2026-12-07","amu",["FLATRATE"]]],["mbi:FLATRATE","amu:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3007263","Maltratada","Maltratada",2026,"https://www.justwatch.com/ar/pelicula/maltratada",["2026-12-07"],[],[],[["maltratada-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm883126","Insert Coin","Insert Coin",2020,"https://www.justwatch.com/ar/pelicula/insert-coin",["2026-12-07"],[],["jfb:FREE","fmz:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm235946","Mouse and Mole at Christmas Time","Mouse and Mole at Christmas Time",2013,"https://www.justwatch.com/ar/pelicula/mouse-and-mole-at-christmas-time",["2026-12-07"],[],["fmz:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm3054625","The Screams of the Butterfly","The Screams of the Butterfly",2026,"https://www.justwatch.com/ar/pelicula/the-screams-of-the-butterfly",["2026-12-07"],[["2026-12-07","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm834879","Tara Mira","Tara Mira",2019,"https://www.justwatch.com/ar/pelicula/tara-mira",["2026-12-07"],[],["kbo:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1431015","Noche de bodas","Noche de bodas",2024,"https://www.justwatch.com/ar/pelicula/noche-de-bodas-2024",["2026-12-07"],[["2026-12-07","vix",["ADS"]]],["vix:ADS","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm993895","Me casé con un idiota","Me casé con un idiota",2022,"https://www.justwatch.com/ar/pelicula/me-case-con-un-idiota",["2026-12-07"],[["2026-12-07","vix",["FLATRATE"]]],["vix:FLATRATE","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3042884","La Navidad de la familia García","La Navidad de la familia García",2026,"https://www.justwatch.com/ar/pelicula/la-navidad-de-la-familia-garcia",["2026-12-07"],[],[],[],"fuera de alcance","Sin oferta de streaming vigente en las respuestas consultadas."],
+    ["tm1926279","Complicated Christmas","Complicated Christmas",2025,"https://www.justwatch.com/ar/pelicula/complicated-christmas",["2026-12-07"],[],["fmz:ADS","plx:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2928864","When World's Collide: The Price of Revenge","",0,"https://www.justwatch.com/ar/pelicula/when-worlds-collide-the-price-of-revenge",["2026-12-07"],[],["fmz:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm133767","Love Actually","Love Actually",2003,"https://www.justwatch.com/ar/pelicula/love-actually",["2026-12-08","2026-12-09","2026-12-10"],[],["prv:FLATRATE","auc:FLATRATE","aso:FLATRATE","flp:FLATRATE","itu:RENT","amz:BUY","itu:BUY"],[["love-actually-2003","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1885223","El Ángel Guardián","Ghost Soldier",2026,"https://www.justwatch.com/ar/pelicula/el-angel-guardian",["2026-12-08","2026-12-09"],[],[],[["el-angel-guardian-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm120078","Vivir de noche","Live by Night",2016,"https://www.justwatch.com/ar/pelicula/vivir-de-noche",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm96086","Flipped","Flipped",2010,"https://www.justwatch.com/ar/pelicula/flipped",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1942852","Godzilla Minus Zero","ゴジラ-0.0",2026,"https://www.justwatch.com/ar/pelicula/godzilla-minus-zero",["2026-12-08","2026-12-09"],[],[],[["godzilla-minus-zero-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm85941","El efecto mariposa","The Butterfly Effect",2004,"https://www.justwatch.com/ar/pelicula/el-efecto-mariposa",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["nfx:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm349873","Joker","Joker",2019,"https://www.justwatch.com/ar/pelicula/joker",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[["joker-2019","HBO Max",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm23935","La casa del lago","The Lake House",2006,"https://www.justwatch.com/ar/pelicula/la-casa-del-lago",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mxx:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["la-casa-del-lago-2006","HBO Max",5]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm152956","Presunto inocente","Presumed Innocent",1990,"https://www.justwatch.com/ar/pelicula/presunto-inocente",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm70807","Soy leyenda","I Am Legend",2007,"https://www.justwatch.com/ar/pelicula/soy-leyenda",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["prv:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["soy-leyenda-2007","Prime Video",7]],"actualizada","soy-leyenda-2007"],
+    ["tm1072541","Todos lo hacen","Todos lo hacen",2022,"https://www.justwatch.com/ar/pelicula/todos-lo-hacen",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm405069","Expediente Warren: Obligado por el demonio","The Conjuring: The Devil Made Me Do It",2021,"https://www.justwatch.com/ar/pelicula/the-conjuring-the-devil-made-me-do-it",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mvp:ADS","mvp:FLATRATE","mxx:FLATRATE","itu:RENT","itu:BUY"],[["el-conjuro-3-el-diablo-me-obligo-a-hacerlo-2021","HBO Max",5]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm14388","La invasión de los ultracuerpos","Invasion of the Body Snatchers",1978,"https://www.justwatch.com/ar/pelicula/la-invasion-de-los-ultracuerpos",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm298080","Proyecto Rampage","Rampage",2018,"https://www.justwatch.com/ar/pelicula/proyecto-rampage",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm22736","Terroríficamente muertos","Evil Dead II",1987,"https://www.justwatch.com/ar/pelicula/terrorificamente-muertos",["2026-12-08","2026-12-09","2026-12-10"],[],["itu:RENT","itu:BUY"],[["terrorificamente-muertos-1987","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1422720","Hombre lobo","Wolf Man",2025,"https://www.justwatch.com/ar/pelicula/wolf-man",["2026-12-08"],[["2026-12-08","itu",["RENT","BUY"]],["2026-12-08","amz",["RENT","BUY"]]],["mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["wolf-man-2025","HBO Max",5]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm113430","Las aventuras de Priscilla, reina del desierto","The Adventures of Priscilla, Queen of the Desert",1994,"https://www.justwatch.com/ar/pelicula/las-aventuras-de-priscilla-reina-del-desierto",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","mbi:FLATRATE","amu:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm40988","Viaje al centro de la Tierra","Journey to the Center of the Earth",2008,"https://www.justwatch.com/ar/pelicula/viaje-al-centro-de-la-tierra",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mxx:FLATRATE","auc:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1899901","Shelter: El Protector","Shelter",2026,"https://www.justwatch.com/ar/pelicula/shelter-2026",["2026-12-08"],[],["prv:FLATRATE","itu:RENT","amz:RENT","amz:BUY","itu:BUY"],[["shelter-2026","Prime Video",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm49355","West Side Story (Amor sin barreras)","West Side Story",1961,"https://www.justwatch.com/ar/pelicula/west-side-story",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["west-side-story-1961","Prime Video",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm18835","Little Nicky","Little Nicky",2000,"https://www.justwatch.com/ar/pelicula/little-nicky",["2026-12-08"],[["2026-12-08","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["little-nicky-2000","HBO Max",2]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm460712","Súper empollonas","Booksmart",2019,"https://www.justwatch.com/ar/pelicula/super-empollonas",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","auc:FLATRATE","itu:RENT","amz:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1571386","Jamás habrá un final, Jeff Buckley","It's Never Over, Jeff Buckley",2025,"https://www.justwatch.com/ar/pelicula/its-never-over-jeff-buckley",["2026-12-08"],[],["mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm453854","Exit: Escape de Seúl","엑시트",2019,"https://www.justwatch.com/ar/pelicula/exit-egsiteu",["2026-12-08"],[],["mvp:FLATRATE","acd:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2859268","Strung","Strung",2026,"https://www.justwatch.com/ar/pelicula/strung",["2026-12-08"],[],["mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["strung-2026","Apple TV",4]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1356395","Cúbrete","Take Cover",2024,"https://www.justwatch.com/ar/pelicula/take-cover",["2026-12-08"],[["2026-12-08","app",["FLATRATE"]]],["nfx:FLATRATE","prv:FLATRATE","pmp:FLATRATE","app:FLATRATE","amz:RENT","amz:BUY","itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm472170","Tooth fairy","Tooth Fairy",2019,"https://www.justwatch.com/ar/pelicula/tooth-fairy",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm267392","Hatton Garden: The Heist","Hatton Garden: The Heist",2016,"https://www.justwatch.com/ar/pelicula/hatton-garden-the-heist",["2026-12-08"],[["2026-12-08","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","ptv:ADS","plx:ADS","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm246847","Al final del túnel","Al final del túnel",2016,"https://www.justwatch.com/ar/pelicula/al-final-del-tunel",["2026-12-08"],[["2026-12-08","amz",["RENT","BUY"]]],["mvp:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3017235","Resider","Resider",2026,"https://www.justwatch.com/ar/pelicula/resider",["2026-12-08"],[],["bsm:FLATRATE","bsm:FREE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1909080","Hijo de nadie","Fils de personne",2026,"https://www.justwatch.com/ar/pelicula/hijo-de-nadie",["2026-12-08"],[],["mvp:RENT","itu:RENT","itu:BUY"],[["hijo-de-nadie-2026","Apple TV",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm150052","Betibú","Betibú",2014,"https://www.justwatch.com/ar/pelicula/betibu",["2026-12-08"],[["2026-12-08","amz",["RENT","BUY"]]],["amz:RENT","amz:BUY","itu:BUY"],[["betibu-2014","Otras plataformas",5]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm201156","The Fantastical World of Hormones with Professor John Wass","The Fantastical World of Hormones with Professor John Wass",2014,"https://www.justwatch.com/ar/pelicula/the-fantastical-world-of-hormones-with-professor-john-wass",["2026-12-08"],[["2026-12-08","mgl",["FLATRATE"]]],["mgl:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm856896","Red Heaven","Red Heaven",2020,"https://www.justwatch.com/ar/pelicula/red-heaven",["2026-12-08"],[["2026-12-08","mgl",["FLATRATE"]]],["mgl:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm548410","The Worlds Most Famous Train","The Worlds Most Famous Train",2015,"https://www.justwatch.com/ar/pelicula/the-worlds-most-famous-train",["2026-12-08"],[["2026-12-08","mgl",["FLATRATE"]]],["mgl:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1563443","Awesomest Christmas Ever","Awesomest Christmas Ever",2024,"https://www.justwatch.com/ar/pelicula/awesomest-christmas-ever",["2026-12-08"],[],["fmz:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm856030","Stalled","Stalled",2013,"https://www.justwatch.com/ar/pelicula/stalled",["2026-12-08"],[],["bsm:FLATRATE","bsm:FREE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1614692","Explosiones en el Maratón de Boston: minuto a minuto","Boston Marathon Bombing: Minute by Minute",2025,"https://www.justwatch.com/ar/pelicula/explosiones-en-el-maraton-de-boston-minuto-a-minuto",["2026-12-08"],[["2026-12-08","mgl",["FLATRATE"]]],["mgl:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3047790","Mala by si ist","Mala by si ist",2026,"https://www.justwatch.com/ar/pelicula/mala-by-si-ist",["2026-12-08"],[],["bsm:FLATRATE","bsm:FREE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2961665","Once Upon a Mango Tree","Once Upon a Mango Tree",2026,"https://www.justwatch.com/ar/pelicula/once-upon-a-mango-tree",["2026-12-08"],[],["eve:RENT"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2893619","When Eyes Can't See...","When Eyes Can't See...",2026,"https://www.justwatch.com/ar/pelicula/when-eyes-cant-see",["2026-12-08"],[["2026-12-08","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2880727","En el corazón de la bestia","Heart of the Beast",2026,"https://www.justwatch.com/ar/pelicula/en-el-corazon-de-la-bestia",["2026-12-09"],[["2026-12-09","amz",["RENT","BUY"]]],["mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-corazon-de-la-bestia-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm305113","Dune","Dune",2021,"https://www.justwatch.com/ar/pelicula/dune-2021",["2026-12-09","2026-12-10"],[],["mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm167016","The Green Hornet (El Avispón Verde)","The Green Hornet",2011,"https://www.justwatch.com/ar/pelicula/the-green-hornet-el-avispon-verde",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm306248","La cordillera","La cordillera",2017,"https://www.justwatch.com/ar/pelicula/la-cordillera",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["la-cordillera-2017","HBO Max",5]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm3055787","Sing - El Boleto Más Codiciado","Sing: Holiday Dance-Off",2026,"https://www.justwatch.com/ar/pelicula/sing-holiday-dance-off",["2026-12-09"],[["2026-12-09","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm55284","El año que vivimos peligrosamente","The Year of Living Dangerously",1982,"https://www.justwatch.com/ar/pelicula/el-ano-que-vivimos-peligrosamente",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-ano-que-vivimos-peligrosamente-1982","Apple TV",7]],"actualizada","el-ano-que-vivimos-peligrosamente-1982"],
+    ["tm111075","Cuenta conmigo","Stand by Me",1986,"https://www.justwatch.com/ar/pelicula/cuenta-conmigo",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY"],[["stand-by-me-1986","Otras plataformas",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm939539","M3GAN","M3GAN",2022,"https://www.justwatch.com/ar/pelicula/m3gan",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm139700","Los tres reyes malos","The Night Before",2015,"https://www.justwatch.com/ar/pelicula/los-tres-reyes-malos",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm170315","La historia interminable","The NeverEnding Story",1984,"https://www.justwatch.com/ar/pelicula/la-historia-interminable",["2026-12-09"],[["2026-12-09","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["la-historia-sin-fin-1984","Apple TV",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm446260","The Immortal Wars: Resurgence","The Immortal Wars: Resurgence",2019,"https://www.justwatch.com/ar/pelicula/the-immortal-wars-resurgence",["2026-12-09"],[["2026-12-09","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","ptv:ADS","plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm135878","Al filo del mañana","Edge of Tomorrow",2014,"https://www.justwatch.com/ar/pelicula/al-filo-del-manana",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm181571","Zathura: Una aventura espacial","Zathura: A Space Adventure",2005,"https://www.justwatch.com/ar/pelicula/zathura-una-aventura-espacial",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm73142","Cowboy de medianoche","Midnight Cowboy",1969,"https://www.justwatch.com/ar/pelicula/cowboy-de-medianoche",["2026-12-09"],[["2026-12-09","prv",["FLATRATE"]]],["prv:FLATRATE","itu:RENT","amz:RENT","amz:BUY","itu:BUY"],[["midnight-cowboy-1969","Prime Video",7]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm129601","Cómo perder a un chico en 10 días","How to Lose a Guy in 10 Days",2003,"https://www.justwatch.com/ar/pelicula/como-perder-a-un-chico-en-10-dias",["2026-12-09"],[["2026-12-09","app",["FLATRATE"]]],["nfx:FLATRATE","pmp:FLATRATE","mvp:FLATRATE","app:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1173","Justicia para todos","...And Justice for All",1979,"https://www.justwatch.com/ar/pelicula/justicia-para-todos",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm88738","Closer. Llevados por el deseo","Closer",2004,"https://www.justwatch.com/ar/pelicula/closer",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm10270","Jumanji","Jumanji",1995,"https://www.justwatch.com/ar/pelicula/jumanji",["2026-12-09"],[],["nfx:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["jumanji-1995","HBO Max",6]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm174868","Take Shelter","Take Shelter",2011,"https://www.justwatch.com/ar/pelicula/take-shelter",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm112231","Embriagado de amor","Punch-Drunk Love",2002,"https://www.justwatch.com/ar/pelicula/embriagado-de-amor",["2026-12-09"],[],["aso:FLATRATE","itu:BUY","amz:BUY"],[["punch-drunk-love-2002","Apple TV",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm157843","Corazones de acero","Fury",2014,"https://www.justwatch.com/ar/pelicula/corazones-de-acero",["2026-12-09"],[],["mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["corazones-de-hierro-2014","HBO Max",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm79923","Saw. Juego macabro","Saw",2004,"https://www.justwatch.com/ar/pelicula/saw",["2026-12-09"],[],["mvp:FLATRATE","auc:FLATRATE","alg:FLATRATE","flp:FLATRATE","itu:RENT","itu:BUY"],[["saw-2004","Otras plataformas",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm97969","Mandíbulas 3","Lake Placid 3",2010,"https://www.justwatch.com/ar/pelicula/mandibulas-3",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm102740","Los otros dos","The Other Guys",2010,"https://www.justwatch.com/ar/pelicula/los-otros-dos",["2026-12-09"],[],["mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["los-otros-dos-2010","HBO Max",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm462495","Padre no hay más que uno","Padre no hay más que uno",2019,"https://www.justwatch.com/ar/pelicula/padre-no-hay-mas-que-uno",["2026-12-09"],[],["pmp:FLATRATE","mvp:FLATRATE","app:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm86355","50 primeras citas","50 First Dates",2004,"https://www.justwatch.com/ar/pelicula/50-primeras-citas",["2026-12-09"],[],["prv:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["50-first-dates-2004","Prime Video",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm43578","Las aventuras del Barón Munchausen","The Adventures of Baron Munchausen",1988,"https://www.justwatch.com/ar/pelicula/las-aventuras-del-baron-de-munchausen",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm107359","Abierto hasta el amanecer","From Dusk Till Dawn",1996,"https://www.justwatch.com/ar/pelicula/abierto-hasta-el-amanecer",["2026-12-09"],[["2026-12-09","amz",["RENT","BUY"]]],["nfx:FLATRATE","mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["from-dusk-till-dawn-1996","Netflix",8]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm190891","Sin Escape (Ganar o morir)","Nowhere to Run",1993,"https://www.justwatch.com/ar/pelicula/sin-escape-ganar-o-morir",["2026-12-09"],[],["nfx:FLATRATE","prv:FLATRATE","mvp:FLATRATE","aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm90864","Salidos de cuentas","Due Date",2010,"https://www.justwatch.com/ar/pelicula/salidos-de-cuentas",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["nfx:FLATRATE","mxx:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm855651","American Underdog","American Underdog",2021,"https://www.justwatch.com/ar/pelicula/american-underdog",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm367204","Asalto en la noche","Breaking In",2018,"https://www.justwatch.com/ar/pelicula/asalto-en-la-noche",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["nfx:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm79689","30 días de oscuridad","30 Days of Night",2007,"https://www.justwatch.com/ar/pelicula/30-dias-de-oscuridad",["2026-12-09"],[],["aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm33049","La boda de Rachel","Rachel Getting Married",2008,"https://www.justwatch.com/ar/pelicula/la-boda-de-rachel",["2026-12-09"],[],["nfx:FLATRATE","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["la-boda-de-rachel-2008","HBO Max",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm31194","The spirit - El espíritu","The Spirit",2008,"https://www.justwatch.com/ar/pelicula/the-spirit",["2026-12-09"],[],["mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm138954","El plan de Maggie","Maggie's Plan",2016,"https://www.justwatch.com/ar/pelicula/maggies-plan",["2026-12-09"],[],["aso:FLATRATE","amz:BUY","itu:BUY"],[["el-plan-de-maggie-2016","HBO Max",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm183790","Hostel","Hostel",2006,"https://www.justwatch.com/ar/pelicula/hostel",["2026-12-09"],[["2026-12-09","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:RENT","amz:BUY"],[["hostel-2005","Otras plataformas",6]],"actualizada","hostel-2005"],
+    ["tm115336","Karate Kid II, la historia continúa","The Karate Kid Part II",1986,"https://www.justwatch.com/ar/pelicula/karate-kid-ii-la-historia-continua",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["karate-kid-ii-la-historia-continua-1986","HBO Max",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm27967","Límite vertical","Vertical Limit",2000,"https://www.justwatch.com/ar/pelicula/limite-vertical",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm61521","Salto a la fama (Turn It Up)","Center Stage: Turn It Up",2008,"https://www.justwatch.com/ar/pelicula/salto-a-la-fama-turn-it-up",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm71831","Saw IV","Saw IV",2007,"https://www.justwatch.com/ar/pelicula/saw-iv",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","alg:FLATRATE","flp:FLATRATE","itu:RENT","itu:BUY"],[["saw-iv-2007","Otras plataformas",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm206701","Resucitado","Risen",2016,"https://www.justwatch.com/ar/pelicula/resucitado",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","avp:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm409630","Cafarnaúm","کفرناحوم",2018,"https://www.justwatch.com/ar/pelicula/cafarnaum",["2026-12-09"],[],["aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1461052","Tadeo Jones y La Lámpara Maravillosa","Tadeo Jones y La Lámpara Maravillosa",2026,"https://www.justwatch.com/ar/pelicula/tadeo-jones-y-la-lampara-maravillosa",["2026-12-09"],[["2026-12-09","itu",["RENT","BUY"]],["2026-12-09","amz",["RENT","BUY"]]],["mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["tadeo-el-explorador-y-la-lampara-maravillosa-2026","Otras plataformas",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm117157","Sólo tú","Only You",1994,"https://www.justwatch.com/ar/pelicula/solo-tu",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm177048","Niños grandes 2","Grown Ups 2",2013,"https://www.justwatch.com/ar/pelicula/ninos-grandes-2",["2026-12-09"],[],["mvp:FLATRATE","mvp:RENT","mxx:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[["grown-ups-2-2013","HBO Max",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm9323","Robert Rodriguez: Desperado","Desperado",1995,"https://www.justwatch.com/ar/pelicula/desperado",["2026-12-09"],[],["nfx:FLATRATE","mvp:RENT","mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm168656","Saw II","Saw II",2005,"https://www.justwatch.com/ar/pelicula/saw-ii",["2026-12-09"],[],["mvp:FLATRATE","auc:FLATRATE","alg:FLATRATE","flp:FLATRATE","itu:RENT","itu:BUY"],[["saw-ii-2005","Otras plataformas",6]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm187791","En la línea de fuego","In the Line of Fire",1993,"https://www.justwatch.com/ar/pelicula/en-la-linea-de-fuego",["2026-12-09"],[],["mxx:FLATRATE","aso:FLATRATE","itu:RENT","itu:BUY"],[["en-la-linea-de-fuego-1993","HBO Max",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm149543","El Exorcista III","The Exorcist III",1990,"https://www.justwatch.com/ar/pelicula/el-exorcista-iii",["2026-12-09"],[],["aso:FLATRATE","amz:RENT"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm179769","Red II","RED 2",2013,"https://www.justwatch.com/ar/pelicula/red-2",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","auc:FLATRATE","alg:FLATRATE","itu:RENT","itu:BUY"],[["red-2-2013","Apple TV",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm178375","Embrujada","Bewitched",2005,"https://www.justwatch.com/ar/pelicula/embrujada",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm21402","Casi famosos","Almost Famous",2000,"https://www.justwatch.com/ar/pelicula/casi-famosos",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["casi-famosos-2000","Apple TV",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm166628","Los pitufos 2","The Smurfs 2",2013,"https://www.justwatch.com/ar/pelicula/los-pitufos-2",["2026-12-09"],[],["nfx:FLATRATE","prv:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm937106","Golondrinas","Golondrinas",2020,"https://www.justwatch.com/ar/pelicula/golondrinas",["2026-12-09"],[["2026-12-09","cin",["FREE"]]],["cin:FREE"],[],"pendiente","Evento CINE.AR de modalidad FREE. Falta confirmar la oferta vigente en el servicio, además de score y auditoría de la ficha."],
+    ["tm42748","Repo! The Genetic Opera","Repo! The Genetic Opera",2008,"https://www.justwatch.com/ar/pelicula/repo-the-genetic-opera",["2026-12-09"],[],["alg:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm191989","Donnie Brasco","Donnie Brasco",1997,"https://www.justwatch.com/ar/pelicula/donnie-brasco",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["donnie-brasco-1997","Otras plataformas",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm310648","Pesadillas 2: Noche de Halloween","Goosebumps 2: Haunted Halloween",2018,"https://www.justwatch.com/ar/pelicula/pesadillas-2-noche-de-halloween",["2026-12-09"],[],["mvp:RENT","aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm207341","Elle: abuso y seducción","Elle",2016,"https://www.justwatch.com/ar/pelicula/elle",["2026-12-09"],[],["aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm266670","Desobediencia","Disobedience",2018,"https://www.justwatch.com/ar/pelicula/disobedience",["2026-12-09"],[],["mvp:RENT","aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm44204","Los cañones de Navarone","The Guns of Navarone",1961,"https://www.justwatch.com/ar/pelicula/los-canones-de-navarone",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm140986","Mira quién habla","Look Who's Talking",1989,"https://www.justwatch.com/ar/pelicula/mira-quien-habla",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm432161","La cabaña siniestra","The Lodge",2020,"https://www.justwatch.com/ar/pelicula/the-lodge",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["la-cabana-siniestra-2019","Apple TV",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm83884","Luna nueva","His Girl Friday",1940,"https://www.justwatch.com/ar/pelicula/luna-nueva",["2026-12-09"],[],["afx:FREE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm144649","Líbranos del mal","Deliver Us from Evil",2014,"https://www.justwatch.com/ar/pelicula/libranos-del-mal",["2026-12-09"],[],["mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm80098","Escalofríos","Wind Chill",2007,"https://www.justwatch.com/ar/pelicula/escalofrios-2007",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm172656","Sahara","Sahara",2005,"https://www.justwatch.com/ar/pelicula/sahara-2005",["2026-12-09"],[],["alg:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm24087","Saw III","Saw III",2006,"https://www.justwatch.com/ar/pelicula/saw-iii",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","auc:FLATRATE","alg:FLATRATE","flp:FLATRATE","itu:RENT","itu:BUY"],[["saw-iii-2006","Otras plataformas",6]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm353050","Hombres de negro IV. Internacional","Men in Black: International",2019,"https://www.justwatch.com/ar/pelicula/men-in-black-international",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm146729","Sin escrúpulos","No Good Deed",2014,"https://www.justwatch.com/ar/pelicula/sin-escrupulos",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm824476","La Mujer de Mi Marido","A Mulher do Meu Marido",2019,"https://www.justwatch.com/ar/pelicula/a-mulher-do-meu-marido",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm78189","La trampa del asesino","The Contractor",2007,"https://www.justwatch.com/ar/pelicula/la-trampa-del-asesino",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm431121","Enemigo Íntimo","Duverný neprítel",2018,"https://www.justwatch.com/ar/pelicula/enemigo-intimo",["2026-12-09"],[["2026-12-09","prv",["FLATRATE"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm460949","Escape Room 2: Mueres por salir","Escape Room: Tournament of Champions",2021,"https://www.justwatch.com/ar/pelicula/escape-room-tournament-of-champions",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm145156","Sex Tape. Algo pasa en la nube","Sex Tape",2014,"https://www.justwatch.com/ar/pelicula/sex-tape-algo-pasa-en-la-nube",["2026-12-09"],[],["mvp:ADS","mxx:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm189785","Sólo los tontos se enamoran","Fools Rush In",1997,"https://www.justwatch.com/ar/pelicula/solo-los-tontos-se-enamoran",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm983","Los viajes de Gulliver","The 3 Worlds of Gulliver",1960,"https://www.justwatch.com/ar/pelicula/los-viajes-de-gulliver-1960",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm83576","El vuelo de la ira","Flight of Fury",2007,"https://www.justwatch.com/ar/pelicula/el-vuelo-de-la-ira",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm26557","Saw V","Saw V",2008,"https://www.justwatch.com/ar/pelicula/saw-v",["2026-12-09"],[],["mvp:RENT","mvp:FLATRATE","alg:FLATRATE","flp:FLATRATE","itu:RENT","itu:BUY"],[["saw-v-2008","Otras plataformas",4]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm105201","Sucedió una noche","It Happened One Night",1934,"https://www.justwatch.com/ar/pelicula/sucedio-una-noche",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["it-happened-one-night-1934","Otras plataformas",9]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm156654","Teen's Confessions","Confissões de Adolescente",2014,"https://www.justwatch.com/ar/pelicula/confissoes-de-adolescente",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm208405","Bloodshot","Bloodshot",2020,"https://www.justwatch.com/ar/pelicula/bloodshot",["2026-12-09"],[],["mvp:RENT","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm111045","Triple X","xXx",2002,"https://www.justwatch.com/ar/pelicula/xxx",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm86264","Una canción del pasado","A Love Song for Bobby Long",2004,"https://www.justwatch.com/ar/pelicula/una-cancion-del-pasado",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm91973","Ike: desembarco en Normandía","Ike: Countdown to D-Day",2004,"https://www.justwatch.com/ar/pelicula/ike-desembarco-en-normandia",["2026-12-09"],[],["aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm110042","El Crimen del Padre Amaro","El crimen del padre Amaro",2002,"https://www.justwatch.com/ar/pelicula/el-crimen-del-padre-amaro",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm111980","Un loco a domicilio","The Cable Guy",1996,"https://www.justwatch.com/ar/pelicula/un-loco-a-domicilio",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-insoportable-1996","Apple TV",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm146814","Saw VI","Saw VI",2009,"https://www.justwatch.com/ar/pelicula/saw-vi",["2026-12-09"],[],["mvp:FLATRATE","mvp:RENT","alg:FLATRATE","flp:FLATRATE"],[["saw-vi-2009","Otras plataformas",6]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm153107","Furia ciega","Blind Fury",1989,"https://www.justwatch.com/ar/pelicula/furia-ciega",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm159998","Los juegos del resacón (Resaca mortal)","The Hungover Games",2014,"https://www.justwatch.com/ar/pelicula/los-juegos-del-resacon-resaca-mortal",["2026-12-09"],[],["aso:FLATRATE","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1507615","Hannah Berner: We Ride at Dawn","Hannah Berner: We Ride at Dawn",2024,"https://www.justwatch.com/ar/pelicula/hannah-berner-we-ride-at-dawn",["2026-12-09"],[["2026-12-09","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm176229","Una bala en la oscuridad","Ricochet",2011,"https://www.justwatch.com/ar/pelicula/una-bala-en-la-oscuridad",["2026-12-09"],[],["alg:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1104486","Padre no hay más que uno 2. La llegada de la suegra","Padre no hay más que uno 2: La llegada de la suegra",2020,"https://www.justwatch.com/ar/pelicula/padre-no-hay-mas-que-uno-2",["2026-12-09"],[],["pmp:FLATRATE","mvp:RENT","mvp:FLATRATE","app:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1101878","Honey Girls","Honey Girls",2021,"https://www.justwatch.com/ar/pelicula/honey-girls-2021",["2026-12-09"],[["2026-12-09","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1533923","Ghost Train","괴기열차",2025,"https://www.justwatch.com/ar/pelicula/tren-fantasma",["2026-12-09"],[],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm187962","La aflicción","Afflicted",2013,"https://www.justwatch.com/ar/pelicula/afflicted",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm109108","Al límite del riesgo","Maximum Risk",1996,"https://www.justwatch.com/ar/pelicula/al-limite-del-riesgo",["2026-12-09"],[],["prv:FLATRATE","mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm94638","Locos de remate","Stir Crazy",1980,"https://www.justwatch.com/ar/pelicula/locos-de-remate",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm174331","Sheena, reina de la selva","Sheena",1984,"https://www.justwatch.com/ar/pelicula/sheena-reina-de-la-selva",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm80688","Frankenfish: la criatura del pantano","Frankenfish",2004,"https://www.justwatch.com/ar/pelicula/frankenfish-la-criatura-del-pantano",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm35310","Mandíbulas 4: El capítulo final","Lake Placid: The Final Chapter",2013,"https://www.justwatch.com/ar/pelicula/mandibulas-4-el-capitulo-final",["2026-12-09"],[],["aso:FLATRATE","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm171804","Marcados para morir","The Hit List",2011,"https://www.justwatch.com/ar/pelicula/marcados-para-morir",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm404821","Swing","Swing",2018,"https://www.justwatch.com/ar/pelicula/swing",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm112750","Vampiros: Los muertos","Vampires: Los Muertos",2002,"https://www.justwatch.com/ar/pelicula/vampiros-los-muertos",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm994974","MexZombies","MexZombies",2022,"https://www.justwatch.com/ar/pelicula/mexzombies",["2026-12-09"],[["2026-12-09","vix",["ADS"]]],["prv:FLATRATE","vix:ADS","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm364764","La Leyenda del Charro Negro","La leyenda del Charro Negro",2018,"https://www.justwatch.com/ar/pelicula/la-leyenda-del-charro-negro",["2026-12-09","2026-12-11"],[["2026-12-11","itu",["RENT","BUY"]],["2026-12-11","amz",["RENT","BUY"]],["2026-12-09","avp",["FLATRATE"]]],["nfx:FLATRATE","avp:FLATRATE","amz:RENT","itu:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm827107","El sonido del metal","Sound of Metal",2020,"https://www.justwatch.com/ar/pelicula/sound-of-metal",["2026-12-09"],[],["prv:FLATRATE","mvp:RENT","mvp:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[["el-sonido-del-metal-2019","Prime Video",7]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm62516","CJ7","長江七號",2008,"https://www.justwatch.com/ar/pelicula/cj7",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2925978","La última entrega","The Florist",2026,"https://www.justwatch.com/ar/pelicula/flores-para-un-asesino",["2026-12-09","2026-12-10"],[],[],[["la-ultima-entrega-2026","Cine",5]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm189823","Serpico","Serpico",1973,"https://www.justwatch.com/ar/pelicula/serpico",["2026-12-09"],[],["nfx:FLATRATE","aso:FLATRATE"],[["serpico-1973","Netflix",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm322666","Toda una vida en un año","Life in a Year",2020,"https://www.justwatch.com/ar/pelicula/toda-una-vida-en-un-ano",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm814887","Dedicada a mi ex","Dedicada a mi Ex",2019,"https://www.justwatch.com/ar/pelicula/dedicada-a-mi-ex",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm360144","La quietud","La quietud",2018,"https://www.justwatch.com/ar/pelicula/la-quietud",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm465793","Los adoptantes","Los adoptantes",2019,"https://www.justwatch.com/ar/pelicula/los-adoptantes",["2026-12-09"],[],["mvp:RENT","cin:FREE","aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm138153","Diario de una chica adolescente","The Diary of a Teenage Girl",2015,"https://www.justwatch.com/ar/pelicula/the-diary-of-a-teenage-girl",["2026-12-09"],[],["aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm77094","Campo de regatas","Jesse Stone: Sea Change",2007,"https://www.justwatch.com/ar/pelicula/campo-de-regatas",["2026-12-09"],[],["aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm240902","The Duelist","Дуэлянт",2016,"https://www.justwatch.com/ar/pelicula/the-duelist",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm97551","Stomp the Yard 2: El regreso","Stomp the Yard 2: Homecoming",2010,"https://www.justwatch.com/ar/pelicula/ritmo-salvaje-2-el-regreso",["2026-12-09"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm66606","La guardaespaldas","First Daughter",1999,"https://www.justwatch.com/ar/pelicula/la-guardaespaldas",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm903321","Stem Cell","Stem Cell",2021,"https://www.justwatch.com/ar/pelicula/stem-cell-2021",["2026-12-09"],[["2026-12-09","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm164964","The Gospel","The Gospel",2005,"https://www.justwatch.com/ar/pelicula/the-gospel",["2026-12-09"],[],["aso:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm228751","Se ha cocinado un crimen. El misterio del pudin de ciruela","Murder, She Baked: A Plum Pudding Mystery",2015,"https://www.justwatch.com/ar/pelicula/murder-she-baked-a-plum-pudding-murder-mystery",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1237793","Mirreyes contra Godínez 2: El retiro","Mirreyes contra Godínez 2: El retiro",2022,"https://www.justwatch.com/ar/pelicula/mirreyes-contra-godinez-2",["2026-12-09"],[["2026-12-09","vix",["FLATRATE"]]],["prv:FLATRATE","vix:FLATRATE","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm140073","La Maldicion del Pantano","Snakehead Swamp",2014,"https://www.justwatch.com/ar/pelicula/la-maldicion-del-pantano",["2026-12-09"],[],["aso:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1333670","Bendita Suegra","Bendita Suegra",2023,"https://www.justwatch.com/ar/pelicula/bendita-suegra",["2026-12-09"],[["2026-12-09","vix",["FLATRATE","ADS"]]],["vix:FLATRATE","vix:ADS","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1258479","La banda presidencial","La banda presidencial",2022,"https://www.justwatch.com/ar/pelicula/la-banda-presidencial",["2026-12-09"],[["2026-12-09","vix",["FLATRATE"]]],["vix:FLATRATE","avp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm159330","COISA MAIS LINDA","Coisa Mais Linda - Histórias e Casos da Bossa Nova",2005,"https://www.justwatch.com/ar/pelicula/coisa-mais-linda-historias-e-casos-da-bossa-nova",["2026-12-09"],[],["aso:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1572465","Clayface","Clayface",2026,"https://www.justwatch.com/ar/pelicula/clayface",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["amz:RENT","amz:BUY","itu:RENT","itu:BUY"],[["clayface-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1562625","Verity. La sombra de un engaño","Verity",2026,"https://www.justwatch.com/ar/pelicula/verity",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["mvp:RENT","mpa:FLATRATE","mgp:FLATRATE","itu:RENT","amz:RENT","amz:BUY","itu:BUY"],[["verity-la-sombra-de-un-engano-2026","Prime Video",6]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2869846","Territorio salvaje","The Get Out",2026,"https://www.justwatch.com/ar/pelicula/el-ultimo-gran-golpe",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["pmp:FLATRATE","mvp:FLATRATE","app:FLATRATE","amz:RENT","itu:RENT","itu:BUY","amz:BUY"],[["el-ultimo-gran-golpe-2026","Paramount Plus",5]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm87233","¡Qué bello es vivir!","It's a Wonderful Life",1946,"https://www.justwatch.com/ar/pelicula/que-bello-es-vivir",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["mvp:FLATRATE","mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["que-bello-es-vivir-1946","Apple TV",9]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1866265","El precio de la red","The Social Reckoning",2026,"https://www.justwatch.com/ar/pelicula/the-social-reckoning",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-poder-de-la-red-2026","Otras plataformas",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1677911","Una noche al año","One Night Only",2026,"https://www.justwatch.com/ar/pelicula/una-noche-al-ano",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["solo-por-una-noche-2026","Otras plataformas",5]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm129484","Elf","Elf",2003,"https://www.justwatch.com/ar/pelicula/elf",["2026-12-10"],[],["nfx:FLATRATE","prv:FLATRATE","dnp:FLATRATE","mvp:RENT","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["elf-2003","Prime Video",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm305149","Al otro lado de la ley","Dragged Across Concrete",2019,"https://www.justwatch.com/ar/pelicula/dragged-across-concrete",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","dia:FLATRATE","itu:RENT","amz:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm855028","Ámsterdam","Amsterdam",2022,"https://www.justwatch.com/ar/pelicula/amsterdam",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE"],[["amsterdam-2022","Otras plataformas",5]],"actualizada","amsterdam-2022"],
+    ["tm1471363","Oh, Canada","Oh, Canada",2024,"https://www.justwatch.com/ar/pelicula/oh-canada",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm523630","Super Mario Bros: La película","The Super Mario Bros. Movie",2023,"https://www.justwatch.com/ar/pelicula/super-mario-bros-the-movie",["2026-12-10"],[],["mvp:RENT","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["the-super-mario-bros-movie-2023","Netflix",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1575425","A pesar de ti","Regretting You",2025,"https://www.justwatch.com/ar/pelicula/regretting-you",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["nfx:FLATRATE","amz:RENT","amz:BUY","itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm133151","Krampus: Maldita Navidad","Krampus",2015,"https://www.justwatch.com/ar/pelicula/krampus-maldita-navidad",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE","mvp:RENT","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm157099","Interestellar","Interstellar",2014,"https://www.justwatch.com/ar/pelicula/interstelar",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["interstellar-2014","Prime Video",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm1591339","Aniquilación","Onslaught",2026,"https://www.justwatch.com/ar/pelicula/onslaught",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["aniquilacion-2026","Otras plataformas",6]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1632881","Prácticamente magia 2","Practical Magic 2",2026,"https://www.justwatch.com/ar/pelicula/hechizo-de-amor-2",["2026-12-10","2026-12-11"],[["2026-12-11","mxx",["FLATRATE"]],["2026-12-10","amz",["RENT","BUY"]]],["mvp:RENT","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["hechizo-de-amor-la-magia-continua-2026","Apple TV",8]],"actualizada","hechizo-de-amor-la-magia-continua-2026"],
+    ["tm28142","Gladiator (El gladiador)","Gladiator",2000,"https://www.justwatch.com/ar/pelicula/gladiator-2000",["2026-12-10"],[],["mvp:RENT","mvp:FLATRATE","mvp:ADS","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["gladiator-2000","Otras plataformas",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm22747","El truco final (El prestigio)","The Prestige",2006,"https://www.justwatch.com/ar/pelicula/el-truco-final-el-prestigio",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["the-prestige-2006","Apple TV",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1276580","Las Chicas no Lloran","Le ragazze non piangono",2022,"https://www.justwatch.com/ar/pelicula/las-chicas-no-lloran",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1398","Un puente lejano","A Bridge Too Far",1977,"https://www.justwatch.com/ar/pelicula/un-puente-lejano",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm150976","Misery","Misery",1990,"https://www.justwatch.com/ar/pelicula/misery",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"alta","misery-1990"],
+    ["tm49210","Están vivos","They Live",1988,"https://www.justwatch.com/ar/pelicula/estan-vivos",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["estan-vivos-1988","Apple TV",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3038986","Permafrost","Permafrost",2026,"https://www.justwatch.com/ar/pelicula/permafrost-2026",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","En Netflix. Audiencia sin valor en JustWatch. El 98% en /m/permafrost pertenece a otra obra; la ficha pertinente es /m/permafrost_2026."],
+    ["tm1358394","F1 la película","F1",2025,"https://www.justwatch.com/ar/pelicula/f1",["2026-12-10"],[["2026-12-10","amz",["BUY"]]],["atp:FLATRATE","avl:FLATRATE","amz:BUY","itu:BUY"],[["f1-the-movie-2025","Apple TV",8]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm149126","Un santa no tan santo","Bad Santa",2003,"https://www.justwatch.com/ar/pelicula/bad-santa",["2026-12-10"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm162904","Episodio 50","Episode 50",2011,"https://www.justwatch.com/ar/pelicula/episodio-50",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1864911","Virtuosas","Virtuosas",2026,"https://www.justwatch.com/ar/pelicula/virtuosas",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"alta","virtuosas-2025"],
+    ["tm84374","Cabeza de muerte (Fungus Mortalitas)","Shrooms",2007,"https://www.justwatch.com/ar/pelicula/cabeza-de-muerte-fungus-mortalitas",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","bsm:FREE","bsm:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1304852","Sira","Sira",2023,"https://www.justwatch.com/ar/pelicula/sira",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm319412","Amos del Universo","Masters of the Universe",2026,"https://www.justwatch.com/ar/pelicula/masters-of-the-universe",["2026-12-10"],[["2026-12-10","itu",["BUY"]],["2026-12-10","amz",["BUY"]]],["prv:FLATRATE","amz:BUY","itu:BUY"],[["amos-del-universo-2026","Prime Video",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm61366","El príncipe de Egipto","The Prince of Egypt",1998,"https://www.justwatch.com/ar/pelicula/el-principe-de-egipto",["2026-12-10"],[],["mvp:RENT","mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-principe-de-egipto-1998","Disney Plus",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm123418","Instinto básico","Basic Instinct",1992,"https://www.justwatch.com/ar/pelicula/instinto-basico",["2026-12-10"],[["2026-12-10","amz",["BUY"]]],["flp:FLATRATE","itu:RENT","amz:BUY","itu:BUY"],[["instinto-basico-1992","Apple TV",8]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm168248","Generation P","Generation П",2011,"https://www.justwatch.com/ar/pelicula/generation-p",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm501831","Lo terrenal","Bouma",1989,"https://www.justwatch.com/ar/pelicula/lo-terrenal",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm141879","El secreto de los McCann","Secondhand Lions",2003,"https://www.justwatch.com/ar/pelicula/el-secreto-de-los-mccann",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm14146","Asesino implacable","Get Carter",1971,"https://www.justwatch.com/ar/pelicula/asesino-implacable",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm105629","Austin Powers en Miembro de Oro","Austin Powers in Goldmember",2002,"https://www.justwatch.com/ar/pelicula/austin-powers-en-miembro-de-oro",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1283787","Las Pistas de Navidad","An Eclectic Christmas",2022,"https://www.justwatch.com/ar/pelicula/las-pistas-de-navidad",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2959245","Noche estrellada: ruido marrón para un sueño profundo","Starry Night",2026,"https://www.justwatch.com/ar/pelicula/noche-estrellada-ruido-marron-para-un-sueno-profundo",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2966386","Nayyi Navelli","नय्यी नवेल्ली",2026,"https://www.justwatch.com/ar/pelicula/nayyi-navelli",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm105127","Una jaula de grillos","The Birdcage",1996,"https://www.justwatch.com/ar/pelicula/una-jaula-de-grillos",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1399134","Elijo creer","Elijo creer",2023,"https://www.justwatch.com/ar/pelicula/elijo-creer",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1246598","Huida de Kabul","Escape from Kabul",2021,"https://www.justwatch.com/ar/pelicula/escape-from-kabul",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm42167","Contacto sangriento","Bloodsport",1988,"https://www.justwatch.com/ar/pelicula/contacto-sangriento",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm39888","El caballero oscuro: La leyenda renace","The Dark Knight Rises",2012,"https://www.justwatch.com/ar/pelicula/el-caballero-oscuro-la-leyenda-renace",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["mvp:RENT","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["the-dark-knight-rises-2012","HBO Max",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm11990","Hackers, piratas informáticos","Hackers",1995,"https://www.justwatch.com/ar/pelicula/hackers-piratas-informaticos",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1960383","Supervivenc.IA","DRAGN",2026,"https://www.justwatch.com/ar/pelicula/supervivenc-ia",["2026-12-10"],[],["alo:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm490913","La mensajera","The Courier",2019,"https://www.justwatch.com/ar/pelicula/el-mensajero-2019",["2026-12-10"],[["2026-12-10","pmp",["FLATRATE"]],["2026-12-10","app",["FLATRATE"]]],["pmp:FLATRATE","apz:FLATRATE","ape:FLATRATE","app:FLATRATE"],[],"pendiente","Paramount+ directo aparece en el barrido; la ficha indexada AR y FlickFinder muestran los canales Adrenalina Pura. Falta confirmación directa de Paramount+."],
+    ["tm2900769","10 Good Men","10 Good Men",2026,"https://www.justwatch.com/ar/pelicula/10-good-men",["2026-12-10","2026-12-11"],[["2026-12-10","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm993076","Wonka","Wonka",2023,"https://www.justwatch.com/ar/pelicula/wonka",["2026-12-10"],[],["mvp:FLATRATE","mxx:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["wonka-2023","HBO Max",8]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm120551","Inferno","Inferno",2016,"https://www.justwatch.com/ar/pelicula/inferno",["2026-12-10"],[],["mvp:RENT","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm218129","Jack Reacher: Nunca vuelvas atrás","Jack Reacher: Never Go Back",2016,"https://www.justwatch.com/ar/pelicula/jack-reacher-never-go-back",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]],["2026-12-10","app",["FLATRATE"]]],["pmp:FLATRATE","mvp:FLATRATE","mvp:RENT","app:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["jack-reacher-nunca-vuelvas-atras-2016","Paramount Plus",5]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1366730","La leyenda del inmortal","Dovbush",2023,"https://www.justwatch.com/ar/pelicula/dovbush",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm122429","Cuatro bodas y un funeral","Four Weddings and a Funeral",1994,"https://www.justwatch.com/ar/pelicula/cuatro-bodas-y-un-funeral",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2986727","Grandmasters","Grandmasters",2026,"https://www.justwatch.com/ar/pelicula/grandmasters",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1322774","Jules","Jules",2023,"https://www.justwatch.com/ar/pelicula/jules",["2026-12-10"],[],["flp:FLATRATE","amz:RENT","amz:BUY","itu:RENT","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1931448","Ballena asesina","Killer Whale",2026,"https://www.justwatch.com/ar/pelicula/ballena-asesina",["2026-12-10"],[],["alo:FLATRATE"],[["ballena-asesina-2026","Apple TV",5]],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm182660","Toaru Majutsu no Index: Endymion no Kiseki","劇場版 とある魔術の禁書目録 -エンデュミオンの奇蹟-",2013,"https://www.justwatch.com/ar/pelicula/toaru-majutsu-no-index-endymion-no-kiseki",["2026-12-10"],[["2026-12-10","cru",["FLATRATE"]]],["cru:FLATRATE","cra:FLATRATE"],[],"pendiente","Detección Crunchyroll directa del 10; la ficha oficial consultada indica publicación de 2017 y el anuncio histórico delimita EE.UU. y Canadá. Falta confirmación de esta llegada en AR."],
+    ["tm1656376","Las chicas solo quieren venganza","Find Your Friends",2026,"https://www.justwatch.com/ar/pelicula/find-your-friends",["2026-12-10"],[],["flp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1212753","Una nueva historia de Navidad","A Christmas Story Christmas",2022,"https://www.justwatch.com/ar/pelicula/a-christmas-story-christmas",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm92165","Reencarnación","Birth",2004,"https://www.justwatch.com/ar/pelicula/reencarnacion",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mxx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1241242","Bajo terapia","Bajo terapia",2023,"https://www.justwatch.com/ar/pelicula/bajo-terapia",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm28487","A tiro limpio","Pistol Whipped",2008,"https://www.justwatch.com/ar/pelicula/a-tiro-limpio",["2026-12-10"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1581576","G20","G20",2025,"https://www.justwatch.com/ar/pelicula/g20",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["g20-2025","Prime Video",3]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm864011","Jayeshbhai Jordaar","जयेशभाई जोरदार",2022,"https://www.justwatch.com/ar/pelicula/jayeshbhai-jordaar",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1172888","El padre de la novia","Father of the Bride",2022,"https://www.justwatch.com/ar/pelicula/the-father-of-the-bride",["2026-12-10"],[["2026-12-10","mxx",["FLATRATE"]]],["mxx:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm83182","Welcome to Paradise","Welcome to Paradise",2007,"https://www.justwatch.com/ar/pelicula/welcome-to-paradise",["2026-12-10"],[],["jfb:FREE","fmz:ADS"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm36991","¡Vaya vacaciones!","RV",2006,"https://www.justwatch.com/ar/pelicula/vaya-vacaciones",["2026-12-10"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm824391","The Huntress: Rune of the Dead","The Huntress: Rune of the Dead",2019,"https://www.justwatch.com/ar/pelicula/the-huntress-rune-of-the-dead",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","mvp:FLATRATE","plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm93027","You Got Served","You Got Served",2004,"https://www.justwatch.com/ar/pelicula/you-got-served",["2026-12-10"],[],["mvp:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm69103","Barbie: La princesa y la cantante","Barbie: The Princess & the Popstar",2012,"https://www.justwatch.com/ar/pelicula/barbie-la-princesa-y-la-cantante",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm21603","Boss","బాస్",2006,"https://www.justwatch.com/ar/pelicula/boss-2006",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1022953","El Racismo y los Estados Unidos","Who We Are: A Chronicle of Racism in America",2022,"https://www.justwatch.com/ar/pelicula/who-we-are-a-chronicle-of-racism-in-america",["2026-12-10"],[["2026-12-10","amz",["BUY"]]],["amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm79535","Flash Point","導火線",2007,"https://www.justwatch.com/ar/pelicula/flash-point",["2026-12-10","2026-12-11"],[["2026-12-11","prv",["FLATRATE"]],["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm170353","Beethoven: Aventura de navidad","Beethoven's Christmas Adventure",2011,"https://www.justwatch.com/ar/pelicula/beethoven-aventura-de-navidad",["2026-12-10"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm826479","El último Vermeer","The Last Vermeer",2019,"https://www.justwatch.com/ar/pelicula/the-last-vermeer",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["mvp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm104268","Country Strong","Country Strong",2010,"https://www.justwatch.com/ar/pelicula/country-strong",["2026-12-10"],[],["ptv:ADS","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm41483","Llámame Santa Claus","Call Me Claus",2001,"https://www.justwatch.com/ar/pelicula/llamame-santa-claus",["2026-12-10"],[],["aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1974484","Fall 2: Deadpoint","Fall 2: Deadpoint",2026,"https://www.justwatch.com/ar/pelicula/vertigo-2-punto-muerto",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:BUY","amz:BUY"],[["vertigo-2-punto-muerto-2026","Otras plataformas",6]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm244188","Zombieland: Mata y remata","Zombieland: Double Tap",2019,"https://www.justwatch.com/ar/pelicula/zombieland-mata-y-remata",["2026-12-10"],[],["prv:FLATRATE","mvp:RENT","mvp:ADS","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm36266","María Antonieta","Marie Antoinette",2006,"https://www.justwatch.com/ar/pelicula/maria-antonieta",["2026-12-10"],[],["aso:FLATRATE","flp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm2712230","Transacción peligrosa 3","The Gentleman Thief",2026,"https://www.justwatch.com/ar/pelicula/transaccion-peligrosa-3",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2978537","Barbie en el Cascanueces","Barbie in the Nutcracker",2026,"https://www.justwatch.com/ar/pelicula/barbie-in-the-nutcracker",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["nfx:FLATRATE","prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2954071","El Becario","인턴",2026,"https://www.justwatch.com/ar/pelicula/el-becario-2026",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm240881","Piensa En Mí","Gondolj rám",2016,"https://www.justwatch.com/ar/pelicula/piensa-en-mi-2016",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm55874","Eduruleni Manishi","ఎదురులేని మనిషి",2001,"https://www.justwatch.com/ar/pelicula/eduruleni-manishi",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1978671","Cuatro Hombres y un Destino","Winterset",2025,"https://www.justwatch.com/ar/pelicula/cuatro-hombres-y-un-destino",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1263375","The Golden Voice","The Golden Voice",2025,"https://www.justwatch.com/ar/pelicula/the-golden-voice",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm920008","La jugada ganadora","Odd Man Rush",2020,"https://www.justwatch.com/ar/pelicula/odd-man-rush",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]]],["prv:FLATRATE","alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2931914","Kyma: La onda misteriosa","Kyma, l'onde mystérieuse",2026,"https://www.justwatch.com/ar/pelicula/kyma-la-onda-misteriosa",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm354397","Raju Gari Gadhi 2","రాజు గారి గది 2",2017,"https://www.justwatch.com/ar/pelicula/raaju-gaari-gdi-2",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE","mvp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm218900","Xibalba","Xibalba",2017,"https://www.justwatch.com/ar/pelicula/xibalba",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm366290","Hello Brother","హలో బ్రదర్",1994,"https://www.justwatch.com/ar/pelicula/hello-brother-1994",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1490489","La Niña de Tela","Девка-баба: Кукла-чародейка",2025,"https://www.justwatch.com/ar/pelicula/la-nina-de-tela",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm180120","Bestias del fondo del mar","Beast of the Bering Sea",2013,"https://www.justwatch.com/ar/pelicula/bestias-del-fondo-del-mar",["2026-12-10"],[],["aso:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm306147","Baronesa","Baronesa",2018,"https://www.justwatch.com/ar/pelicula/baronesa",["2026-12-10"],[],["trs:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1404705","Sacrificio en el Himalaya","अंतिम संस्कार",2023,"https://www.justwatch.com/ar/pelicula/sacrificio-en-el-himalaya",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1420293","Chick Flick","Chick Flick",2023,"https://www.justwatch.com/ar/pelicula/chick-flick",["2026-12-10"],[],["alo:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm1666628","Until We Talk (Subtitulada)","Until We Talk",2025,"https://www.justwatch.com/ar/pelicula/until-we-talk-subtitulada",["2026-12-10"],[["2026-12-10","itu",["BUY"]]],["itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm161275","Cocaine Cowboys Reloaded","Cocaine Cowboys: Reloaded",2014,"https://www.justwatch.com/ar/pelicula/cocaine-cowboys-reloaded",["2026-12-10"],[],["mvp:FLATRATE","acd:FLATRATE"],[],"pendiente","La detección global no fija una fecha de incorporación por proveedor."],
+    ["tm178779","Cachorros al rescate","Step Dogs",2013,"https://www.justwatch.com/ar/pelicula/cachorros-al-rescate",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["run:ADS","amz:RENT","itu:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm326358","Oro Nazi en Argentina","Oro Nazi en Argentina",2005,"https://www.justwatch.com/ar/pelicula/oro-nazi-en-argentina",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["run:ADS","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm826107","El milagro de la ruta 34","Miracle on Highway 34",2020,"https://www.justwatch.com/ar/pelicula/el-milagro-de-la-ruta-34",["2026-12-10"],[["2026-12-10","prv",["FLATRATE"]],["2026-12-10","itu",["RENT","BUY"]]],["prv:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm819200","Les Abîmés","Les abîmés",2022,"https://www.justwatch.com/ar/pelicula/les-abimes",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1017867","Hermosas y Letales","The Squad",2023,"https://www.justwatch.com/ar/pelicula/hermosas-y-letales",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3030997","Navidad mágica en el campo","A Country Christmas Wish",2026,"https://www.justwatch.com/ar/pelicula/navidad-magica-en-el-campo",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1322563","Millones a la vista","Saving for the Day",2023,"https://www.justwatch.com/ar/pelicula/millones-a-la-vista-2023",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]]],["itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1107918","Visitas en la Nieve","གཅིག་དང་བཞི།",2023,"https://www.justwatch.com/ar/pelicula/visitas-en-la-nieve",["2026-12-10"],[["2026-12-10","itu",["RENT","BUY"]],["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2957948","Life After You","Life After You",2026,"https://www.justwatch.com/ar/pelicula/life-after-you-2026",["2026-12-10"],[["2026-12-10","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1549078","La Mujer de Rosa","פינק ליידי",2024,"https://www.justwatch.com/ar/pelicula/la-mujer-de-rosa",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["alo:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm596988","The Wedge","The Wedge",2012,"https://www.justwatch.com/ar/pelicula/the-wedge",["2026-12-10"],[["2026-12-10","plx",["ADS"]]],["plx:ADS"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1149628","Millones a la Vista","Saving for the Day",2025,"https://www.justwatch.com/ar/pelicula/millones-a-la-vista",["2026-12-10"],[["2026-12-10","amz",["RENT","BUY"]]],["amz:RENT","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3023501","El Angel Guardian","El Angel Guardian",2025,"https://www.justwatch.com/ar/pelicula/el-angel-guardian-2025",["2026-12-10"],[],[],[["el-angel-guardian-2026","Cine",8]],"fuera de alcance","Ficha con Cine. Sin evento semanal de suscripción/gratuidad corroborado en este barrido; salas excluidas."],
+    ["tm1899899","Batman: Knightfall - Part 1: Knightfall","Batman: Knightfall - Part 1: Knightfall",2026,"https://www.justwatch.com/ar/pelicula/batman-knightfall-part-1-knightfall",["2026-12-11"],[["2026-12-11","mxx",["FLATRATE"]]],["mvp:RENT","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["batman-knightfall-part-1-knightfall-2026","Apple TV",5]],"actualizada","batman-knightfall-part-1-knightfall-2026"],
+    ["tm440666","La Navidad pasada","Last Christmas",2019,"https://www.justwatch.com/ar/pelicula/ultimas-navidades",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE","prv:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","aso:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2967403","Un mal día","Bad Day",2026,"https://www.justwatch.com/ar/pelicula/un-mal-dia",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Estreno confirmado en Netflix AR. RT sin datos y JustWatch sin IMDb; reseña de The Guardian disponible. Faltó verificar todo el reparto clave que en TMDB figura sin personaje, además de terminar el cotejo del score."],
+    ["tm2979070","Escondida en mi cabeza","Escondida en mi cabeza",2026,"https://www.justwatch.com/ar/pelicula/escondida-en-mi-cabeza",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[["escondida-en-mi-cabeza-2026","Otras plataformas",5]],"actualizada","escondida-en-mi-cabeza-2026"],
+    ["tm1636059","El árbol muy muy lejano","The Magic Faraway Tree",2026,"https://www.justwatch.com/ar/pelicula/el-arbol-muy-muy-lejano",["2026-12-11"],[["2026-12-11","prv",["FLATRATE"]]],["prv:FLATRATE","itu:RENT","amz:RENT","amz:BUY","itu:BUY"],[["el-arbol-magico-2026","Otras plataformas",8]],"actualizada","el-arbol-magico-2026"],
+    ["tm3018613","En nombre de otro","En nombre de otro",2026,"https://www.justwatch.com/ar/pelicula/en-nombre-de-otro",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Estreno de Netflix del 11. RT y JustWatch sin score de audiencia numérico al corte y reparto de TMDB sin nombres de personaje."],
+    ["tm1650452","El especialista","ปัง",2025,"https://www.justwatch.com/ar/pelicula/el-especialista-2025",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm856949","La patrulla canina: La película","PAW Patrol: The Movie",2021,"https://www.justwatch.com/ar/pelicula/paw-patrol-the-movie",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE","dnp:FLATRATE","pmp:FLATRATE","mvp:RENT","mvp:FLATRATE","app:FLATRATE","auc:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1126399","El viejo oeste","The Old Way",2023,"https://www.justwatch.com/ar/pelicula/the-old-way",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1000711","La ciudad perdida","The Lost City",2022,"https://www.justwatch.com/ar/pelicula/lost-city-of-d",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE","dnp:FLATRATE","pmp:FLATRATE","mvp:RENT","mvp:FLATRATE","app:FLATRATE","auc:FLATRATE","amz:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm296917","First Man (El primer hombre)","First Man",2018,"https://www.justwatch.com/ar/pelicula/first-man-el-primer-hombre",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE","prv:FLATRATE","mvp:RENT","mvp:FLATRATE","mxx:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["el-primer-hombre-en-la-luna-2018","HBO Max",7]],"actualizada","el-primer-hombre-en-la-luna-2018"],
+    ["tm1419491","Sangre en los labios","Love Lies Bleeding",2024,"https://www.justwatch.com/ar/pelicula/love-lies-bleeding",["2026-12-11"],[["2026-12-11","mxx",["FLATRATE"]]],["mvp:FLATRATE","mxx:FLATRATE"],[["love-lies-bleeding-2024","HBO Max",8]],"existente","Ya tiene ficha y etiqueta del mismo proveedor detectado; no se hizo un alta duplicada."],
+    ["tm1587317","Unidad Alpha","Badh",2025,"https://www.justwatch.com/ar/pelicula/unidad-alpha",["2026-12-11"],[["2026-12-11","prv",["FLATRATE"]]],["prv:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1572652","El pez pucheros","The Pout-Pout Fish",2026,"https://www.justwatch.com/ar/pelicula/el-pez-pucheros",["2026-12-11"],[["2026-12-11","amz",["BUY"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:BUY","itu:BUY"],[["el-pez-pucheros-2026","HBO Max",7]],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1670283","Instinto protector","Protector",2026,"https://www.justwatch.com/ar/pelicula/protector",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["protector-2026","Otras plataformas",2]],"actualizada","protector-2026"],
+    ["tm1972137","Viene y va","In Waves",2026,"https://www.justwatch.com/ar/pelicula/in-waves",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"alta","viene-y-va-2026"],
+    ["tm1597488","The Parenting","The Parenting",2025,"https://www.justwatch.com/ar/pelicula/the-parenting",["2026-12-11"],[["2026-12-11","mxx",["FLATRATE"]]],["mxx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1496573","Jane Austen arruinó mi vida","Jane Austen a gâché ma vie",2025,"https://www.justwatch.com/ar/pelicula/jane-austen-wrecked-my-life",["2026-12-11"],[["2026-12-11","amz",["BUY"]]],["mvp:FLATRATE","mxx:FLATRATE","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm672007","Portals","Portals",2019,"https://www.justwatch.com/ar/pelicula/portals",["2026-12-11"],[["2026-12-11","itu",["RENT","BUY"]],["2026-12-11","amz",["RENT","BUY"]]],["amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1976587","Poseido","The Whistler",2026,"https://www.justwatch.com/ar/pelicula/poseido-2026",["2026-12-11"],[["2026-12-11","mxx",["FLATRATE"]]],["mxx:FLATRATE"],[],"alta","poseido-2026"],
+    ["tm1535372","Absolución","Absolution",2024,"https://www.justwatch.com/ar/pelicula/vengador-implacable",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE","amz:RENT","amz:BUY","itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm817540","Héroe en dos mundos","刺杀小说家",2021,"https://www.justwatch.com/ar/pelicula/a-writers-odyssey",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE","itu:RENT","itu:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1608782","Primavera","Primavera",2025,"https://www.justwatch.com/ar/pelicula/primavera-2025",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE","amz:RENT","itu:RENT","amz:BUY","itu:BUY"],[["primavera-2025","Prime Video",7]],"actualizada","primavera-2025"],
+    ["tm1943747","El juego de la venganza","Misdirection",2026,"https://www.justwatch.com/ar/pelicula/el-juego-de-la-venganza-2026",["2026-12-11"],[["2026-12-11","amz",["RENT","BUY"]]],["itu:RENT","amz:RENT","itu:BUY","amz:BUY"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm187622","Dügün","Düğün",1973,"https://www.justwatch.com/ar/pelicula/dugun",["2026-12-11"],[["2026-12-11","amu",["FLATRATE"]]],["amu:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1666929","Plan hostil","Hostile Takeover",2025,"https://www.justwatch.com/ar/pelicula/plan-hostil",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm147835","No hay santos","There Are No Saints",2022,"https://www.justwatch.com/ar/pelicula/el-jesuita",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["prv:FLATRATE","dnp:FLATRATE","mvm:RENT"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1379603","Untitled Ujjwal Nikam biopic","प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",2026,"https://www.justwatch.com/ar/pelicula/untitled-ujjwal-nikam-biopic",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm1549649","Navidades con los Carbell","Christmas at Carbell Family Farm",2024,"https://www.justwatch.com/ar/pelicula/navidades-con-los-carbell",["2026-12-11"],[["2026-12-11","prv",["FLATRATE"]]],["prv:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm91288","El hombre de mármol","Człowiek z marmuru",1977,"https://www.justwatch.com/ar/pelicula/el-hombre-de-marmol",["2026-12-11"],[["2026-12-11","amu",["FLATRATE"]]],["amu:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm2874918","Jean-Michel Basquiat","Jean-Michel Basquiat",2026,"https://www.justwatch.com/ar/pelicula/jean-michel-basquiat",["2026-12-11"],[["2026-12-11","nfx",["FLATRATE"]]],["nfx:FLATRATE"],[],"pendiente","IMDb de JustWatch 8,9 con 16 votos; faltó comprobar audiencia y completar dirección y participantes del documental."],
+    ["tm122044","La tierra de la gran promesa","Ziemia obiecana",1975,"https://www.justwatch.com/ar/pelicula/la-tierra-de-la-gran-promesa",["2026-12-11"],[["2026-12-11","amu",["FLATRATE"]]],["amu:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm13455","Sin anestesia","Bez znieczulenia",1978,"https://www.justwatch.com/ar/pelicula/sin-anestesia",["2026-12-11"],[["2026-12-11","amu",["FLATRATE"]]],["amu:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."],
+    ["tm3056462","Doctor Muerte contra Los Vengadores de Marvel","Avengers vs Doctor Doom",2026,"https://www.justwatch.com/ar/pelicula/doctor-muerte-contra-los-vengadores-de-marvel",["2026-12-11"],[["2026-12-11","dnp",["FLATRATE"]]],["dnp:FLATRATE"],[],"pendiente","Evento de proveedor detectado. Falta corroborar fecha/modalidad o cerrar la auditoría individual."]
+  ]
+}

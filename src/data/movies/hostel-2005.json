@@ -15,7 +15,7 @@
 	"poster": "assets/posters/2005/hostel-2005.webp",
 	"screenshots": [],
 	"trailerYoutubeId": "R0ShE0EbcCA",
-	"releasePlatform": "Otras plataformas",
+	"releasePlatform": "HBO Max",
 	"director": "Eli Roth",
 	"mainCast": [
 		"Jay Hernandez",
@@ -23,7 +23,7 @@
 		"Barbara Nedeljakova"
 	],
 	"productionCompany": "Raw Nerve",
-	"cinepostaScore": 6,
+	"cinepostaScore": 5,
 	"awards": {
 		"wins": []
 	},
@@ -55,5 +55,28 @@
 	"subgenres": [
 		"Gore"
 	],
-	"reviewPublishedAt": "2026-05-23"
+	"reviewPublishedAt": "2026-05-23",
+	"castCharacters": [
+		{
+			"actor": "Jay Hernandez",
+			"character": "Paxton",
+			"tmdbMovieId": 1690,
+			"tmdbPersonId": 19487,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Derek Richardson",
+			"character": "Josh",
+			"tmdbMovieId": 1690,
+			"tmdbPersonId": 33934,
+			"verifiedAt": "2026-12-11"
+		},
+		{
+			"actor": "Barbara Nedeljakova",
+			"character": "Natalya",
+			"tmdbMovieId": 1690,
+			"tmdbPersonId": 33936,
+			"verifiedAt": "2026-12-11"
+		}
+	]
 }
