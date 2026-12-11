@@ -221,7 +221,7 @@ test.describe('simulador de carrera cinematográfica', () => {
 		expect(dimensions.frame?.bottom ?? 0).toBeLessThanOrEqual(dimensions.viewport + 1);
 	});
 
-	test('el modo normal tiene pico acotado y descenso antes del retiro', async ({ page }, testInfo) => {
+	test('el modo normal limita el pico y permite perder nivel con una mala racha final', async ({ page }, testInfo) => {
 		test.skip(testInfo.project.name !== 'desktop-chromium', 'La simulación larga de balance se ejecuta en Chromium de escritorio.');
 		test.setTimeout(75_000);
 		await page.goto('/juegos/simulador-carrera-actor/', { waitUntil: 'domcontentloaded' });
@@ -235,6 +235,8 @@ test.describe('simulador de carrera cinematográfica', () => {
 			const choices = await waitForTurnOrSummary(page);
 			if ((await choices.count()) === 0) break;
 			await expect(choices).toHaveCount(2);
+			// El techo de crecimiento por sí solo no resta puntos. Simulamos dos rachas.
+			await page.evaluate((roll) => { Math.random = () => roll; }, turn < 7 ? 0.01 : 0.99);
 			await choices.nth(turn % 2).click();
 			await expect(page.locator('[data-event-result]')).not.toContainText(/suerte está rodando/i, { timeout: 5_000 });
 			await waitForTurnOrSummary(page);
