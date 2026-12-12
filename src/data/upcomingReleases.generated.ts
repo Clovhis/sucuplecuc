@@ -8,7 +8,7 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-11T20:32:41.354Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-12T19:20:46.139Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
 		"title": "Avengers: Doomsday",
@@ -25,6 +25,14 @@ export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 		"slug": "cines-argentinos-10441",
 		"videoUrl": "https://www.youtube.com/watch?v=FHNCmFQSjkI",
 		"thumbnailUrl": "https://i.ytimg.com/vi/FHNCmFQSjkI/hqdefault.jpg"
+	},
+	{
+		"title": "Angry Birds 3",
+		"releaseDate": "2027-01-07",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10690-angry-birds-3/",
+		"slug": "cines-argentinos-10690",
+		"videoUrl": "https://www.youtube.com/watch?v=y_KvLa2TZ48",
+		"thumbnailUrl": "https://i.ytimg.com/vi/y_KvLa2TZ48/hqdefault.jpg"
 	},
 	{
 		"title": "Remain",
@@ -51,11 +59,19 @@ export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 		"thumbnailUrl": "https://i.ytimg.com/vi/eqz9Cl83i3E/hqdefault.jpg"
 	},
 	{
-		"title": "Godzilla x Kong: Supernova",
+		"title": "Sonic 4: La Película",
+		"releaseDate": "2027-03-18",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10688-sonic-4-la-pelicula/",
+		"slug": "cines-argentinos-10688",
+		"videoUrl": "https://www.youtube.com/watch?v=4DJ6tCgoaso",
+		"thumbnailUrl": "https://i.ytimg.com/vi/4DJ6tCgoaso/hqdefault.jpg"
+	},
+	{
+		"title": "Godzilla y Kong: Supernova",
 		"releaseDate": "2027-03-25",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10603-godzilla-x-kong-supernova/",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10603-godzilla-y-kong-supernova/",
 		"slug": "cines-argentinos-10603",
-		"videoUrl": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
-		"thumbnailUrl": "https://i.ytimg.com/vi/pa3nW0EYYcQ/hqdefault.jpg"
+		"videoUrl": "https://www.youtube.com/watch?v=Kb-Q_-4pRcY",
+		"thumbnailUrl": "https://i.ytimg.com/vi/Kb-Q_-4pRcY/hqdefault.jpg"
 	}
 ];
