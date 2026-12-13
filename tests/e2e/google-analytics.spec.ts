@@ -78,6 +78,47 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	expect(tagRequests).toHaveLength(2);
 });
 
+const socialCampaigns = [
+	{ name: 'Instagram', query: 'utm_source=instagram&utm_medium=social&utm_campaign=diaria', source: 'instagram', campaign: 'diaria' },
+	{ name: 'X', query: 'utm_source=x&utm_medium=social&utm_campaign=diaria', source: 'x', campaign: 'diaria' },
+	{ name: 'X with a private campaign value', query: 'utm_source=x&utm_medium=social&utm_campaign=private%40example.test', source: 'x' },
+	{ name: 'legacy Twitter source', query: 'utm_source=twitter&utm_medium=social', source: 'twitter' },
+	{ name: 'unapproved source', query: 'utm_source=private&utm_medium=social&utm_campaign=diaria' },
+	{ name: 'unapproved medium', query: 'utm_source=x&utm_medium=private&utm_campaign=diaria' },
+	{ name: 'ambiguous source', query: 'utm_source=x&utm_source=private&utm_medium=social&utm_campaign=diaria' },
+];
+
+for (const { name, query, source, campaign } of socialCampaigns) {
+	test(`limits campaign attribution for ${name} to approved values`, async ({ context, page, baseURL }) => {
+		const tagRequests = await serveProductionBuild(context, baseURL!);
+		const path = '/juegos/cinecriptico/';
+		await page.goto(`${origin}${path}?${query}&q=private&fbclid=private&utm_term=private&utm_content=private#private`, {
+			referer: 'https://example.test/private',
+		});
+		expect(tagRequests).toHaveLength(0);
+		expect(await page.evaluate(() => Reflect.has(window, 'gtag'))).toBe(false);
+
+		await page.getByRole('button', { name: 'Aceptar estadísticas' }).click();
+		await expect.poll(() => tagRequests.length).toBe(1);
+		const commands = await page.evaluate(() =>
+			(Reflect.get(window, 'dataLayer') as IArguments[]).map(args => Array.from(args))
+		);
+		const setting = commands.filter(([type]) => type === 'set');
+		const configs = commands.filter(([type]) => type === 'config');
+		expect(setting).toHaveLength(1);
+		expect(configs).toHaveLength(1);
+		const expectedCampaign = source ? { campaign_source: source, campaign_medium: 'social' } : {};
+		for (const params of [setting[0][1], configs[0][2]]) {
+			expect(params).toMatchObject({ page_location: origin + path, page_referrer: origin + '/', ignore_referrer: true });
+			expect(Object.fromEntries(Object.entries(params).filter(([key]) => key.startsWith('campaign_')))).toEqual({
+				...expectedCampaign,
+				...(campaign ? { campaign_name: campaign } : {}),
+			});
+		}
+		expect(JSON.stringify(commands)).not.toContain('private');
+	});
+}
+
 test('a production artifact stays inactive on other hosts', async ({ context, page, baseURL }) => {
 	const previewOrigin = 'https://preview.example.test';
 	const tagRequests = await serveProductionBuild(context, baseURL!, previewOrigin);

@@ -38,6 +38,20 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 			}
 		}
 
+		function socialCampaign() {
+			const params = new URLSearchParams(window.location.search);
+			const [source, extraSource] = params.getAll('utm_source');
+			const [medium, extraMedium] = params.getAll('utm_medium');
+			if (extraSource !== undefined || extraMedium !== undefined) return {};
+			if (!['instagram', 'x', 'twitter'].includes(source) || medium !== 'social') return {};
+
+			const campaign = { campaign_source: source, campaign_medium: medium };
+			// Campaign names must be explicit public labels from our links, never free text.
+			const names = params.getAll('utm_campaign');
+			if (names.length === 1 && names[0] === 'diaria') campaign.campaign_name = 'diaria';
+			return campaign;
+		}
+
 		function applyChoice(nextChoice) {
 			const wasGranted = choice === 'granted';
 			choice = nextChoice;
@@ -69,6 +83,7 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 				// A blank referrer falls back to document.referrer in the Google tag.
 				page_referrer: siteOrigin + '/',
 				ignore_referrer: true,
+				...socialCampaign(),
 			};
 			const cookieSettings = {
 				cookie_domain: 'none',
