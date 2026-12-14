@@ -1,0 +1,250 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "mi-hijo-el-ladron-2026",
+	"title": "Mi hijo, el ladrón",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1641520/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 9,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt43738410/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82811453",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.deccanchronicle.com/entertainment/donga-naa-koduku-review-no-laughs-just-lewdness-2004071",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sreenu Kambala",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6387604",
+					"fact": "La filmografía del identificador 6387604 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.district.in/movies/dnk-movie-tickets-in-channagiri-MV230033",
+					"fact": "La fuente identifica a Sreenu Kambala para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://i.ytimg.com/vi/TjGExE7_cNM/maxresdefault.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sreenu-kambala-tmdb-6387604.jpg"
+			}
+		},
+		{
+			"name": "Mouli Tanuj Prasanth",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Eswar",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4495391",
+					"fact": "La filmografía del identificador 4495391 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm15018240/",
+					"fact": "IMDb identifica a Mouli Tanuj Prasanth como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xziRbfJac97k5mp0vg1B96LkdV2.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mouli-tanuj-prasanth-tmdb-4495391.jpg"
+			}
+		},
+		{
+			"name": "Sushmita Shetty",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Deepu",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6082248",
+					"fact": "La filmografía del identificador 6082248 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm18278208/",
+					"fact": "IMDb identifica a Sushmita Shetty como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/76VW1ClYEZYU1EfC0OlXHZrvBlZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sushmita-shetty-tmdb-6082248.jpg"
+			}
+		},
+		{
+			"name": "Ali Basha",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Narayana",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/589654",
+					"fact": "La filmografía del identificador 589654 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0019382/",
+					"fact": "IMDb identifica a Ali Basha como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xAlsMcBNmkBS2KT6jqMUjGirvLq.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ali-basha-tmdb-589654.jpg"
+			}
+		},
+		{
+			"name": "Raghu Babu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Pullaiah",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/591153",
+					"fact": "La filmografía del identificador 591153 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1298052/",
+					"fact": "IMDb identifica a Raghu Babu como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9aE6s9wqHgRcBY7wiUfkEZMgJNK.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/raghu-babu-tmdb-591153.jpg"
+			}
+		},
+		{
+			"name": "Rajitha",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Madre de Eshwar",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1332691",
+					"fact": "La filmografía del identificador 1332691 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0707426/",
+					"fact": "IMDb identifica a Rajitha como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hJboXrXGnLff4Prqut67stRJNml.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rajitha-tmdb-1332691.jpg"
+			}
+		},
+		{
+			"name": "Bhadram",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Villano cómico",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2547605",
+					"fact": "La filmografía del identificador 2547605 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7575624/",
+					"fact": "IMDb identifica a Bhadram como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6QHbHMBTsysO1vO2liDF25NRQzT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bhadram-tmdb-2547605.jpg"
+			}
+		},
+		{
+			"name": "Gundu Sudarshan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"screenRole": "Gundu Boss",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1430837",
+					"fact": "La filmografía del identificador 1430837 incluye la película DNK y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4646325/",
+					"fact": "IMDb identifica a Gundu Sudarshan como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cuOnqGLUlO3A3bkhilC8B2xTqkC.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gundu-sudarshan-tmdb-1430837.jpg"
+			}
+		},
+		{
+			"name": "Ramana Bhargava",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1641520/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Ramana Bhargava",
+				"role": "performer"
+			}
+		]
+	},
+	"characterSources": [
+		{
+			"url": "https://cinejosh.com/reviews/dnk-review/2073",
+			"fact": "Mouli interpreta a Eswar, Sushmita Shetty a Deepu, Ali a Narayana y Raghu Babu a Pullaiah."
+		},
+		{
+			"url": "https://www.greatandhra.com/movies/reviews/dnk-review-crime-comedy-suffers-weak-execution/",
+			"fact": "Contraste de los padres de Eswar y de Gundu Boss."
+		},
+		{
+			"url": "https://cinesarkar.com/review/donga-naa-koduku-movie-review/",
+			"fact": "Bhadram aparece como villano cómico."
+		}
+	]
+}

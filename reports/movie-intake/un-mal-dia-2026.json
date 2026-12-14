@@ -1,0 +1,1017 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "un-mal-dia-2026",
+	"title": "Un mal día",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1515392/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt37593192/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/81481306",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.thedailybeast.com/obsessed/bad-day-cameron-diazs-comeback-comedy-is-pure-uncut-mom-core",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jake Szymanski",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1061773",
+					"fact": "La filmografía del identificador 1061773 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2021516/",
+					"fact": "IMDb identifica a Jake Szymanski como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9gHwR9DJr0AA0bY6kHdp5xpT3Ab.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jake-szymanski-tmdb-1061773.jpg"
+			}
+		},
+		{
+			"name": "Cameron Diaz",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Joy",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6941",
+					"fact": "La filmografía del identificador 6941 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000139/",
+					"fact": "IMDb identifica a Cameron Diaz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cameron%20Diaz%20at%20WWD%20Style%20Awards%202026-1998.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/cameron-diaz-nm0000139.jpg"
+			}
+		},
+		{
+			"name": "Rhenzy Feliz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Casey",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1761634",
+					"fact": "La filmografía del identificador 1761634 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7968341/",
+					"fact": "IMDb identifica a Rhenzy Feliz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/9YPe3GgyWjG4D0GnTx9KzfvnO0L.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rhenzy-feliz-nm7968341.jpg"
+			}
+		},
+		{
+			"name": "Danielle Brooks",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Detective Jackson",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1075037",
+					"fact": "La filmografía del identificador 1075037 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5335029/",
+					"fact": "IMDb identifica a Danielle Brooks como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/danielle-brooks-tmdb-1075037.jpg"
+			}
+		},
+		{
+			"name": "Jessica Belkin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Bella",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1496341",
+					"fact": "La filmografía del identificador 1496341 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3531655/",
+					"fact": "IMDb identifica a Jessica Belkin como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9pc0dsKKRJ8CzHB6aA5WVAP8cwT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jessica-belkin-tmdb-1496341.jpg"
+			}
+		},
+		{
+			"name": "Ed O'Neill",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Henry",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18977",
+					"fact": "La filmografía del identificador 18977 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0642145/",
+					"fact": "IMDb identifica a Ed O'Neill como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4RrxSno3UEtGWuMm4yJoaFzckpL.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ed-o-neill-tmdb-18977.jpg"
+			}
+		},
+		{
+			"name": "John Higgins",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Detective Madewell",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3631835",
+					"fact": "La filmografía del identificador 3631835 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3769182/",
+					"fact": "IMDb identifica a John Higgins como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nr8XrAlXP9yaQyFJaZ7E8VdnFE5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/john-higgins-tmdb-3631835.jpg"
+			}
+		},
+		{
+			"name": "Emma Pearson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Katie",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3264949",
+					"fact": "La filmografía del identificador 3264949 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm11811902/",
+					"fact": "IMDb identifica a Emma Pearson como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rBo4zxPzSHlyv9Yu92soZWFpOxb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/emma-pearson-tmdb-3264949.jpg"
+			}
+		},
+		{
+			"name": "Ben Schwartz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Ed Crombie",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/222121",
+					"fact": "La filmografía del identificador 222121 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2355635/",
+					"fact": "IMDb identifica a Ben Schwartz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Schwartz%20Photo%20Op%20GalaxyCon%20Columbus%202025.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/ben-schwartz-nm2355635.jpg"
+			}
+		},
+		{
+			"name": "Ayden Mayeri",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Brianna",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1607789",
+					"fact": "La filmografía del identificador 1607789 incluye la película Bad Day y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4852033/",
+					"fact": "IMDb identifica a Ayden Mayeri como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/flGkyVFmK5HFFuk7PBCmbavZtLl.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ayden-mayeri-tmdb-1607789.jpg"
+			}
+		},
+		{
+			"name": "Rob Corddry",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Miles Thomas",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Miles Thomas. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mark Duplass",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Andrew",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Andrew. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Retta",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Maria",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Maria. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "P.J. Byrne",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Ken Roman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Ken Roman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sherry Cola",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Leora",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Leora. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Allie Trimm",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Sandy",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sandy. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Liza Lapira",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Lauryn",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Lauryn. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "K Callan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Ruth",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Ruth. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Adrian Martinez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Amir",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Amir. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Beck Bennett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Hal",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hal. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Edi Patterson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Leanne",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Leanne. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jessica Pimentel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Olivia",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Olivia. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kevin Chapman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Captain Thompson",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Captain Thompson. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Melissa Maxwell",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Steve Witting",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Joy's Attorney",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Joy's Attorney. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Melodie Rose Romano",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Dayna",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Dayna. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Chloe Castro-Santos",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Kristina",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kristina. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Evan Rubin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "City Council Staffer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de City Council Staffer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jose Febus",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Gary (Bank Security)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Gary (Bank Security). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sidney Allen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Tow Truck Driver",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Tow Truck Driver. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kristopher Charles",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Katie's Coach",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Katie's Coach. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Corey Hibbert",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Bus Driver",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bus Driver. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ben Heineman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Pharmacy Associate",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Pharmacy Associate. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Robert Peterpaul",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Radio DJ",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Radio DJ. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Dominique Willingham",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Parking Booth Attendant",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Parking Booth Attendant. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andre Da Silva",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Motorbike Cop",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Motorbike Cop. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jeaniene Green",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Mail Carrier",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mail Carrier. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lyman Chen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Pharmacist",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Pharmacist. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Luke Dodge",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Keanu",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Keanu. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Joe Lisi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Diner Owner",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Diner Owner. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Perry Strong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "DMV Man in Diner",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de DMV Man in Diner. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Manny Joseph",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Taxes Man in Diner",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Taxes Man in Diner. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Patrick Harvey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Man Who Stole Girlfriend's Identity",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Man Who Stole Girlfriend's Identity. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jennifer Cannon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Waitress",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Waitress. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krishna Sistla Ward",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Pottery Barn Woman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Pottery Barn Woman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Iván Carlo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "MTA Employee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de MTA Employee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sabira Mokhtar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Find Joy Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Find Joy Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Claire O'Neill",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Your Mom's Iconic Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Your Mom's Iconic Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "J. Zane Stephens",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Bank Customer #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bank Customer #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Amanda Bruton",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Bank Customer #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bank Customer #2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lesley Billingslea",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Patrol Cop",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Patrol Cop. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Josh Lakatos",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Officer Robinson",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Officer Robinson. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Giuseppe Ardizzone",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Construction Worker #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Construction Worker #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Thomas Lowry",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Construction Worker #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Construction Worker #2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pat Kiernan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "News Anchor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de News Anchor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Cheryl Wills",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "News Anchor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de News Anchor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bree Driscoll",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "News Anchor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de News Anchor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jamie Stelter",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "News Anchor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de News Anchor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Michael Everett Johnson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "TikTok Angry Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TikTok Angry Man. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Josh Tobin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "TIkTok JFK Passenger",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TIkTok JFK Passenger. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kai Bauman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "TIkTok Girl",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TIkTok Girl. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tim Dorsey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Jessop",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Jessop. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Luke Lenza",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Bellone",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bellone. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Duncan Jui",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "High School Gossip Kid",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de High School Gossip Kid. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Max Lamberg",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "High School Gossip Kid",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de High School Gossip Kid. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Evelyn Szeto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Evelyn",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Evelyn. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Natalia Brodka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Andrew's Daughter",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Andrew's Daughter. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Brooklyn Sobel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Classmate #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Classmate #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jemma Bauman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Not Katie",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Not Katie. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lulu Szymanski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Peacocks Soccer Goalie",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Peacocks Soccer Goalie. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Grace Moran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Peacocks Soccer Player",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Peacocks Soccer Player. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Hart Szymanski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Son #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Son #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Willa Szymanski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Daughter #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Daughter #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jack Moran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Son #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Son #2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sally Moran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Daughter #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Daughter #2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mark Moran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Dad",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Dad. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Molly Moran",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Soccer Family Photo Mom",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Soccer Family Photo Mom. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Dillon David",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Peacocks Soccer Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Peacocks Soccer Referee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jake Szymanski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Whistling Soccer Referee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Whistling Soccer Referee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Edy Modica",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Dolores",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Dolores. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mark Fichera",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Mike",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mike. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Paul Kloss",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Police Station Pervert",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Police Station Pervert. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Anthony Hoang",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Hospital Security Guard #1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hospital Security Guard #1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Orien Elizabeth",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1515392/cast",
+			"screenRole": "Hospital Security Guard #2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hospital Security Guard #2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Rob Corddry",
+				"role": "performer"
+			},
+			{
+				"name": "Mark Duplass",
+				"role": "performer"
+			}
+		]
+	}
+}

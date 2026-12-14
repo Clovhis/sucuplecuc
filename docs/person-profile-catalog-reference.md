@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-11. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-14. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5128
+Total de vínculos de películas del catálogo: 5129
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -121,7 +121,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Burt Reynolds | `burt-reynolds` | /personas/burt-reynolds/ | Actor / Director | 4 | 6 |
 | Cailee Spaeny | `cailee-spaeny` | /personas/cailee-spaeny/ | Actriz | 2 | 7 |
 | Caitríona Balfe | `caitriona-balfe` | /personas/caitriona-balfe/ | Actriz | 2 | 7 |
-| Cameron Diaz | `cameron-diaz` | /personas/cameron-diaz/ | Actriz | 12 | 7 |
+| Cameron Diaz | `cameron-diaz` | /personas/cameron-diaz/ | Actriz | 13 | 7 |
 | Camila Peralta | `camila-peralta` | /personas/camila-peralta/ | Actriz | 1 | 5 |
 | Candice Bergen | `candice-bergen` | /personas/candice-bergen/ | Actriz | 3 | 5 |
 | Carey Mulligan | `carey-mulligan` | /personas/carey-mulligan/ | Actriz | 8 | 5 |

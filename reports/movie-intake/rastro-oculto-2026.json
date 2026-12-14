@@ -1,0 +1,297 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "rastro-oculto-2026",
+	"title": "Rastro oculto",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1655020/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt49855692/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/83156323",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/john_doe",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Madhumita Sundararaman",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1172251",
+					"fact": "La filmografía del identificador 1172251 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.bbfc.co.uk/release/john-doe-q29sbgvjdglvbjpwwc0xmtiyodu0",
+					"fact": "La fuente identifica a Madhumita Sundararaman para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://www.bbfc.co.uk/release/john-doe-q29sbgvjdglvbjpwwc0xmtiyodu0",
+				"visuallyVerified": true,
+				"localPath": "/people/madhumita-sundararaman-tmdb-1172251.jpg"
+			}
+		},
+		{
+			"name": "Arjun Das",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "SI Chandru",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2483439",
+					"fact": "La filmografía del identificador 2483439 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10183124/",
+					"fact": "IMDb identifica a Arjun Das como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/20RDzfTjpfRHxLYBfnIYXs7vcri.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/arjun-das-tmdb-2483439.jpg"
+			}
+		},
+		{
+			"name": "Sanchana Natarajan",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Inspector A. Rao",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2126568",
+					"fact": "La filmografía del identificador 2126568 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm9769556/",
+					"fact": "IMDb identifica a Sanchana Natarajan como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5UR4TsRWfGHOd7QKsPENLwnigeb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sanchana-natarajan-tmdb-2126568.jpg"
+			}
+		},
+		{
+			"name": "Zaara Vineet",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Lakshmi 'Lucky'",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3269293",
+					"fact": "La filmografía del identificador 3269293 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.netflix.com/ar/title/83156323",
+					"fact": "La fuente identifica a Zaara Vineet para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/icbtNGn7GbxHtTEFkDOI44dH2rv.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/zaara-vineet-tmdb-3269293.jpg"
+			}
+		},
+		{
+			"name": "Anupama Kumar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Latha Kurien",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1026839",
+					"fact": "La filmografía del identificador 1026839 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3612256/",
+					"fact": "IMDb identifica a Anupama Kumar como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/u8AACs4g2AdS4jmpIeQbfiLYldl.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anupama-kumar-tmdb-1026839.jpg"
+			}
+		},
+		{
+			"name": "Archana Chandhoke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Chandru's Mom",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1222860",
+					"fact": "La filmografía del identificador 1222860 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10697907/",
+					"fact": "IMDb identifica a Archana Chandhoke como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/aN00n3PpC011dHLIj7z9DB9JY9W.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/archana-chandhoke-tmdb-1222860.jpg"
+			}
+		},
+		{
+			"name": "Badava Gopi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Chandru's father",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326604",
+					"fact": "La filmografía del identificador 1326604 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5097020/",
+					"fact": "IMDb identifica a Badava Gopi como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/agOqUEkysUtrurHyRc5kvPlsT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/badava-gopi-tmdb-1326604.jpg"
+			}
+		},
+		{
+			"name": "Niirav Sudharson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Hridhay",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Intérprete infantil de un personaje del caso. La ficha menciona la investigación sin identificar víctimas infantiles en el reparto principal."
+		},
+		{
+			"name": "Jayaprakash",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Dr. Shaji Joseph Kurien",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/560038",
+					"fact": "La filmografía del identificador 560038 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1957308/",
+					"fact": "IMDb identifica a Jayaprakash como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/eyYfMqy7NsED7SYrAzaso9ZjLT5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jayaprakash-tmdb-560038.jpg"
+			}
+		},
+		{
+			"name": "Karthik Kumar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Dr. Niranjan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/582195",
+					"fact": "La filmografía del identificador 582195 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2275012/",
+					"fact": "IMDb identifica a Karthik Kumar como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1RV1ZUGWoqLH4UpWbGi0G7DiYFF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/karthik-kumar-tmdb-582195.jpg"
+			}
+		},
+		{
+			"name": "Bhavana Vijayan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Constable Rani",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La agente integra el equipo policial en un papel secundario con escena acotada, después de los investigadores principales."
+		},
+		{
+			"name": "Srishti Singh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1655020/cast",
+			"screenRole": "Darshana",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3956289",
+					"fact": "La filmografía del identificador 3956289 incluye la película John Doe y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm14683464/",
+					"fact": "IMDb identifica a Srishti Singh como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/to5pWny82qUGYVJZiYHlWFKkxxS.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/srishti-singh-tmdb-3956289.jpg"
+			}
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Niirav Sudharson",
+				"role": "performer"
+			},
+			{
+				"name": "Bhavana Vijayan",
+				"role": "performer"
+			}
+		]
+	}
+}

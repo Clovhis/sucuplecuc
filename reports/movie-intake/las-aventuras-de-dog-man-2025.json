@@ -1,0 +1,531 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "las-aventuras-de-dog-man-2025",
+	"title": "Las aventuras de Dog Man",
+	"year": 2025,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/774370/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt10954718/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7c5ad19b-f77c-4c19-a400-97b0eb4db52e",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/dog_man",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Peter Hastings",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64149",
+					"fact": "La filmografía del identificador 64149 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0368614/",
+					"fact": "IMDb identifica a Peter Hastings como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/o5BXNCGeMiYS6AlRGigQCGVbr7K.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/peter-hastings-tmdb-64149.jpg"
+			}
+		},
+		{
+			"name": "Peter Hastings",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Dog Man / Officer Knight / Harold's House (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64149",
+					"fact": "La filmografía del identificador 64149 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0368614/",
+					"fact": "IMDb identifica a Peter Hastings como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/o5BXNCGeMiYS6AlRGigQCGVbr7K.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/peter-hastings-tmdb-64149.jpg"
+			}
+		},
+		{
+			"name": "Pete Davidson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Petey the Cat (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1427948",
+					"fact": "La filmografía del identificador 1427948 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0203457/",
+					"fact": "IMDb identifica a Pete Davidson como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pete%20Davidson%20portrait%20(cropped).png?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/pete-davidson-nm0203457.jpg"
+			}
+		},
+		{
+			"name": "Lil Rel Howery",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Chief (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1488961",
+					"fact": "La filmografía del identificador 1488961 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2577076/",
+					"fact": "IMDb identifica a Lil Rel Howery como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lil%20Rel.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/lil-rel-howery-nm2577076.jpg"
+			}
+		},
+		{
+			"name": "Isla Fisher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Sarah Hatoff (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52848",
+					"fact": "La filmografía del identificador 52848 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0279545/",
+					"fact": "IMDb identifica a Isla Fisher como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isla%20Fisher.jpg?width=960",
+				"visuallyVerified": true,
+				"localPath": "/people/isla-fisher-nm0279545.jpg"
+			}
+		},
+		{
+			"name": "Lucas Hopkins Calderon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Li'l Petey (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5100037",
+					"fact": "La filmografía del identificador 5100037 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.dreamworks.com/movies/dog-man",
+					"fact": "La fuente identifica a Lucas Hopkins Calderon para la misma película."
+				}
+			],
+			"portraitException": {
+				"category": "child-privacy",
+				"reason": "La voz es de un intérprete menor. Se conserva su crédito de voz con la ficha de reparto oficial y sin retrato.",
+				"subjectStatus": {
+					"isMinor": true,
+					"sourceUrl": "https://actoragecheck.com/movie/Dog-Man/774370",
+					"fact": "La fuente identifica como menor de edad al actor de voz en el estreno de Dog Man."
+				},
+				"sourcesSearched": [
+					{
+						"url": "https://www.universalpicturesathome.com/movies/dog-man",
+						"result": "El estudio confirma el crédito de voz y publica material promocional del elenco."
+					},
+					{
+						"url": "https://www.themoviedb.org/person/5100037",
+						"result": "La ficha no aporta un retrato individual del intérprete."
+					}
+				]
+			}
+		},
+		{
+			"name": "Ricky Gervais",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Flippy (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17835",
+					"fact": "La filmografía del identificador 17835 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0315041/",
+					"fact": "IMDb identifica a Ricky Gervais como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/z293wonhuF0aYQtg1ROOSl1LObf.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ricky-gervais-tmdb-17835.jpg"
+			}
+		},
+		{
+			"name": "Poppy Liu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Butler (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2392602",
+					"fact": "La filmografía del identificador 2392602 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8097440/",
+					"fact": "IMDb identifica a Poppy Liu como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/i36QkUChZN7K8BQa1ReaZHes6L4.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/poppy-liu-tmdb-2392602.jpg"
+			}
+		},
+		{
+			"name": "Stephen Root",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Grampa (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17401",
+					"fact": "La filmografía del identificador 17401 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0740535/",
+					"fact": "IMDb identifica a Stephen Root como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/stephen-root-tmdb-17401.jpg"
+			}
+		},
+		{
+			"name": "Billy Boyd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Seamus (voice)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1329",
+					"fact": "La filmografía del identificador 1329 incluye la película Dog Man y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0101710/",
+					"fact": "IMDb identifica a Billy Boyd como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jluumxuDr7rm2f97NFf9LydBdaZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/billy-boyd-tmdb-1329.jpg"
+			}
+		},
+		{
+			"name": "Luenell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Milly (voice)",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Milly (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Laraine Newman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Scientist (voice)",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Scientist (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Melissa Villaseñor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Realtor (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Realtor (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Cheri Oteri",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Mayor (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mayor (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kate Micucci",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Dippy (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Dippy (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maggie Wheeler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Nurse (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Nurse (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pearce Bunting",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Cheesesteak Guy (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Cheesesteak Guy (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Max Koch",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Rocco (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Rocco (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Rahnuma Panthaky",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Doctor (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Doctor (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Brian Hopkins",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Big Jim (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Big Jim (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Yung Gravy",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Mr. Whiskers (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mr. Whiskers (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Percy Rustomji",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Surfer (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Surfer (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kevin McCann",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Grump (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Grump (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Karen Foster",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Robot (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Robot (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jana Schmieding",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Janet (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Janet (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "John Eric Bentley",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Living Spray Factory (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Living Spray Factory (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sonny Onorati",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Radio Building (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Radio Building (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Warren Sroka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Apartment Building (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Apartment Building (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kimberly Bailey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Gym (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Gym (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Skip Stellrecht",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Ice Cream Building (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Ice Cream Building (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Georgia Simon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Hospital (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hospital (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Cam Clarke",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Indifferent Shop (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Indifferent Shop (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Scott Menville",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "3D Guy (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de 3D Guy (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kelly Stables",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/774370/cast",
+			"screenRole": "Harold (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Harold (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Luenell",
+				"role": "performer"
+			},
+			{
+				"name": "Laraine Newman",
+				"role": "performer"
+			}
+		]
+	}
+}

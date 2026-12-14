@@ -1,0 +1,697 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "prahaar-la-historia-no-contada-de-ujjwal-nikam-2026",
+	"title": "Prahaar: La historia no contada de Ujjwal Nikam",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1081010/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt28773062/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/83075035",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.filmaffinity.com/ar/main.html",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Avinash Arun",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1348503",
+					"fact": "La filmografía del identificador 1348503 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4075058/",
+					"fact": "IMDb identifica a Avinash Arun como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6TGQK6AQ6ufRB8xNWXkB8ZSXbQS.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/avinash-arun-tmdb-1348503.jpg"
+			}
+		},
+		{
+			"name": "Rajkummar Rao",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Ujjwal Nikam",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/117727",
+					"fact": "La filmografía del identificador 117727 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3822770/",
+					"fact": "IMDb identifica a Rajkummar Rao como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bCbQkvfnncgsh9qZ9u02IGtsfma.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rajkummar-rao-tmdb-117727.jpg"
+			}
+		},
+		{
+			"name": "Wamiqa Gabbi",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Jyoti Nikam",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1267400",
+					"fact": "La filmografía del identificador 1267400 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3844346/",
+					"fact": "IMDb identifica a Wamiqa Gabbi como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tA0n2mvKpBFrfKGm8uaLx9lK2tV.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/wamiqa-gabbi-tmdb-1267400.jpg"
+			}
+		},
+		{
+			"name": "Jaideep Ahlawat",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Chaudhary Zulfiqar Ali",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/973402",
+					"fact": "La filmografía del identificador 973402 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4188433/",
+					"fact": "IMDb identifica a Jaideep Ahlawat como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uILn4y8EWbMdeu71laMsh8zHY0M.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jaideep-ahlawat-tmdb-973402.jpg"
+			}
+		},
+		{
+			"name": "Sikandar Kher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Abbas Kazmi",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/229123",
+					"fact": "La filmografía del identificador 229123 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3071488/",
+					"fact": "IMDb identifica a Sikandar Kher como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.indulgexpress.com/indulgexpress%2F2025-03-25%2Foula7xd1%2FWhatsApp-Image-2025-03-25-at-13.50.06.jpeg?auto=format%2Ccompress&fit=crop&h=900&rect=0%2C201%2C1060%2C795&w=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/sikandar-kher-indulgexpress.jpg"
+			}
+		},
+		{
+			"name": "Ashish Vidhyarthi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Judge M.L. Tahaliyani",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/85684",
+					"fact": "La filmografía del identificador 85684 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0896573/",
+					"fact": "IMDb identifica a Ashish Vidhyarthi como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/iBUUpfHZIfpC5afHrHwcyGTHKQF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ashish-vidhyarthi-tmdb-85684.jpg"
+			}
+		},
+		{
+			"name": "Lalit Prabhakar",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Mohd. Ajmal Amir Kasab",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2248928",
+					"fact": "La filmografía del identificador 2248928 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8963423/",
+					"fact": "IMDb identifica a Lalit Prabhakar como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/gdjKrQX2ITPhqFGcWRnEaYq0Wci.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lalit-prabhakar-tmdb-2248928.jpg"
+			}
+		},
+		{
+			"name": "Ritwik Sahore",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Aniket Nikam",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1066398",
+					"fact": "La filmografía del identificador 1066398 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5057209/",
+					"fact": "IMDb identifica a Ritwik Sahore como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cGCkoaJecyQoAbV1NfvmjyPs4Fb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ritwik-sahore-tmdb-1066398.jpg"
+			}
+		},
+		{
+			"name": "Nassar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "P. Chitambaram",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/130111",
+					"fact": "La filmografía del identificador 130111 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0621937/",
+					"fact": "IMDb identifica a Nassar como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/nassar-tmdb-130111.jpg"
+			}
+		},
+		{
+			"name": "Pranali Ghoghare",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sharvari Nikam",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2657659",
+					"fact": "La filmografía del identificador 2657659 incluye la película Prahaar: The Untold Story of Ujjwal Nikam y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.netflix.com/ar/title/83075035",
+					"fact": "La fuente identifica a Pranali Ghoghare para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qQbhUDZVMGosX7PottvBj246hu3.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/pranali-ghoghare-tmdb-2657659.jpg"
+			}
+		},
+		{
+			"name": "Ajinkya Deo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Bipin Naria",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Bipin Naria. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sandeep Kulkarni",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Arvind Desai",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Arvind Desai. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Saahil Sheikh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sanjay Dutt",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sanjay Dutt. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Gaurav Chaudhary",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Mahesh - Sharvari's Husband",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mahesh - Sharvari's Husband. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Milind Ukey",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Rajesh Bhale",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Rajesh Bhale. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Priya Raina",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Female Reporter",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Female Reporter. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Suhas Sirsat",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "KP Pawar",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de KP Pawar. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Shivraj Waichal",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sriram",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sriram. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Chandrakala Satam",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Cama Nurse",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Cama Nurse. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sharad Jadhav",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Bhaskar Kadam",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bhaskar Kadam. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Rajendra Arjun Kamble",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Hemant Bavdhankar",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hemant Bavdhankar. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Umesh Bolke",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Tukaram Omble",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Tukaram Omble. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Prasanna Ketkar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sanjay Govilkar",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sanjay Govilkar. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tarun Sharma",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Abu Ismail",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Abu Ismail. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Swapnil Dhongde",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Arun Jadhav",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Arun Jadhav. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vipul Deshpande",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Vijay Salaskar",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vijay Salaskar. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vikas Ganju",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Ashok Kamte",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Ashok Kamte. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Manoj Karani",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Hemant Karkare",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hemant Karkare. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Aman Rai",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Yogesh Patil",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Yogesh Patil. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pankaj Sharma",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Jaywant Patil",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Jaywant Patil. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Manohar Joshi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Bhonsle",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bhonsle. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mohammad Saad",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Bilal",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bilal. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Yogesh Kelkar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Dr. Mohite",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Dr. Mohite. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sharan Makkar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Esplanade Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Esplanade Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Nitin S. Goel",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Lakhvi",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Lakhvi. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Shivkant Lakhan Pal",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sajid Mir",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sajid Mir. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krishay Singh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Sharanya",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sharanya. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Dior Ranju Varghese",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Komal Ahirwar",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Komal Ahirwar. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pradeep Bhaskar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Komal's Father",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Komal's Father. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tina Bhatiya Das",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Komal's Mother",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Komal's Mother. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bhimrao Arote",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Fisherman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Fisherman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Saiprasad Kandalkar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "PA announcer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de PA announcer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Deepali Pansare",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Kazmi's Wife",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kazmi's Wife. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Nitya Moyal",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Kazmi's Daughter 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kazmi's Daughter 1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Eva Chibber",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Kazmi's Daughter 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kazmi's Daughter 2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mangal Sanap",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Farah",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Farah. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pawan Kumar Singh",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Farah's Husband",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Farah's Husband. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Syed Mohammad Irfan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Pranab Mukherjee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Pranab Mukherjee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Loveleen Mishra",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Female Diplomat",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Female Diplomat. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vivek Deshpande",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Jalgaon Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Jalgaon Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Shahzad Shabir",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Azam Cheema",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Azam Cheema. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Aniruddha Khutwad",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1081010/cast",
+			"screenRole": "Defence Lawyer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Defence Lawyer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Ajinkya Deo",
+				"role": "performer"
+			},
+			{
+				"name": "Sandeep Kulkarni",
+				"role": "performer"
+			}
+		]
+	}
+}

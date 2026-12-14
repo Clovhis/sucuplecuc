@@ -1,0 +1,656 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "en-nombre-de-otro-2026",
+	"title": "En nombre de otro",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1623160/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt38973703/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82061938",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://elpais.com/cultura/cine/2026-12-11/en-nombre-de-otro-los-excesos-de-oriol-paulo-un-prestidigitador-del-juego-criminal.html",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Oriol Paulo",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1051305",
+					"fact": "La filmografía del identificador 1051305 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1079062/",
+					"fact": "IMDb identifica a Oriol Paulo como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/mzX2gRv33Yo2T6Nq5iLgBWurlXw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/oriol-paulo-tmdb-1051305.jpg"
+			}
+		},
+		{
+			"name": "Eduard Fernández",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Ezequiel",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87015",
+					"fact": "La filmografía del identificador 87015 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0273464/",
+					"fact": "IMDb identifica a Eduard Fernández como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/eduard-fernandez-tmdb-87015.jpg"
+			}
+		},
+		{
+			"name": "Mario Casas",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Víctor",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/82700",
+					"fact": "La filmografía del identificador 82700 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1832584/",
+					"fact": "IMDb identifica a Mario Casas como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Mario%20Casas-2%20(cropped).jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/mario-casas-nm1832584.jpg"
+			}
+		},
+		{
+			"name": "Blanca Suárez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Mirna",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/106817",
+					"fact": "La filmografía del identificador 106817 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0840754/",
+					"fact": "IMDb identifica a Blanca Suárez como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/otfekDB4sJbZeXavqyC0CKadSkQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/blanca-suarez-tmdb-106817.jpg"
+			}
+		},
+		{
+			"name": "Nicolás Francella",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Sergio",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1208258",
+					"fact": "La filmografía del identificador 1208258 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2880163/",
+					"fact": "IMDb identifica a Nicolás Francella como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/tlWkiXvp97e7g23L2OQi79QyVMB.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/nicolas-francella-tmdb-1208258.jpg"
+			}
+		},
+		{
+			"name": "Alexandra Jiménez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Paula",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/114460",
+					"fact": "La filmografía del identificador 114460 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1411610/",
+					"fact": "IMDb identifica a Alexandra Jiménez como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Alexandra%20Jim%C3%A9nez-1%20(cropped).jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/alexandra-jimenez-nm1411610.jpg"
+			}
+		},
+		{
+			"name": "Blanca Parés",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Peque",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1651928",
+					"fact": "La filmografía del identificador 1651928 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.netflix.com/ar/title/82061938",
+					"fact": "La fuente identifica a Blanca Parés para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rYxbnL5YuT4hA1gCdWvy9ON1w1R.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/blanca-pares-tmdb-1651928.jpg"
+			}
+		},
+		{
+			"name": "Javier Beltrán",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Oficial Sanz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/31805",
+					"fact": "La filmografía del identificador 31805 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2779214/",
+					"fact": "IMDb identifica a Javier Beltrán como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9vR2zuPUu4qUmM5pAJ4T8BjS6G8.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/javier-beltran-tmdb-31805.jpg"
+			}
+		},
+		{
+			"name": "Ana Wagener",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Goodrich",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/34053",
+					"fact": "La filmografía del identificador 34053 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0905676/",
+					"fact": "IMDb identifica a Ana Wagener como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bDXE4wrVChAw0Sb6n1UPl2M6vat.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ana-wagener-tmdb-34053.jpg"
+			}
+		},
+		{
+			"name": "Cristina Plazas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Jueza Velasco",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/234620",
+					"fact": "La filmografía del identificador 234620 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1036793/",
+					"fact": "IMDb identifica a Cristina Plazas como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bAX2sTh4hMJiqiNDZraAqUFtaOu.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/cristina-plazas-tmdb-234620.jpg"
+			}
+		},
+		{
+			"name": "Carolina Román",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Martina",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Martina. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Marta Bayarri",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Mara",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/229767",
+					"fact": "La filmografía del identificador 229767 incluye la película Proxies y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1193783/",
+					"fact": "IMDb identifica a Marta Bayarri como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/x2KyV7tYxCBDXR94DYqq9i12tne.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/marta-bayarri-tmdb-229767.jpg"
+			}
+		},
+		{
+			"name": "Mel Salvatierra",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "M. Koleff",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de M. Koleff. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Antonio Buíl",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Bruno Alves",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bruno Alves. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Manu Fullola",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Carlos",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Carlos. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ujin Moreno",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Camarero Novato (as Ujin Yoon)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Camarero Novato (as Ujin Yoon). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Carles Gilabert",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente Mostrador",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente Mostrador. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vanessa Segura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente Control",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente Control. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Joan Negrié",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Comisario Subasta",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Comisario Subasta. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Oriol Ruiz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Galán",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Galán. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Xavier Tor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Padre Ezequiel",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Padre Ezequiel. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ariadna Gaya",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Mujer 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mujer 1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Paula Blanco",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Mujer 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mujer 2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Víctor Benjumea",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente Celador",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente Celador. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Victòria Camps",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Camarera",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Camarera. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sergi Cervera",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Policía Corpulento",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Policía Corpulento. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Àlex Losada",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Hijo de Alves",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hijo de Alves. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pilar Sardá",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente Seguridad",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente Seguridad. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Paula Bertolín",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Enfermera Ambulancia",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Enfermera Ambulancia. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maria Ivanova",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Familiar Koleff",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Familiar Koleff. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Filip Bulgary",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Traductor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Traductor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "María Lanau",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Vecina Cotilla",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vecina Cotilla. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pere Eugeni Font",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Marido Vecina Cotilla",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Marido Vecina Cotilla. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Xavier Pàmies",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Barista",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Barista. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Josep Maria Alejandre",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Padre Víctor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Padre Víctor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sergio Owono",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Forense",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Forense. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Víctor Cruz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Alexander",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Alexander. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Enric Barba",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Vecino 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vecino 1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Elisabeth Bonjour",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Vecina 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vecina 2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Oscar Jarque",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Vecino 3",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vecino 3. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Josep de Font",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Vecino 4",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Vecino 4. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vera Cataño",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Reportera TV",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Reportera TV. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jaume Casals",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pep Linares",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente 1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Arnau Gol-Karsunke",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Agente 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agente 2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maribel Revaliente",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Telefonista",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Telefonista. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Diana Zamoteva",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1623160/cast",
+			"screenRole": "Doble de Intimidad",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Doble de Intimidad. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Carolina Román",
+				"role": "performer"
+			}
+		]
+	}
+}

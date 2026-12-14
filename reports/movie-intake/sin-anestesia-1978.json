@@ -1,0 +1,640 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sin-anestesia-1978",
+	"title": "Sin anestesia",
+	"year": 1978,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/42199/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt0078857/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://mubi.com/es/ar/films/without-anesthesia",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://polishfilmla.org/without-anesthesia/",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Andrzej Wajda",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2801",
+					"fact": "La filmografía del identificador 2801 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0906667/",
+					"fact": "IMDb identifica a Andrzej Wajda como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4agiSYoIv95N1bK3wod1GzWfiFb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-wajda-tmdb-2801.jpg"
+			}
+		},
+		{
+			"name": "Zbigniew Zapasiewicz",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Jerzy Michałowski",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1405",
+					"fact": "La filmografía del identificador 1405 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0953168/",
+					"fact": "IMDb identifica a Zbigniew Zapasiewicz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4AuSdfnmOLTYGpRoLfUvRmBZvWG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/zbigniew-zapasiewicz-tmdb-1405.jpg"
+			}
+		},
+		{
+			"name": "Ewa Dałkowska",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Ewa Michałowska",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/583448",
+					"fact": "La filmografía del identificador 583448 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0197963/",
+					"fact": "IMDb identifica a Ewa Dałkowska como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/omvnmaSwgD2gTxKXNlTjeABqYp5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ewa-da-kowska-tmdb-583448.jpg"
+			}
+		},
+		{
+			"name": "Andrzej Seweryn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Jacek Rościszewski",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2829",
+					"fact": "La filmografía del identificador 2829 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0786614/",
+					"fact": "IMDb identifica a Andrzej Seweryn como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uYohJvqAai28Piqa0eEs6zAeFer.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-seweryn-tmdb-2829.jpg"
+			}
+		},
+		{
+			"name": "Krystyna Janda",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Agata",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2807",
+					"fact": "La filmografía del identificador 2807 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0417370/",
+					"fact": "IMDb identifica a Krystyna Janda como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7Sefu0qmlzGmUJk9X6Pnm0yez8m.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/krystyna-janda-tmdb-2807.jpg"
+			}
+		},
+		{
+			"name": "Roman Wilhelmi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Broński",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/209781",
+					"fact": "La filmografía del identificador 209781 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0928948/",
+					"fact": "IMDb identifica a Roman Wilhelmi como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7hYxZO4tZs8LRRo23dEHwaODBww.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/roman-wilhelmi-tmdb-209781.jpg"
+			}
+		},
+		{
+			"name": "Emilia Krakowska",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Wanda Jakowicz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/122669",
+					"fact": "La filmografía del identificador 122669 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0469372/",
+					"fact": "IMDb identifica a Emilia Krakowska como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5tAYWxrAZen5ep0StFZKMn6mA1I.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/emilia-krakowska-tmdb-122669.jpg"
+			}
+		},
+		{
+			"name": "Kazimierz Kaczor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Editor-in-chief",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2821",
+					"fact": "La filmografía del identificador 2821 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0434239/",
+					"fact": "IMDb identifica a Kazimierz Kaczor como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/opWhgnnnKfZBlxN4HxzYmGHXUyT.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kazimierz-kaczor-tmdb-2821.jpg"
+			}
+		},
+		{
+			"name": "Magda Teresa Wójcik",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Joanna Cichoń",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2818",
+					"fact": "La filmografía del identificador 2818 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0937508/",
+					"fact": "IMDb identifica a Magda Teresa Wójcik como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uyzMefid573GwalCbn7NnkuVoii.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/magda-teresa-wojcik-tmdb-2818.jpg"
+			}
+		},
+		{
+			"name": "Jerzy Stuhr",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Jerzy Porębowicz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1148",
+					"fact": "La filmografía del identificador 1148 incluye la película Without Anesthesia y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0836136/",
+					"fact": "IMDb identifica a Jerzy Stuhr como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xzkvKrdITQm8BzYLF8o0xhG3fdA.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jerzy-stuhr-tmdb-1148.jpg"
+			}
+		},
+		{
+			"name": "Iga Mayr",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Anna Łukasik",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Anna Łukasik. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Aleksandra Jasieńska",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Oleńka",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Oleńka. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Marta Salinger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Gabcia",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Gabcia. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Stefania Iwińska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Józefa",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Józefa. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Halina Golanko",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Halina Łukasik",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Halina Łukasik. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Danuta Balicka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jolanta Kozak-Sutowicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Stenia",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Stenia. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zygmunt Kęstowicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Editorial Office Secretary",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Editorial Office Secretary. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tadeusz Andrzejewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Krzysztof Bauman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Teodor Gendera",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zbigniew Grusznic",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jacek Kałucki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Waldemar Kapitułka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Krzysztof Kiersznowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maria Kulina",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Michał Kula",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Wanda Stanisławska-Lothe",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Editorial Office Employee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Editorial Office Employee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ryszard Łabędź",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Marlena Miarczyńska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Sylwester Maciejewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Stanisław Michalski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Broński's Boss",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Broński's Boss. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Mrowiec",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Editorial Office Employee",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Editorial Office Employee. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "W. Niecięgiewicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Izabella Olejnik",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Witold Pyrkosz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Broński's Successor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Broński's Successor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bogdan Szymkowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Tomasz Stockinger",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bogusław Sobczuk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "TV Show Contestant",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TV Show Contestant. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Radziwiłowicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Grzegorz Wons",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Wojciech Wysocki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "Student",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Student. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krystyna Wolańska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Krzysztof Zaleski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "TV Show Guest",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TV Show Guest. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tomasz Zygadło",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "TV Show Contestant (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TV Show Contestant (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Alicja Bienicewicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "(uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Wajda",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/42199/cast",
+			"screenRole": "TV Show Contestant (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de TV Show Contestant (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Iga Mayr",
+				"role": "performer"
+			},
+			{
+				"name": "Aleksandra Jasieńska",
+				"role": "performer"
+			}
+		]
+	}
+}

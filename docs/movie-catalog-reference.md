@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-11. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-14. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2722
+Total de peliculas: 2733
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@ Total de peliculas: 2722
 | 2026 | Elize: Sombras de una mujer | elize-sombras-de-una-mujer-2026 | Drama | Netflix | +16 |
 | 2026 | En directo | en-directo-2026 | Thriller | Netflix | +13 |
 | 2026 | En la zona gris | en-la-zona-gris-2026 | Accion | Prime Video | +17 |
+| 2026 | En nombre de otro | en-nombre-de-otro-2026 | Suspenso | Netflix | +16 |
 | 2026 | Enfrentados: Marfil | enfrentados-marfil-2026 | Romance | Prime Video | +16 |
 | 2026 | Engendro | engendro-2026 | Terror | Otras plataformas | +17 |
 | 2026 | Enola Holmes 3 | enola-holmes-3-2026 | Aventura | Netflix | +13 |
@@ -155,6 +156,7 @@ Total de peliculas: 2722
 | 2026 | Gracias, equipo | gracias-equipo-2026 | Comedia | Netflix | +16 |
 | 2026 | Greenland 2: Migration | greenland-2-migration-2026 | Accion | Prime Video | +13 |
 | 2026 | Guardianes del museo 2 | guardianes-del-museo-2-2026 | Animacion | Otras plataformas | ATP |
+| 2026 | Había una vez mi 1ª vez | habia-una-vez-mi-1-vez-2026 | Comedia | Paramount Plus | +13 |
 | 2026 | Hangar Rojo | hangar-rojo-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | Hasta el final | hasta-el-final-2026 | Drama | Netflix | +16 |
 | 2026 | Hasta que la verdad los separe | hasta-que-la-verdad-los-separe-2026 | Comedia romantica | Flow | +13 |
@@ -179,6 +181,7 @@ Total de peliculas: 2722
 | 2026 | Italiana | italiana-2026 | Comedia romantica | Apple TV | +13 |
 | 2026 | Jack Ryan de Tom Clancy: Guerra Encubierta | jack-ryan-de-tom-clancy-guerra-encubierta-2026 | Accion | Prime Video | +16 |
 | 2026 | Jackass: La última y nos vamos | jackass-la-ultima-y-nos-vamos-2026 | Comedia | Paramount Plus | +17 |
+| 2026 | Jean-Michel Basquiat | jean-michel-basquiat-2026 | Documental | Netflix | +16 |
 | 2026 | Jóvenes Detectives 3 | jovenes-detectives-3-2026 | Aventura | Prime Video + Apple TV | +6 |
 | 2026 | Juego de traiciones | juego-de-traiciones-2026 | Thriller | Prime Video | +17 |
 | 2026 | Jugada Maestra | jugada-maestra-2026 | Thriller | Prime Video | +16 |
@@ -259,6 +262,7 @@ Total de peliculas: 2722
 | 2026 | Mensajes de voz para Isabelle | mensajes-de-voz-para-isabelle-2026 | Romance | Netflix | +13 |
 | 2026 | Mercy | mercy-2026 | Accion | Prime Video | +13 |
 | 2026 | México 86 | mexico-86-2026 | Comedia | Netflix | +16 |
+| 2026 | Mi hijo, el ladrón | mi-hijo-el-ladron-2026 | Comedia | Netflix | +16 |
 | 2026 | Mi mejor amiga | mi-mejor-amiga-2026 | Comedia | Netflix | +13 |
 | 2026 | Mi querida señorita | mi-querida-senorita-2026 | Drama | Netflix | +16 |
 | 2026 | Michael | michael-2026 | Drama | Prime Video + Apple TV | +13 |
@@ -306,6 +310,7 @@ Total de peliculas: 2722
 | 2026 | Poseído | poseido-2026 | Terror | HBO Max | +16 |
 | 2026 | Póstumo | postumo-2026 | Drama | Apple TV + Prime Video | +18 |
 | 2026 | Pradhama Drishtiya Kuttakkar | pradhama-drishtiya-kuttakkar-2026 | Thriller | Netflix | +16 |
+| 2026 | Prahaar: La historia no contada de Ujjwal Nikam | prahaar-la-historia-no-contada-de-ujjwal-nikam-2026 | Drama | Netflix | +16 |
 | 2026 | Pretty Lethal | pretty-lethal-2026 | Thriller | Prime Video | +18 |
 | 2026 | Primate | primate-2026 | Terror | Netflix | +16 |
 | 2026 | Project Baby | project-baby-2026 | Comedia | Netflix | +13 |
@@ -319,6 +324,7 @@ Total de peliculas: 2722
 | 2026 | Que Dios perdona a todos | que-dios-perdona-a-todos-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Quiero tu sexo | quiero-tu-sexo-2026 | Comedia | Otras plataformas | +17 |
 | 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Otras plataformas | +13 |
+| 2026 | Rastro oculto | rastro-oculto-2026 | Suspenso | Netflix | +16 |
 | 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Otras plataformas | ATP |
 | 2026 | Red de mentiras | red-de-mentiras-2026 | Thriller | Prime Video | +16 |
 | 2026 | Relajadas y muy peligrosas | relajadas-y-muy-peligrosas-2026 | Comedia | Prime Video + Apple TV | +13 |
@@ -391,6 +397,7 @@ Total de peliculas: 2722
 | 2026 | Un buen abogado | un-buen-abogado-2026 | Thriller | Netflix | +16 |
 | 2026 | Un comeback salvaje | un-comeback-salvaje-2026 | Comedia | Netflix | +13 |
 | 2026 | Un hijo propio | un-hijo-propio-2026 | Documental | Netflix | +16 |
+| 2026 | Un mal día | un-mal-dia-2026 | Comedia | Netflix | +13 |
 | 2026 | Un primer semestre épico | un-primer-semestre-epico-2026 | Romance | Netflix | +13 |
 | 2026 | Una mujer sin pasado (The Secret Woman) | una-mujer-sin-pasado-2026 | Drama | Netflix | +13 |
 | 2026 | Unabomber | unabomber-2026 | Drama | Netflix | +16 |
@@ -508,6 +515,7 @@ Total de peliculas: 2722
 | 2025 | La vida es así | la-vida-es-asi-2025 | Comedia | Otras plataformas | ATP |
 | 2025 | Ladrones con clase 2 | ladrones-con-clase-2-2025 | Accion | Prime Video + Apple TV | +16 |
 | 2025 | Las 100 noches del deseo | las-100-noches-del-deseo-2025 | Fantasia | MUBI | +12 |
+| 2025 | Las aventuras de Dog Man | las-aventuras-de-dog-man-2025 | Animacion | Prime Video | ATP |
 | 2025 | Las corrientes | las-corrientes-2025 | Drama | Flow | +13 |
 | 2025 | Las malditas | las-malditas-2025 | Terror | Apple TV | +13 |
 | 2025 | Leaving Neverland 2 | leaving-neverland-2-2025 | Documental | Apple TV + Prime Video | +16 |
@@ -2494,10 +2502,12 @@ Total de peliculas: 2722
 | 1978 | El último vals | the-last-waltz-1978 | Documental | MUBI | ATP |
 | 1978 | Interiors | interiors-1978 | Drama | Prime Video | +16 |
 | 1978 | La noche de Halloween | halloween-1978 | Terror | Otras plataformas | +17 |
+| 1978 | Sin anestesia | sin-anestesia-1978 | Drama | MUBI | +13 |
 | 1978 | Superman | superman-1978 | Ciencia ficcion | HBO Max | ATP |
 | 1978 | Watership Down | watership-down-1978 | Animacion | Otras plataformas | +13 |
 | 1977 | Annie Hall | annie-hall-1977 | Comedia | Prime Video | ATP |
 | 1977 | Cabeza borradora | cabeza-borradora-1977 | Terror | MUBI | +18 |
+| 1977 | El hombre de mármol | el-hombre-de-marmol-1977 | Drama | MUBI | +13 |
 | 1977 | Encuentros cercanos del tercer tipo | close-encounters-of-the-third-kind-1977 | Ciencia ficcion | HBO Max | ATP |
 | 1977 | Fiebre del sábado noche | fiebre-del-sabado-noche-1977 | Drama | Otras plataformas | +17 |
 | 1977 | House | house-1977 | Terror | Otras plataformas | +16 |
@@ -2516,6 +2526,7 @@ Total de peliculas: 2722
 | 1975 | El espejo | el-espejo-1975 | Drama | Otras plataformas | +13 |
 | 1975 | Grey Gardens | grey-gardens-1975 | Documental | Otras plataformas | ATP |
 | 1975 | Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles | jeanne-dielman-23-quai-du-commerce-1080-bruxelles-1975 | Drama | Otras plataformas | +13 |
+| 1975 | La tierra de la gran promesa | la-tierra-de-la-gran-promesa-1975 | Drama | MUBI | +16 |
 | 1975 | La última noche de Boris Grushenko | love-and-death-1975 | Comedia | Prime Video | +13 |
 | 1975 | Los caballeros de la mesa cuadrada y sus locos seguidores | los-caballeros-de-la-mesa-cuadrada-y-sus-locos-seguidores-1975 | Comedia | Otras plataformas | ATP |
 | 1975 | Nashville | nashville-1975 | Drama | Otras plataformas | +16 |

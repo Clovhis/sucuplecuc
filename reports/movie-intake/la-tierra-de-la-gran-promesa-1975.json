@@ -1,0 +1,727 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-tierra-de-la-gran-promesa-1975",
+	"title": "La tierra de la gran promesa",
+	"year": 1975,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/511/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt0072446/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://mubi.com/es/ar/films/the-promised-land-1975",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://ckf.waw.pl/en/andrzej-wajda-en/filmography/",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Andrzej Wajda",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2801",
+					"fact": "La filmografía del identificador 2801 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0906667/",
+					"fact": "IMDb identifica a Andrzej Wajda como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4agiSYoIv95N1bK3wod1GzWfiFb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-wajda-tmdb-2801.jpg"
+			}
+		},
+		{
+			"name": "Daniel Olbrychski",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Karol Borowiecki",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7107",
+					"fact": "La filmografía del identificador 7107 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0646037/",
+					"fact": "IMDb identifica a Daniel Olbrychski como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qQwqsM7pMiTRGw18SsfKvp507GW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/daniel-olbrychski-tmdb-7107.jpg"
+			}
+		},
+		{
+			"name": "Wojciech Pszoniak",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Moryc Welt",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7108",
+					"fact": "La filmografía del identificador 7108 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0699659/",
+					"fact": "IMDb identifica a Wojciech Pszoniak como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5ttTBPNSRmisCekM3YW7y60fG1Q.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/wojciech-pszoniak-tmdb-7108.jpg"
+			}
+		},
+		{
+			"name": "Andrzej Seweryn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Maks Baum",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2829",
+					"fact": "La filmografía del identificador 2829 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0786614/",
+					"fact": "IMDb identifica a Andrzej Seweryn como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uYohJvqAai28Piqa0eEs6zAeFer.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-seweryn-tmdb-2829.jpg"
+			}
+		},
+		{
+			"name": "Kalina Jędrusik",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Lucy Zuckerowa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7109",
+					"fact": "La filmografía del identificador 7109 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0420065/",
+					"fact": "IMDb identifica a Kalina Jędrusik como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/kdBsBNm2hbzKnejkNfJ9spNyKUg.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/kalina-jedrusik-tmdb-7109.jpg"
+			}
+		},
+		{
+			"name": "Anna Nehrebecka",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Anka",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7110",
+					"fact": "La filmografía del identificador 7110 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0624574/",
+					"fact": "IMDb identifica a Anna Nehrebecka como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cmvuniqw1XwC0RQV9YrTBKTQjCX.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anna-nehrebecka-tmdb-7110.jpg"
+			}
+		},
+		{
+			"name": "Bożena Dykiel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Mada Müller",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7111",
+					"fact": "La filmografía del identificador 7111 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0245859/",
+					"fact": "IMDb identifica a Bożena Dykiel como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5S8sFrudBvlnMH39MOWqYwQgxny.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bozena-dykiel-tmdb-7111.jpg"
+			}
+		},
+		{
+			"name": "Andrzej Szalawski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Herman Bucholz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7112",
+					"fact": "La filmografía del identificador 7112 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0843735/",
+					"fact": "IMDb identifica a Andrzej Szalawski como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/gYV1u3BSCuXutz9E3WkmeitrzUR.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-szalawski-tmdb-7112.jpg"
+			}
+		},
+		{
+			"name": "Stanisław Igar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Grünspan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7113",
+					"fact": "La filmografía del identificador 7113 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0407010/",
+					"fact": "IMDb identifica a Stanisław Igar como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/8eCJxRMnmR6hIdd5e8G90rN3pqu.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/stanis-aw-igar-tmdb-7113.jpg"
+			}
+		},
+		{
+			"name": "Franciszek Pieczka",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Müller",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7114",
+					"fact": "La filmografía del identificador 7114 incluye la película The Promised Land y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0669813/",
+					"fact": "IMDb identifica a Franciszek Pieczka como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/69uDbJdBK6EcNcOO7Q63Mg7v9R5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/franciszek-pieczka-tmdb-7114.jpg"
+			}
+		},
+		{
+			"name": "Kazimierz Opaliński",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Maks' Father",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Maks' Father. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Łapicki",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Trawiński",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Trawiński. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Wojciech Siemion",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Wilczek",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Wilczek. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tadeusz Białoszczyński",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Karol's Father",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Karol's Father. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zbigniew Zapasiewicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Kessler",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kessler. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Nowak",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Zucker",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Zucker. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Piotr Fronczewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Horn",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Horn. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Zelnik",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Stein",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Stein. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maciej Góraj",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Adam Malinowski",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Adam Malinowski. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Grażyna Michalska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Zośka Malinowska",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Zośka Malinowska. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Włodzimierz Boruński",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Halpern",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Halpern. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Danuta Wodyńska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Müllerowa",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Müllerowa. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Marian Glinka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Wilhelm Müller",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Wilhelm Müller. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jadwiga Andrzejewska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Bucholzowa",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bucholzowa. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Aleksander Dzwonkowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Priest Szymon",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Priest Szymon. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kazimierz Wichniarz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Zajączkowski",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Zajączkowski. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zdzisław Kuźniar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Kaczmarek",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kaczmarek. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Halina Gryglaszewska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Malinowska",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Malinowska. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Obłamski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Malinowski",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Malinowski. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Marek Walczewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Bum-Bum",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bum-Bum. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lidia Korsakówna",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Widow",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Widow. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Emilia Krakowska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Gitla",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Gitla. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bernard Ładysz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Russian Merchant",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Russian Merchant. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bogusław Sochnacki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Grosglück",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Grosglück. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bohdana Majda",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Grosglückowa",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Grosglückowa. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kazimierz Kaczor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Kipman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kipman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Teodor Gendera",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Endelman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Endelman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Przybylski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Bucholz's Doctor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Bucholz's Doctor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mieczysław Waśkowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "August, Bucholz's Servant",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de August, Bucholz's Servant. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jan Paweł Kruk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Mateusz, Borowiecki's Servant",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mateusz, Borowiecki's Servant. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Alicja Sobieraj",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Anka's Maid",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Anka's Maid. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krzysztof Majchrzak",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Socha",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Socha. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Janina Grzegorczyk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Sochowa",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sochowa. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Janina Tur-Kiryłow",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Theatre Singer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Theatre Singer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ryszard Bromowicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Theatre Singer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Theatre Singer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Witold Dederko",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Old Dyer",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Old Dyer. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Tomasz Lengren",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Kessler's Foreman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Kessler's Foreman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Braszka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Engineer (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Engineer (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Antoni Byszewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Coachman (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Coachman (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mariola Kukuła",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Maks' Lover (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Maks' Lover (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Stasiuk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Theatre Patron (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Theatre Patron (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lena Wilczyńska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Edelmanowa (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Edelmanowa (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zofia Wilczyńska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Grunspanowa (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Grunspanowa (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Wohl",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Clerk (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Clerk (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Bolesław Płotnicki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/511/cast",
+			"screenRole": "Malinowski (voice) (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Malinowski (voice) (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Kazimierz Opaliński",
+				"role": "performer"
+			},
+			{
+				"name": "Andrzej Łapicki",
+				"role": "performer"
+			}
+		]
+	}
+}

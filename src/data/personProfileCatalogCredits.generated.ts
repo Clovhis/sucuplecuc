@@ -886,6 +886,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "cameron-diaz": [
     "outcome-2026",
+    "un-mal-dia-2026",
     "back-in-action-2025",
     "shrek-felices-para-siempre-2010",
     "shrek-tercero-2007",

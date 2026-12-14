@@ -1,0 +1,517 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "habia-una-vez-mi-1-vez-2026",
+	"title": "Había una vez mi 1ª vez",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1400119/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt39796908/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://festivaldecinemadegramado.com/catalogo/catalogo-54-festival-gramado-pt.pdf#page=58",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Claudia Castro",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2218380",
+					"fact": "La filmografía del identificador 2218380 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.portalin.com.br/galerias/thalita-reboucas-elenco-e-convidados-prestigiam-pre-estreia-do-filme-era-uma-vez-minha-1a-vez-no-rio-de-janeiro/",
+					"fact": "La fuente identifica a Claudia Castro para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://www.portalin.com.br/galerias/thalita-reboucas-elenco-e-convidados-prestigiam-pre-estreia-do-filme-era-uma-vez-minha-1a-vez-no-rio-de-janeiro/",
+				"visuallyVerified": true,
+				"localPath": "/people/claudia-castro-tmdb-2218380.jpg"
+			}
+		},
+		{
+			"name": "Letícia Braga",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Teresa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1798898",
+					"fact": "La filmografía del identificador 1798898 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+					"fact": "La fuente identifica a Letícia Braga para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fqxwGWPCMhMqXwaDEuCyW2d3cEG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/leticia-braga-tmdb-1798898.jpg"
+			}
+		},
+		{
+			"name": "Mariana Castorine da Cruz Faria",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Clara",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3567263",
+					"fact": "La filmografía del identificador 3567263 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://heloisatolipan.com.br/tv/castorine-volta-a-tv-defende-representatividade-para-alem-da-gordinha-empoderada-e-revela-desejo-da-maternidade/",
+					"fact": "La entrevista identifica el nombre completo de Castorine y su primer protagónico en la adaptación de Thalita Rebouças."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/mXdNhgDFBdoGu9gNIsgz4FvGxHs.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/castorine-tmdb-3567263.jpg"
+			}
+		},
+		{
+			"name": "Lívia Silva",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Tuca",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3313950",
+					"fact": "La filmografía del identificador 3313950 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+					"fact": "La fuente identifica a Lívia Silva para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4RVM81EVloIUkOdoZU6Fxx2wf02.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/livia-silva-tmdb-3313950.jpg"
+			}
+		},
+		{
+			"name": "Duda Matte",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Patty",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2218370",
+					"fact": "La filmografía del identificador 2218370 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8569197/",
+					"fact": "IMDb identifica a Duda Matte como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bpqEfx8MhM1SVAKevOBSHKYOAbY.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/duda-matte-tmdb-2218370.jpg"
+			}
+		},
+		{
+			"name": "Cauã Martins",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Gaspar",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1977323",
+					"fact": "La filmografía del identificador 1977323 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+					"fact": "La fuente identifica a Cauã Martins para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bVTQ5S8EDoy3LdJO5d5tk91mtXF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/caua-martins-tmdb-1977323.jpg"
+			}
+		},
+		{
+			"name": "JP Rufino",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Cabelo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2218419",
+					"fact": "La filmografía del identificador 2218419 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6473799/",
+					"fact": "IMDb identifica a JP Rufino como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/i1csbeWwkUPxuyGexutW4TUz4s4.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jp-rufino-tmdb-2218419.jpg"
+			}
+		},
+		{
+			"name": "Pedro Ogata",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Tavinho",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3869821",
+					"fact": "La filmografía del identificador 3869821 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+					"fact": "La fuente identifica a Pedro Ogata para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rkWbtQROguDa5pVRIawTLFT3rv7.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/pedro-ogata-tmdb-3869821.jpg"
+			}
+		},
+		{
+			"name": "Caian Zattar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Suzano",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3432901",
+					"fact": "La filmografía del identificador 3432901 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.paramountplus.com/movies/era-uma-vez-minha-1-vez/ALVE01M7JXCYFBENAT8C0HJTDY1HWB?searchReferral=&amp;utm_source=publisher",
+					"fact": "La fuente identifica a Caian Zattar para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jpTDjMmuIkmCcMXFCBJ5Z8Py6tS.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/caian-zattar-tmdb-3432901.jpg"
+			}
+		},
+		{
+			"name": "Duda Pimenta",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Mirela",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2471693",
+					"fact": "La filmografía del identificador 2471693 incluye la película Era Uma Vez Minha 1ª Vez y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8513716/",
+					"fact": "IMDb identifica a Duda Pimenta como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://m.media-amazon.com/images/M/MV5BOTM1ZGRjMjgtOTUxMy00YjkzLThiZDMtNWQ5NzcwZDkzZjgzXkEyXkFqcGc@._V1_.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/duda-pimenta-nm8513716.jpg"
+			}
+		},
+		{
+			"name": "Cintia Rosa",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Professora Beta",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Professora Beta. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Alessandra Colasanti",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Eduarda, Mãe da Clara",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Eduarda, Mãe da Clara. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Saulo Rodrigues",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Afonso, Pai da Clara",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Afonso, Pai da Clara. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Carlos Silberg",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Beto",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Beto. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pedro Henrique Ferreira",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 1",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 1. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Yumie",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 2",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 2. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Thiago Montt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 3",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 3. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Lucas Jansen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 4",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 4. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Vitor Ricardo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 5",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 5. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Dan Cohen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 6",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 6. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Laurent",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 7",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 7. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Gato Felix",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 8",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 8. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Juan Augusto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 9",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 9. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Pedro Berg",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 10",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 10. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Clara Maria",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 11",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 11. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mari Mesquita",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 12",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 12. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Luiza Porto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 13",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 13. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Julia Soares",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 14",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 14. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Alice Dechen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 15",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 15. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Letticia Moraes",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 16",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 16. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Sabrina Rodrigues",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 17",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 17. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Camila Mariana",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 18",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 18. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Érica Santos",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 19",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 19. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Emmy Neves",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1400119/cast",
+			"screenRole": "Aluno 20",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Aluno 20. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Cintia Rosa",
+				"role": "performer"
+			},
+			{
+				"name": "Alessandra Colasanti",
+				"role": "performer"
+			}
+		]
+	}
+}

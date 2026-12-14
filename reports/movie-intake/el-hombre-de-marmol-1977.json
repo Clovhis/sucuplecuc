@@ -1,0 +1,625 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-hombre-de-marmol-1977",
+	"title": "El hombre de mármol",
+	"year": 1977,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/224/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 12,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt0075902/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://mubi.com/es/ar/films/man-of-marble",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://filmforum.org/film/man-of-marble-wajda-100",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Andrzej Wajda",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2801",
+					"fact": "La filmografía del identificador 2801 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0906667/",
+					"fact": "IMDb identifica a Andrzej Wajda como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4agiSYoIv95N1bK3wod1GzWfiFb.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/andrzej-wajda-tmdb-2801.jpg"
+			}
+		},
+		{
+			"name": "Krystyna Janda",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Agnieszka",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2807",
+					"fact": "La filmografía del identificador 2807 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0417370/",
+					"fact": "IMDb identifica a Krystyna Janda como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7Sefu0qmlzGmUJk9X6Pnm0yez8m.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/krystyna-janda-tmdb-2807.jpg"
+			}
+		},
+		{
+			"name": "Jerzy Radziwiłowicz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Mateusz Birkut / Maciek Tomczyk",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1386",
+					"fact": "La filmografía del identificador 1386 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0705956/",
+					"fact": "IMDb identifica a Jerzy Radziwiłowicz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4EMjGekfXiW5hRapNrPNgjfH3xu.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jerzy-radziwi-owicz-tmdb-1386.jpg"
+			}
+		},
+		{
+			"name": "Tadeusz Łomnicki",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Jerzy Burski",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1413",
+					"fact": "La filmografía del identificador 1413 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0518591/",
+					"fact": "IMDb identifica a Tadeusz Łomnicki como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zvNZuMOi06S1LaScRDmIGPHQ2Yn.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/tadeusz-omnicki-tmdb-1413.jpg"
+			}
+		},
+		{
+			"name": "Jacek Lomnicki",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Jerzy Burski (young)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2811",
+					"fact": "La filmografía del identificador 2811 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0518588/",
+					"fact": "IMDb identifica a Jacek Lomnicki como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/dYm0eHY2RWvOECPZgvnndY9H5RA.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jacek-lomnicki-tmdb-2811.jpg"
+			}
+		},
+		{
+			"name": "Michał Tarkowski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Witek",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2812",
+					"fact": "La filmografía del identificador 2812 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0850494/",
+					"fact": "IMDb identifica a Michał Tarkowski como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/z9KlfKvUu984Jmppjla9o7Zm55t.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/micha-tarkowski-tmdb-2812.jpg"
+			}
+		},
+		{
+			"name": "Piotr Cieślak",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Michalak",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2815",
+					"fact": "La filmografía del identificador 2815 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0162161/",
+					"fact": "IMDb identifica a Piotr Cieślak como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/a27XgDKB2HHWotbqsq3csQCIewG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/piotr-cieslak-tmdb-2815.jpg"
+			}
+		},
+		{
+			"name": "Wiesław Wójcik",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Jodła",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1990384",
+					"fact": "La filmografía del identificador 1990384 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0944224/",
+					"fact": "IMDb identifica a Wiesław Wójcik como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fjGt1vq9R1oWDSy6ApiKUablTl5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/wies-aw-wojcik-tmdb-1990384.jpg"
+			}
+		},
+		{
+			"name": "Krystyna Zachwatowicz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Hanka Tomczyk",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2817",
+					"fact": "La filmografía del identificador 2817 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0951677/",
+					"fact": "IMDb identifica a Krystyna Zachwatowicz como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lqLIX7nZVyPD0r6H3vikzcQ4MbI.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/krystyna-zachwatowicz-tmdb-2817.jpg"
+			}
+		},
+		{
+			"name": "Magda Teresa Wójcik",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Editor",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2818",
+					"fact": "La filmografía del identificador 2818 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0937508/",
+					"fact": "IMDb identifica a Magda Teresa Wójcik como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uyzMefid573GwalCbn7NnkuVoii.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/magda-teresa-wojcik-tmdb-2818.jpg"
+			}
+		},
+		{
+			"name": "Bogusław Sobczuk",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "TV Editor",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/544040",
+					"fact": "La filmografía del identificador 544040 incluye la película Man of Marble y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0811733/",
+					"fact": "IMDb identifica a Bogusław Sobczuk como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nsjKuqqQsDjWQBLlC69mejdmNdy.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/bogus-aw-sobczuk-tmdb-544040.jpg"
+			}
+		},
+		{
+			"name": "Leonard Zajączkowski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Leonard Zajączkowski, Agnieszka's DP",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Interpretación de Leonard Zajączkowski, Agnieszka's DP. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jacek Domański",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Sound Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Sound Man. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zdzisław Kozień",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Agnieszka's Father",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agnieszka's Father. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Irena Laskowska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Museum Worker",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Museum Worker. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Wiesław Drzewicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Hanka's Husband",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Hanka's Husband. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Kazimierz Kaczor",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "UB Colonel",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de UB Colonel. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ewa Ziętek",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Colonel's Secretary",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Colonel's Secretary. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Elżbieta Borkowska-Szukszta",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Blonde",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Blonde. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Grąziewicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Judge",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Judge. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Edmund Karwański",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Prosecutor",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Prosecutor. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Stefania Kornacka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "Aparición adicional del reparto. La fuente consultada no especifica un personaje que intervenga en la trama principal."
+		},
+		{
+			"name": "Henryk Łapiński",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Marcin Pawlusiak",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Marcin Pawlusiak. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jerzy Moniak",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Engineer Moniak",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Engineer Moniak. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Irena Oberska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Zakopane Houseekeper",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Zakopane Houseekeper. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zbigniew Płoszaj",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Chronicle Sound Man",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Chronicle Sound Man. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Juliusz Roland",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Mieczysław Hertz",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Mieczysław Hertz. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Maciej Rayzacher",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "ZMP Meeting Chairman",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de ZMP Meeting Chairman. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Grzegorz Skurski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Agnieszka's Driver",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Agnieszka's Driver. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Dorota Stalińska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Photojournalist in Okęcie",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Photojournalist in Okęcie. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Zdzisław Szymborski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Boardroom Member",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Boardroom Member. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mariusz Świgoń",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Construction Technician",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Construction Technician. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krystyna Wolańska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Marysia's Guardian",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Marysia's Guardian. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Wykrętowicz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Jan Wołodkiewicz",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Jan Wołodkiewicz. El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Feliks Falk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Film Director (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Film Director (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Stanisław Frąckowiak",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Party Member from Warsaw (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Party Member from Warsaw (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Witold Holtz",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Man talking with Burski in Okęcie (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Man talking with Burski in Okęcie (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Krzysztof Kiersznowski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Party Member congratulating Birkut (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Party Member congratulating Birkut (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Jarosław Kopaczewski",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Worker (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Worker (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Ilona Łepkowska",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Organiser of Birkut's Demonstration in Żabinka Mała (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Organiser of Birkut's Demonstration in Żabinka Mała (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Stanisław Michalik",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Judge (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Judge (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Mieczysław Grąbka",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Chronicle Narrator (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Chronicle Narrator (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Andrzej Seweryn",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Record Beating Announcer (voice)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Record Beating Announcer (voice). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		},
+		{
+			"name": "Agnieszka Holland",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/224/cast",
+			"screenRole": "Woman talking with Birkut on a Recording (voice) (uncredited)",
+			"omissionCategory": "incidental",
+			"omissionReason": "Interpretación de Woman talking with Birkut on a Recording (voice) (uncredited). El papel queda fuera del grupo central de personajes que sostiene la trama."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se cotejó todo el reparto por ID y por función narrativa. Se conservaron los personajes principales de la historia y se deja constancia de cada papel secundario revisado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Leonard Zajączkowski",
+				"role": "performer"
+			}
+		]
+	}
+}

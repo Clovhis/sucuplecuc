@@ -1,0 +1,126 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "jean-michel-basquiat-2026",
+	"title": "Jean-Michel Basquiat",
+	"year": 2026,
+	"reviewedOn": "2026-12-14",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1158642/cast",
+			"kind": "Reparto y equipo completos de TMDB",
+			"fullCredits": true,
+			"relevantCreditCount": 4,
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt36957857/fullcredits/",
+			"kind": "Contraste de reparto por IMDb",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82820725",
+			"kind": "Ficha de la plataforma",
+			"checkedOn": "2026-12-14"
+		},
+		{
+			"url": "https://www.wallpaper.com/art/film/netflix-jean-michel-basquiat-documentary-directors-interview",
+			"kind": "Fuente independiente para encuadre y reparto",
+			"checkedOn": "2026-12-14"
+		}
+	],
+	"credits": [
+		{
+			"name": "Quinn Whitney Wilson",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1158642/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4077954",
+					"fact": "La filmografía del identificador 4077954 incluye la película Jean-Michel Basquiat y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.wallpaper.com/art/film/netflix-jean-michel-basquiat-documentary-directors-interview",
+					"fact": "La fuente identifica a Quinn Whitney Wilson para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://www.wallpaper.com/art/film/netflix-jean-michel-basquiat-documentary-directors-interview",
+				"visuallyVerified": true,
+				"localPath": "/people/quinn-whitney-wilson-tmdb-4077954.jpg"
+			}
+		},
+		{
+			"name": "Viridiana Lieberman",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1158642/cast",
+			"screenRole": "Dirección",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1851277",
+					"fact": "La filmografía del identificador 1851277 incluye la película Jean-Michel Basquiat y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://commons.wikimedia.org/wiki/File:Viridiana_Lieberman_at_Tribeca_Film_Festival-5.jpg",
+					"fact": "La fuente identifica a Viridiana Lieberman para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/File:Viridiana_Lieberman_at_Tribeca_Film_Festival-5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/viridiana-lieberman-tmdb-1851277.jpg"
+			}
+		},
+		{
+			"name": "Jean-Michel Basquiat",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1158642/cast",
+			"screenRole": "Self (archive footage)",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/95678",
+					"fact": "La filmografía del identificador 95678 incluye la película Jean-Michel Basquiat y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0060016/",
+					"fact": "IMDb identifica a Jean-Michel Basquiat como profesional de cine y respalda la correspondencia del nombre y la filmografía."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wCI2jhsabiVoVrCtpNSfz5akRlQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jean-michel-basquiat-tmdb-95678.jpg"
+			}
+		},
+		{
+			"name": "Lisane Basquiat",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1158642/cast",
+			"screenRole": "Self",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1902382",
+					"fact": "La filmografía del identificador 1902382 incluye la película Jean-Michel Basquiat y su crédito coincide con el reparto."
+				},
+				{
+					"url": "https://www.netflix.com/ar/title/82820725",
+					"fact": "La fuente identifica a Lisane Basquiat para la misma película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nMx9wQhhw5yKlSinPYT9BLin9yW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lisane-basquiat-tmdb-1902382.jpg"
+			}
+		}
+	]
+}
