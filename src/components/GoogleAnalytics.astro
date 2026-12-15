@@ -3,15 +3,15 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 ---
 
 <aside id="analytics-preferences" aria-labelledby="analytics-heading" hidden>
-	<h2 id="analytics-heading" tabindex="-1">Cookies de estadísticas</h2>
+	<h2 id="analytics-heading" tabindex="-1">Cookies de estad�sticas</h2>
 	<p>
-		Con tu permiso, usamos Google Analytics para conocer cómo se usa CinePosta. Si aceptás, autorizás que Google
-		procese estos datos de navegación en Estados Unidos y otros países donde opera. Podés cambiar tu elección
-		desde el pie de página. <a href={`${PRIVACY_PATH}#estadisticas`}>Política de privacidad</a>
+		Con tu permiso, usamos Google Analytics para conocer c�mo se usa CinePosta. Si acept�s, autoriz�s que Google
+		procese estos datos de navegaci�n en Estados Unidos y otros pa�ses donde opera. Pod�s cambiar tu elecci�n
+		desde el pie de p�gina. <a href={`${PRIVACY_PATH}#estadisticas`}>Pol�tica de privacidad</a>
 	</p>
 	<div class="analytics-actions">
 		<button type="button" data-analytics-choice="denied">Rechazar</button>
-		<button type="button" data-analytics-choice="granted">Aceptar estadísticas</button>
+		<button type="button" data-analytics-choice="granted">Aceptar estad�sticas</button>
 	</div>
 </aside>
 
@@ -52,6 +52,35 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 			return campaign;
 		}
 
+		function referringSource() {
+			if (!document.referrer) return {};
+			const referrer = new URL(document.referrer);
+			if (!['https:', 'http:'].includes(referrer.protocol)) return {};
+			const host = referrer.hostname.toLowerCase().replace(/\.$/, '');
+			const matches = domain => host === domain || host.endsWith('.' + domain);
+			if (matches('cineposta.com.ar')) return {};
+
+			// Send fixed source labels only. Never pass the original URL or hostname.
+			const search = [
+				['google', ['google.com', 'google.com.ar', 'google.es', 'google.com.mx', 'google.cl']],
+				['bing', ['bing.com']],
+				['duckduckgo', ['duckduckgo.com']],
+			];
+			const social = [
+				['instagram', ['instagram.com']],
+				['x', ['x.com', 'twitter.com', 't.co']],
+				['facebook', ['facebook.com', 'fb.com']],
+				['reddit', ['reddit.com']],
+				['tiktok', ['tiktok.com']],
+				['youtube', ['youtube.com', 'youtu.be']],
+			];
+			const searchMatch = search.find(([, domains]) => domains.some(domain => host === domain || host === 'www.' + domain));
+			if (searchMatch) return { campaign_source: searchMatch[0], campaign_medium: 'organic' };
+			const socialMatch = social.find(([, domains]) => domains.some(matches));
+			if (socialMatch) return { campaign_source: socialMatch[0], campaign_medium: 'social' };
+			return { campaign_source: 'external', campaign_medium: 'referral' };
+		}
+
 		function applyChoice(nextChoice) {
 			const wasGranted = choice === 'granted';
 			choice = nextChoice;
@@ -78,12 +107,13 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 			window.gtag = function () { window.dataLayer.push(arguments); };
 			window.gtag('consent', 'default', { ...adConsent, analytics_storage: 'denied' });
 			window.gtag('consent', 'update', { ...adConsent, analytics_storage: 'granted' });
+			const campaign = socialCampaign();
 			const pageContext = {
 				page_location: siteOrigin + canonical.pathname,
 				// A blank referrer falls back to document.referrer in the Google tag.
 				page_referrer: siteOrigin + '/',
 				ignore_referrer: true,
-				...socialCampaign(),
+				...(campaign.campaign_source ? campaign : referringSource()),
 			};
 			const cookieSettings = {
 				cookie_domain: 'none',

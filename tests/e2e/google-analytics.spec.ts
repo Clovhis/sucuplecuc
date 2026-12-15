@@ -28,7 +28,7 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	const tagRequests = await serveProductionBuild(context, baseURL!);
 	await page.goto(`${origin}/?q=private%40example.test&utm_source=private#private`);
 
-	const banner = page.getByRole('complementary', { name: 'Cookies de estadísticas' });
+	const banner = page.getByRole('complementary', { name: 'Cookies de estad�sticas' });
 	await expect(banner).toBeVisible();
 	expect(tagRequests).toHaveLength(0);
 	expect((await context.cookies()).filter(cookie => cookie.name.startsWith('_ga'))).toHaveLength(0);
@@ -44,7 +44,7 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	const preferences = footer.getByRole('button', { name: 'Preferencias de cookies' });
 	await preferences.press('Enter');
 	await expect(banner).toBeVisible();
-	await banner.getByRole('button', { name: 'Aceptar estadísticas' }).click();
+	await banner.getByRole('button', { name: 'Aceptar estad�sticas' }).click();
 	await expect.poll(() => tagRequests.length).toBe(1);
 	await expect.poll(async () => (await context.cookies()).filter(cookie => cookie.name.startsWith('_ga')).length).toBe(2);
 
@@ -78,7 +78,7 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	expect(tagRequests).toHaveLength(2);
 });
 
-const socialCampaigns = [
+const trafficSources = [
 	{ name: 'Instagram', query: 'utm_source=instagram&utm_medium=social&utm_campaign=diaria', source: 'instagram', campaign: 'diaria' },
 	{ name: 'X', query: 'utm_source=x&utm_medium=social&utm_campaign=diaria', source: 'x', campaign: 'diaria' },
 	{ name: 'X with a private campaign value', query: 'utm_source=x&utm_medium=social&utm_campaign=private%40example.test', source: 'x' },
@@ -86,19 +86,25 @@ const socialCampaigns = [
 	{ name: 'unapproved source', query: 'utm_source=private&utm_medium=social&utm_campaign=diaria' },
 	{ name: 'unapproved medium', query: 'utm_source=x&utm_medium=private&utm_campaign=diaria' },
 	{ name: 'ambiguous source', query: 'utm_source=x&utm_source=private&utm_medium=social&utm_campaign=diaria' },
+	{ name: 'Google organic search', referer: 'https://www.google.com.ar/search?q=private', source: 'google', medium: 'organic' },
+	{ name: 'untagged X', referer: 'https://t.co/private', source: 'x' },
+	{ name: 'generic external reference', referer: 'https://private.example.test/path', source: 'external', medium: 'referral' },
+	{ name: 'look-alike search domain', referer: 'https://www.google.com.private.example.test/path', source: 'external', medium: 'referral' },
+	{ name: 'Google service outside Search', referer: 'https://mail.google.com/private', source: 'external', medium: 'referral' },
+	{ name: 'valid UTM takes precedence', query: 'utm_source=x&utm_medium=social&utm_campaign=diaria', referer: 'https://www.google.com.ar/search?q=private', source: 'x', campaign: 'diaria' },
 ];
 
-for (const { name, query, source, campaign } of socialCampaigns) {
+for (const { name, query = '', source, campaign, medium = 'social', referer = `${origin}/private` } of trafficSources) {
 	test(`limits campaign attribution for ${name} to approved values`, async ({ context, page, baseURL }) => {
 		const tagRequests = await serveProductionBuild(context, baseURL!);
 		const path = '/juegos/cinecriptico/';
-		await page.goto(`${origin}${path}?${query}&q=private&fbclid=private&utm_term=private&utm_content=private#private`, {
-			referer: 'https://example.test/private',
-		});
+		const params = new URLSearchParams(query);
+		for (const key of ['q', 'fbclid', 'utm_term', 'utm_content']) params.set(key, 'private');
+		await page.goto(`${origin}${path}?${params}#private`, { referer });
 		expect(tagRequests).toHaveLength(0);
 		expect(await page.evaluate(() => Reflect.has(window, 'gtag'))).toBe(false);
 
-		await page.getByRole('button', { name: 'Aceptar estadísticas' }).click();
+		await page.getByRole('button', { name: 'Aceptar estad�sticas' }).click();
 		await expect.poll(() => tagRequests.length).toBe(1);
 		const commands = await page.evaluate(() =>
 			(Reflect.get(window, 'dataLayer') as IArguments[]).map(args => Array.from(args))
@@ -107,7 +113,7 @@ for (const { name, query, source, campaign } of socialCampaigns) {
 		const configs = commands.filter(([type]) => type === 'config');
 		expect(setting).toHaveLength(1);
 		expect(configs).toHaveLength(1);
-		const expectedCampaign = source ? { campaign_source: source, campaign_medium: 'social' } : {};
+		const expectedCampaign = source ? { campaign_source: source, campaign_medium: medium } : {};
 		for (const params of [setting[0][1], configs[0][2]]) {
 			expect(params).toMatchObject({ page_location: origin + path, page_referrer: origin + '/', ignore_referrer: true });
 			expect(Object.fromEntries(Object.entries(params).filter(([key]) => key.startsWith('campaign_')))).toEqual({
@@ -123,7 +129,7 @@ test('a production artifact stays inactive on other hosts', async ({ context, pa
 	const previewOrigin = 'https://preview.example.test';
 	const tagRequests = await serveProductionBuild(context, baseURL!, previewOrigin);
 	await page.goto(previewOrigin);
-	await expect(page.getByRole('complementary', { name: 'Cookies de estadísticas' })).toBeHidden();
+	await expect(page.getByRole('complementary', { name: 'Cookies de estad�sticas' })).toBeHidden();
 	await expect(page.getByRole('button', { name: 'Preferencias de cookies' })).toBeHidden();
 	expect(tagRequests).toHaveLength(0);
 });

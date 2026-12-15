@@ -3,9 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBrandLink from '../components/HomeBrandLink.astro';
 import { CONTACT_EMAIL, PRIVACY_PATH, SITE_LANGUAGE, SITE_NAME, SITE_URL } from '../lib/seo';
 
-const pageTitle = `Política de Privacidad | ${SITE_NAME}`;
+const pageTitle = `Pol�tica de Privacidad | ${SITE_NAME}`;
 const pageDescription =
-	'Política de privacidad de Cine Posta: cómo tratamos los datos técnicos, los votos y los juegos, sin publicidad personalizada.';
+	'Pol�tica de privacidad de Cine Posta: c�mo tratamos los datos t�cnicos, los votos y los juegos, sin publicidad personalizada.';
 const privacyUrl = new URL(PRIVACY_PATH, SITE_URL).toString();
 const structuredData = [
 	{
@@ -33,35 +33,35 @@ const structuredData = [
 
 		<section class="about-page__hero privacy-page__hero fade-up" style="--item-delay: 0ms;">
 			<p class="about-page__kicker">Privacidad y datos</p>
-			<h1 class="about-page__title">Política de Privacidad</h1>
+			<h1 class="about-page__title">Pol�tica de Privacidad</h1>
 			<p class="about-page__lead">
 				En {SITE_NAME} preferimos explicar esto corto y claro: no mostramos anuncios ni usamos plataformas publicitarias.
-				Esta página resume qué puede ocurrir cuando navegás, votás una película, jugás o seguís un enlace externo.
+				Esta p�gina resume qu� puede ocurrir cuando naveg�s, vot�s una pel�cula, jug�s o segu�s un enlace externo.
 			</p>
 		</section>
 
 		<article class="about-page__card privacy-page__content fade-up" style="--item-delay: 80ms;">
 			<section class="privacy-page__section">
-				<h2>Datos técnicos del sitio</h2>
+				<h2>Datos t�cnicos del sitio</h2>
 				<p>
-					La navegación puede requerir datos técnicos básicos, como el tamaño de pantalla, el navegador o la dirección
-					de la página solicitada, para entregar el sitio, detectar errores y cuidar su funcionamiento.
+					La navegaci�n puede requerir datos t�cnicos b�sicos, como el tama�o de pantalla, el navegador o la direcci�n
+					de la p�gina solicitada, para entregar el sitio, detectar errores y cuidar su funcionamiento.
 				</p>
 				<p>
-					Podemos usar almacenamiento local del navegador para recordar temporalmente preferencias de navegación, como filtros
-					y estado de la interfaz. No usamos esos datos para crear perfiles publicitarios ni para vender información personal.
+					Podemos usar almacenamiento local del navegador para recordar temporalmente preferencias de navegaci�n, como filtros
+					y estado de la interfaz. No usamos esos datos para crear perfiles publicitarios ni para vender informaci�n personal.
 				</p>
 			</section>
 
 			<section class="privacy-page__section">
 				<h2>Servicios y enlaces externos</h2>
 				<p>
-					Algunas funciones pueden enlazar con servicios de terceros, como YouTube, Cafecito u otras páginas relacionadas
-					con una película. Al abrirlos, pasás a estar sujeto a las políticas de privacidad y cookies de esos servicios.
+					Algunas funciones pueden enlazar con servicios de terceros, como YouTube, Cafecito u otras p�ginas relacionadas
+					con una pel�cula. Al abrirlos, pas�s a estar sujeto a las pol�ticas de privacidad y cookies de esos servicios.
 				</p>
 				<p>
-					Cualquier aporte o transacción iniciada en una plataforma externa se procesa allí y queda sujeta a sus propios
-					términos. Cine Posta no solicita datos de tarjetas dentro del sitio.
+					Cualquier aporte o transacci�n iniciada en una plataforma externa se procesa all� y queda sujeta a sus propios
+					t�rminos. Cine Posta no solicita datos de tarjetas dentro del sitio.
 				</p>
 			</section>
 
@@ -70,37 +70,39 @@ const structuredData = [
 				<h2>Votos y juegos</h2>
 				<p>
 					Los votos y las partidas usan Supabase para guardar resultados. El navegador conserva un identificador para
-					recordar tu voto y una sesión anónima para los juegos. Los rankings pueden mostrar el apodo y los datos
-					que elegís compartir al jugar.
+					recordar tu voto y una sesi�n an�nima para los juegos. Los rankings pueden mostrar el apodo y los datos
+					que eleg�s compartir al jugar.
 				</p>
 			</section>
 
 			<section class="privacy-page__section">
-				<h2 id="estadisticas">Cookies de estadísticas</h2>
+				<h2 id="estadisticas">Cookies de estad�sticas</h2>
 				<p>
-					Si elegís «Aceptar estadísticas», usamos Google Analytics 4, un servicio de Google, para entender qué páginas
-					se visitan y cómo se usa el sitio. Puede registrar las páginas visitadas, interacciones con videos y
-					desplazamientos, datos del navegador y del dispositivo y una ubicación aproximada. Las cookies analíticas
-					identifican al navegador con un código aleatorio y duran hasta 60 días.
+					Si eleg�s �Aceptar estad�sticas�, usamos Google Analytics 4, un servicio de Google, para entender qu� p�ginas
+					se visitan y c�mo se usa el sitio. Puede registrar las p�ginas visitadas, interacciones con videos y
+					desplazamientos, datos del navegador y del dispositivo y una ubicaci�n aproximada. Las cookies anal�ticas
+					identifican al navegador con un c�digo aleatorio y duran hasta 60 d�as. Tambi�n podemos registrar el canal
+					de llegada, nombres predefinidos de buscadores y redes sociales, y etiquetas de campa�as publicadas por CinePosta.
+					El resto de los sitios externos se agrupa como referencia externa. La medici�n excluye la URL de origen completa.
 				</p>
 				<p>
-					Google puede procesar estos datos en Estados Unidos y otros países donde opera. Al aceptar estadísticas,
-					también autorizás esa transferencia. Excluimos los términos de búsqueda, los datos de formularios, los apodos
-					y los resultados de los juegos de esta medición. Podés consultar
-					<a href="https://policies.google.com/technologies/partner-sites?hl=es-419">cómo usa Google estos datos</a>.
+					Google puede procesar estos datos en Estados Unidos y otros pa�ses donde opera. Al aceptar estad�sticas,
+					tambi�n autoriz�s esa transferencia. Excluimos los t�rminos de b�squeda, los datos de formularios, los apodos
+					y los resultados de los juegos de esta medici�n. Pod�s consultar
+					<a href="https://policies.google.com/technologies/partner-sites?hl=es-419">c�mo usa Google estos datos</a>.
 				</p>
 				<p>
-					Podés rechazar las estadísticas y seguir usando el sitio. Para cambiar o retirar tu permiso, abrí
-					«Preferencias de cookies» desde el pie de página. Si lo retirás, se detiene la medición y se borran las cookies
-					analíticas de este navegador.
+					Pod�s rechazar las estad�sticas y seguir usando el sitio. Para cambiar o retirar tu permiso, abr�
+					�Preferencias de cookies� desde el pie de p�gina. Si lo retir�s, se detiene la medici�n y se borran las cookies
+					anal�ticas de este navegador.
 				</p>
 			</section>
 
 			<section class="privacy-page__section">
 				<h2>Tus opciones</h2>
 				<p>
-					Podés bloquear o borrar el almacenamiento local y las cookies desde la configuración de tu navegador. Algunas
-					preferencias de la interfaz podrían dejar de conservarse, pero la navegación básica seguirá disponible.
+					Pod�s bloquear o borrar el almacenamiento local y las cookies desde la configuraci�n de tu navegador. Algunas
+					preferencias de la interfaz podr�an dejar de conservarse, pero la navegaci�n b�sica seguir� disponible.
 				</p>
 			</section>
 
@@ -108,15 +110,15 @@ const structuredData = [
 				<h2>Contacto</h2>
 				<p>
 					El responsable del tratamiento de datos de {SITE_NAME} es Leonardo Vargas, con domicilio en
-					Maipú 2377, San Martín, provincia de Buenos Aires, Argentina.
+					Maip� 2377, San Mart�n, provincia de Buenos Aires, Argentina.
 				</p>
 				<p>
-					Si tenés una consulta sobre privacidad o enlaces externos en {SITE_NAME}, podés escribir a
+					Si ten�s una consulta sobre privacidad o enlaces externos en {SITE_NAME}, pod�s escribir a
 					<a href={`mailto:${CONTACT_EMAIL}?subject=Cine%20Posta%20-%20Privacidad`}>{CONTACT_EMAIL}</a>.
 				</p>
 				<p>
-					Por ese medio también podés ejercer tus derechos de acceso, rectificación y supresión. La
-					<a href="https://www.argentina.gob.ar/aaip/datospersonales/derechos">Agencia de Acceso a la Información Pública</a>
+					Por ese medio tambi�n pod�s ejercer tus derechos de acceso, rectificaci�n y supresi�n. La
+					<a href="https://www.argentina.gob.ar/aaip/datospersonales/derechos">Agencia de Acceso a la Informaci�n P�blica</a>
 					es la autoridad de control de la Ley 25.326 y recibe reclamos sobre datos personales.
 				</p>
 			</section>
