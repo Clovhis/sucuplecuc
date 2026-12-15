@@ -28,7 +28,7 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	const tagRequests = await serveProductionBuild(context, baseURL!);
 	await page.goto(`${origin}/?q=private%40example.test&utm_source=private#private`);
 
-	const banner = page.getByRole('complementary', { name: 'Cookies de estad�sticas' });
+	const banner = page.getByRole('complementary', { name: 'Cookies de estadísticas' });
 	await expect(banner).toBeVisible();
 	expect(tagRequests).toHaveLength(0);
 	expect((await context.cookies()).filter(cookie => cookie.name.startsWith('_ga'))).toHaveLength(0);
@@ -44,7 +44,7 @@ test('requires consent and initializes once with the public canonical URL', asyn
 	const preferences = footer.getByRole('button', { name: 'Preferencias de cookies' });
 	await preferences.press('Enter');
 	await expect(banner).toBeVisible();
-	await banner.getByRole('button', { name: 'Aceptar estad�sticas' }).click();
+	await banner.getByRole('button', { name: 'Aceptar estadísticas' }).click();
 	await expect.poll(() => tagRequests.length).toBe(1);
 	await expect.poll(async () => (await context.cookies()).filter(cookie => cookie.name.startsWith('_ga')).length).toBe(2);
 
@@ -104,7 +104,7 @@ for (const { name, query = '', source, campaign, medium = 'social', referer = `$
 		expect(tagRequests).toHaveLength(0);
 		expect(await page.evaluate(() => Reflect.has(window, 'gtag'))).toBe(false);
 
-		await page.getByRole('button', { name: 'Aceptar estad�sticas' }).click();
+		await page.getByRole('button', { name: 'Aceptar estadísticas' }).click();
 		await expect.poll(() => tagRequests.length).toBe(1);
 		const commands = await page.evaluate(() =>
 			(Reflect.get(window, 'dataLayer') as IArguments[]).map(args => Array.from(args))
@@ -129,7 +129,7 @@ test('a production artifact stays inactive on other hosts', async ({ context, pa
 	const previewOrigin = 'https://preview.example.test';
 	const tagRequests = await serveProductionBuild(context, baseURL!, previewOrigin);
 	await page.goto(previewOrigin);
-	await expect(page.getByRole('complementary', { name: 'Cookies de estad�sticas' })).toBeHidden();
+	await expect(page.getByRole('complementary', { name: 'Cookies de estadísticas' })).toBeHidden();
 	await expect(page.getByRole('button', { name: 'Preferencias de cookies' })).toBeHidden();
 	expect(tagRequests).toHaveLength(0);
 });
