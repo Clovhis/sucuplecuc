@@ -8,7 +8,7 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-14T20:30:05.279Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-16T00:04:52.574Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
 		"title": "Avengers: Doomsday",
