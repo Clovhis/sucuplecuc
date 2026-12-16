@@ -8,23 +8,39 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-16T00:04:52.574Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-16T15:08:14.800Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
-		"title": "Avengers: Doomsday",
-		"releaseDate": "2026-12-17",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10102-avengers-doomsday/",
-		"slug": "cines-argentinos-10102",
-		"videoUrl": "https://www.youtube.com/watch?v=jyoTi0gPgNY",
-		"thumbnailUrl": "https://i.ytimg.com/vi/jyoTi0gPgNY/hqdefault.jpg"
+		"title": "Sanguine",
+		"releaseDate": "2026-12-31",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10693-sanguine/",
+		"slug": "cines-argentinos-10693",
+		"videoUrl": "https://www.youtube.com/watch?v=L-TXzml_nT4",
+		"thumbnailUrl": "https://i.ytimg.com/vi/L-TXzml_nT4/hqdefault.jpg"
 	},
 	{
-		"title": "Duna: Parte Tres",
-		"releaseDate": "2026-12-17",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10441-duna-parte-tres/",
-		"slug": "cines-argentinos-10441",
-		"videoUrl": "https://www.youtube.com/watch?v=FHNCmFQSjkI",
-		"thumbnailUrl": "https://i.ytimg.com/vi/FHNCmFQSjkI/hqdefault.jpg"
+		"title": "Jumanji: En el mundo real",
+		"releaseDate": "2027-01-01",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10692-jumanji-en-el-mundo-real/",
+		"slug": "cines-argentinos-10692",
+		"videoUrl": "https://www.youtube.com/watch?v=Q8Y5wdjjszw",
+		"thumbnailUrl": "https://i.ytimg.com/vi/Q8Y5wdjjszw/hqdefault.jpg"
+	},
+	{
+		"title": "El ser querido",
+		"releaseDate": "2027-01-01",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10695-el-ser-querido/",
+		"slug": "cines-argentinos-10695",
+		"videoUrl": "https://www.youtube.com/watch?v=ApdPm1KWUcc",
+		"thumbnailUrl": "https://i.ytimg.com/vi/ApdPm1KWUcc/hqdefault.jpg"
+	},
+	{
+		"title": "Cobarde",
+		"releaseDate": "2027-01-01",
+		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10694-cobarde/",
+		"slug": "cines-argentinos-10694",
+		"videoUrl": "https://www.youtube.com/watch?v=L0Q-pUT5U-4",
+		"thumbnailUrl": "https://i.ytimg.com/vi/L0Q-pUT5U-4/hqdefault.jpg"
 	},
 	{
 		"title": "Angry Birds 3",
