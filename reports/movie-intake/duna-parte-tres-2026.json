@@ -1,0 +1,609 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "duna-parte-tres-2026",
+	"title": "Duna: Parte Tres",
+	"year": 2026,
+	"createdOn": "2026-12-17",
+	"reviewedOn": "2026-12-17",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1170608/cast",
+			"kind": "Reparto y dirección del mismo título y año en TMDB",
+			"fullCredits": true,
+			"checkedOn": "2026-12-17",
+			"relevantCreditCount": 17
+		},
+		{
+			"url": "https://www.prnewswire.com/news-releases/legendary-entertainment-y-warner-bros-pictures-presentan-el-trailer-de-dune-part-three-302821195.html",
+			"kind": "Reparto y dirección del material de los estudios",
+			"checkedOn": "2026-12-17"
+		}
+	],
+	"credits": [
+		{
+			"name": "Denis Villeneuve",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/137427",
+					"fact": "Identidad y filmografía de Denis Villeneuve; crédito de dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0898288/",
+					"fact": "Perfil independiente para cotejar la identidad de Denis Villeneuve."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DVilleneuveRFH121024%20(12%20of%2023)%20(54061976489)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Timothée Chalamet",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1190668",
+					"fact": "Identidad y filmografía de Timothée Chalamet; crédito de Paul Atreides."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3154303/",
+					"fact": "Perfil independiente para cotejar la identidad de Timothée Chalamet."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/c3NJxKbnKkQsttxA2XVh4pwPpIt.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zendaya",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/505710",
+					"fact": "Identidad y filmografía de Zendaya; crédito de Chani."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3918035/",
+					"fact": "Perfil independiente para cotejar la identidad de Zendaya."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zendaya-byPhilipRomano.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Momoa",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/117642",
+					"fact": "Identidad y filmografía de Jason Momoa; crédito de Hayt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0597388/",
+					"fact": "Perfil independiente para cotejar la identidad de Jason Momoa."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Momoa%20(43055621224)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Florence Pugh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1373737",
+					"fact": "Identidad y filmografía de Florence Pugh; crédito de Princess Irulan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6073955/",
+					"fact": "Perfil independiente para cotejar la identidad de Florence Pugh."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Pugh%20at%20the%202024%20Toronto%20International%20Film%20Festival%2013%20(cropped%202%20%E2%80%93%20color%20adjusted).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rebecca Ferguson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/933238",
+					"fact": "Identidad y filmografía de Rebecca Ferguson; crédito de Lady Jessica."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0272581/",
+					"fact": "Perfil independiente para cotejar la identidad de Rebecca Ferguson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20Ferguson%20A%20House%20of%20Dynamite-67%20(cropped2).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Isaach de Bankolé",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Farok figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Charlotte Rampling",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/44079",
+					"fact": "Identidad y filmografía de Charlotte Rampling; crédito de Reverend Mother Mohiam."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001648/",
+					"fact": "Perfil independiente para cotejar la identidad de Charlotte Rampling."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Actress%20Charlotte%20Rampling%20At%20the%20premiere%20of%20the%20movie%20%2245%20Years%22%20(cropped1).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anya Taylor-Joy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1397778",
+					"fact": "Identidad y filmografía de Anya Taylor-Joy; crédito de Alia Atreides."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5896355/",
+					"fact": "Perfil independiente para cotejar la identidad de Anya Taylor-Joy."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anya%20Taylor-Joy%20at%20the%202025%20Toronto%20International%20Film%20Festival.%2007%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Pattinson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11288",
+					"fact": "Identidad y filmografía de Robert Pattinson; crédito de Scytale."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1500155/",
+					"fact": "Perfil independiente para cotejar la identidad de Robert Pattinson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Pattinson%20Venice%20Film%20Festival%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Javier Bardem",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3810",
+					"fact": "Identidad y filmografía de Javier Bardem; crédito de Stilgar."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000849/",
+					"fact": "Perfil independiente para cotejar la identidad de Javier Bardem."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MJK%2071654%20Javier%20Bardem%20(The%20Roads%20Not%20Taken%2C%20Berlinale%202020).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nakoa-Wolf Momoa",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Leto II figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ida Brooke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Ghanima figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Josh Brolin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16851",
+					"fact": "Identidad y filmografía de Josh Brolin; crédito de Gurney Halleck."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000982/",
+					"fact": "Perfil independiente para cotejar la identidad de Josh Brolin."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Brolin%20TIFF%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dave Whitehead",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Guild Navigator (voice) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Hassam Ghancy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Otheym figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Oxa Hazel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Fremen servant figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Arman Ansari",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Chatt figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Oscar Isaac",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Duke Leto Atreides figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Rebecca Calder",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Irulan's maid figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Yaseen Aroussi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Young Soldier #1 figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mehdi Meskar",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Young Soldier #2 figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Diyar Bozkurt",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Frightened Soldier #1 figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Adda Senani",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Frightened Soldier #2 figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Joseph Beddelem",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Blind Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mohammed Faisal Mostafa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Fremen Guerrilla figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Zaydun Khalaf",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Trafficker Leader figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Jean-Louis Loca",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Frightening Priest figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Fergus Craig",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Ground Technician figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mohamed Ouali",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Imperial Guard figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Stanislava Nikolic",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Irulan's Maid figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Martina Kenez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Irulan's Maid figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Lili Selmeci",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Irulan's Maid figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Reda Oumouzoune",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Blind Baliset Player figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Rachid Abbad",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Adil Achraf Sayd",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Abdellah Echahbi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mostafa Benkerroum",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Umit Ulgen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ikenna Damilola Suru",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Hero Veteran figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Gilbert András Kis",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de 3-year old Paul Atreides figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ava Green Kocherry",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de 4-Year-Old Ghanima figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Arlo Jaramogi Kure",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de 4-Year-Old Leto figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Sidhaant Raman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Newborn Twin figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Alana Botero Torres",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Newborn Twin figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Jean Gilpin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Bene Gesserit Ancestor (voice) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ellen Dubin",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1170608/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Bene Gesserit Ancestor (voice) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha da prioridad a la dirección y a los personajes alrededor de los cuales se presenta el conflicto. El reparto completo conserva secundarios, participaciones breves y papeles que el tráiler no desarrolla.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Isaach de Bankolé"
+			},
+			{
+				"role": "performer",
+				"name": "Nakoa-Wolf Momoa"
+			},
+			{
+				"role": "performer",
+				"name": "Ida Brooke"
+			},
+			{
+				"role": "performer",
+				"name": "Dave Whitehead"
+			},
+			{
+				"role": "performer",
+				"name": "Hassam Ghancy"
+			},
+			{
+				"role": "performer",
+				"name": "Oxa Hazel"
+			}
+		]
+	}
+}

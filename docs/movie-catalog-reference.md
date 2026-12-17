@@ -1,13 +1,13 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-14. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-17. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2733
+Total de peliculas: 2735
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
 | 2026 | ¡Ay, mi perro! | ay-mi-perro-2026 | Drama | Netflix | +13 |
-| 2026 | ¡Behemoth! Una vida. En piezas | behemoth-una-vida-en-piezas-2026 | Drama | Cine | +17 |
+| 2026 | ¡Behemoth! Una vida. En piezas | behemoth-una-vida-en-piezas-2026 | Drama | Otras plataformas | +17 |
 | 2026 | ¡Llama a mi agente!: La película | llama-a-mi-agente-la-pelicula-2026 | Comedia | Netflix | +13 |
 | 2026 | ¿Cuál es el precio de la dignidad? | cual-es-el-precio-de-la-dignidad-2026 | Drama | Netflix | +13 |
 | 2026 | ¿Por qué me casé, entonces? | por-que-me-case-entonces-2026 | Comedia | Netflix | +16 |
@@ -38,6 +38,7 @@ Total de peliculas: 2733
 | 2026 | Atrapada en las vacaciones | atrapada-en-las-vacaciones-2026 | Romance | Netflix | +13 |
 | 2026 | Avatar: La leyenda de Aang | avatar-la-leyenda-de-aang-2026 | Animacion | Paramount Plus | ATP |
 | 2026 | Avedon | avedon-2026 | Documental | Netflix | +16 |
+| 2026 | Avengers: Doomsday | avengers-doomsday-2026 | Acción | Cine | +13 |
 | 2026 | Azul oscuro, azul celeste | azul-oscuro-azul-celeste-2026 | Documental | Prime Video + Apple TV | +13 |
 | 2026 | Baby Do Die Do | baby-do-die-do-2026 | Accion | Netflix | +16 |
 | 2026 | Backrooms | backrooms-2026 | Terror | Disney Plus | +13 |
@@ -47,7 +48,7 @@ Total de peliculas: 2733
 | 2026 | Baththa | baththa-2026 | Drama | Netflix | +13 |
 | 2026 | Batman: Knightfall - Part 1: Knightfall | batman-knightfall-part-1-knightfall-2026 | Animacion | HBO Max | +13 |
 | 2026 | Besar es fácil | besar-es-facil-2026 | Comedia romantica | Netflix | +13 |
-| 2026 | Bichos del mar | bichos-del-mar-2026 | Documental | Cine | ATP |
+| 2026 | Bichos del mar | bichos-del-mar-2026 | Documental | Otras plataformas | ATP |
 | 2026 | BLEACH : Thousand-Year Blood War – The Calamity | bleach-thousand-year-blood-war-the-calamity-2026 | Anime | Otras plataformas | ATP |
 | 2026 | Blood & Rust | blood-and-rust-2026 | Terror | Prime Video | +17 |
 | 2026 | Boda sangrienta 2 | boda-sangrienta-2-2026 | Terror | Disney Plus | +16 |
@@ -64,7 +65,7 @@ Total de peliculas: 2733
 | 2026 | Casa Grande | casa-grande-2026 | Drama | Apple TV | +16 |
 | 2026 | Chris y Martina: El set decisivo | chris-y-martina-el-set-decisivo-2026 | Documental | Netflix | +18 |
 | 2026 | CIN3 FILI4 | cin3-fili4-2026 | Drama | Otras plataformas | ATP |
-| 2026 | Clayface | clayface-2026 | Terror | Cine | +18 |
+| 2026 | Clayface | clayface-2026 | Terror | Apple TV | +18 |
 | 2026 | Clika | clika-2026 | Drama | HBO Max | +16 |
 | 2026 | Código: Venganza | codigo-venganza-2026 | Accion | Apple TV | +13 |
 | 2026 | Colisión | colision-2026 | Thriller | Netflix | +16 |
@@ -88,13 +89,14 @@ Total de peliculas: 2733
 | 2026 | Disney: Creadores de mundos | disney-creadores-de-mundos-2026 | Documental | Disney Plus | +7 |
 | 2026 | Dracula | dracula-2026 | Terror | Otras plataformas | +16 |
 | 2026 | Drags to Riches | drags-to-riches-2026 | Comedia | Prime Video | +13 |
+| 2026 | Duna: Parte Tres | duna-parte-tres-2026 | Ciencia ficcion | Cine | +13 |
 | 2026 | Ebenezer: Los fantasmas de Navidad | ebenezer-los-fantasmas-de-navidad-2026 | Drama | Cine | ATP |
 | 2026 | El amor de tu vida | el-amor-de-tu-vida-2026 | Romance | Prime Video | +16 |
-| 2026 | El ángel guardián | el-angel-guardian-2026 | Accion | Cine | +13 |
+| 2026 | El ángel guardián | el-angel-guardian-2026 | Accion | Otras plataformas | +13 |
 | 2026 | El árbol mágico | el-arbol-magico-2026 | Aventura | Prime Video | ATP |
 | 2026 | El Botin (The Rip) | el-botin-the-rip-2026 | Thriller | Netflix | +16 |
 | 2026 | El camino del pequeño guerrero | el-camino-del-pequeno-guerrero-2026 | Drama | Apple TV | +13 |
-| 2026 | El corazón de la bestia | el-corazon-de-la-bestia-2026 | Aventura | Cine + Prime Video | +13 |
+| 2026 | El corazón de la bestia | el-corazon-de-la-bestia-2026 | Aventura | Apple TV | +13 |
 | 2026 | El deshielo | el-deshielo-2026 | Thriller | MUBI | +14 |
 | 2026 | El día D: Bajo presión | el-dia-d-bajo-presion-2026 | Drama | Prime Video | +13 |
 | 2026 | El día de la revelación | el-dia-de-la-revelacion-2026 | Ciencia ficcion | Apple TV + Flow | +13 |
@@ -150,7 +152,7 @@ Total de peliculas: 2733
 | 2026 | Gintama, la película: Yoshiwara en llamas | gintama-la-pelicula-yoshiwara-en-llamas-2026 | Anime | Netflix | ATP |
 | 2026 | Girls Like Girls | girls-like-girls-2026 | Drama | Prime Video | +17 |
 | 2026 | GOAT | goat-2026 | Animacion | HBO Max | ATP |
-| 2026 | Godzilla Minus Zero | godzilla-minus-zero-2026 | Ciencia ficcion | Cine | +13 |
+| 2026 | Godzilla Minus Zero | godzilla-minus-zero-2026 | Ciencia ficcion | Otras plataformas | +13 |
 | 2026 | Golden Kamuy: Asalto a la prisión de Abashiri | golden-kamuy-the-abashiri-prison-raid-2026 | Accion | Netflix | +16 |
 | 2026 | Góspel de Navidad | gospel-de-navidad-2026 | Drama | Netflix | +10 |
 | 2026 | Gracias, equipo | gracias-equipo-2026 | Comedia | Netflix | +16 |
@@ -208,16 +210,16 @@ Total de peliculas: 2733
 | 2026 | La niña | la-nina-del-azucar-2026 | Terror | Otras plataformas | +17 |
 | 2026 | La noche del demonio: Están entre nosotros | la-noche-del-demonio-estan-entre-nosotros-2026 | Terror | HBO Max | +17 |
 | 2026 | La nueva Focker | la-nueva-focker-2026 | Comedia | Cine | ATP |
-| 2026 | La Odisea | la-odisea-2026 | Aventura | Cine | +13 |
+| 2026 | La Odisea | la-odisea-2026 | Aventura | Apple TV | +13 |
 | 2026 | La posesión de la momia | la-posesion-de-la-momia-2026 | Terror | HBO Max | +16 |
 | 2026 | La princesa Kaguya del cosmos | la-princesa-kaguya-del-cosmos-2026 | Anime | Netflix | +13 |
-| 2026 | La Psicópata | la-psicopata-2026 | Terror | Cine | +17 |
+| 2026 | La Psicópata | la-psicopata-2026 | Terror | Otras plataformas | +17 |
 | 2026 | La razón de estar contigo: Una Navidad perfecta | la-razon-de-estar-contigo-una-navidad-perfecta-2026 | Drama | Netflix | +13 |
 | 2026 | La tierra explota | la-tierra-explota-2026 | Documental | Otras plataformas | ATP |
 | 2026 | La tormenta | la-tormenta-2026 | Comedia | Netflix | +16 |
 | 2026 | La última bala | la-ultima-bala-2026 | Acción | Apple TV | +16 |
 | 2026 | La última casa | la-ultima-casa-2026 | Terror | Netflix | +16 |
-| 2026 | La última entrega | la-ultima-entrega-2026 | Thriller | Cine | +13 |
+| 2026 | La última entrega | la-ultima-entrega-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | La última escena | la-ultima-escena-2026 | Romance | Disney Plus | +16 |
 | 2026 | La voluntad de Dios | la-voluntad-de-dios-2026 | Drama | Prime Video | +17 |
 | 2026 | Land of Crime | land-of-crime-2026 | Thriller | HBO Max | +16 |
@@ -250,7 +252,7 @@ Total de peliculas: 2733
 | 2026 | Madre siniestra | madre-siniestra-2026 | Terror | Cine | +13 |
 | 2026 | Main Vaapas Aaunga | main-vaapas-aaunga-2026 | Drama | Netflix | +13 |
 | 2026 | Making Marie Antoinette | making-marie-antoinette-2026 | Documental | MUBI | +15 |
-| 2026 | Maltratada | maltratada-2026 | Drama | Cine | +17 |
+| 2026 | Maltratada | maltratada-2026 | Drama | Otras plataformas | +17 |
 | 2026 | Mandaadi | mandaadi-2026 | Acción | Netflix | +13 |
 | 2026 | Máquina de guerra | war-machine-2026 | Accion | Netflix | +16 |
 | 2026 | Marea oscura | marea-oscura-2026 | Thriller | Prime Video | +16 |
@@ -344,8 +346,8 @@ Total de peliculas: 2733
 | 2026 | Secretos del deporte: El testimonio de Vince Young | secretos-del-deporte-el-testimonio-de-vince-young-2026 | Documental | Netflix | +13 |
 | 2026 | Secretos del deporte: Mr. T | secretos-del-deporte-mr-t-2026 | Documental | Netflix | +16 |
 | 2026 | Send Help | send-help-2026 | Thriller | Disney Plus | +13 |
-| 2026 | Sensatez y sentimiento | sensatez-y-sentimiento-2026 | Drama | Cine | ATP |
-| 2026 | Shaun, el cordero: El monstruo de Mossy Bottom | shaun-el-cordero-el-monstruo-de-mossy-bottom-2026 | Animacion | Cine | ATP |
+| 2026 | Sensatez y sentimiento | sensatez-y-sentimiento-2026 | Drama | Otras plataformas | ATP |
+| 2026 | Shaun, el cordero: El monstruo de Mossy Bottom | shaun-el-cordero-el-monstruo-de-mossy-bottom-2026 | Animacion | Otras plataformas | ATP |
 | 2026 | Shelter: El protector | shelter-2026 | Thriller | Prime Video | +13 |
 | 2026 | Siendo Heumann | siendo-heumann-2026 | Drama | Apple TV | +16 |
 | 2026 | Sniper: En tierra de nadie | sniper-en-tierra-de-nadie-2026 | Accion | HBO Max | +17 |
@@ -354,7 +356,7 @@ Total de peliculas: 2733
 | 2026 | Sólo por una noche | solo-por-una-noche-2026 | Comedia romántica | Otras plataformas | +13 |
 | 2026 | Solterísima también | solterisima-tambien-2026 | Comedia | Netflix | +13 |
 | 2026 | Soulm8te | soulm8te-2026 | Terror | Disney Plus | +16 |
-| 2026 | Spider-Man: Un Nuevo Día | spider-man-brand-new-day-2026 | Accion | Cine + HBO Max | +13 |
+| 2026 | Spider-Man: Un Nuevo Día | spider-man-brand-new-day-2026 | Accion | HBO Max | +13 |
 | 2026 | Stavros Halkias: Uncle Stav | stavros-halkias-uncle-stav-2026 | Comedia | Netflix | +16 |
 | 2026 | Stray Kids: The dominATE Experience | stray-kids-the-dominate-experience-2026 | Documental | HBO Max | ATP |
 | 2026 | Street Fighter | street-fighter-2026 | Accion | Otras plataformas | +13 |
@@ -414,7 +416,7 @@ Total de peliculas: 2733
 | 2026 | We Bury the Dead | we-bury-the-dead-2026 | Terror | Disney Plus | +17 |
 | 2026 | WHAM! 10 Days in China | wham-10-days-in-china-2026 | Documental | Apple TV | +13 |
 | 2026 | Whistle | whistle-2026 | Terror | Otras plataformas | +16 |
-| 2026 | Wildwood: El bosque salvaje | wildwood-el-bosque-salvaje-2026 | Animacion | Cine | +13 |
+| 2026 | Wildwood: El bosque salvaje | wildwood-el-bosque-salvaje-2026 | Animacion | Otras plataformas | +13 |
 | 2026 | Yiya Murano: Muerte a la hora del té | yiya-murano-muerte-a-la-hora-del-te-2026 | Documental | Netflix | +12 |
 | 2026 | Yo soy Rocky | yo-soy-rocky-2026 | Drama | Cine | ATP |
 | 2026 | Yo, Narciso | yo-narciso-2026 | Comedia romantica | Otras plataformas | ATP |
@@ -460,7 +462,7 @@ Total de peliculas: 2733
 | 2025 | El esquema fenicio | el-esquema-fenicio-2025 | Comedia | HBO Max | +13 |
 | 2025 | El gran arco | el-gran-arco-2025 | Drama | Otras plataformas | ATP |
 | 2025 | El gran falsificador | el-gran-falsificador-2025 | Drama | Otras plataformas | +13 |
-| 2025 | El héroe de Berlín | el-heroe-de-berlin-2025 | Comedia | Cine | +13 |
+| 2025 | El héroe de Berlín | el-heroe-de-berlin-2025 | Comedia | Otras plataformas | +13 |
 | 2025 | El mago del Kremlin | el-mago-de-kremlin-2026 | Thriller | Disney Plus | ATP |
 | 2025 | El precio de la violencia | el-precio-de-la-violencia-2025 | Thriller | Prime Video | +16 |
 | 2025 | El ritual | el-ritual-2025 | Terror | Apple TV + Prime Video | +16 |
@@ -508,7 +510,7 @@ Total de peliculas: 2733
 | 2025 | La larga marcha | la-larga-marcha-2025 | Thriller | Prime Video | +16 |
 | 2025 | La Máquina: The Smashing Machine | la-maquina-the-smashing-machine-2025 | Drama | Prime Video | +16 |
 | 2025 | La negociación | la-negociacion-2025 | Drama | Prime Video | +13 |
-| 2025 | La pequeña hermana | la-pequena-hermana-2025 | Drama | Cine | +13 |
+| 2025 | La pequeña hermana | la-pequena-hermana-2025 | Drama | Otras plataformas | +13 |
 | 2025 | La única opción | la-unica-opcion-2025 | Comedia | MUBI | +13 |
 | 2025 | La Venganza de Sweeney Todd | la-venganza-de-sweeney-todd-2025 | Terror | Prime Video | +16 |
 | 2025 | La vida de Chuck | la-vida-de-chuck-2025 | Drama | Prime Video | +13 |
@@ -638,7 +640,7 @@ Total de peliculas: 2733
 | 2024 | Daniela Forever | daniela-forever-2024 | Ciencia ficcion | Prime Video + Apple TV | +16 |
 | 2024 | Deadpool & Wolverine | deadpool-and-wolverine-2024 | Accion | Disney Plus | +16 |
 | 2024 | Drive Back Home | drive-back-home-2024 | Drama | Prime Video | +14 |
-| 2024 | Dune: Part Two | dune-part-two-2024 | Accion | Cine + HBO Max | +13 |
+| 2024 | Dune: Part Two | dune-part-two-2024 | Accion | HBO Max | +13 |
 | 2024 | El Amigo | el-amigo-2024 | Drama | HBO Max | +17 |
 | 2024 | El astronauta | spaceman-2024 | Ciencia ficcion | Netflix | +16 |
 | 2024 | El eterno fin | omni-loop-2024 | Ciencia ficcion | Prime Video | +13 |
@@ -890,7 +892,7 @@ Total de peliculas: 2733
 | 2021 | Culpable | culpable-2021 | Thriller | Netflix | +17 |
 | 2021 | Don't Look Up | dont-look-up-2021 | Comedia | Netflix | +16 |
 | 2021 | Drive my car | drive-my-car-2021 | Drama | MUBI | +13 |
-| 2021 | Dune: Part One | dune-2021 | Acción | Cine + HBO Max | +13 |
+| 2021 | Dune: Part One | dune-2021 | Acción | HBO Max | +13 |
 | 2021 | El bar de las grandes esperanzas | el-bar-de-las-grandes-esperanzas-2021 | Drama | Prime Video | +16 |
 | 2021 | El Caballero Verde | el-caballero-verde-2021 | Fantasia | Prime Video + HBO Max | +18 |
 | 2021 | El conjuro 3: El diablo me obligó a hacerlo | el-conjuro-3-el-diablo-me-obligo-a-hacerlo-2021 | Terror | HBO Max | +13 |
@@ -2354,7 +2356,7 @@ Total de peliculas: 2733
 | 1987 | RoboCop: El defensor del futuro | robocop-el-defensor-del-futuro-1987 | Accion | MUBI | +17 |
 | 1987 | Septiembre | september-1987 | Drama | Otras plataformas | +13 |
 | 1987 | Superman IV: The Quest for Peace | superman-iv-the-quest-for-peace-1987 | Accion | HBO Max | ATP |
-| 1987 | Terroríficamente muertos | terrorificamente-muertos-1987 | Comedia | Cine + Apple TV | +17 |
+| 1987 | Terroríficamente muertos | terrorificamente-muertos-1987 | Comedia | Apple TV | +17 |
 | 1987 | The Last Emperor | the-last-emperor-1987 | Drama | Otras plataformas | +13 |
 | 1987 | Wall Street | wall-street-1987 | Drama | Disney Plus | +16 |
 | 1986 | Aliens | aliens-1986 | Ciencia ficcion | Disney Plus | +17 |

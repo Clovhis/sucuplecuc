@@ -1,0 +1,876 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "avengers-doomsday-2026",
+	"title": "Avengers: Doomsday",
+	"year": 2026,
+	"createdOn": "2026-12-17",
+	"reviewedOn": "2026-12-17",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1003596/cast",
+			"kind": "Reparto y dirección del mismo título y año en TMDB",
+			"fullCredits": true,
+			"checkedOn": "2026-12-17",
+			"relevantCreditCount": 33
+		},
+		{
+			"url": "https://movies.disney.com/avengers-doomsday",
+			"kind": "Reparto y dirección del material de los estudios",
+			"checkedOn": "2026-12-17"
+		}
+	],
+	"credits": [
+		{
+			"name": "Joe Russo",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19272",
+					"fact": "Identidad y filmografía de Joe Russo; crédito de dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0751648/",
+					"fact": "Perfil independiente para cotejar la identidad de Joe Russo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe%20Russo.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anthony Russo",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19271",
+					"fact": "Identidad y filmografía de Anthony Russo; crédito de dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0751577/",
+					"fact": "Perfil independiente para cotejar la identidad de Anthony Russo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Anthony_Russo.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Downey Jr.",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3223",
+					"fact": "Identidad y filmografía de Robert Downey Jr.; crédito de Victor von Doom  / Doctor Doom."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000375/",
+					"fact": "Perfil independiente para cotejar la identidad de Robert Downey Jr.."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Downey%20Jr%202014%20Comic%20Con%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Evans",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16828",
+					"fact": "Identidad y filmografía de Chris Evans; crédito de Steve Rogers."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0262635/",
+					"fact": "Perfil independiente para cotejar la identidad de Chris Evans."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Evans%20Red%202024.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Hemsworth",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/74568",
+					"fact": "Identidad y filmografía de Chris Hemsworth; crédito de Thor."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1165110/",
+					"fact": "Perfil independiente para cotejar la identidad de Chris Hemsworth."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pedro Pascal",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1253360",
+					"fact": "Identidad y filmografía de Pedro Pascal; crédito de Reed Richards / Mister Fantastic."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0050959/",
+					"fact": "Perfil independiente para cotejar la identidad de Pedro Pascal."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Paul Rudd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/22226",
+					"fact": "Identidad y filmografía de Paul Rudd; crédito de Scott Lang / Ant-Man."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0748620/",
+					"fact": "Perfil independiente para cotejar la identidad de Paul Rudd."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Rudd%20and%20Kate%20Mara%20at%20the%202024%20Toronto%20International%20Film%20Festival%208%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anthony Mackie",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53650",
+					"fact": "Identidad y filmografía de Anthony Mackie; crédito de Sam Wilson / Captain America."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1107001/",
+					"fact": "Perfil independiente para cotejar la identidad de Anthony Mackie."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Anthony%20Mackie%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Florence Pugh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1373737",
+					"fact": "Identidad y filmografía de Florence Pugh; crédito de Yelena Belova."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6073955/",
+					"fact": "Perfil independiente para cotejar la identidad de Florence Pugh."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Pugh%20at%20the%202024%20Toronto%20International%20Film%20Festival%2013%20(cropped%202%20%E2%80%93%20color%20adjusted).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Vanessa Kirby",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/556356",
+					"fact": "Identidad y filmografía de Vanessa Kirby; crédito de Sue Storm / Invisible Woman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3948952/",
+					"fact": "Perfil independiente para cotejar la identidad de Vanessa Kirby."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanessa%20Kirby%20at%20the%202024%20Toronto%20International%20Film%20Festival%2008%20(Cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ebon Moss-Bachrach",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21042",
+					"fact": "Identidad y filmografía de Ebon Moss-Bachrach; crédito de Ben Grimm / The Thing."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0609114/",
+					"fact": "Perfil independiente para cotejar la identidad de Ebon Moss-Bachrach."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ebon%20Moss-Bachrach%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Wyatt Russell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de John Walker figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Channing Tatum",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Gambit figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Simu Liu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Shaun / Shang-Chi figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Hayley Atwell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Peggy Carter figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Tom Hiddleston",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/91606",
+					"fact": "Identidad y filmografía de Tom Hiddleston; crédito de Loki."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1089991/",
+					"fact": "Perfil independiente para cotejar la identidad de Tom Hiddleston."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Hiddleston%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "James Marsden",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11006",
+					"fact": "Identidad y filmografía de James Marsden; crédito de Scott Summers / Cyclops."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005188/",
+					"fact": "Perfil independiente para cotejar la identidad de James Marsden."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Marsden%20at%20the%20World%20Premiere%20of%20Robot%20and%20Frank%2C%20January%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joseph Quinn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1597365",
+					"fact": "Identidad y filmografía de Joseph Quinn; crédito de Johnny Storm / Human Torch."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4806449/",
+					"fact": "Perfil independiente para cotejar la identidad de Joseph Quinn."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Quinn%20en%202022.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sebastian Stan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Bucky Barnes / Winter Soldier figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "David Harbour",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Alexei Shostakov figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Letitia Wright",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Shuri figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Lewis Pullman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Robert Reynolds figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Kelsey Grammer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Dr. Henry 'Hank' McCoy / Beast figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Kathryn Newton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Cassie Lang figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Danny Ramirez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Joaquin Torres figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Winston Duke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de M'Baku figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Alan Cumming",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Kurt Wagner / Nightcrawler figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Hannah John-Kamen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Ava Starr figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Rebecca Romijn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Raven Darkholme / Mystique figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Hailee Steinfeld",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Kate Bishop figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Tenoch Huerta Mejía",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Namor figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mabel Cadena",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El crédito de Namora figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Alex Livinalli",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Attuma figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ian McKellen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Magneto figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Patrick Stewart",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2387",
+					"fact": "Identidad y filmografía de Patrick Stewart; crédito de Professor Charles Xavier."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001772/",
+					"fact": "Perfil independiente para cotejar la identidad de Patrick Stewart."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick%20Stewart%20by%20Gage%20Skidmore%202.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Wesley Holloway",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de James Rogers figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "India Rose Hemsworth",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Gorr's Daughter figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Matilda Firth",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Matilda Firth figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Sandra Hüller",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Sandra Hüller figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Pacino Khan",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de James Rogers figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Owen Wilson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Mobius figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Iman Vellani",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Kamala Khan / Ms. Marvel figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Tobey Maguire",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Peter Parker / Spider-Man figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Hugh Jackman",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Logan / Wolverine figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ryan Reynolds",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Wade Wilson / Deadpool figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Elizabeth Olsen",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Wanda Maximoff / Scarlet Witch figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Anthony Hopkins",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Odin (voice) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Matthew Wood",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de H.E.R.B.I.E (voice) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Nicola Wright",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Bob’s Mother figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Freddie Morrison",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Franklin Richards figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Jax James",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Malachi Von Doom figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Katya Hazel Boirand",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Haazareth Amethyst figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Kendal Olivia Barrett",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Haazareth Heliodor figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Josie Pocock",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Haazareth Emerald figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Joseph Culp",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Congressional Aide figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Wendell Pierce",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Congressman Gary figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Benedict Cumberbatch",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Doctor Stephen Strange (uncredited) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Benedict Wong",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Wong (uncredited) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Brie Larson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Carol Danvers / Captain Marvel (uncredited) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Teyonah Parris",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Monica Rambeau (uncredited) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Mark Ruffalo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Bruce Banner / Hulk (uncredited) figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Ryan Omoto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Throne Room Courtier figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Daniel Omoto",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Throne Room Courtier figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Natasha Arancini",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Female On-Screen Reader figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "Leon Ockenden",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de The Thing Performance Double / Male On-Screen Reader figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		},
+		{
+			"name": "John Schwab",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1003596/cast",
+			"omissionCategory": "incidental",
+			"omissionReason": "El crédito de Doom Performance Double / Baseball Bob figura en el reparto completo. La ficha recorta el elenco a los personajes que organizan el conflicto presentado en la promoción."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha da prioridad a la dirección y a los personajes alrededor de los cuales se presenta el conflicto. El reparto completo conserva secundarios, participaciones breves y papeles que el tráiler no desarrolla.",
+		"omittedRelevantCredits": [
+			{
+				"role": "performer",
+				"name": "Wyatt Russell"
+			},
+			{
+				"role": "performer",
+				"name": "Channing Tatum"
+			},
+			{
+				"role": "performer",
+				"name": "Simu Liu"
+			},
+			{
+				"role": "performer",
+				"name": "Hayley Atwell"
+			},
+			{
+				"role": "performer",
+				"name": "Sebastian Stan"
+			},
+			{
+				"role": "performer",
+				"name": "David Harbour"
+			},
+			{
+				"role": "performer",
+				"name": "Letitia Wright"
+			},
+			{
+				"role": "performer",
+				"name": "Lewis Pullman"
+			},
+			{
+				"role": "performer",
+				"name": "Kelsey Grammer"
+			},
+			{
+				"role": "performer",
+				"name": "Kathryn Newton"
+			},
+			{
+				"role": "performer",
+				"name": "Danny Ramirez"
+			},
+			{
+				"role": "performer",
+				"name": "Winston Duke"
+			},
+			{
+				"role": "performer",
+				"name": "Alan Cumming"
+			},
+			{
+				"role": "performer",
+				"name": "Hannah John-Kamen"
+			},
+			{
+				"role": "performer",
+				"name": "Rebecca Romijn"
+			},
+			{
+				"role": "performer",
+				"name": "Hailee Steinfeld"
+			},
+			{
+				"role": "performer",
+				"name": "Tenoch Huerta Mejía"
+			},
+			{
+				"role": "performer",
+				"name": "Mabel Cadena"
+			}
+		]
+	}
+}

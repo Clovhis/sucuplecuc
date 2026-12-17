@@ -464,6 +464,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-hombre-elefante-1980"
   ],
   "anthony-mackie": [
+    "avengers-doomsday-2026",
     "captain-america-brave-new-world-2025",
     "triple-9-2016",
     "captain-america-the-winter-soldier-2014",
@@ -503,6 +504,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "esperando-la-carroza-1985"
   ],
   "anya-taylor-joy": [
+    "duna-parte-tres-2026",
     "super-mario-galaxy-2026",
     "sacrificio-los-elegidos-2025",
     "the-gorge-2025",
@@ -1087,6 +1089,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-abogado-del-diablo-1997"
   ],
   "charlotte-rampling": [
+    "duna-parte-tres-2026",
     "dos-pianos-2025",
     "padre-madre-hermana-hermano-2025",
     "stardust-memories-1980"
@@ -1130,6 +1133,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "home-alone-1990"
   ],
   "chris-evans": [
+    "avengers-doomsday-2026",
     "amores-materialistas-2025",
     "sacrificio-los-elegidos-2025",
     "el-hombre-gris-2022",
@@ -1146,6 +1150,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "fantastic-four-2005"
   ],
   "chris-hemsworth": [
+    "avengers-doomsday-2026",
     "crime-101-2026",
     "furiosa-a-mad-max-saga-2024",
     "transformers-one-2024",
@@ -1643,6 +1648,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "cuando-acecha-la-maldad-2023"
   ],
   "denis-villeneuve": [
+    "duna-parte-tres-2026",
     "dune-part-two-2024",
     "dune-2021",
     "blade-runner-2049-2017",
@@ -1842,6 +1848,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-regreso-de-la-momia-2001"
   ],
   "ebon-moss-bachrach": [
+    "avengers-doomsday-2026",
     "the-fantastic-four-first-steps-2025"
   ],
   "ed-harris": [
@@ -2140,6 +2147,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "aun-estoy-aqui-2024"
   ],
   "florence-pugh": [
+    "avengers-doomsday-2026",
+    "duna-parte-tres-2026",
     "thunderbolts-2025",
     "dune-part-two-2024",
     "oppenheimer-2023",
@@ -2912,6 +2921,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "juno-embarazada-por-accidente-2007"
   ],
   "jason-momoa": [
+    "duna-parte-tres-2026",
     "in-the-hand-of-dante-2026",
     "the-wrecking-crew-2026",
     "street-fighter-2026",
@@ -2942,6 +2952,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "sin-identidad-2011"
   ],
   "javier-bardem": [
+    "duna-parte-tres-2026",
     "f1-the-movie-2025",
     "dune-part-two-2024",
     "pirates-of-the-caribbean-dead-men-tell-no-tales-2017",
@@ -3514,9 +3525,11 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "oblivion-2013"
   ],
   "joseph-quinn": [
+    "avengers-doomsday-2026",
     "a-quiet-place-day-one-2024"
   ],
   "josh-brolin": [
+    "duna-parte-tres-2026",
     "la-caida-de-la-ballena-2026",
     "la-guerra-de-los-ultimos-2026",
     "momentos-decisivos-generacion-11-s-2026",
@@ -4984,6 +4997,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "los-extermineitors-1989"
   ],
   "patrick-stewart": [
+    "avengers-doomsday-2026",
     "logan-2017",
     "x2-2003",
     "x-men-2000"
@@ -5035,6 +5049,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-buscavidas-1961"
   ],
   "paul-rudd": [
+    "avengers-doomsday-2026",
     "letras-robadas-2026",
     "ant-man-and-the-wasp-quantumania-2023",
     "ant-man-and-the-wasp-2018",
@@ -5078,6 +5093,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "pedro-pascal": [
     "behemoth-una-vida-en-piezas-2026",
+    "avengers-doomsday-2026",
     "the-mandalorian-and-grogu-2026",
     "the-fantastic-four-first-steps-2025",
     "gladiator-ii-2024",
@@ -5244,6 +5260,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "goodfellas-1990"
   ],
   "rebecca-ferguson": [
+    "duna-parte-tres-2026",
     "el-arbol-magico-2026",
     "mercy-2026",
     "peaky-blinders-the-immortal-man-2026",
@@ -5430,6 +5447,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "hola-mama-1970"
   ],
   "robert-downey-jr": [
+    "avengers-doomsday-2026",
     "oppenheimer-2023",
     "avengers-endgame-2019",
     "avengers-infinity-war-2018",
@@ -5475,6 +5493,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "a-nightmare-on-elm-street-1984"
   ],
   "robert-pattinson": [
+    "duna-parte-tres-2026",
     "the-drama-2026",
     "la-odisea-2026",
     "matate-amor-2025",
@@ -6203,6 +6222,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-cocinero-el-ladron-su-mujer-y-su-amante-1989"
   ],
   "timothee-chalamet": [
+    "duna-parte-tres-2026",
     "lorne-2026",
     "marty-supreme-2025",
     "dune-part-two-2024",
@@ -6316,6 +6336,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-dark-knight-rises-2012"
   ],
   "tom-hiddleston": [
+    "avengers-doomsday-2026",
     "tenzing-conquistando-el-everest-2026",
     "la-vida-de-chuck-2025",
     "thor-ragnarok-2017",
@@ -6415,6 +6436,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "las-siamesas-2020"
   ],
   "vanessa-kirby": [
+    "avengers-doomsday-2026",
     "the-fantastic-four-first-steps-2025",
     "napoleon-2023",
     "el-hijo-2022",
@@ -6691,6 +6713,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "joker-2019"
   ],
   "zendaya": [
+    "duna-parte-tres-2026",
     "the-drama-2026",
     "spider-man-brand-new-day-2026",
     "challengers-2024",
