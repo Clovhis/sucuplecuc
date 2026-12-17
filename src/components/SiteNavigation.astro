@@ -17,6 +17,7 @@ const icons = {
 const primary = [
   { href: homeSection('catalogo-filtros'), label: 'Películas', icon: icons.film },
   { href: `${base}editorial/`, label: 'Noticias y notas', icon: icons.news },
+  { href: `${base}juegos/`, label: 'Juegos de cine', icon: icons.game },
 ];
 const sections = [
   { href: homeSection('cinema-release-carousel'), label: 'En cines', icon: icons.cinema },
@@ -28,7 +29,6 @@ const sections = [
 const more = [
   { href: homeSection('proximos-estrenos'), label: 'Próximos estrenos', icon: icons.calendar },
   { href: homeSection('radar-de-cine'), label: 'Radar de cine', icon: icons.radar },
-  { href: `${base}juegos/`, label: 'Juegos de cine', icon: icons.game },
 ];
 const current = (href: string) => !href.includes('#') && Astro.url.pathname.startsWith(href) ? 'true' : undefined;
 ---
@@ -179,9 +179,12 @@ const current = (href: string) => !href.includes('#') && Astro.url.pathname.star
     .site-navigation__extra { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.25rem; min-width: 0; padding: 0; border: 0; }
     .site-navigation__more > summary, .site-navigation__more::before { display: none; }
   }
+  @media (max-width: 480px) {
+    .site-navigation__primary { flex-wrap: wrap; gap: 0 .625rem; padding-right: 5rem; }
+    .site-navigation__primary svg { display: none; }
+  }
   @media (max-width: 360px) {
     .site-navigation { font-size: .75rem; }
-    .site-navigation__primary { gap: .85rem; padding-right: 90px; }
-    .site-navigation__primary svg { display: none; }
+    .site-navigation__primary { gap: 0 .5rem; padding-right: 4.25rem; }
   }
 </style>

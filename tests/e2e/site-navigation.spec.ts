@@ -9,9 +9,12 @@ test('shared section bar keeps all destinations usable from 320px to desktop', a
   const nav = page.getByRole('navigation', { name: label });
   const sections = nav.locator('.site-navigation__sections');
   const more = nav.locator('.site-navigation__more');
-  for (const width of [320, 390, 768, 1000, 1024, 1440]) {
+  for (const width of [320, 390, 481, 768, 1000, 1001, 1024, 1204, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     await expect(sections).toHaveJSProperty('open', width > 1000);
+    const games = nav.getByRole('link', { name: 'Juegos de cine', exact: true });
+    await expect(games).toBeVisible();
+    await expect(games).toHaveAttribute('href', '/juegos/');
     if (width <= 1000) await sections.locator(':scope > summary').click();
     else await more.locator('summary').click();
     await expect(nav.getByRole('link')).toHaveCount(10);
@@ -28,6 +31,9 @@ test('shared section bar keeps all destinations usable from 320px to desktop', a
     if (width <= 1000) await sections.locator(':scope > summary').click();
     else await more.locator('summary').click();
   }
+  await nav.getByRole('link', { name: 'Juegos de cine', exact: true }).click();
+  await expect(page).toHaveURL('/juegos/');
+  await expect(nav.getByRole('link', { name: 'Juegos de cine', exact: true })).toHaveAttribute('aria-current', 'true');
   await expect(page.locator('.donation-invite')).toHaveCount(0);
 });
 

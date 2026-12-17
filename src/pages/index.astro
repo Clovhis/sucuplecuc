@@ -32,7 +32,7 @@ import { getCinePostaScoreLabel, getMovieCinePostaScore } from '../lib/cineposta
 import { getPersonSearchEntries } from '../lib/people';
 import { getPlatformFilterOptions } from '../lib/platforms';
 import { WEEKLY_RECOMMENDATION_CARDS } from '../data/weeklyRecommendations.generated';
-import { CONTACT_PATH, PEOPLE_PATH, QUE_MIRO_HOY_PATH, SITE_DESCRIPTION, SITE_NAME, createHomeStructuredData } from '../lib/seo';
+import { CONTACT_PATH, PEOPLE_PATH, QUE_MIRO_HOY_PATH, SITE_DESCRIPTION, SITE_NAME, TIKTOK_HANDLE, TIKTOK_PROFILE_URL, createHomeStructuredData } from '../lib/seo';
 
 const cinemaNews = getCinemaNews();
 const movies = getMovies();
@@ -263,8 +263,7 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 							aria-label="Seguir a Cine Posta en X (se abre en una pestaña nueva)"
 							title="Cine Posta en X: @cineposta"
 						>
-							<img src={`${assetBase}brand/x-logo.svg`} alt="" width="16" height="16" />
-							<span>@cineposta</span>
+							<img src={`${assetBase}brand/x-logo.svg`} alt="" width="20" height="20" />
 						</a>
 						<a
 							class="site-header__social site-header__instagram"
@@ -274,8 +273,17 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 							aria-label="Seguir a Cine Posta en Instagram (se abre en una pestaña nueva)"
 							title="Cine Posta en Instagram: @cineposta.ar"
 						>
-							<img src={`${assetBase}brand/instagram-logo.svg`} alt="" width="16" height="16" />
-							<span>@cineposta.ar</span>
+							<img src={`${assetBase}brand/instagram-logo.svg`} alt="" width="20" height="20" />
+						</a>
+						<a
+							class="site-header__social"
+							href={TIKTOK_PROFILE_URL}
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label="Seguir a Cine Posta en TikTok (se abre en una pestaña nueva)"
+							title={`Cine Posta en TikTok: ${TIKTOK_HANDLE}`}
+						>
+							<img src={`${assetBase}brand/tiktok-logo.svg`} alt="" width="20" height="20" />
 						</a>
 						<a class="site-header__contact" href={CONTACT_PATH}>
 							Prensa / Contacto

@@ -10,6 +10,8 @@ export const SITE_LOCALE = 'es_AR';
 export const SITE_LANGUAGE = 'es-AR';
 export const CONTACT_EMAIL = 'contacto@cineposta.com.ar';
 export const PRESS_EMAIL = 'prensa@cineposta.com.ar';
+export const TIKTOK_HANDLE = '@cineposta.ar';
+export const TIKTOK_PROFILE_URL = `https://www.tiktok.com/${TIKTOK_HANDLE}`;
 export const EDITORIAL_TEAM_NAME = 'El equipo de Cine Posta';
 export const EDITORIAL_TEAM_DESCRIPTION =
 	'El equipo de Cine Posta es una mesa editorial argentina que selecciona, revisa y publica reseñas breves y datos de películas para ayudarte a decidir qué mirar.';

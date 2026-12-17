@@ -60,6 +60,20 @@ test('home page renders the catalog shell', async ({ page }) => {
 	await expect(headerXLink).toHaveAttribute('href', 'https://x.com/cineposta');
 	await expect(headerXLink).toHaveAttribute('target', '_blank');
 	await expect(headerXLink.locator('img')).toHaveAttribute('src', '/brand/x-logo.svg');
+	const socialLinks = page.locator('.site-header__social');
+	await expect(socialLinks).toHaveText(['', '', '']);
+	await expect(socialLinks.nth(1).locator('img')).toHaveAttribute('src', '/brand/instagram-logo.svg');
+	await expect.poll(() => socialLinks.locator('img').evaluateAll(images =>
+		images.every(image => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0),
+	)).toBe(true);
+	for (const section of ['.site-header__actions', '.site-footer__channels']) {
+		const tiktokLink = page.locator(section).getByRole('link', { name: /Seguir a Cine Posta en TikTok/i });
+		await expect(tiktokLink).toBeVisible();
+		await expect(tiktokLink).toHaveAttribute('href', 'https://www.tiktok.com/@cineposta.ar');
+		await expect(tiktokLink).toHaveAttribute('target', '_blank');
+		await expect(tiktokLink).toHaveAttribute('rel', 'noopener noreferrer');
+		await expect(tiktokLink.locator('img')).toHaveAttribute('src', '/brand/tiktok-logo.svg');
+	}
 	await expect(page.getByRole('link', { name: /^Ver detalle de/i }).first()).toBeVisible();
 
   const bodyText = await page.locator('body').innerText();
