@@ -2,7 +2,7 @@
 
 Generado automaticamente el 2026-12-18. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2736
+Total de peliculas: 2737
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Total de peliculas: 2736
 | 2026 | Cada vez menos extraño | cada-vez-menos-extrano-2026 | Drama | Netflix | +16 |
 | 2026 | Camp Rock 3 | camp-rock-3-2026 | Musical | Disney Plus | ATP |
 | 2026 | Canelones | canelones-2026 | Comedia | Flow | ATP |
-| 2026 | Carne | carne-2026 | Terror | Otras plataformas | +17 |
+| 2026 | Carne | carne-2026 | Terror | Flow | +17 |
 | 2026 | Carrera contra el tiempo | carrera-contra-el-tiempo-2026 | Thriller | Prime Video | +13 |
 | 2026 | Carrera de Bestias | carrera-de-bestias-2026 | Accion | Prime Video | +16 |
 | 2026 | Casa Grande | casa-grande-2026 | Drama | Apple TV | +16 |
@@ -690,7 +690,7 @@ Total de peliculas: 2736
 | 2024 | Médium | medium-2024 | Terror | Prime Video | +13 |
 | 2024 | Megalopolis | megalopolis-2024 | Drama | MUBI | +13 |
 | 2024 | Moana 2 | moana-2-2024 | Animacion | Disney Plus | ATP |
-| 2024 | Monkey Man | monkey-man-2024 | Accion | Prime Video | +16 |
+| 2024 | Monkey Man | monkey-man-2024 | Accion | HBO Max + Prime Video | +16 |
 | 2024 | Mujeres en el balcón | mujeres-en-el-balcon-2024 | Comedia | MUBI | +16 |
 | 2024 | My Hero Academia: You're Next | my-hero-academia-youre-next-2024 | Anime | Crunchyroll | ATP |
 | 2024 | Navidad bajo las luces | navidad-bajo-las-luces-2024 | Romance | Prime Video | +7 |
@@ -1112,6 +1112,7 @@ Total de peliculas: 2736
 | 2017 | Bienvenidos a Villa Capri | bienvenidos-a-villa-capri-2017 | Drama | HBO Max | +13 |
 | 2017 | Blade Runner 2049 | blade-runner-2049-2017 | Ciencia ficcion | HBO Max | +17 |
 | 2017 | Cars 3 | cars-3-2017 | Animacion | Disney Plus | ATP |
+| 2017 | Casi leyendas | casi-leyendas-2017 | Comedia | Disney Plus | +13 |
 | 2017 | Coco | coco-2017 | Animacion | Disney Plus | ATP |
 | 2017 | Dunkirk | dunkirk-2017 | Drama | HBO Max | +13 |
 | 2017 | El culto de Chucky | cult-of-chucky-2017 | Terror | Otras plataformas | +18 |
@@ -1193,7 +1194,7 @@ Total de peliculas: 2736
 | 2016 | Fantastic Beasts and Where to Find Them | fantastic-beasts-and-where-to-find-them-2016 | Fantasia | HBO Max | +12 |
 | 2016 | Jack Reacher: Nunca vuelvas atrás | jack-reacher-nunca-vuelvas-atras-2016 | Accion | Paramount Plus | +13 |
 | 2016 | Kubo y la búsqueda del samurái | kubo-y-la-busqueda-del-samurai-2016 | Animacion | Apple TV | +7 |
-| 2016 | Kung Fu Panda 3 | kung-fu-panda-3-2016 | Animacion | Prime Video + HBO Max | ATP |
+| 2016 | Kung Fu Panda 3 | kung-fu-panda-3-2016 | Animacion | Netflix + Prime Video | ATP |
 | 2016 | La doncella | la-doncella-2016 | Thriller | Otras plataformas | +18 |
 | 2016 | La era de hielo: Choque de mundos | la-era-de-hielo-choque-de-mundos-2016 | Animacion | Disney Plus | ATP |
 | 2016 | La La Land | la-la-land-2016 | Musical | Prime Video | +13 |
@@ -1444,7 +1445,7 @@ Total de peliculas: 2736
 | 2011 | Hostel: Part III | hostel-part-iii-2011 | Gore | Otras plataformas | +18 |
 | 2011 | J. Edgar | j-edgar-2011 | Drama | Apple TV | +17 |
 | 2011 | Jack y Jill | jack-and-jill-2011 | Comedia | Apple TV | +13 |
-| 2011 | Kung Fu Panda 2 | kung-fu-panda-2-2011 | Animacion | Prime Video | ATP |
+| 2011 | Kung Fu Panda 2 | kung-fu-panda-2-2011 | Animacion | Netflix + Prime Video | ATP |
 | 2011 | La chica del dragón tatuado | la-chica-del-dragon-tatuado-2011 | Thriller | HBO Max | +18 |
 | 2011 | La colina de las amapolas | la-colina-de-las-amapolas-2011 | Anime | Netflix | ATP |
 | 2011 | La invención de Hugo | hugo-2011 | Aventura | Otras plataformas | ATP |
@@ -1593,7 +1594,7 @@ Total de peliculas: 2736
 | 2008 | Indiana Jones and the Kingdom of the Crystal Skull | indiana-jones-and-the-kingdom-of-the-crystal-skull-2008 | Aventura | Paramount Plus | +13 |
 | 2008 | Ip Man | ip-man-2008 | Accion | Otras plataformas | +13 |
 | 2008 | Iron Man | iron-man-2008 | Accion | Disney Plus | +13 |
-| 2008 | Kung Fu Panda | kung-fu-panda-2008 | Animacion | HBO Max | ATP |
+| 2008 | Kung Fu Panda | kung-fu-panda-2008 | Animacion | Netflix + HBO Max | ATP |
 | 2008 | La boda de Rachel | la-boda-de-rachel-2008 | Drama | HBO Max | +13 |
 | 2008 | Leonera | leonera-2008 | Drama | Netflix | +13 |
 | 2008 | Mártires | martires-2008 | Gore | Otras plataformas | +18 |

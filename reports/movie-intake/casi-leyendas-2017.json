@@ -1,0 +1,360 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "casi-leyendas-2017",
+	"title": "Casi leyendas",
+	"year": 2017,
+	"reviewedOn": "2026-12-18",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/443585/cast",
+			"kind": "Créditos completos TMDB, reparto principal y secundarios relevantes",
+			"checkedOn": "2026-12-18",
+			"fullCredits": true,
+			"relevantCreditCount": 17
+		},
+		{
+			"url": "https://www.imdb.com/es/title/tt6084472/fullcredits/",
+			"kind": "Reparto y personajes completos de IMDb",
+			"checkedOn": "2026-12-18"
+		},
+		{
+			"url": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/GetPdf?Pelicula=171716",
+			"kind": "Créditos principales y coproducción según el ICAA",
+			"checkedOn": "2026-12-18"
+		},
+		{
+			"url": "https://www.disneyplus.com/es-ar/browse/entity-5da37306-1521-4250-860d-11c63ca7946b",
+			"kind": "Ficha argentina de Disney+",
+			"checkedOn": "2026-12-18"
+		}
+	],
+	"credits": [
+		{
+			"name": "Gabriel Nesci",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1201474-gabriel-nesci",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qZ9OEuaQ74sUyw4FQz10tLZrFlw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gabriel-nesci-tmdb-1201474.jpg"
+			}
+		},
+		{
+			"name": "Diego Peretti",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Javier",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/96429-diego-peretti",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Peretti%20en%20terapia.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/diego-peretti-nm0673391.jpg"
+			}
+		},
+		{
+			"name": "Diego Torres",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Lucas",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/999838-diego-torres",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/iMQb3gr3GIHzGvyN855bVJUvyRp.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/diego-torres-tmdb-999838.jpg"
+			}
+		},
+		{
+			"name": "Santiago Segura",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Axel",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10847-santiago-segura",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premios%20Goya%202018%20-%20Santiago%20Segura%2001.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/santiago-segura-nm0782213.jpg"
+			}
+		},
+		{
+			"name": "Florencia Bertotti",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Sol",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/141756-florencia-bertotti",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wadbs4nVUPWMSgDeo2GPFZ4MzXQ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/florencia-bertotti-tmdb-141756.jpg"
+			}
+		},
+		{
+			"name": "Claudia Fontán",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Abril",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/141757-claudia-fontan",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://cinenacional.com/pelicula/casi-leyendas",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wFIJB6G1H4kFBsYGFSXik5oADs2.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/claudia-fontan-tmdb-141757.jpg"
+			}
+		},
+		{
+			"name": "Julieta Cardinali",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"screenRole": "Ana",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/105736-julieta-cardinali",
+					"fact": "Perfil individual asociado al crédito del largometraje TMDB 443585."
+				},
+				{
+					"url": "https://www.imdb.com/es/title/tt6084472/fullcredits/",
+					"fact": "Ficha independiente de la película con participación acreditada."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/l79R8XhjqEb3ekvm9NKzeUY7yIZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/julieta-cardinali-nm0136509.jpg"
+			}
+		},
+		{
+			"name": "Leandro Juárez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Tomás",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Personaje secundario de la familia de Javier. IMDb incluye una foto de grupo y TMDB no tiene retrato individual atribuible para el crédito.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/1813238",
+					"result": "Sin retrato individual en la ficha."
+				},
+				{
+					"url": "https://www.imdb.com/es/name/nm4963061/",
+					"result": "No hay retrato individual apropiado verificado en la fuente consultada."
+				}
+			],
+			"omissionCategory": "no-safe-portrait"
+		},
+		{
+			"name": "Uma Salduende",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Ailín",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Personaje infantil. TMDB e IMDb no ofrecen un retrato individual apropiado verificado para el crédito.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/1737065",
+					"result": "Sin retrato individual en la ficha."
+				},
+				{
+					"url": "https://www.imdb.com/es/title/tt6084472/fullcredits/",
+					"result": "No hay retrato individual apropiado verificado en la fuente consultada."
+				}
+			],
+			"omissionCategory": "no-safe-portrait"
+		},
+		{
+			"name": "Fernán Mirás",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Fiscal",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención breve como fiscal, ajena al trío protagonista y a su núcleo familiar. Se conserva el crédito en las fuentes.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Rafael Spregelburd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Policía",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención episódica como policía.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Ignacio Toselli",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Productor",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención puntual ligada al concurso.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Bebe Sanzo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Conductor de radio",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Participación breve de conducción radial.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Arturo Bonín",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Suegro de Javier",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención familiar secundaria respecto de la trama de reunión de la banda.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Carlos Portaluppi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Dueño del estudio jurídico",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención profesional secundaria respecto del conflicto central.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Agustina Lecouna",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Abogada",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Intervención profesional puntual.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Eugenia Alonso",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"screenRole": "Decana Mariana",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/443585/cast",
+			"omissionReason": "Papel secundario institucional.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha conserva al trío protagonista, al director y las tres actrices secundarias con mayor peso en la reunión y sus conflictos familiares. El resto de las intervenciones se cotejó contra los créditos completos y se detalló por separado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Leandro Juárez",
+				"role": "performer"
+			},
+			{
+				"name": "Uma Salduende",
+				"role": "performer"
+			},
+			{
+				"name": "Fernán Mirás",
+				"role": "performer"
+			},
+			{
+				"name": "Rafael Spregelburd",
+				"role": "performer"
+			},
+			{
+				"name": "Ignacio Toselli",
+				"role": "performer"
+			},
+			{
+				"name": "Bebe Sanzo",
+				"role": "performer"
+			},
+			{
+				"name": "Arturo Bonín",
+				"role": "performer"
+			},
+			{
+				"name": "Carlos Portaluppi",
+				"role": "performer"
+			},
+			{
+				"name": "Agustina Lecouna",
+				"role": "performer"
+			},
+			{
+				"name": "Eugenia Alonso",
+				"role": "performer"
+			}
+		]
+	}
+}

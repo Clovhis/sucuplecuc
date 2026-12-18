@@ -144,6 +144,49 @@
 			"type": "movieLink",
 			"slug": "la-ambicion-de-los-savage-2026",
 			"label": "Ver ficha de La ambición de los Savage"
+		},
+		{
+			"type": "heading",
+			"level": 2,
+			"text": "Una banda que vuelve y tres películas con Po"
+		},
+		{
+			"type": "paragraph",
+			"text": "En Disney+ apareció Casi leyendas. Diego Peretti, Diego Torres y Santiago Segura se ponen en la piel de tres amigos que vuelven a ensayar después de años. En Netflix, el barrido del viernes detectó las tres primeras de Kung Fu Panda. Y si querés algo con menos chistes y más golpes, también se detectó Monkey Man en HBO Max, con Dev Patel delante y detrás de cámara."
+		},
+		{
+			"type": "movieLink",
+			"slug": "casi-leyendas-2017",
+			"label": "Ver ficha de Casi leyendas"
+		},
+		{
+			"type": "movieLink",
+			"slug": "kung-fu-panda-2008",
+			"label": "Ver ficha de Kung Fu Panda"
+		},
+		{
+			"type": "movieLink",
+			"slug": "kung-fu-panda-2-2011",
+			"label": "Ver ficha de Kung Fu Panda 2"
+		},
+		{
+			"type": "movieLink",
+			"slug": "kung-fu-panda-3-2016",
+			"label": "Ver ficha de Kung Fu Panda 3"
+		},
+		{
+			"type": "movieLink",
+			"slug": "monkey-man-2024",
+			"label": "Ver ficha de Monkey Man"
+		},
+		{
+			"type": "paragraph",
+			"text": "La programación de Flow sumó Carne el jueves 17. El punto de partida de la película uruguaya es sencillo y bastante inquietante: desaparece el ganado y un empresario decide hasta dónde está dispuesto a llegar para recuperar el negocio."
+		},
+		{
+			"type": "movieLink",
+			"slug": "carne-2026",
+			"label": "Ver ficha de Carne"
 		}
 	],
 	"sources": [
@@ -174,6 +217,14 @@
 		{
 			"label": "JustWatch Argentina · La ambición de los Savage",
 			"url": "https://www.justwatch.com/ar/pelicula/la-ambicion-de-los-savage"
+		},
+		{
+			"label": "Disney+ Argentina · Casi leyendas",
+			"url": "https://www.disneyplus.com/es-ar/browse/entity-5da37306-1521-4250-860d-11c63ca7946b"
+		},
+		{
+			"label": "Otros Cines · programación argentina de Flow",
+			"url": "https://www.otroscines.com/post/todos-los-lanzamientos-de-flow-en-diciembre-2026"
 		}
 	]
 }

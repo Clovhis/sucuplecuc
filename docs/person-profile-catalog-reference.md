@@ -3,7 +3,7 @@
 Generado automaticamente el 2026-12-18. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5154
+Total de vínculos de películas del catálogo: 5157
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -230,7 +230,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Diego Cremonesi | `diego-cremonesi` | /personas/diego-cremonesi/ | Actor | 1 | 5 |
 | Diego Lerman | `diego-lerman` | /personas/diego-lerman/ | Director / Guionista / Productor | 1 | 5 |
 | Diego Luna | `diego-luna` | /personas/diego-luna/ | Actor | 9 | 3 |
-| Diego Peretti | `diego-peretti` | /personas/diego-peretti/ | Actor | 5 | 7 |
+| Diego Peretti | `diego-peretti` | /personas/diego-peretti/ | Actor | 6 | 7 |
 | Diego Rafecas | `diego-rafecas` | /personas/diego-rafecas/ | Director / Guionista / Productor | 1 | 4 |
 | Dolores Fonzi | `dolores-fonzi` | /personas/dolores-fonzi/ | Actriz | 4 | 6 |
 | Domhnall Gleeson | `domhnall-gleeson` | /personas/domhnall-gleeson/ | Actor | 5 | 3 |
@@ -445,7 +445,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Julia Garner | `julia-garner` | /personas/julia-garner/ | Actriz | 3 | 4 |
 | Julia Roberts | `julia-roberts` | /personas/julia-roberts/ | Actriz | 12 | 4 |
 | Julianne Moore | `julianne-moore` | /personas/julianne-moore/ | Actriz | 16 | 7 |
-| Julieta Cardinali | `julieta-cardinali` | /personas/julieta-cardinali/ | Actriz | 1 | 5 |
+| Julieta Cardinali | `julieta-cardinali` | /personas/julieta-cardinali/ | Actriz | 2 | 6 |
 | Julieta Díaz | `julieta-diaz` | /personas/julieta-diaz/ | Actriz | 1 | 6 |
 | Julieta Zylberberg | `julieta-zylberberg` | /personas/julieta-zylberberg/ | Actriz | 1 | 5 |
 | Juliette Lewis | `juliette-lewis` | /personas/juliette-lewis/ | Actriz | 5 | 4 |
@@ -705,7 +705,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Sandra Bullock | `sandra-bullock` | /personas/sandra-bullock/ | Actriz | 14 | 4 |
 | Sandra Hüller | `sandra-huller` | /personas/sandra-huller/ | Actriz | 5 | 7 |
 | Santiago Mitre | `santiago-mitre` | /personas/santiago-mitre/ | Director | 2 | 7 |
-| Santiago Segura | `santiago-segura` | /personas/santiago-segura/ | Director / Actor / Guionista / Productor | 2 | 7 |
+| Santiago Segura | `santiago-segura` | /personas/santiago-segura/ | Director / Actor / Guionista / Productor | 3 | 7 |
 | Sarah Paulson | `sarah-paulson` | /personas/sarah-paulson/ | Actriz | 5 | 6 |
 | Scarlett Johansson | `scarlett-johansson` | /personas/scarlett-johansson/ | Actriz | 19 | 6 |
 | Sean Astin | `sean-astin` | /personas/sean-astin/ | Actor / Director / Productor | 6 | 5 |

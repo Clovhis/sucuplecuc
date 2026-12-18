@@ -15,7 +15,7 @@
 	"poster": "assets/posters/2008/kung-fu-panda-2008.webp",
 	"screenshots": [],
 	"trailerYoutubeId": "PXi3Mv6KMzY",
-	"releasePlatform": "HBO Max",
+	"releasePlatform": "Netflix",
 	"director": "John Stevenson",
 	"mainCast": [
 		"Jack Black",
@@ -23,7 +23,7 @@
 		"Angelina Jolie"
 	],
 	"productionCompany": "DreamWorks Animation",
-	"cinepostaScore": 7,
+	"cinepostaScore": 8,
 	"awards": {
 		"wins": []
 	},
@@ -75,5 +75,9 @@
 			"tmdbPersonId": 11701,
 			"verifiedAt": "2026-11-08"
 		}
+	],
+	"releasePlatforms": [
+		"Netflix",
+		"HBO Max"
 	]
 }

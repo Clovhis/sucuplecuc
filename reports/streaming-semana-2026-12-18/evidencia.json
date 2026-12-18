@@ -314,6 +314,130 @@
 					"Watchmode 11091473 devuelve user_rating y critic_score nulos"
 				]
 			}
+		},
+		{
+			"slug": "kung-fu-panda-2008",
+			"previous": {
+				"provider": "HBO Max",
+				"score": 7
+			},
+			"provider": "Netflix",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/kung-fu-panda",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/kung_fu_panda",
+				"type": "Popcornmeter",
+				"raw": 83,
+				"scale": 100,
+				"votes": "250.000+",
+				"final": 8
+			}
+		},
+		{
+			"slug": "kung-fu-panda-2-2011",
+			"previous": {
+				"provider": "Prime Video",
+				"score": 8
+			},
+			"provider": "Netflix",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/kung-fu-panda-2",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/kung_fu_panda_the_kaboom_of_doom",
+				"type": "Popcornmeter",
+				"raw": 74,
+				"scale": 100,
+				"votes": "100.000+",
+				"final": 7
+			}
+		},
+		{
+			"slug": "kung-fu-panda-3-2016",
+			"previous": {
+				"provider": "Prime Video",
+				"platforms": [
+					"Prime Video",
+					"HBO Max"
+				],
+				"score": 7
+			},
+			"provider": "Netflix",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/kung-fu-panda-3",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/kung_fu_panda_3",
+				"type": "Popcornmeter",
+				"raw": 79,
+				"scale": 100,
+				"votes": "100.000+",
+				"final": 8
+			}
+		},
+		{
+			"slug": "monkey-man-2024",
+			"previous": {
+				"provider": "Prime Video",
+				"score": 7
+			},
+			"provider": "HBO Max",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-16",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/monkey-man",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/monkey_man",
+				"type": "Popcornmeter",
+				"raw": 81,
+				"scale": 100,
+				"votes": "1.000+ verificadas",
+				"final": 8
+			}
+		},
+		{
+			"slug": "carne-2026",
+			"provider": "Flow",
+			"modality": "On Demand de Flow",
+			"dateConfirmed": "2026-12-17",
+			"dateChecked": "2026-12-18",
+			"source": "https://www.otroscines.com/post/todos-los-lanzamientos-de-flow-en-diciembre-2026",
+			"corroboration": [
+				"https://television.com.ar/noticias/streaming/flow-presenta-sus-destacados-para-el-ultimo-mes-del-ano/",
+				"https://www.pulpo.news/n/2026-12-16/pelicula-uruguaya-carne-explora-un-futuro-distopic-fd6408.html"
+			],
+			"score": {
+				"final": 7,
+				"reason": "Se conserva el score vigente. Watchmode no publicó métricas para tt39166566 y las reproducciones de IMDb discrepan entre cortes; se requiere resolver el valor directo antes de moverlo."
+			}
+		},
+		{
+			"slug": "casi-leyendas-2017",
+			"provider": "Disney Plus",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-17",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/casi-leyendas",
+			"platformSource": "https://www.disneyplus.com/es-ar/browse/entity-5da37306-1521-4250-860d-11c63ca7946b",
+			"score": {
+				"source": "https://www.imdb.com/title/tt6084472/ratings",
+				"type": "IMDb audiencia",
+				"raw": 6.3,
+				"scale": 10,
+				"votes": 948,
+				"final": 6
+			},
+			"country": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/GetPdf?Pelicula=171716",
+			"genre": {
+				"primary": "Comedia",
+				"musical": false,
+				"reason": "Los ensayos y las canciones pertenecen a la banda de la historia; el conflicto se desarrolla en escenas dialogadas, sin una estructura de musical.",
+				"source": "https://cinenacional.com/pelicula/casi-leyendas"
+			}
 		}
 	],
 	"press": {

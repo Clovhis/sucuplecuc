@@ -15,7 +15,7 @@
 	"poster": "assets/posters/2011/kung-fu-panda-2-2011.webp",
 	"screenshots": [],
 	"trailerYoutubeId": "FQ63rqSRrEI",
-	"releasePlatform": "Prime Video",
+	"releasePlatform": "Netflix",
 	"director": "Jennifer Yuh Nelson",
 	"mainCast": [
 		"Jack Black",
@@ -23,7 +23,7 @@
 		"Gary Oldman"
 	],
 	"productionCompany": "DreamWorks Animation",
-	"cinepostaScore": 8,
+	"cinepostaScore": 7,
 	"awards": {
 		"wins": []
 	},
@@ -75,5 +75,9 @@
 			"tmdbPersonId": 64,
 			"verifiedAt": "2026-11-08"
 		}
+	],
+	"releasePlatforms": [
+		"Netflix",
+		"Prime Video"
 	]
 }

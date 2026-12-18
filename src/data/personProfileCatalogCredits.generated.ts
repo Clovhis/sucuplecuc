@@ -1758,6 +1758,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-casa-2025",
     "risa-y-la-cabina-del-viento-2025",
     "el-robo-del-siglo-2020",
+    "casi-leyendas-2017",
     "tiempo-de-valientes-2005"
   ],
   "diego-rafecas": [
@@ -3656,7 +3657,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-lost-world-jurassic-park-1997"
   ],
   "julieta-cardinali": [
-    "belen-2025"
+    "belen-2025",
+    "casi-leyendas-2017"
   ],
   "julieta-diaz": [
     "corazon-de-leon-2013"
@@ -5809,6 +5811,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "santiago-segura": [
     "torrente-presidente-2026",
+    "casi-leyendas-2017",
     "el-dia-de-la-bestia-1995"
   ],
   "sarah-paulson": [
