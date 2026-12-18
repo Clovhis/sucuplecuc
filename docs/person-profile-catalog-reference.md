@@ -2,8 +2,8 @@
 
 Generado automaticamente el 2026-12-18. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
-Total de personas con ficha exclusiva: 797
-Total de vínculos de películas del catálogo: 5163
+Total de personas con ficha exclusiva: 822
+Total de vínculos de películas del catálogo: 5211
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -80,7 +80,9 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Ariel Winograd | `ariel-winograd` | /personas/ariel-winograd/ | Director / Guionista | 1 | 4 |
 | Arnold Schwarzenegger | `arnold-schwarzenegger` | /personas/arnold-schwarzenegger/ | Actor | 12 | 6 |
 | Arturo Puig | `arturo-puig` | /personas/arturo-puig/ | Actor | 3 | 4 |
+| Asha Banks | `asha-banks` | /personas/asha-banks/ | Actriz | 1 | 9 |
 | Audrey Hepburn | `audrey-hepburn` | /personas/audrey-hepburn/ | Actriz | 2 | 4 |
+| Austin Abrams | `austin-abrams` | /personas/austin-abrams/ | Actor | 4 | 7 |
 | Austin Butler | `austin-butler` | /personas/austin-butler/ | Actor | 1 | 6 |
 | Awkwafina | `awkwafina` | /personas/awkwafina/ | Actriz | 6 | 6 |
 | Ayo Edebiri | `ayo-edebiri` | /personas/ayo-edebiri/ | Actriz | 3 | 7 |
@@ -163,6 +165,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Chris Rock | `chris-rock` | /personas/chris-rock/ | Actor / Comediante / Guionista | 6 | 5 |
 | Christian Bale | `christian-bale` | /personas/christian-bale/ | Actor | 20 | 5 |
 | Christoph Waltz | `christoph-waltz` | /personas/christoph-waltz/ | Actor | 12 | 6 |
+| Christopher Briney | `christopher-briney` | /personas/christopher-briney/ | Actor | 1 | 7 |
 | Christopher Lloyd | `christopher-lloyd` | /personas/christopher-lloyd/ | Actor | 8 | 6 |
 | Christopher McQuarrie | `christopher-mcquarrie` | /personas/christopher-mcquarrie/ | Director | 5 | 6 |
 | Christopher Nolan | `christopher-nolan` | /personas/christopher-nolan/ | Director / Productor / Guionista | 13 | 5 |
@@ -182,6 +185,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Colin Farrell | `colin-farrell` | /personas/colin-farrell/ | Actor | 9 | 7 |
 | Colin Firth | `colin-firth` | /personas/colin-firth/ | Actor | 6 | 7 |
 | Colman Domingo | `colman-domingo` | /personas/colman-domingo/ | Actor | 4 | 7 |
+| Cooper Hoffman | `cooper-hoffman` | /personas/cooper-hoffman/ | Actor | 3 | 6 |
 | Coralie Fargeat | `coralie-fargeat` | /personas/coralie-fargeat/ | Director | 2 | 7 |
 | Courteney Cox | `courteney-cox` | /personas/courteney-cox/ | Actriz | 7 | 7 |
 | Cristian Bernard | `cristian-bernard` | /personas/cristian-bernard/ | Director / Guionista / Productor | 1 | 7 |
@@ -189,6 +193,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Cumelén Sanz | `cumelen-sanz` | /personas/cumelen-sanz/ | Actriz / Productora | 1 | 5 |
 | Cynthia Erivo | `cynthia-erivo` | /personas/cynthia-erivo/ | Actriz | 3 | 7 |
 | Dady Brieva | `dady-brieva` | /personas/dady-brieva/ | Actor / Comediante | 1 | 5 |
+| Dafne Keen | `dafne-keen` | /personas/dafne-keen/ | Actriz | 1 | 7 |
 | Daisy Edgar-Jones | `daisy-edgar-jones` | /personas/daisy-edgar-jones/ | Actriz | 2 | 7 |
 | Dakota Fanning | `dakota-fanning` | /personas/dakota-fanning/ | Actriz | 5 | 4 |
 | Damián Szifron | `damian-szifron` | /personas/damian-szifron/ | Director | 2 | 7 |
@@ -215,6 +220,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | David Ayer | `david-ayer` | /personas/david-ayer/ | Director / Guionista / Productor | 5 | 6 |
 | David Cronenberg | `david-cronenberg` | /personas/david-cronenberg/ | Director / Guionista | 9 | 5 |
 | David Fincher | `david-fincher` | /personas/david-fincher/ | Director | 11 | 6 |
+| David Jonsson | `david-jonsson` | /personas/david-jonsson/ | Actor | 2 | 7 |
 | David Lynch | `david-lynch` | /personas/david-lynch/ | Director / Guionista / Productor | 6 | 5 |
 | David Yates | `david-yates` | /personas/david-yates/ | Director / Productor | 7 | 4 |
 | Debra Winger | `debra-winger` | /personas/debra-winger/ | Actriz | 5 | 6 |
@@ -235,6 +241,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Diego Rafecas | `diego-rafecas` | /personas/diego-rafecas/ | Director / Guionista / Productor | 1 | 4 |
 | Dolores Fonzi | `dolores-fonzi` | /personas/dolores-fonzi/ | Actriz | 4 | 6 |
 | Domhnall Gleeson | `domhnall-gleeson` | /personas/domhnall-gleeson/ | Actor | 5 | 3 |
+| Dominic Sessa | `dominic-sessa` | /personas/dominic-sessa/ | Actor | 2 | 7 |
 | Don Cheadle | `don-cheadle` | /personas/don-cheadle/ | Actor | 10 | 6 |
 | Donald Pleasence | `donald-pleasence` | /personas/donald-pleasence/ | Actor | 6 | 6 |
 | Donald Sutherland | `donald-sutherland` | /personas/donald-sutherland/ | Actor | 8 | 6 |
@@ -264,6 +271,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Érica Rivas | `erica-rivas` | /personas/erica-rivas/ | Actriz | 4 | 6 |
 | Ernest Borgnine | `ernest-borgnine` | /personas/ernest-borgnine/ | Actor | 4 | 4 |
 | Esteban Bigliardi | `esteban-bigliardi` | /personas/esteban-bigliardi/ | Actor | 2 | 5 |
+| Ester Expósito | `ester-exposito` | /personas/ester-exposito/ | Actriz | 1 | 7 |
 | Ethan Coen | `ethan-coen` | /personas/ethan-coen/ | Director / Guionista / Productor | 7 | 6 |
 | Ethan Hawke | `ethan-hawke` | /personas/ethan-hawke/ | Actor | 13 | 4 |
 | Eugenia Alonso | `eugenia-alonso` | /personas/eugenia-alonso/ | Actriz | 1 | 5 |
@@ -326,6 +334,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Harrison Ford | `harrison-ford` | /personas/harrison-ford/ | Actor | 28 | 7 |
 | Harry Dean Stanton | `harry-dean-stanton` | /personas/harry-dean-stanton/ | Actor | 5 | 3 |
 | Harvey Keitel | `harvey-keitel` | /personas/harvey-keitel/ | Actor | 15 | 3 |
+| Havana Rose Liu | `havana-rose-liu` | /personas/havana-rose-liu/ | Actriz | 3 | 7 |
 | Hayao Miyazaki | `hayao-miyazaki` | /personas/hayao-miyazaki/ | Director / Guionista / Productor | 12 | 7 |
 | Heather Langenkamp | `heather-langenkamp` | /personas/heather-langenkamp/ | Actriz | 3 | 3 |
 | Héctor Alterio | `hector-alterio` | /personas/hector-alterio/ | Actor | 6 | 7 |
@@ -348,7 +357,9 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Ignacio Huang | `ignacio-huang` | /personas/ignacio-huang/ | Actor | 1 | 5 |
 | Inés Efrón | `ines-efron` | /personas/ines-efron/ | Actriz | 2 | 5 |
 | Inés Estévez | `ines-estevez` | /personas/ines-estevez/ | Actriz | 1 | 5 |
+| Isabel May | `isabel-may` | /personas/isabel-may/ | Actriz | 1 | 6 |
 | J. K. Simmons | `j-k-simmons` | /personas/j-k-simmons/ | Actor | 9 | 5 |
+| Jaafar Jackson | `jaafar-jackson` | /personas/jaafar-jackson/ | Actor | 1 | 7 |
 | Jack Black | `jack-black` | /personas/jack-black/ | Actor | 13 | 7 |
 | Jack Nicholson | `jack-nicholson` | /personas/jack-nicholson/ | Actor | 14 | 6 |
 | Jack Quaid | `jack-quaid` | /personas/jack-quaid/ | Actor | 2 | 7 |
@@ -401,6 +412,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Joaquin Phoenix | `joaquin-phoenix` | /personas/joaquin-phoenix/ | Actor | 18 | 6 |
 | Jodie Comer | `jodie-comer` | /personas/jodie-comer/ | Actriz | 4 | 6 |
 | Jodie Foster | `jodie-foster` | /personas/jodie-foster/ | Actriz / Directora | 18 | 5 |
+| Joe Locke | `joe-locke` | /personas/joe-locke/ | Actor | 1 | 9 |
 | Joe Pesci | `joe-pesci` | /personas/joe-pesci/ | Actor / Músico | 8 | 7 |
 | Joel Coen | `joel-coen` | /personas/joel-coen/ | Director / Guionista / Productor | 11 | 5 |
 | Joel Schumacher | `joel-schumacher` | /personas/joel-schumacher/ | Director / Guionista / Productor | 8 | 5 |
@@ -475,6 +487,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Kieran Culkin | `kieran-culkin` | /personas/kieran-culkin/ | Actor | 3 | 6 |
 | Kim Basinger | `kim-basinger` | /personas/kim-basinger/ | Actriz | 4 | 6 |
 | Kirsten Dunst | `kirsten-dunst` | /personas/kirsten-dunst/ | Actriz | 10 | 6 |
+| Kit Connor | `kit-connor` | /personas/kit-connor/ | Actor | 2 | 7 |
 | Kris Kristofferson | `kris-kristofferson` | /personas/kris-kristofferson/ | Actor | 5 | 6 |
 | Kristen Wiig | `kristen-wiig` | /personas/kristen-wiig/ | Actriz | 9 | 6 |
 | Kurt Russell | `kurt-russell` | /personas/kurt-russell/ | Actor | 7 | 3 |
@@ -492,6 +505,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Linda Hamilton | `linda-hamilton` | /personas/linda-hamilton/ | Actriz | 3 | 6 |
 | Liv Tyler | `liv-tyler` | /personas/liv-tyler/ | Actriz | 6 | 5 |
 | Lorena Vega | `lorena-vega` | /personas/lorena-vega/ | Actriz / Directora / Dramaturga | 1 | 5 |
+| Lorenzo Ferro | `lorenzo-ferro` | /personas/lorenzo-ferro/ | Actor / Director | 2 | 9 |
 | Luc Besson | `luc-besson` | /personas/luc-besson/ | Director / Guionista / Productor | 4 | 6 |
 | Luca Guadagnino | `luca-guadagnino` | /personas/luca-guadagnino/ | Director | 2 | 6 |
 | Lucía Puenzo | `lucia-puenzo` | /personas/lucia-puenzo/ | Directora / Guionista / Productora | 1 | 5 |
@@ -513,6 +527,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Magui Bravi | `magui-bravi` | /personas/magui-bravi/ | Actriz / Productora / Bailarina | 1 | 5 |
 | Mahershala Ali | `mahershala-ali` | /personas/mahershala-ali/ | Actor | 4 | 8 |
 | Malcolm McDowell | `malcolm-mcdowell` | /personas/malcolm-mcdowell/ | Actor | 5 | 3 |
+| Manu Ríos | `manu-rios` | /personas/manu-rios/ | Actor | 1 | 8 |
 | Mara Bestelli | `mara-bestelli` | /personas/mara-bestelli/ | Actriz | 0 | 5 |
 | Marcelo Piñeyro | `marcelo-pineyro` | /personas/marcelo-pineyro/ | Director / Guionista | 4 | 5 |
 | Marcelo Subiotto | `marcelo-subiotto` | /personas/marcelo-subiotto/ | Actor | 5 | 5 |
@@ -542,14 +557,18 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Martina Gusmán | `martina-gusman` | /personas/martina-gusman/ | Actriz | 2 | 6 |
 | Mary Elizabeth Mastrantonio | `mary-elizabeth-mastrantonio` | /personas/mary-elizabeth-mastrantonio/ | Actriz | 4 | 3 |
 | Mary Steenburgen | `mary-steenburgen` | /personas/mary-steenburgen/ | Actriz | 9 | 6 |
+| Mason Thames | `mason-thames` | /personas/mason-thames/ | Actor | 3 | 7 |
 | Matías Gueilburt | `matias-gueilburt` | /personas/matias-gueilburt/ | Director / Guionista / Productor | 1 | 5 |
 | Matías Mayer | `matias-mayer` | /personas/matias-mayer/ | Actor / Cantante | 1 | 6 |
 | Matt Damon | `matt-damon` | /personas/matt-damon/ | Actor | 33 | 6 |
 | Matt Reeves | `matt-reeves` | /personas/matt-reeves/ | Director | 3 | 5 |
 | Matthew Broderick | `matthew-broderick` | /personas/matthew-broderick/ | Actor | 9 | 5 |
+| Matthew Broome | `matthew-broome` | /personas/matthew-broome/ | Actor | 1 | 6 |
 | Matthew McConaughey | `matthew-mcconaughey` | /personas/matthew-mcconaughey/ | Actor | 9 | 4 |
 | Mauricio Dayub | `mauricio-dayub` | /personas/mauricio-dayub/ | Actor | 1 | 7 |
 | Max von Sydow | `max-von-sydow` | /personas/max-von-sydow/ | Actor | 4 | 3 |
+| Maya Hawke | `maya-hawke` | /personas/maya-hawke/ | Actriz | 3 | 7 |
+| Mckenna Grace | `mckenna-grace` | /personas/mckenna-grace/ | Actriz | 4 | 6 |
 | Meg Ryan | `meg-ryan` | /personas/meg-ryan/ | Actriz / Directora | 6 | 5 |
 | Mel Gibson | `mel-gibson` | /personas/mel-gibson/ | Actor | 12 | 7 |
 | Melina Petriella | `melina-petriella` | /personas/melina-petriella/ | Actriz / Productora | 1 | 4 |
@@ -602,11 +621,14 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Neve Campbell | `neve-campbell` | /personas/neve-campbell/ | Actriz | 6 | 7 |
 | Nicanor Loreti | `nicanor-loreti` | /personas/nicanor-loreti/ | Director / Guionista | 1 | 5 |
 | Nicholas Hoult | `nicholas-hoult` | /personas/nicholas-hoult/ | Actor | 9 | 6 |
+| Nico Parker | `nico-parker` | /personas/nico-parker/ | Actriz | 1 | 7 |
 | Nicolas Cage | `nicolas-cage` | /personas/nicolas-cage/ | Actor | 20 | 6 |
 | Nicolás Galvagno | `nicolas-galvagno` | /personas/nicolas-galvagno/ | Director / Guionista / Actor / Productor | 1 | 5 |
 | Nicolás Onetti | `nicolas-onetti` | /personas/nicolas-onetti/ | Director / Guionista / Productor | 1 | 5 |
 | Nicole Kidman | `nicole-kidman` | /personas/nicole-kidman/ | Actriz | 19 | 3 |
+| Noah Jupe | `noah-jupe` | /personas/noah-jupe/ | Actor | 5 | 9 |
 | Norma Aleandro | `norma-aleandro` | /personas/norma-aleandro/ | Actriz | 2 | 7 |
+| Odessa A'zion | `odessa-azion` | /personas/odessa-azion/ | Actriz | 2 | 6 |
 | Olga Kurylenko | `olga-kurylenko` | /personas/olga-kurylenko/ | Actriz | 4 | 4 |
 | Oliver Stone | `oliver-stone` | /personas/oliver-stone/ | Director / Guionista / Productor | 5 | 4 |
 | Orlando Bloom | `orlando-bloom` | /personas/orlando-bloom/ | Actor | 7 | 6 |
@@ -730,6 +752,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Silvia Kutika | `silvia-kutika` | /personas/silvia-kutika/ | Actriz | 1 | 5 |
 | Simon Pegg | `simon-pegg` | /personas/simon-pegg/ | Actor | 7 | 3 |
 | Soledad Villamil | `soledad-villamil` | /personas/soledad-villamil/ | Actriz | 2 | 7 |
+| Sophie Nélisse | `sophie-nelisse` | /personas/sophie-nelisse/ | Actriz | 1 | 9 |
 | Sophie Thatcher | `sophie-thatcher` | /personas/sophie-thatcher/ | Actriz | 3 | 3 |
 | Spike Lee | `spike-lee` | /personas/spike-lee/ | Director / Guionista / Productor / Actor | 3 | 6 |
 | Stanley Kubrick | `stanley-kubrick` | /personas/stanley-kubrick/ | Director / Guionista / Productor | 9 | 6 |
@@ -791,6 +814,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Wes Anderson | `wes-anderson` | /personas/wes-anderson/ | Director / Guionista / Productor | 6 | 6 |
 | Wes Craven | `wes-craven` | /personas/wes-craven/ | Director / Guionista / Productor | 6 | 5 |
 | Wesley Snipes | `wesley-snipes` | /personas/wesley-snipes/ | Actor / Productor | 6 | 3 |
+| Whitney Peak | `whitney-peak` | /personas/whitney-peak/ | Actriz | 1 | 7 |
 | Will Ferrell | `will-ferrell` | /personas/will-ferrell/ | Actor | 6 | 3 |
 | Will Smith | `will-smith` | /personas/will-smith/ | Actor | 15 | 6 |
 | Willem Dafoe | `willem-dafoe` | /personas/willem-dafoe/ | Actor | 23 | 4 |
@@ -799,6 +823,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Winona Ryder | `winona-ryder` | /personas/winona-ryder/ | Actriz | 10 | 4 |
 | Woody Allen | `woody-allen` | /personas/woody-allen/ | Director / Guionista / Actor | 52 | 4 |
 | Woody Harrelson | `woody-harrelson` | /personas/woody-harrelson/ | Actor | 15 | 4 |
+| Xochitl Gomez | `xochitl-gomez` | /personas/xochitl-gomez/ | Actriz | 1 | 6 |
 | Yorgos Lanthimos | `yorgos-lanthimos` | /personas/yorgos-lanthimos/ | Director | 5 | 5 |
 | Zac Efron | `zac-efron` | /personas/zac-efron/ | Actor | 4 | 6 |
 | Zachary Levi | `zachary-levi` | /personas/zachary-levi/ | Actor | 9 | 3 |
