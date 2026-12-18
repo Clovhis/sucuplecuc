@@ -52,6 +52,7 @@ import { argentineCatalogActorsAndDirectorsProfilesWave21F } from './personProfi
 import { argentineCatalogActorsAndDirectorsProfilesWave21G } from './personProfilesWave21G.ts';
 import { argentineCatalogActorsAndDirectorsProfilesWave21H } from './personProfilesWave21H.ts';
 import { recognizedActorAndDirectorProfilesWave22 } from './personProfilesWave22.ts';
+import { felicidadesPersonProfiles } from './personProfilesFelicidades.ts';
 import { personProfileCatalogCredits } from './personProfileCatalogCredits.generated.ts';
 
 const researchedEditorialBiographyBySlug: Record<string, Pick<PersonProfileRecord, 'editorialBiography' | 'referenceUrls'>> = {
@@ -13955,6 +13956,7 @@ const personProfilesWithEditorialOverrides = applyPersonProfileEditorialOverride
 	...argentineCatalogActorsAndDirectorsProfilesWave21G,
 	...argentineCatalogActorsAndDirectorsProfilesWave21H,
 	...recognizedActorAndDirectorProfilesWave22,
+	...felicidadesPersonProfiles,
 });
 
 export const personProfiles: Record<string, PersonProfileRecord> = Object.fromEntries(

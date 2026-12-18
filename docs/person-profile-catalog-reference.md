@@ -2,8 +2,8 @@
 
 Generado automaticamente el 2026-12-18. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
-Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5157
+Total de personas con ficha exclusiva: 797
+Total de vínculos de películas del catálogo: 5163
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -93,6 +93,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Ben Stiller | `ben-stiller` | /personas/ben-stiller/ | Actor / Director / Productor | 9 | 5 |
 | Benedict Cumberbatch | `benedict-cumberbatch` | /personas/benedict-cumberbatch/ | Actor | 10 | 7 |
 | Benjamín Naishtat | `benjamin-naishtat` | /personas/benjamin-naishtat/ | Director / Guionista | 2 | 4 |
+| Benjamín Vicuña | `benjamin-vicuna` | /personas/benjamin-vicuna/ | Actor / Productor | 1 | 7 |
 | Bill Hader | `bill-hader` | /personas/bill-hader/ | Actor / Guionista | 8 | 5 |
 | Bill Murray | `bill-murray` | /personas/bill-murray/ | Actor | 12 | 4 |
 | Bill Nighy | `bill-nighy` | /personas/bill-nighy/ | Actor | 11 | 6 |
@@ -311,6 +312,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Graciela Borges | `graciela-borges` | /personas/graciela-borges/ | Actriz | 5 | 7 |
 | Greta Gerwig | `greta-gerwig` | /personas/greta-gerwig/ | Director | 5 | 7 |
 | Greta Lee | `greta-lee` | /personas/greta-lee/ | Actriz | 4 | 6 |
+| Griselda Siciliani | `griselda-siciliani` | /personas/griselda-siciliani/ | Actriz | 1 | 7 |
 | Guillermo del Toro | `guillermo-del-toro` | /personas/guillermo-del-toro/ | Director / Guionista / Productor | 7 | 7 |
 | Guillermo Francella | `guillermo-francella` | /personas/guillermo-francella/ | Actor | 10 | 7 |
 | Guillermo Pfening | `guillermo-pfening` | /personas/guillermo-pfening/ | Actor / Director | 2 | 5 |
@@ -531,6 +533,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Mark Wahlberg | `mark-wahlberg` | /personas/mark-wahlberg/ | Actor | 21 | 6 |
 | Marlon Brando | `marlon-brando` | /personas/marlon-brando/ | Actor | 6 | 6 |
 | Martín Adjemián | `martin-adjemian` | /personas/martin-adjemian/ | Actor / Director de casting / Coach actoral | 1 | 6 |
+| Martín Garabal | `martin-garabal` | /personas/martin-garabal/ | Actor / Guionista | 1 | 8 |
 | Martín Hodara | `martin-hodara` | /personas/martin-hodara/ | Director / Guionista | 1 | 6 |
 | Martin Landau | `martin-landau` | /personas/martin-landau/ | Actor | 4 | 4 |
 | Martín Rejtman | `martin-rejtman` | /personas/martin-rejtman/ | Director / Guionista / Escritor | 1 | 5 |
@@ -572,6 +575,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Michelle Williams | `michelle-williams` | /personas/michelle-williams/ | Actriz | 8 | 6 |
 | Michelle Yeoh | `michelle-yeoh` | /personas/michelle-yeoh/ | Actriz | 4 | 6 |
 | Miguel Cohan | `miguel-cohan` | /personas/miguel-cohan/ | Director / Guionista | 2 | 5 |
+| Mike Amigorena | `mike-amigorena` | /personas/mike-amigorena/ | Actor | 1 | 6 |
 | Mike Myers | `mike-myers` | /personas/mike-myers/ | Actor / Guionista / Productor | 5 | 6 |
 | Mike Nichols | `mike-nichols` | /personas/mike-nichols/ | Director / Actor / Productor | 6 | 6 |
 | Mikey Madison | `mikey-madison` | /personas/mikey-madison/ | Actriz | 2 | 7 |
@@ -583,6 +587,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Mimí Ardú | `mimi-ardu` | /personas/mimi-ardu/ | Actriz | 1 | 5 |
 | Miriam Odorico | `miriam-odorico` | /personas/miriam-odorico/ | Actriz | 2 | 3 |
 | Mónica Lairana | `monica-lairana` | /personas/monica-lairana/ | Actriz / Directora / Guionista | 1 | 5 |
+| Mónica Raiola | `monica-raiola` | /personas/monica-raiola/ | Actriz / Directora | 1 | 7 |
 | Morena Baccarin | `morena-baccarin` | /personas/morena-baccarin/ | Actriz | 5 | 4 |
 | Morgan Freeman | `morgan-freeman` | /personas/morgan-freeman/ | Actor | 22 | 7 |
 | Moria Casán | `moria-casan` | /personas/moria-casan/ | Actriz / Productora | 2 | 3 |
@@ -779,6 +784,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Vin Diesel | `vin-diesel` | /personas/vin-diesel/ | Actor | 7 | 4 |
 | Ving Rhames | `ving-rhames` | /personas/ving-rhames/ | Actor | 12 | 4 |
 | Viola Davis | `viola-davis` | /personas/viola-davis/ | Actriz | 7 | 4 |
+| Violeta Urtizberea | `violeta-urtizberea` | /personas/violeta-urtizberea/ | Actriz | 1 | 7 |
 | Vita Escardó | `vita-escardo` | /personas/vita-escardo/ | Actriz / Autora / Directora | 1 | 7 |
 | Viviana Saccone | `viviana-saccone` | /personas/viviana-saccone/ | Actriz | 1 | 5 |
 | Wagner Moura | `wagner-moura` | /personas/wagner-moura/ | Actor | 4 | 4 |

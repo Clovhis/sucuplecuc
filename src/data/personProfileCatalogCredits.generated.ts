@@ -651,6 +651,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "puan-2023",
     "rojo-2018"
   ],
+  "benjamin-vicuna": [
+    "felicidades-2026"
+  ],
   "bill-hader": [
     "el-gato-con-sombrero-2026",
     "it-chapter-two-2019",
@@ -2404,6 +2407,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "toy-story-5-2026",
     "tron-ares-2025",
     "vidas-pasadas-2023"
+  ],
+  "griselda-siciliani": [
+    "felicidades-2026"
   ],
   "guillermo-del-toro": [
     "frankenstein-2025",
@@ -4280,6 +4286,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "martin-adjemian": [
     "la-cienaga-2001"
   ],
+  "martin-garabal": [
+    "felicidades-2026"
+  ],
   "martin-hodara": [
     "la-caja-azul-2026"
   ],
@@ -4691,6 +4700,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "mi-mejor-escena-2025",
     "betibu-2014"
   ],
+  "mike-amigorena": [
+    "felicidades-2026"
+  ],
   "mike-myers": [
     "bohemian-rhapsody-la-historia-de-freddie-mercury-2018",
     "shrek-felices-para-siempre-2010",
@@ -4743,6 +4755,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "monica-lairana": [
     "el-patron-radiografia-de-un-crimen-2014"
+  ],
+  "monica-raiola": [
+    "felicidades-2026"
   ],
   "morena-baccarin": [
     "greenland-2-migration-2026",
@@ -6500,6 +6515,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "suicide-squad-2016",
     "prisioneros-2013",
     "historias-cruzadas-2011"
+  ],
+  "violeta-urtizberea": [
+    "felicidades-2026"
   ],
   "vita-escardo": [
     "la-noche-de-los-lapices-1986"
