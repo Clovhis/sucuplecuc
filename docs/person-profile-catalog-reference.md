@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-17. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-18. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 791
-Total de vínculos de películas del catálogo: 5152
+Total de vínculos de películas del catálogo: 5154
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -17,7 +17,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Adolfo Aristarain | `adolfo-aristarain` | /personas/adolfo-aristarain/ | Director / Guionista | 1 | 5 |
 | Adria Arjona | `adria-arjona` | /personas/adria-arjona/ | Actriz | 3 | 7 |
 | Adrián Caetano | `adrian-caetano` | /personas/adrian-caetano/ | Director / Guionista | 1 | 7 |
-| Adrián Suar | `adrian-suar` | /personas/adrian-suar/ | Actor / Director / Productor | 1 | 11 |
+| Adrián Suar | `adrian-suar` | /personas/adrian-suar/ | Actor / Director / Productor | 2 | 11 |
 | Adriana Aizemberg | `adriana-aizemberg` | /personas/adriana-aizemberg/ | Actriz | 2 | 4 |
 | Adriana Salgueiro | `adriana-salgueiro` | /personas/adriana-salgueiro/ | Actriz / Conductora | 1 | 5 |
 | Adrien Brody | `adrien-brody` | /personas/adrien-brody/ | Actor | 3 | 7 |
@@ -226,7 +226,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Dev Patel | `dev-patel` | /personas/dev-patel/ | Actor | 3 | 7 |
 | Diane Keaton | `diane-keaton` | /personas/diane-keaton/ | Actriz | 17 | 7 |
 | Dianne Wiest | `dianne-wiest` | /personas/dianne-wiest/ | Actriz | 11 | 4 |
-| Diego Capusotto | `diego-capusotto` | /personas/diego-capusotto/ | Actor / Comediante / Guionista | 1 | 5 |
+| Diego Capusotto | `diego-capusotto` | /personas/diego-capusotto/ | Actor / Comediante / Guionista | 2 | 5 |
 | Diego Cremonesi | `diego-cremonesi` | /personas/diego-cremonesi/ | Actor | 1 | 5 |
 | Diego Lerman | `diego-lerman` | /personas/diego-lerman/ | Director / Guionista / Productor | 1 | 5 |
 | Diego Luna | `diego-luna` | /personas/diego-luna/ | Actor | 9 | 3 |

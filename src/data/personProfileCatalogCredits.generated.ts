@@ -94,6 +94,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "un-oso-rojo-2002"
   ],
   "adrian-suar": [
+    "felicidades-2026",
     "yo-narciso-2026"
   ],
   "adriana-aizemberg": [
@@ -1732,6 +1733,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "enamorarse-1984"
   ],
   "diego-capusotto": [
+    "felicidades-2026",
     "las-corredoras-2024"
   ],
   "diego-cremonesi": [

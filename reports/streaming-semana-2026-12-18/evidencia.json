@@ -1,0 +1,326 @@
+{
+	"evidence": [
+		{
+			"slug": "ray-gunn-2026",
+			"prior": {
+				"platform": "Otras plataformas",
+				"score": 8
+			},
+			"provider": "Netflix",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/ray-gunn",
+			"platformSource": "https://www.netflix.com/ar/title/81756797",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/ray_gunn",
+				"type": "Popcornmeter",
+				"raw": 97,
+				"scale": 100,
+				"votes": "100+",
+				"normalized": 10,
+				"final": 8,
+				"editorial": "Tope 8. La recepción popular y los logros formales o interpretativos de esta película no establecen reconocimiento cinematográfico perdurable suficiente para 9 o 10."
+			}
+		},
+		{
+			"slug": "michael-2026",
+			"prior": {
+				"platform": "Prime Video",
+				"platforms": [
+					"Prime Video",
+					"Apple TV"
+				],
+				"score": 7
+			},
+			"provider": "HBO Max",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/michael-2025-0",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/michael",
+				"type": "Popcornmeter",
+				"raw": 97,
+				"scale": 100,
+				"votes": "25.000+",
+				"normalized": 10,
+				"final": 8,
+				"editorial": "Tope 8. La recepción popular y los logros formales o interpretativos de esta película no establecen reconocimiento cinematográfico perdurable suficiente para 9 o 10."
+			}
+		},
+		{
+			"slug": "entrega-al-limite-2026",
+			"prior": {
+				"platform": "Otras plataformas",
+				"platforms": [
+					"Otras plataformas"
+				],
+				"score": 8
+			},
+			"provider": "Prime Video",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/entrega-al-limite",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/runner_2026",
+				"type": "Popcornmeter",
+				"raw": 89,
+				"scale": 100,
+				"votes": "500+",
+				"normalized": 9,
+				"final": 8,
+				"editorial": "Tope 8. La recepción popular y los logros formales o interpretativos de esta película no establecen reconocimiento cinematográfico perdurable suficiente para 9 o 10."
+			}
+		},
+		{
+			"slug": "resident-evil-noche-cero-2026",
+			"prior": {
+				"platform": "Prime Video",
+				"platforms": [
+					"Prime Video",
+					"Apple TV"
+				],
+				"score": 8
+			},
+			"provider": "HBO Max",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/resident-evil-2026",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/resident_evil_2026",
+				"type": "Popcornmeter",
+				"raw": 90,
+				"scale": 100,
+				"votes": "10.000+",
+				"normalized": 9,
+				"final": 8,
+				"editorial": "Tope 8. La recepción popular y los logros formales o interpretativos de esta película no establecen reconocimiento cinematográfico perdurable suficiente para 9 o 10."
+			}
+		},
+		{
+			"slug": "jujutsu-kaisen-0-2021",
+			"prior": {
+				"platform": "Disney Plus",
+				"platforms": [
+					"Disney Plus",
+					"Crunchyroll"
+				],
+				"score": 8
+			},
+			"provider": "HBO Max",
+			"otherSubscriptions": [
+				"Disney Plus",
+				"Crunchyroll",
+				"Netflix",
+				"Prime Video"
+			],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/jujutsu-kaisen-0-the-movie",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/jujutsu_kaisen_0_the_movie",
+				"type": "Popcornmeter",
+				"raw": 98,
+				"scale": 100,
+				"votes": "2.500+",
+				"normalized": 10,
+				"final": 8,
+				"editorial": "Tope 8. La recepción popular y los logros formales o interpretativos de esta película no establecen reconocimiento cinematográfico perdurable suficiente para 9 o 10."
+			}
+		},
+		{
+			"slug": "barbarian-2022",
+			"prior": {
+				"platform": "Paramount Plus",
+				"score": 8
+			},
+			"provider": "Netflix",
+			"otherSubscriptions": [
+				"Paramount Plus"
+			],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-15",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/barbarian",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/barbarian_2022",
+				"type": "Popcornmeter",
+				"raw": 70,
+				"scale": 100,
+				"votes": "1.000+",
+				"normalized": 7,
+				"final": 7
+			}
+		},
+		{
+			"slug": "el-faro-2019",
+			"prior": {
+				"platform": "Prime Video",
+				"score": 7
+			},
+			"provider": "MUBI",
+			"otherSubscriptions": [
+				"Prime Video"
+			],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-15",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/el-faro",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/the_lighthouse_2019",
+				"type": "Popcornmeter",
+				"raw": 72,
+				"scale": 100,
+				"votes": "1.000+",
+				"normalized": 7,
+				"final": 7
+			}
+		},
+		{
+			"slug": "la-bruja-2015",
+			"prior": {
+				"platform": "Prime Video",
+				"platforms": [
+					"Prime Video",
+					"Apple TV"
+				],
+				"score": 6
+			},
+			"provider": "MUBI",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-15",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/la-bruja",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/the_witch_2016",
+				"type": "Popcornmeter",
+				"raw": 61,
+				"scale": 100,
+				"votes": "25.000+",
+				"normalized": 6,
+				"final": 6
+			}
+		},
+		{
+			"slug": "las-aventuras-de-dog-man-2025",
+			"prior": {
+				"platform": "Prime Video",
+				"score": 8
+			},
+			"provider": "Prime Video",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-16",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/untitled-dreamworks-animation-film-2024",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/dog_man",
+				"type": "Popcornmeter",
+				"raw": 81,
+				"scale": 100,
+				"votes": "2.500+",
+				"normalized": 8,
+				"final": 8
+			}
+		},
+		{
+			"slug": "el-triangulo-de-la-tristeza-2022",
+			"prior": {
+				"platform": "Prime Video",
+				"platforms": [
+					"Prime Video",
+					"HBO Max"
+				],
+				"score": 7
+			},
+			"provider": "HBO Max",
+			"otherSubscriptions": [
+				"Prime Video"
+			],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-16",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/triangle-of-sadness",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/triangle_of_sadness",
+				"type": "Popcornmeter",
+				"raw": 80,
+				"scale": 100,
+				"votes": "100+",
+				"normalized": 8,
+				"final": 8
+			}
+		},
+		{
+			"slug": "la-ambicion-de-los-savage-2026",
+			"prior": {
+				"platform": "Apple TV",
+				"score": 5
+			},
+			"provider": "Paramount Plus",
+			"otherSubscriptions": [],
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-16",
+			"dateChecked": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/la-ambicion-de-los-savage",
+			"score": {
+				"source": "https://www.rottentomatoes.com/m/savage_house",
+				"type": "Popcornmeter",
+				"raw": 58,
+				"scale": 100,
+				"votes": "50+",
+				"normalized": 6,
+				"final": 6
+			}
+		},
+		{
+			"slug": "felicidades-2026",
+			"provider": "Netflix",
+			"modality": "FLATRATE",
+			"dateDetected": "2026-12-18",
+			"dateConfirmed": "2026-12-18",
+			"justwatch": "https://www.justwatch.com/ar/pelicula/felicidades",
+			"platformSource": "https://www.netflix.com/ar/title/81987029",
+			"announcement": "https://about.netflix.com/es/news/felicidades-llega-a-netflix-el-18-de-diciembre",
+			"countrySources": [
+				"https://www.themoviedb.org/movie/1619544-felicidades/cast",
+				"https://www.justwatch.com/ar/pelicula/untitled-felicidades-alex-de-la-iglesia"
+			],
+			"posterSource": "https://image.tmdb.org/t/p/original/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
+			"score": {
+				"source": "https://www.escribiendocine.com/noticias/2026/12/17/27520-critica-de-felicidades-lex-de-la-iglesia-y-el-grotesco-a-medio-camino",
+				"type": "Crítica individual con nota numérica explícita",
+				"raw": 5,
+				"scale": 10,
+				"votes": null,
+				"normalized": 5,
+				"final": 5,
+				"confidenceCeiling": 8,
+				"audienceChecks": [
+					"IMDb tt39379537 sin nota publicada al corte",
+					"Filmaffinity 507609 sin nota",
+					"Letterboxd crappy-birthday-to-you sin agregado verificado",
+					"TMDB 1619544 sin nota verificable",
+					"RT, Filmweb y Metacritic sin agregado localizado para la obra",
+					"Watchmode 11091473 devuelve user_rating y critic_score nulos"
+				]
+			}
+		}
+	],
+	"press": {
+		"source": "https://about.netflix.com/es/news/felicidades-llega-a-netflix-el-18-de-diciembre",
+		"press": "https://assetshare.netflixstudios.com/d1fab2ce-8913-4f52-bc03-d093a199f52b",
+		"filename": "FELICIDADES_20260209-SC43_0002_R_V3.jpg",
+		"reviewRegion": "AR",
+		"argentinaReview": "Descarga ofrecida públicamente para cobertura en comunicado de Netflix Global Argentina. Fotograma completo y crédito Netflix. Uso editorial orgánico sobre el estreno, sin recorte ni texto sobre la foto."
+	}
+}

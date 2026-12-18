@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-17. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-18. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2735
+Total de peliculas: 2736
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -135,13 +135,14 @@ Total de peliculas: 2735
 | 2026 | Engendro | engendro-2026 | Terror | Otras plataformas | +17 |
 | 2026 | Enola Holmes 3 | enola-holmes-3-2026 | Aventura | Netflix | +13 |
 | 2026 | Enterrado vivo | enterrado-vivo-2026 | Thriller | Apple TV + Prime Video | +16 |
-| 2026 | Entrega al límite | entrega-al-limite-2026 | Accion | Otras plataformas | +13 |
+| 2026 | Entrega al límite | entrega-al-limite-2026 | Accion | Prime Video | +13 |
 | 2026 | Escondida en mi cabeza | escondida-en-mi-cabeza-2026 | Comedia | Disney Plus | +13 |
 | 2026 | Escuela de Monstruos | escuela-de-monstruos-2026 | Animacion | Otras plataformas | ATP |
 | 2026 | Esto, aquello y todo lo demás | esto-aquello-y-todo-lo-demas-2026 | Drama | Netflix | ATP |
 | 2026 | Eternidad | eternity-2026 | Romance | Apple TV | +13 |
 | 2026 | Everest: La otra cara | everest-la-otra-cara-2026 | Documental | Otras plataformas | +13 |
 | 2026 | Evil Dead: En llamas | evil-dead-en-llamas-2026 | Terror | HBO Max | +17 |
+| 2026 | Felicidades | felicidades-2026 | Comedia | Netflix | +16 |
 | 2026 | Fito Páez: El mundo cabe en una canción | fito-paez-el-mundo-cabe-en-una-cancion-2026 | Documental | Netflix | +13 |
 | 2026 | Frutos prohibidos | frutos-prohibidos-2026 | Terror | Prime Video + Apple TV | +17 |
 | 2026 | Fukushima: una pesadilla nuclear | fukushima-una-pesadilla-nuclear-2026 | Documental | HBO Max | +13 |
@@ -189,7 +190,7 @@ Total de peliculas: 2735
 | 2026 | Jugada Maestra | jugada-maestra-2026 | Thriller | Prime Video | +16 |
 | 2026 | KATSEYE: Wild Hearts | katseye-wild-hearts-2026 | Documental | Disney Plus | ATP |
 | 2026 | Kijsada Paradise | kijsada-paradise-2026 | Terror | Netflix | +16 |
-| 2026 | La ambición de los Savage | la-ambicion-de-los-savage-2026 | Comedia | Apple TV | +16 |
+| 2026 | La ambición de los Savage | la-ambicion-de-los-savage-2026 | Comedia | Paramount Plus | +16 |
 | 2026 | La apuesta más alta | la-apuesta-mas-alta-2026 | Thriller | Paramount Plus | +17 |
 | 2026 | La asistente de la morgue | la-asistente-de-la-morgue-2026 | Terror | Apple TV + Prime Video | +17 |
 | 2026 | La Bestia del Pantano | la-bestia-del-pantano-2026 | Terror | Prime Video + Apple TV | +16 |
@@ -267,7 +268,7 @@ Total de peliculas: 2735
 | 2026 | Mi hijo, el ladrón | mi-hijo-el-ladron-2026 | Comedia | Netflix | +16 |
 | 2026 | Mi mejor amiga | mi-mejor-amiga-2026 | Comedia | Netflix | +13 |
 | 2026 | Mi querida señorita | mi-querida-senorita-2026 | Drama | Netflix | +16 |
-| 2026 | Michael | michael-2026 | Drama | Prime Video + Apple TV | +13 |
+| 2026 | Michael | michael-2026 | Drama | HBO Max | +13 |
 | 2026 | Midnight Girls | midnight-girls-2026 | Drama | Netflix | +13 |
 | 2026 | Minions & Monstruos | minions-monstruos-2026 | Animacion | Prime Video + Apple TV | ATP |
 | 2026 | Minotauro | minotauro-2026 | Drama | Otras plataformas | +13 |
@@ -327,11 +328,11 @@ Total de peliculas: 2735
 | 2026 | Quiero tu sexo | quiero-tu-sexo-2026 | Comedia | Otras plataformas | +17 |
 | 2026 | Ramayana: El nacimiento de una leyenda | ramayana-el-nacimiento-de-una-leyenda-2026 | Aventura | Otras plataformas | +13 |
 | 2026 | Rastro oculto | rastro-oculto-2026 | Suspenso | Netflix | +16 |
-| 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Otras plataformas | ATP |
+| 2026 | Ray Gunn | ray-gunn-2026 | Animacion | Netflix | ATP |
 | 2026 | Red de mentiras | red-de-mentiras-2026 | Thriller | Prime Video | +16 |
 | 2026 | Relajadas y muy peligrosas | relajadas-y-muy-peligrosas-2026 | Comedia | Prime Video + Apple TV | +13 |
 | 2026 | Remarkably Bright Creatures | remarkably-bright-creatures-2026 | Drama | Netflix | +13 |
-| 2026 | Resident Evil: Noche Cero | resident-evil-noche-cero-2026 | Terror | Prime Video + Apple TV | +17 |
+| 2026 | Resident Evil: Noche Cero | resident-evil-noche-cero-2026 | Terror | HBO Max | +17 |
 | 2026 | Return to Silent Hill | return-to-silent-hill-2026 | Terror | Prime Video | +13 |
 | 2026 | Ricos sin dinero | ricos-sin-dinero-2026 | Comedia | Netflix | +13 |
 | 2026 | Río de sangre | rio-de-sangre-2026 | Accion | Disney Plus | +16 |
@@ -818,7 +819,7 @@ Total de peliculas: 2735
 | 2022 | Ámsterdam | amsterdam-2022 | Comedia | Prime Video | +13 |
 | 2022 | Argentina, 1985 | argentina-1985-2022 | Drama | Prime Video | +17 |
 | 2022 | Avatar: The Way of Water | avatar-the-way-of-water-2022 | Ciencia ficcion | Disney Plus | +13 |
-| 2022 | Barbarian | barbarian-2022 | Terror | Paramount Plus | +16 |
+| 2022 | Barbarian | barbarian-2022 | Terror | Netflix + Paramount Plus | +16 |
 | 2022 | Black Adam | black-adam-2022 | Accion | HBO Max | +13 |
 | 2022 | Black Panther: Wakanda Forever | black-panther-wakanda-forever-2022 | Accion | Disney Plus | +13 |
 | 2022 | Bubble | bubble-2022 | Anime | Netflix | ATP |
@@ -836,7 +837,7 @@ Total de peliculas: 2735
 | 2022 | El menú | el-menu-2022 | Terror | Disney Plus | +13 |
 | 2022 | El sastre de la mafia | el-sastre-de-la-mafia-2022 | Crimen | Apple TV | +17 |
 | 2022 | El suplente | el-suplente-2022 | Drama | Netflix | +13 |
-| 2022 | El triángulo de la tristeza | el-triangulo-de-la-tristeza-2022 | Comedia | Prime Video + HBO Max | +13 |
+| 2022 | El triángulo de la tristeza | el-triangulo-de-la-tristeza-2022 | Comedia | HBO Max + Prime Video | +13 |
 | 2022 | Ella Dijo | ella-dijo-2022 | Drama | HBO Max | +13 |
 | 2022 | Elvis | elvis-2022 | Drama | Netflix + HBO Max | +15 |
 | 2022 | Fantastic Beasts: The Secrets of Dumbledore | fantastic-beasts-the-secrets-of-dumbledore-2022 | Aventura | HBO Max | +13 |
@@ -914,7 +915,7 @@ Total de peliculas: 2735
 | 2021 | Ice Road | ice-road-2021 | Accion | Netflix | +13 |
 | 2021 | Juego de asesinos | juego-de-asesinos-2021 | Thriller | Prime Video + HBO Max | +16 |
 | 2021 | Juegos Inocentes | juegos-inocentes-2021 | Terror | Apple TV | +16 |
-| 2021 | Jujutsu Kaisen 0 | jujutsu-kaisen-0-2021 | Animacion | Disney Plus + Crunchyroll | +13 |
+| 2021 | Jujutsu Kaisen 0 | jujutsu-kaisen-0-2021 | Animacion | HBO Max + Crunchyroll | +13 |
 | 2021 | Jungle Cruise | jungle-cruise-2021 | Acción | Disney Plus | +13 |
 | 2021 | King Richard | king-richard-2021 | Biográfica | HBO Max | +13 |
 | 2021 | La encomienda | la-encomienda-2021 | Drama | Flow | +13 |
@@ -1005,7 +1006,7 @@ Total de peliculas: 2735
 | 2019 | Diamantes en bruto | uncut-gems-2019 | Crimen | Netflix | +16 |
 | 2019 | Dumbo | dumbo-2019 | Fantasia | Disney Plus | ATP |
 | 2019 | El cuento de las comadrejas | el-cuento-de-las-comadrejas-2019 | Comedia | Flow | +13 |
-| 2019 | El faro | el-faro-2019 | Terror | Prime Video | +16 |
+| 2019 | El faro | el-faro-2019 | Terror | MUBI + Prime Video | +16 |
 | 2019 | El Mercenario | el-mercenario-2019 | Accion | Prime Video + Apple TV | +17 |
 | 2019 | El sonido del metal | el-sonido-del-metal-2019 | Drama | Prime Video | +17 |
 | 2019 | El tiempo contigo | el-tiempo-contigo-2019 | Anime | Otras plataformas | ATP |
@@ -1242,7 +1243,7 @@ Total de peliculas: 2735
 | 2015 | Intensa-Mente | intensa-mente-2015 | Animacion | Disney Plus | ATP |
 | 2015 | Irrational Man | irrational-man-2015 | Drama | Otras plataformas | +13 |
 | 2015 | Jurassic World | jurassic-world-2015 | Aventura | Prime Video | +13 |
-| 2015 | La bruja | la-bruja-2015 | Terror | Prime Video + Apple TV | +17 |
+| 2015 | La bruja | la-bruja-2015 | Terror | MUBI | +17 |
 | 2015 | La dama de oro | la-dama-de-oro-2015 | Drama | Otras plataformas | +13 |
 | 2015 | La gran apuesta | la-gran-apuesta-2015 | Drama | Paramount Plus | +17 |
 | 2015 | La habitación | la-habitacion-2015 | Drama | HBO Max + Apple TV | +13 |

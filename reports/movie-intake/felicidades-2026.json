@@ -1,0 +1,241 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "felicidades-2026",
+	"title": "Felicidades",
+	"year": 2026,
+	"reviewedOn": "2026-12-18",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"kind": "Reparto completo de actuación principal y director en TMDB",
+			"checkedOn": "2026-12-18",
+			"fullCredits": true,
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.imdb.com/title/tt39379537/fullcredits/",
+			"kind": "Créditos IMDb",
+			"checkedOn": "2026-12-18"
+		},
+		{
+			"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+			"kind": "Presentación oficial de personajes y elenco",
+			"checkedOn": "2026-12-18"
+		},
+		{
+			"url": "https://about.netflix.com/es/news/felicidades-llega-a-netflix-el-18-de-diciembre",
+			"kind": "Ficha técnica oficial del estreno",
+			"checkedOn": "2026-12-18"
+		}
+	],
+	"credits": [
+		{
+			"name": "Álex de la Iglesia",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57865-alex-de-la-iglesia",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MJK34833%20%C3%81lex%20de%20la%20Iglesia%20(El%20Bar%2C%20Berlinale%202017).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/alex-de-la-iglesia-nm0407067.jpg"
+			}
+		},
+		{
+			"name": "Adrián Suar",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Julián",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/81012-adrian-suar",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Adri%C3%A1n%20Suar%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/adrian-suar-nm0836809.jpg"
+			}
+		},
+		{
+			"name": "Griselda Siciliani",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Felicitas",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1020042-griselda-siciliani",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/vl8mSPAkc4xr0X3BiO2bzjUbqgn.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/griselda-siciliani-tmdb-1020042.jpg"
+			}
+		},
+		{
+			"name": "Benjamín Vicuña",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Pichón",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/79001-benjamin-vicuna",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wYiCITgYIIfam3pbBIdVzXEtni1.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/benjamin-vicuna-tmdb-79001.jpg"
+			}
+		},
+		{
+			"name": "Violeta Urtizberea",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Ayelén",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1441996-violeta-urtizberea",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ke5floraEajWG49AgG04N9ViikI.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/violeta-urtizberea-tmdb-1441996.jpg"
+			}
+		},
+		{
+			"name": "Mike Amigorena",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Christian",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/590321-mike-amigorena",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2B8CpZiCVblDnthrHlGV0WKnmvG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mike-amigorena-tmdb-590321.jpg"
+			}
+		},
+		{
+			"name": "Martín Garabal",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Osvaldo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1797484-martin-garabal",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hFgj2qDmVOS9oqjFZymyuYHeLZI.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/martin-garabal-tmdb-1797484.jpg"
+			}
+		},
+		{
+			"name": "Mónica Raiola",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Olivia",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1898493-monica-raiola",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zNBz0cUwtbbUMUi5jxlynwKeDGh.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/monica-raiola-tmdb-1898493.jpg"
+			}
+		},
+		{
+			"name": "Diego Capusotto",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1619544-felicidades/cast",
+			"screenRole": "Ricardo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1001045-diego-capusotto",
+					"fact": "Perfil individual vinculado desde el reparto de la película TMDB 1619544."
+				},
+				{
+					"url": "https://about.netflix.com/es/news/netflix-presenta-los-personajes-de-felicidades",
+					"fact": "Netflix Argentina identifica al integrante y su participación en Felicidades."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Capusotto%20cropped.jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/diego-capusotto-nm0135752.jpg"
+			}
+		}
+	]
+}
