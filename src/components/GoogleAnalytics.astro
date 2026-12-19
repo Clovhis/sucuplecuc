@@ -43,12 +43,15 @@ import { PRIVACY_PATH, SITE_URL } from '../lib/seo';
 			const [source, extraSource] = params.getAll('utm_source');
 			const [medium, extraMedium] = params.getAll('utm_medium');
 			if (extraSource !== undefined || extraMedium !== undefined) return {};
-			if (!['instagram', 'x', 'twitter'].includes(source) || medium !== 'social') return {};
+			if (!['instagram', 'x', 'twitter', 'tiktok'].includes(source) || medium !== 'social') return {};
 
 			const campaign = { campaign_source: source, campaign_medium: medium };
 			// Campaign names must be explicit public labels from our links, never free text.
 			const names = params.getAll('utm_campaign');
-			if (names.length === 1 && names[0] === 'diaria') campaign.campaign_name = 'diaria';
+			if (names.length === 1) {
+				if (names[0] === 'diaria') campaign.campaign_name = 'diaria';
+				if (source === 'tiktok' && names[0] === 'perfil') campaign.campaign_name = 'perfil';
+			}
 			return campaign;
 		}
 

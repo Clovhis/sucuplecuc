@@ -81,6 +81,9 @@ test('requires consent and initializes once with the public canonical URL', asyn
 const trafficSources = [
 	{ name: 'Instagram', query: 'utm_source=instagram&utm_medium=social&utm_campaign=diaria', source: 'instagram', campaign: 'diaria' },
 	{ name: 'X', query: 'utm_source=x&utm_medium=social&utm_campaign=diaria', source: 'x', campaign: 'diaria' },
+	{ name: 'TikTok', query: 'utm_source=tiktok&utm_medium=social&utm_campaign=diaria', source: 'tiktok', campaign: 'diaria' },
+	{ name: 'TikTok profile', query: 'utm_source=tiktok&utm_medium=social&utm_campaign=perfil', source: 'tiktok', campaign: 'perfil' },
+	{ name: 'TikTok with a private campaign value', query: 'utm_source=tiktok&utm_medium=social&utm_campaign=private%40example.test', source: 'tiktok' },
 	{ name: 'X with a private campaign value', query: 'utm_source=x&utm_medium=social&utm_campaign=private%40example.test', source: 'x' },
 	{ name: 'legacy Twitter source', query: 'utm_source=twitter&utm_medium=social', source: 'twitter' },
 	{ name: 'unapproved source', query: 'utm_source=private&utm_medium=social&utm_campaign=diaria' },
@@ -88,6 +91,7 @@ const trafficSources = [
 	{ name: 'ambiguous source', query: 'utm_source=x&utm_source=private&utm_medium=social&utm_campaign=diaria' },
 	{ name: 'Google organic search', referer: 'https://www.google.com.ar/search?q=private', source: 'google', medium: 'organic' },
 	{ name: 'untagged X', referer: 'https://t.co/private', source: 'x' },
+	{ name: 'untagged TikTok', referer: 'https://vm.tiktok.com/private', source: 'tiktok' },
 	{ name: 'generic external reference', referer: 'https://private.example.test/path', source: 'external', medium: 'referral' },
 	{ name: 'look-alike search domain', referer: 'https://www.google.com.private.example.test/path', source: 'external', medium: 'referral' },
 	{ name: 'Google service outside Search', referer: 'https://mail.google.com/private', source: 'external', medium: 'referral' },
