@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-18. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-20. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2737
+Total de peliculas: 2740
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -79,6 +79,7 @@ Total de peliculas: 2737
 | 2026 | Couture: Vidas entrelazadas | couture-vidas-entrelazadas-2026 | Drama | Apple TV | +13 |
 | 2026 | Coyote vs. Acme | coyote-vs-acme-2026 | Comedia | Prime Video + Apple TV | ATP |
 | 2026 | Crime 101 | crime-101-2026 | Crimen | Prime Video | +13 |
+| 2026 | Cuando el mundo se detiene | cuando-el-mundo-se-detiene-2026 | Documental | Disney Plus | +10 |
 | 2026 | Cuatro historias de deseo 3 | cuatro-historias-de-deseo-3-2026 | Drama | Netflix | +16 |
 | 2026 | Cumbres Borrascosas | cumbres-borrascosas-2026 | Drama | HBO Max | +16 |
 | 2026 | Deseo | deseo-2026 | Thriller | Netflix | +16 |
@@ -453,6 +454,7 @@ Total de peliculas: 2737
 | 2025 | Cuentos del jardín mágico | cuentos-del-jardin-magico-2025 | Animacion | Otras plataformas | ATP |
 | 2025 | Demon Slayer: Kimetsu no Yaiba - Infinity Castle | demon-slayer-kimetsu-no-yaiba-infinity-castle-2025 | Anime | Netflix | +13 |
 | 2025 | Dolly - Juega contigo | dolly-juega-contigo-2025 | Terror | Apple TV + Prime Video | +17 |
+| 2025 | Dos extraños, dos estaciones | dos-extranos-dos-estaciones-2025 | Drama | MUBI | +12 |
 | 2025 | Dos pianos | dos-pianos-2025 | Romance | Otras plataformas | ATP |
 | 2025 | Drácula: Una historia de amor | dracula-2025 | Terror | Prime Video | +16 |
 | 2025 | Dreams: Sueños | dreams-suenos-2025 | Drama | Disney Plus | +16 |
@@ -965,6 +967,7 @@ Total de peliculas: 2737
 | 2020 | Earwig and the Witch | earwig-and-the-witch-2020 | Anime | Netflix | ATP |
 | 2020 | El Halloween de Hubie | hubie-halloween-2020 | Comedia | Netflix | +13 |
 | 2020 | El juicio de los 7 de Chicago | el-juicio-de-los-7-de-chicago-2020 | Drama | Netflix | +16 |
+| 2020 | El legado de las mentiras | el-legado-de-las-mentiras-2020 | Accion | HBO Max | +16 |
 | 2020 | El padre | el-padre-2020 | Drama | Apple TV | +13 |
 | 2020 | El prófugo | el-profugo-2020 | Thriller | Disney Plus | +13 |
 | 2020 | El robo del siglo | el-robo-del-siglo-2020 | Crimen | Flow | +16 |

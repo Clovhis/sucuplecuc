@@ -1,0 +1,380 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "cuando-el-mundo-se-detiene-2026",
+	"title": "Cuando el mundo se detiene",
+	"year": 2026,
+	"reviewedOn": "2026-12-20",
+	"createdOn": "2026-12-20",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1861774/cast",
+			"kind": "Créditos completos de la película en TMDB",
+			"checkedOn": "2026-12-20",
+			"fullCredits": true,
+			"relevantCreditCount": 14
+		},
+		{
+			"url": "https://www.moviefone.com/movie/when-the-world-stands-still/n2gp5LrHtf0MkwMn6NPmk5/credits/",
+			"kind": "Créditos completos contrastados en Moviefone",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://www.watchmode.com/movie/when-the-world-stands-still",
+			"kind": "Contraste de entrevistas y narradores en Watchmode",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://www.prensario.net/Disney-y-ESPN-Films-presentaron-en-Buenos-Aires-el-documental-emCuando-el-mundo-se-detieneem-55168.note.aspx",
+			"kind": "Dirección y narración de la edición argentina",
+			"checkedOn": "2026-12-20"
+		}
+	],
+	"credits": [
+		{
+			"name": "Juan Pablo Buscarini",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/135468",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://cinenacional.com/persona/juan-pablo-buscarini",
+					"fact": "Juan Pablo Buscarini identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4FZPSGFM86bTKGNQiDdPWCQOmTU.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/juan-pablo-buscarini-tmdb-135468.jpg"
+			}
+		},
+		{
+			"name": "Guillermo Francella",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Narrator (voice) - Argentina",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/93650",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.prensario.net/Disney-y-ESPN-Films-presentaron-en-Buenos-Aires-el-documental-emCuando-el-mundo-se-detieneem-55168.note.aspx",
+					"fact": "Guillermo Francella identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Guillermo%20Francella%2001%20(3x4%20cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/guillermo-francella-nm0289856.jpg"
+			}
+		},
+		{
+			"name": "Oscar Ruggeri",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Self - Interviewee",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3477628",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://es.martincid.com/television/when-the-world-stands-still-el-mundial-que-gano-espana-contado-por-la-fifa-en-disney/",
+					"fact": "Oscar Ruggeri identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/oD7jQcxMRgWLZrQP23B4Qs4KXyU.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/oscar-ruggeri-tmdb-3477628.jpg"
+			}
+		},
+		{
+			"name": "Gianni Infantino",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Self - Interviewee",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2553062",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://tv.apple.com/ai/movie/when-the-world-stands-still/umc.cmc.r2h9u3v9ygch7hv2dq5ozhmn",
+					"fact": "Gianni Infantino identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bxkYJ4MG1SbDfNSCRnuSwvD0WoH.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gianni-infantino-tmdb-2553062.jpg"
+			}
+		},
+		{
+			"name": "Martin Sorrell",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Self - Interviewer",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2310265",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://tv.apple.com/ai/movie/when-the-world-stands-still/umc.cmc.r2h9u3v9ygch7hv2dq5ozhmn",
+					"fact": "Martin Sorrell identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nv8GNbfSgLup399295mmtCTpGyq.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/martin-sorrell-tmdb-2310265.jpg"
+			}
+		},
+		{
+			"name": "Sete Fernandez",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Entrevistado",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "TMDB no ofrece retrato en su perfil. La nota identifica al hincha, pero no confirma un retrato individual utilizable.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/6719449",
+					"result": "El crédito en TMDB no trae retrato individual."
+				},
+				{
+					"url": "https://as.com/futbol/seleccion/el-gran-legado-de-manolo-f202511-n/",
+					"result": "La fuente cotejada no aporta retrato individual atribuible para esta ficha."
+				}
+			]
+		},
+		{
+			"name": "Carlos Jano",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Participante",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "TMDB no ofrece retrato y los créditos de Moviefone no atribuyen una foto individual.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/6719450",
+					"result": "El crédito en TMDB no trae retrato individual."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/when-the-world-stands-still/n2gp5LrHtf0MkwMn6NPmk5/credits/",
+					"result": "La fuente cotejada no aporta retrato individual atribuible para esta ficha."
+				}
+			]
+		},
+		{
+			"name": "Saburô Kawabuchi",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Entrevistado",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "La ficha TMDB vinculada a la película no ofrece retrato y Moviefone no aporta una fotografía individual para ese crédito.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/6719451",
+					"result": "El crédito en TMDB no trae retrato individual."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/when-the-world-stands-still/n2gp5LrHtf0MkwMn6NPmk5/credits/",
+					"result": "La fuente cotejada no aporta retrato individual atribuible para esta ficha."
+				}
+			]
+		},
+		{
+			"name": "Alex Kumin",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Participante",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "TMDB no ofrece retrato y la ficha de Moviefone no identifica una imagen individual de la participante.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/6306576",
+					"result": "El crédito en TMDB no trae retrato individual."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/when-the-world-stands-still/n2gp5LrHtf0MkwMn6NPmk5/credits/",
+					"result": "La fuente cotejada no aporta retrato individual atribuible para esta ficha."
+				}
+			]
+		},
+		{
+			"name": "César Maroto",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Participante",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "La foto de TMDB carece de atribución independiente que permita confirmar al participante de este documental.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/1623282",
+					"result": "La imagen no tiene fuente de identidad independiente visible."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/when-the-world-stands-still/n2gp5LrHtf0MkwMn6NPmk5/credits/",
+					"result": "Confirma el crédito sin retrato individual atribuible."
+				}
+			]
+		},
+		{
+			"name": "Jason Sudeikis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Narración de Estados Unidos",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Corresponde a otra edición territorial. La ficha argentina acredita la narración de Guillermo Francella."
+		},
+		{
+			"name": "Eugenio Derbez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Narración de México",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Corresponde a otra edición territorial. La ficha argentina acredita la narración de Guillermo Francella."
+		},
+		{
+			"name": "Antonio de la Torre",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Narración de España",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Corresponde a otra edición territorial. La ficha argentina acredita la narración de Guillermo Francella."
+		},
+		{
+			"name": "Luciano Amaral",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1861774/cast",
+			"screenRole": "Narración de Brasil",
+			"omissionCategory": "out-of-scope",
+			"omissionReason": "Corresponde a otra edición territorial. La ficha argentina acredita la narración de Guillermo Francella."
+		}
+	],
+	"coverageReview": {
+		"rationale": "El reparto de la ficha argentina reúne la narración local y los testimonios principales con retrato verificado.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Sete Fernandez",
+				"role": "performer"
+			},
+			{
+				"name": "Carlos Jano",
+				"role": "performer"
+			},
+			{
+				"name": "Saburô Kawabuchi",
+				"role": "performer"
+			},
+			{
+				"name": "Alex Kumin",
+				"role": "performer"
+			},
+			{
+				"name": "César Maroto",
+				"role": "performer"
+			},
+			{
+				"name": "Jason Sudeikis",
+				"role": "performer"
+			},
+			{
+				"name": "Eugenio Derbez",
+				"role": "performer"
+			},
+			{
+				"name": "Antonio de la Torre",
+				"role": "performer"
+			},
+			{
+				"name": "Luciano Amaral",
+				"role": "performer"
+			}
+		]
+	},
+	"evidence": [
+		{
+			"field": "Estreno, edad y versión AR",
+			"url": "https://www.disneyplus.com/es-ar/browse/entity-10fbf530-67a6-4257-8b22-cbda93d26013",
+			"fact": "18/12/2026 en Disney+ Argentina, clasificación 10+ y dirección de Juan Pablo Buscarini."
+		},
+		{
+			"field": "Oferta vigente AR",
+			"url": "https://www.justwatch.com/ar/pelicula/cuando-el-mundo-se-detiene",
+			"fact": "FLATRATE Disney+ directo confirmado el 20/12/2026."
+		},
+		{
+			"field": "Países de producción",
+			"url": "https://www.otroscines.com/post/critica-de-cuando-el-mundo-se-detiene-when-the-world-stands-still-documental-oficial-del-mundial-2026-dirigido-por-de-juan-pablo-buscarini-y-narrado-por-guillermo-francella-disney",
+			"fact": "Reino Unido, España y Estados Unidos, coincidente con JustWatch AR. TMDB lista además Canadá y Argentina. Se conserva el conjunto confirmado por ambos relevamientos."
+		},
+		{
+			"field": "Rubro y narración local",
+			"url": "https://www.prensario.net/Disney-y-ESPN-Films-presentaron-en-Buenos-Aires-el-documental-emCuando-el-mundo-se-detieneem-55168.note.aspx",
+			"fact": "Documental deportivo de ESPN Films, Gloriamundi y Monks Films. Francella narra la edición argentina. Ni musical ni bélica."
+		},
+		{
+			"field": "Arte",
+			"url": "https://image.tmdb.org/t/p/original/1AWmdlEOH8QpI1S0CKvToIWB2lY.jpg",
+			"fact": "Arte en castellano del mismo documental, 2000 × 3000, inspeccionado visualmente y cotejado con Disney+."
+		},
+		{
+			"field": "Tráiler",
+			"url": "https://www.youtube.com/watch?v=gGPU735xTKo",
+			"fact": "Avance oficial de Disney+ Latinoamérica, oEmbed válido."
+		},
+		{
+			"field": "Puntaje RT",
+			"url": "https://www.rottentomatoes.com/m/when_the_world_stands_still",
+			"fact": "Popcornmeter sin calificaciones numéricas, 0 valoraciones."
+		}
+	],
+	"scoreEvidence": {
+		"sourceUrl": "https://www.justwatch.com/ar/pelicula/cuando-el-mundo-se-detiene",
+		"ratingType": "Audiencia IMDb reproducida en JustWatch AR",
+		"rawValue": 7.2,
+		"scale": "0–10",
+		"votes": "no publicado por la fuente consultada",
+		"checkedOn": "2026-12-20",
+		"confidenceCeiling": 8,
+		"editorialCeiling": 8,
+		"calculation": "redondear 7.2 da 7, por debajo de ambos topes",
+		"cinepostaScore": 7
+	}
+}

@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-18. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-20. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 822
-Total de vínculos de películas del catálogo: 5211
+Total de vínculos de películas del catálogo: 5212
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -322,7 +322,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Greta Lee | `greta-lee` | /personas/greta-lee/ | Actriz | 4 | 6 |
 | Griselda Siciliani | `griselda-siciliani` | /personas/griselda-siciliani/ | Actriz | 1 | 7 |
 | Guillermo del Toro | `guillermo-del-toro` | /personas/guillermo-del-toro/ | Director / Guionista / Productor | 7 | 7 |
-| Guillermo Francella | `guillermo-francella` | /personas/guillermo-francella/ | Actor | 10 | 7 |
+| Guillermo Francella | `guillermo-francella` | /personas/guillermo-francella/ | Actor | 11 | 7 |
 | Guillermo Pfening | `guillermo-pfening` | /personas/guillermo-pfening/ | Actor / Director | 2 | 5 |
 | Gus Van Sant | `gus-van-sant` | /personas/gus-van-sant/ | Director / Guionista / Productor | 6 | 5 |
 | Gustavo Taretto | `gustavo-taretto` | /personas/gustavo-taretto/ | Director / Guionista | 1 | 5 |

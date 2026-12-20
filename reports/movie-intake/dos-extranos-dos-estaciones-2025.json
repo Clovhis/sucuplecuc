@@ -1,0 +1,457 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "dos-extranos-dos-estaciones-2025",
+	"title": "Dos extraños, dos estaciones",
+	"year": 2025,
+	"reviewedOn": "2026-12-20",
+	"createdOn": "2026-12-20",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1462735/cast",
+			"kind": "Créditos completos de la película en TMDB",
+			"checkedOn": "2026-12-20",
+			"fullCredits": true,
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.bitters.co.jp/tabitohibi/",
+			"kind": "Créditos destacados y personajes en la distribuidora japonesa",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt37538491/fullcredits/",
+			"kind": "Créditos complementarios en IMDb",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://miff.com.au/program/film/two-seasons-two-strangers",
+			"kind": "Año, país, elenco y personajes en el festival de Melbourne",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://redseafilmfest.com/en/rsiff_film/two-seasons-two-strangers/",
+			"kind": "Cinco intérpretes destacados por el festival Red Sea",
+			"checkedOn": "2026-12-20"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sho Miyake",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2223841",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.bitters.co.jp/tabitohibi/",
+					"fact": "Sho Miyake identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/xh7iaYlYK81whpd7YjZPp6lsXFF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sho-miyake-tmdb-2223841.jpg"
+			}
+		},
+		{
+			"name": "Shim Eun-kyung",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Lee",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/93995",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://miff.com.au/program/film/two-seasons-two-strangers",
+					"fact": "Shim Eun-kyung identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/kgtHFruNAjOuAuba3wXdYzYFzAW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/shim-eun-kyung-tmdb-93995.jpg"
+			}
+		},
+		{
+			"name": "Shinichi Tsutsumi",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Benzo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58596",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://jfdb.jp/en/person/4760",
+					"fact": "Shinichi Tsutsumi identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/t3E5FKE7UGbdlnA8gy9lx03otIk.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/shinichi-tsutsumi-tmdb-58596.jpg"
+			}
+		},
+		{
+			"name": "Yumi Kawai",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Nagisa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2797433",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://miff.com.au/program/film/two-seasons-two-strangers",
+					"fact": "Yumi Kawai identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pcYp2J96Kt0M2MuLE6BRb6b6nGG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/yumi-kawai-nm11866850.jpg"
+			}
+		},
+		{
+			"name": "Mansaku Takada",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Natsuo",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4956315",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://miff.com.au/program/film/two-seasons-two-strangers",
+					"fact": "Mansaku Takada identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/946688eTJE8xN4bQQtQxtXPJyyJ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mansaku-takada-tmdb-4956315.jpg"
+			}
+		},
+		{
+			"name": "Shiro Sano",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Uonuma",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/73139",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt37538491/characters/nm0762965/",
+					"fact": "Shiro Sano identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pdPx52iDMEkramZZYnwh1VIP7jq.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/shiro-sano-tmdb-73139.jpg"
+			}
+		},
+		{
+			"name": "Takaya Shibata",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Yutaro Nakamura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Bella Mei",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Yoichiro Saito",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Isogai",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Shinichiro Matsuura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Ayukawa",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Tomomitsu Adachi",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Ariei Umefune",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Ryutaro Yasumitsu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Trotsky McClendon",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Estudiante",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Hinata Shimanuki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Estudiante",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Ryushin Tei",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Akira Numata",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Hija de Benzo",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Masashi Sasaki",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Ryoko Asakura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Maiko Sato",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Toshihiko Sakuma",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Haku Matsuura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Miyoko Kitamura",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Kazunari Koiso",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Tomonori Ishikawa",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Masanobu \"Caravan\" Kato",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		},
+		{
+			"name": "Yuki Okada",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1462735/cast",
+			"screenRole": "Sin personaje identificado en TMDB.",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Fuera del elenco destacado de cinco intérpretes en los materiales de Bitters End y del festival Red Sea."
+		}
+	],
+	"evidence": [
+		{
+			"field": "Identidad y país",
+			"url": "https://miff.com.au/program/film/two-seasons-two-strangers",
+			"fact": "Japón, 2025, 89 minutos, dirigida por Sho Miyake."
+		},
+		{
+			"field": "Estreno AR",
+			"url": "https://www.otroscines.com/post/critica-de-dos-extranos-dos-estaciones-two-seasons-two-strangers-pelicula-de-sho-miyake-ganadora-del-festival-de-locarno-mubi",
+			"fact": "Disponible en MUBI desde el viernes 18/12/2026."
+		},
+		{
+			"field": "Oferta vigente AR",
+			"url": "https://www.justwatch.com/ar/pelicula/two-seasons-two-strangers",
+			"fact": "FLATRATE MUBI directo confirmado el 20/12/2026. MUBI Amazon Channel es un canal adicional."
+		},
+		{
+			"field": "Arte",
+			"url": "https://image.tmdb.org/t/p/original/peOymUmbUL3e3x3DJLDNpHbNFNW.jpg",
+			"fact": "Póster de la película con el título internacional, 2000 × 3000, inspeccionado visualmente."
+		},
+		{
+			"field": "Tráiler",
+			"url": "https://www.youtube.com/watch?v=KKuPwlkFEFY",
+			"fact": "Avance publicado en la página oficial de Bitters End."
+		},
+		{
+			"field": "Género y premio",
+			"url": "https://www.tabicine.fi/2s2s-en/",
+			"fact": "Drama que adapta dos historias de Yoshiharu Tsuge. Las canciones y el combate no estructuran el relato. Leopardo de Oro 2025."
+		},
+		{
+			"field": "Edad orientativa",
+			"url": "https://www.imdb.com/title/tt37538491/parentalguide/",
+			"fact": "Referencia de 12 años en Portugal y Corea del Sur. Se usa +12 como orientación editorial sin atribuirla a una certificación argentina."
+		},
+		{
+			"field": "Puntaje RT",
+			"url": "https://www.rottentomatoes.com/m/two_seasons_two_strangers",
+			"fact": "Popcornmeter sin porcentaje de público, menos de 50 valoraciones."
+		},
+		{
+			"field": "Ventana oficial MUBI",
+			"url": "https://mubi.com/es/ar/films/two-seasons-two-strangers",
+			"fact": "Catálogo argentino con Ver ahora y metadatos consumable availability=live desde el 18/12/2026 a las 03:00 UTC."
+		}
+	],
+	"scoreEvidence": {
+		"sourceUrl": "https://www.justwatch.com/ar/pelicula/two-seasons-two-strangers",
+		"ratingType": "Audiencia IMDb reproducida en JustWatch AR",
+		"rawValue": 6.8,
+		"scale": "0–10",
+		"votes": "aproximadamente 1.000 votos",
+		"checkedOn": "2026-12-20",
+		"confidenceCeiling": 8,
+		"editorialCeiling": 8,
+		"calculation": "redondear 6.8 da 7, por debajo de ambos topes",
+		"cinepostaScore": 7
+	}
+}

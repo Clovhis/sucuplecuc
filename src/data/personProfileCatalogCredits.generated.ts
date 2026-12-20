@@ -2452,6 +2452,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "cronos-1993"
   ],
   "guillermo-francella": [
+    "cuando-el-mundo-se-detiene-2026",
     "homo-argentum-2025",
     "playa-de-lobos-2025",
     "el-robo-del-siglo-2020",

@@ -1,0 +1,413 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-legado-de-las-mentiras-2020",
+	"title": "El legado de las mentiras",
+	"year": 2020,
+	"reviewedOn": "2026-12-20",
+	"createdOn": "2026-12-20",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/601165/cast",
+			"kind": "Créditos completos de la película en TMDB",
+			"checkedOn": "2026-12-20",
+			"fullCredits": true,
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.imdb.com/title/tt6834916/fullcredits/",
+			"kind": "Créditos completos de IMDb y alias Yuliia Bol y Anna Butkevich",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://burbankfilmfest.festivee.com/legacy-of-lies",
+			"kind": "Elenco y productora en Burbank International Film Festival",
+			"checkedOn": "2026-12-20"
+		},
+		{
+			"url": "https://www.hbomax.com/ar/es/movie/26a4b008-be8e-4bb7-91c9-2482302c1eea",
+			"kind": "Director y seis intérpretes destacados en HBO Max Argentina",
+			"checkedOn": "2026-12-20"
+		}
+	],
+	"credits": [
+		{
+			"name": "Adrian Bol",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1358800",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.adrianbol.com/films",
+					"fact": "Adrian Bol identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/gwpQifsW2LWBr7rrFEnTAte21qp.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/adrian-bol-tmdb-1358800.jpg"
+			}
+		},
+		{
+			"name": "Scott Adkins",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Martin Baxter",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/78110",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt6834916/fullcredits/",
+					"fact": "Scott Adkins identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Adkins%20(53319300983).jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/scott-adkins-nm0012078.jpg"
+			}
+		},
+		{
+			"name": "Yuliia Sobol",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Sacha Stepanenko",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1706381",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://burbankfilmfest.festivee.com/legacy-of-lies",
+					"fact": "Yuliia Sobol identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uYIKcvnzIb7lSm2k36iTqsjFRo.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/yuliia-sobol-tmdb-1706381.jpg"
+			}
+		},
+		{
+			"name": "Honor Kneafsey",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Lisa Baxter",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1363045",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt6834916/fullcredits/",
+					"fact": "Honor Kneafsey identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/xce8nauB4HuvwkqWDlIkJbaBSfw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/honor-kneafsey-1363045.jpg"
+			}
+		},
+		{
+			"name": "Anna Butkevych",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Tatyana",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3272320",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt6834916/fullcredits/",
+					"fact": "Anna Butkevych identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/AlCsIFb3nBYsO3vWkwc6WwWevlz.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anna-butkevych-tmdb-3272320.jpg"
+			}
+		},
+		{
+			"name": "Martin McDougall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Trevor",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36901",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.imdb.com/title/tt6834916/fullcredits/",
+					"fact": "Martin McDougall identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sqosciocBl1OgQmnBXjSOafDvpt.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/martin-mcdougall-tmdb-36901.jpg"
+			}
+		},
+		{
+			"name": "Victor Solé",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Maxim",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1434242",
+					"fact": "Perfil individual de TMDB cotejado con la filmografía y el crédito de esta película."
+				},
+				{
+					"url": "https://www.rottentomatoes.com/m/legacy_of_lies_2020/cast-and-crew",
+					"fact": "Victor Solé identificado en la ficha, el reparto acreditado o la cobertura de esta producción."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cTeS4SRMq9IUHKTC1aCHRh22Vhd.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/victor-sole-tmdb-1434242.jpg"
+			}
+		},
+		{
+			"name": "Sergey Kalantay",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Zelenko",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Andrea Vasiliou",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Suzanne",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Tom Ashley",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "CIA Tech",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Matt Mitler",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Mark Ramley",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Sami Karim",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Head Bouncer",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Samantha Bruce",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Amy",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Marco Robinson",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Burns",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Tetiana Nosenko",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Olga",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Jeffrey Welch",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "US President",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Florin Stancu",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Richie Thai",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Anna Settarova",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Red Star",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Hanna Harnyk",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Bank Manager",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Vivica Williams",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Announcer US",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Personaje de apoyo breve en el reparto ampliado. La ficha prioriza a la familia Baxter, su aliada y los interlocutores principales."
+		},
+		{
+			"name": "Leon Sua",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/601165/cast",
+			"screenRole": "Edwards",
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "TMDB no tiene retrato para su perfil. El festival acredita al actor y la galería alternativa ofrece fotogramas del personaje.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/1263905",
+					"result": "Perfil sin retrato individual."
+				},
+				{
+					"url": "https://eiga-pop.com/person/107553",
+					"result": "Galería con fotogramas de esta película, sin retrato individual independiente."
+				},
+				{
+					"url": "https://burbankfilmfest.festivee.com/legacy-of-lies",
+					"result": "Crédito de reparto confirmado, sin foto individual."
+				}
+			]
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se conservan los seis intérpretes con participación más destacada y retrato verificado. El crédito de Edwards queda documentado, sin retrato individual verificable en las fuentes consultadas.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Leon Sua",
+				"role": "performer"
+			}
+		]
+	},
+	"evidence": [
+		{
+			"field": "Oferta AR",
+			"url": "https://www.justwatch.com/ar/pelicula/el-legado-de-las-mentiras",
+			"fact": "FLATRATE HBO Max en Argentina. El enlace de la oferta resuelve al mismo identificador de la película que la página oficial."
+		},
+		{
+			"field": "Ventana oficial AR",
+			"url": "https://www.hbomax.com/ar/es/movie/26a4b008-be8e-4bb7-91c9-2482302c1eea",
+			"fact": "El HTML público declara urlCountry ar y la ventana ar/es del 19/12/2026 08:01 UTC al 28/06/2027 02:59 UTC. El texto genérico de fuera de región se sirve en una variante condicional de la página. Clasificación 16+."
+		},
+		{
+			"field": "Fecha anunciada",
+			"url": "https://www.rionegro.com.ar/cultura/hbo-max-todos-los-estrenos-de-diciembre-de-2026-con-harry-potter-y-michael-jackson-entre-los-mas-esperados-4820945/",
+			"fact": "Programación de HBO Max con ingreso el 19 de diciembre."
+		},
+		{
+			"field": "Título AR",
+			"url": "https://www.hbomax.com/ar/es/movie/26a4b008-be8e-4bb7-91c9-2482302c1eea",
+			"fact": "HBO Max usa Legado de Mentiras. JustWatch AR usa El legado de las mentiras para la misma película."
+		},
+		{
+			"field": "País y año",
+			"url": "https://www.themoviedb.org/movie/601165",
+			"fact": "Reino Unido, Georgia, Países Bajos, Polonia, Ucrania y EE. UU. confirmados por TMDB y JustWatch AR. Película de 2020."
+		},
+		{
+			"field": "Póster",
+			"url": "https://image.tmdb.org/t/p/original/bhNHCeJDFDaB00A46AoCw2mggdE.jpg",
+			"fact": "Arte de la película de 2020, 2000 × 3000, inspeccionado visualmente."
+		},
+		{
+			"field": "Tráiler",
+			"url": "https://www.youtube.com/watch?v=Oip39g3bWrA",
+			"fact": "Avance oficial publicado por Scott Adkins."
+		},
+		{
+			"field": "Género",
+			"url": "https://burbankfilmfest.festivee.com/legacy-of-lies",
+			"fact": "Thriller de espionaje y acción en torno a un secuestro y unos archivos de inteligencia. Ni musical ni bélica."
+		}
+	],
+	"scoreEvidence": {
+		"sourceUrl": "https://www.rottentomatoes.com/m/legacy_of_lies_2020",
+		"ratingType": "Popcornmeter de audiencia",
+		"rawValue": 38,
+		"scale": "0–100",
+		"votes": "50+ valoraciones",
+		"checkedOn": "2026-12-20",
+		"confidenceCeiling": 8,
+		"editorialCeiling": 8,
+		"calculation": "redondear 38 / 10 da 4, por debajo de ambos topes",
+		"cinepostaScore": 4
+	}
+}
