@@ -4,6 +4,7 @@
 .cryptic-ranking li.cryptic-ranking-empty { display:block;line-height:1.7; }
 .cryptic-connection-actions { display:flex;flex-wrap:wrap;gap:.75rem; }
 .cryptic-connection-actions button { max-width:100%; }
+.cryptic-status:empty,.cryptic-progress:empty,.cryptic-hints:empty { margin:0;min-height:0; }
 .cryptic-share { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--cp-line); }
 .cryptic-share > button { grid-column:1 / -1;width:100%;margin:0; }
 .cryptic-share > a { display:flex;align-items:center;justify-content:center;gap:.6rem;min-width:0;min-height:46px;padding:.65rem .8rem;border:1px solid #655246;border-radius:4px;color:var(--cp-accent);font:.85rem/1.4 var(--font-sans);text-decoration:none; }

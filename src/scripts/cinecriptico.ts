@@ -81,6 +81,18 @@ function setup(root:HTMLElement) {
   node('length').textContent=unlocked?`${length} · dificultad ${state?.difficulty}/10`:state?.available===false?'Volvé más tarde. Tu historial está a salvo.':player?'Entrá al ritual para revelar el acertijo y comenzar tu partida.':'Elegí tu nick y entrá al ritual para revelar el acertijo.';
   node('answer-help').textContent=titleRound()?'Escribí el título. Los espacios, los signos de puntuación y las tildes son opcionales.':'Escribí una palabra. Aceptamos tildes y mayúsculas.';
  }
+ function renderHints(hints:string[],sameGame:boolean) {
+  const list=node('hints');
+  const existing=Array.from(list.children);
+  if(!sameGame||existing.length>hints.length||existing.some((item,index)=>item.textContent!==hints[index])) {
+   list.replaceChildren();
+  }
+  for(const hint of hints.slice(list.childElementCount)) {
+   const item=document.createElement('li');
+   item.textContent=hint;
+   list.append(item);
+  }
+ }
  function apply(next:State,sent=performance.now()) {
   const previous=state, dayChanged=Boolean(previous&&previous.day!==next.day);
   state=next;
@@ -96,7 +108,7 @@ function setup(root:HTMLElement) {
   node('orb-note').textContent=ended?(g?.phase==='solved'?`${format(g.score)} puntos · misterio resuelto`:'El misterio también enseña'):'Tu respuesta toma forma acá';
   node('revealed-answer').textContent=next.reveal?.answer??'';
   node('progress').textContent=g?`${6-g.mistakes}/6 intentos disponibles · ${g.hintsUsed}/3 ayudas usadas${g.phase==='playing'?` · podés sumar ${Math.max(100,1000-180*g.hintsUsed-100*g.mistakes)} puntos`:''}`:'';
-  node('hints').replaceChildren(...(g?.hints??[]).map(h=>{const li=document.createElement('li');li.textContent=h;return li;}));
+  renderHints(g?.hints??[],Boolean(g&&previous?.game?.id===g.id&&!dayChanged));
   node('guesses').replaceChildren(...(g?.guesses??[]).map(h=>{const s=document.createElement('span');s.textContent=h;return s;}));
   if(dayChanged) { word.value='';profile.hidden=true;node('confirm').hidden=true;message('Ya es un nuevo día en Argentina. Hay otro misterio para vos.'); }
   if(previous?.game && g && previous.day===next.day && g.mistakes>previous.game.mistakes) {

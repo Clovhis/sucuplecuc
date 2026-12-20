@@ -13,11 +13,6 @@ const countries = TRIVIA_COUNTRY_CODES.map(code => ({ code, label: regionNames.o
   <header class="cryptic-top"><HomeBrandLink /><a href={`${base}juegos/`}>← Juegos de cine</a></header>
   <div class="cryptic-heading"><p class="cryptic-kicker">El ritual diario / Cine Posta</p><h1>Cine<span>Críptico</span></h1><p>Una escena, un detalle o un juego de letras.<br />Descifrá el misterio de hoy.</p></div>
   <div class="cryptic-daily"><span data-date>Consultando al oráculo…</span><span>Próximo en <b data-clock>--:--:--</b> <small>ART</small></span></div>
-  <p class="cryptic-status" data-status role="status" aria-live="polite">Conectando con tu sesión…</p>
-  <div class="cryptic-connection-actions">
-   <button type="button" data-reconnect hidden>Reconectar y recuperar partida</button>
-   <button type="button" data-new-session hidden>Continuar con una sesión nueva</button>
-  </div>
   <noscript>Activá JavaScript para jugar. La solución se comprueba de forma segura en el servidor.</noscript>
   <div class="cryptic-layout">
    <section class="cryptic-chamber" aria-label="Acertijo diario">
@@ -27,6 +22,11 @@ const countries = TRIVIA_COUNTRY_CODES.map(code => ({ code, label: regionNames.o
      <div class="cryptic-vision"><span class="cryptic-kicker" data-orb-label>¿Qué ves?</span><div class="cryptic-cells" data-cells aria-hidden="true"><span>·</span><span>·</span><span>·</span></div><span class="cryptic-orb-note" data-orb-note>Tu respuesta toma forma acá</span></div>
     </div>
     <div class="cryptic-controls">
+     <p class="cryptic-status" data-status role="status" aria-live="polite">Conectando con tu sesión…</p>
+     <div class="cryptic-connection-actions">
+      <button type="button" data-reconnect hidden>Reconectar y recuperar partida</button>
+      <button type="button" data-new-session hidden>Continuar con una sesión nueva</button>
+     </div>
      <p data-identity class="cryptic-muted"></p>
      <button type="button" data-start disabled>Entrar al ritual →</button>
      <form data-profile hidden class="cryptic-profile">
@@ -36,6 +36,8 @@ const countries = TRIVIA_COUNTRY_CODES.map(code => ({ code, label: regionNames.o
       <p>El ranking de CineCríptico muestra sólo tu nick y puntos. La trivia conserva sus reglas de perfil público.</p>
       <button type="submit">Reservar nick y jugar</button>
      </form>
+     <p class="cryptic-progress" data-progress></p>
+     <ol class="cryptic-hints" data-hints aria-label="Ayudas reveladas" aria-live="polite" aria-relevant="additions"></ol>
      <form data-answer-form hidden>
       <label for="cryptic-word">Tu respuesta <input id="cryptic-word" name="word" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" maxlength="48" required aria-describedby="cryptic-word-help" /></label>
       <p id="cryptic-word-help" data-answer-help class="cryptic-muted">Escribí una palabra. Aceptamos tildes y mayúsculas.</p>
@@ -43,7 +45,7 @@ const countries = TRIVIA_COUNTRY_CODES.map(code => ({ code, label: regionNames.o
       <div class="cryptic-actions"><button type="button" data-hint class="cryptic-secondary">Pedir ayuda · −180</button><button type="button" data-giveup class="cryptic-text">Me rindo</button></div>
       <div data-confirm hidden class="cryptic-confirm"><p>¿Revelar la respuesta? La partida termina con cero puntos.</p><button type="button" data-confirm-giveup>Revelar y terminar</button><button type="button" data-cancel-giveup class="cryptic-text">Seguir pensando</button></div>
      </form>
-     <div class="cryptic-progress" data-progress></div><ol class="cryptic-hints" data-hints></ol><div class="cryptic-guesses" data-guesses aria-label="Respuestas probadas"></div>
+     <div class="cryptic-guesses" data-guesses aria-label="Respuestas probadas"></div>
      <section class="cryptic-reveal" data-reveal hidden aria-labelledby="cryptic-reveal-title">
       <p class="cryptic-kicker" data-result></p><h3 id="cryptic-reveal-title" data-revealed-answer>Así se abre el misterio</h3>
       <p data-explanation></p><p data-reference></p>

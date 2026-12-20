@@ -84,6 +84,13 @@ test('longest supported title and expanded hints fit narrow and desktop layouts'
  await page.locator('#cryptic-word').fill('UN TITULO LARGO DE PELICULA');
  await expect(page.locator('[data-cells] span')).toHaveCount(24);
  await page.locator('[data-hint]').click();await expect(page.locator('[data-progress]')).toContainText('1/3');
+ const hints=page.getByRole('list',{name:'Ayudas reveladas'});
+ await expect(hints.locator('li')).toHaveCount(1);
+ expect(await hints.evaluate(list=>Boolean(list.compareDocumentPosition(document.querySelector('[data-answer-form]')!) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
+ await hints.locator('li').evaluate(item=>item.setAttribute('data-original-hint',''));
+ await page.locator('[data-hint]').click();
+ await expect(hints.locator('li')).toHaveCount(2);
+ await expect(hints.locator('li').first()).toHaveAttribute('data-original-hint','');
  for(const width of [320,390,768,1440]){
   await page.setViewportSize({width,height:950});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
