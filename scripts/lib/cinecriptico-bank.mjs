@@ -17,6 +17,11 @@ export function evaluate(proof,depth=0) {
   case 'hidden':{const s=word(proof.text).replace(/[^A-Z]/g,'');return s.slice(proof.start,proof.start+proof.length);}
   case 'initials':return (word(proof.text).match(/[A-Z]+/g)??[]).map(part=>part[0]).join('');
   case 'finals':return (word(proof.text).match(/[A-Z]+/g)??[]).map(part=>part.at(-1)).join('');
+  case 'alternating':{
+   const input=child(proof.input);
+   if(![0,1].includes(proof.offset)||input.length<6)throw Error('Invalid alternating sequence');
+   return Array.from(input).filter((_,index)=>index%2===proof.offset).join('');
+  }
   default:throw Error('Unsupported mechanism');
  }
 }
