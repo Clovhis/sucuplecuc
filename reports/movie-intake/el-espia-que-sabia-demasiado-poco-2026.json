@@ -1,0 +1,445 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-espia-que-sabia-demasiado-poco-2026",
+	"title": "El espía que sabía demasiado poco",
+	"year": 2026,
+	"reviewedOn": "2026-12-22",
+	"createdOn": "2026-12-22",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1375156/cast",
+			"kind": "Créditos completos en TMDB",
+			"checkedOn": "2026-12-22",
+			"fullCredits": true,
+			"relevantCreditCount": 15
+		},
+		{
+			"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+			"kind": "Contraste por rol y nombre en Moviefone",
+			"checkedOn": "2026-12-22"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt31806773/fullcredits/",
+			"kind": "IMDb full credits",
+			"checkedOn": "2026-12-22"
+		},
+		{
+			"url": "https://www.bollywoodhungama.com/movie/udta-teer/cast/",
+			"kind": "Contraste de billing indio",
+			"checkedOn": "2026-12-22"
+		}
+	],
+	"credits": [
+		{
+			"name": "Aakash Kaushik",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2001262",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.indulgexpress.com/entertainment/cinema/2022/May/20/bhool-bhulaiyaa-2s-writer-aakash-kaushik-opens-up-about-writing-for-horror-comedies-and-his-upcomin-40948.html",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.indulgexpress.com/indulgexpress%2Fimport%2Fuploads%2Fuser%2Fckeditor_images%2Farticle%2F2022%2F5%2F20%2FIMG_7693.jpg?auto=format%2Ccompress&w=640",
+				"visuallyVerified": true,
+				"localPath": "/people/aakash-kaushik-tmdb-2001262.jpg"
+			}
+		},
+		{
+			"name": "Ayushmann Khurrana",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Vikrant Thapar / Bilal Ahmad",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1033157",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ayushmann-khurrana-tmdb-1033157.jpg"
+			}
+		},
+		{
+			"name": "Sara Ali Khan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Yamini",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1848952",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nRtF9kNgIt9q52jy89cyZBimUPs.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sara-ali-khan-tmdb-1848952.jpg"
+			}
+		},
+		{
+			"name": "Rahul Bose",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "M D Burman",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/86212",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/6T0xhsganOB8SI48HCGd99XKj9l.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rahul-bose-tmdb-86212.jpg"
+			}
+		},
+		{
+			"name": "Supriya Pilgaonkar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Maa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1245856",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/supriya-pilgaonkar-tmdb-1245856.jpg"
+			}
+		},
+		{
+			"name": "Brijendra Kala",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "K K Srivastav",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/230440",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/brijendra-kala-tmdb-230440.jpg"
+			}
+		},
+		{
+			"name": "Ram Kapoor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Niyazi",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/112953",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ram-kapoor-tmdb-112953.jpg"
+			}
+		},
+		{
+			"name": "Mukul Dev",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Azhar Maqsood",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/227326",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/mukul-dev-tmdb-227326.jpg"
+			}
+		},
+		{
+			"name": "Suhail Nayyar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Dhruv Kumar Singh",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1768799",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/sJnZWHoNsQCpIm3XDhmSEYNisyV.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/suhail-nayyar-tmdb-1768799.jpg"
+			}
+		},
+		{
+			"name": "Sandeep Anand",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Shambhu",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1838419",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7OgABgteClDRrhxy0OCbN7Bow6K.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sandeep-anand-tmdb-1838419.jpg"
+			}
+		},
+		{
+			"name": "Gulshan Grover",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "General Mir",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/42208",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/hmGFOgCnYVUpeY1gTc0gx4QUCOF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/gulshan-grover-tmdb-42208.jpg"
+			}
+		},
+		{
+			"name": "Harish Chhabra",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "A A Faiz",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2241404",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6165017/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://m.media-amazon.com/images/M/MV5BNWQ3NWM5MTEtOGExZS00Yjg1LWIyMzItZDc1ZjU2OGY4NWY3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/harish-chhabra-tmdb-2241404.jpg"
+			}
+		},
+		{
+			"name": "Smita Tambe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "I S Holkar",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1304413",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/o4lW8v4lOyAb4FWHQqaJvfT2QxL.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/smita-tambe-tmdb-1304413.jpg"
+			}
+		},
+		{
+			"name": "Raghubir Yadav",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Imam",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52974",
+					"fact": "Identidad exacta vinculada al crédito de la película de 2026."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Contraste nominal del reparto o retrato atribuido a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/khyp4vnuGKVxrtszyB7kSf3vuzw.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/raghubir-yadav-tmdb-52974.jpg"
+			}
+		},
+		{
+			"name": "Kavya Kumar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1375156/cast",
+			"screenRole": "Sharif",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1418727",
+					"fact": "TMDB vincula al intérprete con Sharif."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"fact": "Moviefone acredita a Kavya Kumar como Sharif."
+				}
+			],
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/1418727",
+					"result": "Sin retrato en el perfil TMDB."
+				},
+				{
+					"url": "https://www.moviefone.com/movie/untitled-sara-ali-khan-ayushmann-khurrana-project/vyUKFvKLgz5jlaGzIPNqG5/credits/",
+					"result": "Crédito sin imagen individual fiable."
+				}
+			],
+			"omissionReason": "Papel secundario. TMDB vincula el crédito sin foto y las búsquedas por película, personaje y nombre no establecieron un retrato individual atribuible.",
+			"omissionCategory": "no-safe-portrait"
+		}
+	],
+	"platformEvidence": {
+		"platform": "Netflix",
+		"market": "AR",
+		"offerType": "FLATRATE",
+		"url": "https://www.netflix.com/ar/title/81902060",
+		"crossCheck": "https://www.justwatch.com/ar/pelicula/el-espia-que-sabia-demasiado-poco",
+		"arrivalSource": "https://ar.flixboss.com/pelicula/el-espia-que-sabia-demasiado-poco-81902060",
+		"verifiedOn": "2026-12-22",
+		"arrivalDate": "2026-12-18"
+	},
+	"scoreEvidence": {
+		"source": "https://www.rottentomatoes.com/m/udta_teer",
+		"type": "Popcornmeter",
+		"raw": "77%",
+		"votes": "50+",
+		"verifiedOn": "2026-12-22",
+		"calculation": "round(77/10) = 8. La muestra acotada fija el tope de confianza en 8.",
+		"finalScore": 8
+	},
+	"genreEvidence": {
+		"url": "https://www.livemint.com/mint-lounge/art-and-culture/udta-teer-review-goofy-spy-comedy-film-ayushmann-khurrana-sara-ali-khan-pakistan-11792765267811.html",
+		"fact": "Comedia de espionaje con canciones que marcan pasajes románticos y patrióticos. El conflicto progresa por la amnesia, el equívoco y la misión de inteligencia. No corresponde Musical ni Bélica."
+	},
+	"posterEvidence": {
+		"source": "https://image.tmdb.org/t/p/original/2FAQfpq0zTNf6MipzORRkJpD0Iu.jpg",
+		"identity": "https://www.themoviedb.org/movie/1375156/images/posters",
+		"verifiedOn": "2026-12-22"
+	},
+	"trailerEvidence": {
+		"source": "https://www.youtube.com/watch?v=_OoRiGvO02s",
+		"channel": "Netflix India",
+		"verifiedOn": "2026-12-22"
+	},
+	"coverageReview": {
+		"rationale": "Se conservaron las figuras principales y los secundarios acreditados con identidad y retrato comprobables. El único crédito omitido corresponde a un personaje secundario cuya foto individual no pudo atribuirse.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Kavya Kumar",
+				"role": "performer",
+				"reason": "Papel secundario. TMDB vincula el crédito sin foto y las búsquedas por película, personaje y nombre no establecieron un retrato individual atribuible."
+			}
+		]
+	},
+	"originalTitleEvidence": {
+		"originalScript": "उड़ता तीर",
+		"romanized": "Udta Teer",
+		"source": "https://www.imdb.com/title/tt31806773/"
+	},
+	"localValidation": {
+		"status": "passed-with-warnings",
+		"node": "22.24.0",
+		"content": "validate:content --all, Astro check y build local aprobados",
+		"people": "14 retratos locales inspeccionados. Auditoría de personas y optimización aprobadas.",
+		"browser": "Chromium Desktop Chrome y Pixel 7: ficha y carrusel, 4 de 4 pósteres locales cargados. Los 14 créditos se muestran sin marcadores de nacimiento u origen ausentes.",
+		"movieAudit": "Auditoría con YouTube, auditoría posterior de ruta/carrusel, carácter e indexabilidad aprobadas.",
+		"warnings": "Datos opcionales de nacimiento/nacionalidad y fuentes de retrato marcadas para comprobación visual. No bloquean esta ficha.",
+		"copy": "Sinopsis, reseña y microficha redactadas desde cero para esta película."
+	}
+}

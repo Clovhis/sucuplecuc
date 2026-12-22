@@ -1,0 +1,415 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "al-descubierto-la-victoria-inesperada-de-los-giants-2026",
+	"title": "Al descubierto: La victoria inesperada de los Giants",
+	"year": 2026,
+	"reviewedOn": "2026-12-22",
+	"createdOn": "2026-12-22",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1827575/cast",
+			"kind": "Créditos completos de TMDB",
+			"checkedOn": "2026-12-22",
+			"fullCredits": true,
+			"relevantCreditCount": 14
+		},
+		{
+			"url": "https://www.netflix.com/tudum/articles/giants-patriots-super-bowl-untold",
+			"kind": "Netflix confirma título, coautoría y protagonistas",
+			"checkedOn": "2026-12-22"
+		},
+		{
+			"url": "https://www.moviefone.com/movie/untold-one-giant-upset/CgoEefrVayh7atBztYBn47/credits/",
+			"kind": "Contraste de créditos en Moviefone",
+			"checkedOn": "2026-12-22"
+		}
+	],
+	"credits": [
+		{
+			"name": "Emily Leitner Cameron",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Director",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6548997",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://pennathletics.com/sports/womens-lacrosse/roster/emily-leitner/226",
+					"fact": "La universidad une el retrato de Emily Leitner y su carrera en NFL Films. Netflix confirma su nombre profesional completo y la codirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://pennathletics.com/images/2016/6/20/20160620161457_jaimtufautyizda_20080924210443.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/emily-leitner-cameron-tmdb-6548997.jpg"
+			},
+			"independentCrossCheck": "https://www.alumni.upenn.edu/s/1587/images/gid2/editor_documents/alumni_board/may_2018/all_reports_2018-05-12_final.pdf#page=34"
+		},
+		{
+			"name": "Paul Camarata",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Director",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2440456",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.youtube.com/watch?v=RSfXgKgfysQ",
+					"fact": "La entrevista identifica al invitado en pantalla y el festival confirma su identidad como productor de NFL Films."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://i.ytimg.com/vi/RSfXgKgfysQ/maxres1.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/paul-camarata-tmdb-2440456.jpg"
+			},
+			"independentCrossCheck": "https://www.albanyfilmfestival.org/copy-of-featured-guests-3"
+		},
+		{
+			"name": "Eli Manning",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/212727",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.nfl.com/players/eli-manning/",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/wEWAunt5prhDo4NpGEFXNibiF5K.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/eli-manning-tmdb-212727.jpg"
+			}
+		},
+		{
+			"name": "Michael Strahan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1223082",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.nfl.com/players/michael-strahan/",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bdXOA1Omme0v7TXt3TrpVKewaVB.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/michael-strahan-tmdb-1223082.jpg"
+			}
+		},
+		{
+			"name": "Tom Brady",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1223657",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.nfl.com/players/tom-brady/",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2kL8pFhFBCP5EXbHXnS0Eg5wXLy.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/tom-brady-tmdb-1223657.jpg"
+			}
+		},
+		{
+			"name": "Antonio Pierce",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1184384",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.athletespeakers.com/speaker/antonio-pierce",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://athletespeakers-assets.s3.us-west-2.amazonaws.com/speakers/1700057653_cmbfjp7os0sjhj9wbhrj.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/antonio-pierce-tmdb-1184384.jpg"
+			},
+			"independentCrossCheck": "https://www.nfl.com/players/antonio-pierce/"
+		},
+		{
+			"name": "Tom Coughlin",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6757537",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.foxbusiness.com/person/c/tom-coughlin",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2020/12/Tom-Coughlin-headshot-2.jpeg",
+				"visuallyVerified": true,
+				"localPath": "/people/tom-coughlin-tmdb-6757537.jpg"
+			}
+		},
+		{
+			"name": "Shaun O'Hara",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4661982",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.nfl.com/network/on-air-talent/shaun-o-hara-talent",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://static.www.nfl.com/image/private/t_person_squared_mobile/f_png/league/olq7rbw1hsbfwou2y5mw.png",
+				"visuallyVerified": true,
+				"localPath": "/people/shaun-ohara-tmdb-4661982.png"
+			}
+		},
+		{
+			"name": "Justin Tuck",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6672723",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://strongofheart.nd.edu/profiles/justin-tuck-2014/",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://strongofheart.nd.edu/assets/260020/500x600/justin_tuck_profile.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/justin-tuck-tmdb-6672723.jpg"
+			},
+			"independentCrossCheck": "https://www.nfl.com/players/justin-tuck/"
+		},
+		{
+			"name": "David Tyree",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2626399",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://krod.com/david-tyree-rejoins-the-new-york-giants/",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://townsquare.media/site/88/files/2014/07/53208540.jpg?a=t&h=0&q=89&s=0&w=1200&zc=1",
+				"visuallyVerified": true,
+				"localPath": "/people/david-tyree-tmdb-2626399.jpg"
+			},
+			"independentCrossCheck": "https://www.nfl.com/players/david-tyree/"
+		},
+		{
+			"name": "Sam Madison",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5866219",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://phinphanatic.com/posts/miami-dolphins-news-renaldo-hill-and-sam-madison-out-as-coaches-01hpansyj687",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images2.minutemediacdn.com/image/upload/c_crop%2Cx_0%2Cy_0%2Cw_5184%2Ch_2916/c_fill%2Cw_1440%2Car_1440%3A810%2Cf_auto%2Cq_auto%2Cg_auto/images/ImagnImages/mmsport/62/01hpanw8w85nvtp2wf8r.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/sam-madison-tmdb-5866219.jpg"
+			},
+			"independentCrossCheck": "https://www.miamiherald.com/sports/spt-columns-blogs/barry-jackson/article275725611.html"
+		},
+		{
+			"name": "Chris 'Mad Dog' Russo",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2182977",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.mlb.com/network/personalities/chris-russo",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/o6nVaxme3CndFrBCKUkfIpzQrYN.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/chris-mad-dog-russo-tmdb-2182977.jpg"
+			}
+		},
+		{
+			"name": "Plaxico Burress",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4932776",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.athletespeakers.com/speaker/plaxico-burress",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://athletespeakers-assets.s3.us-west-2.amazonaws.com/speakers/1548687236_Plaxico%20Burress.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/plaxico-burress-tmdb-4932776.jpg"
+			},
+			"independentCrossCheck": "https://www.nfl.com/players/plaxico-burress/"
+		},
+		{
+			"name": "Steve Spagnuolo",
+			"role": "performer",
+			"prominence": "participant",
+			"decision": "include",
+			"screenRole": "Self",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1827575/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5580480",
+					"fact": "Perfil de la persona vinculada al título y año exactos por los créditos de TMDB."
+				},
+				{
+					"url": "https://www.chiefs.com/team/coaches-roster/steve-spagnuolo",
+					"fact": "Perfil individual; el retrato y los créditos del documental corresponden a la misma persona."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pNWuOu9ugu9bItkb09u0ZclPAiC.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/steve-spagnuolo-tmdb-5580480.jpg"
+			}
+		}
+	],
+	"platformEvidence": {
+		"platform": "Netflix",
+		"market": "AR",
+		"offerType": "FLATRATE",
+		"url": "https://www.netflix.com/ar/title/81915890",
+		"arrivalSource": "https://www.justwatch.com/ar/pelicula/untold-one-giant-upset",
+		"arrivalDate": "2026-12-21",
+		"verifiedOn": "2026-12-22"
+	},
+	"scoreEvidence": {
+		"raw": "6/10",
+		"votes": 1,
+		"type": "audiencia TMDB",
+		"source": "https://www.themoviedb.org/movie/1827575",
+		"verifiedOn": "2026-12-22",
+		"calculation": "round(6) = 6, con tope de confianza de 8 por voto único.",
+		"otherSources": [
+			"https://www.imdb.com/title/tt51227859/ratings/ (respuesta 202 sin datos numéricos)",
+			"https://www.watchmode.com/movie/untold-one-giant-upset (audience y critic null por ID)",
+			"https://letterboxd.com/film/untold-one-giant-upset/ (sin promedio corroborado)",
+			"Rotten Tomatoes devuelve la temporada general de Untold y no una métrica verificable de esta película."
+		]
+	},
+	"genreEvidence": {
+		"url": "https://www.netflix.com/tudum/articles/giants-patriots-super-bowl-untold",
+		"fact": "Archivo e historia oral de una final de fútbol americano. Documental deportivo sin estructura musical ni bélica."
+	},
+	"portraitResearch": {
+		"camarata": {
+			"url": "https://www.youtube.com/watch?v=RSfXgKgfysQ",
+			"result": "Fotograma individual de una entrevista pública atribuido por nombre y cotejado con el retrato oficial del festival. Fuente 1280x720, sin reescalado para alcanzar el mínimo."
+		},
+		"madison": {
+			"url": "https://phinphanatic.com/posts/miami-dolphins-news-renaldo-hill-and-sam-madison-out-as-coaches-01hpansyj687",
+			"result": "Imagen editorial individual de una conferencia de los Dolphins, cotejada con la cobertura del Miami Herald. La miniatura de perfil genérica de la NFL se descartó."
+		}
+	},
+	"posterEvidence": {
+		"source": "https://image.tmdb.org/t/p/original/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
+		"identity": "https://www.themoviedb.org/movie/1827575/images/posters",
+		"verifiedOn": "2026-12-22",
+		"note": "Arte original en inglés, inspeccionado, 1664x2496. Descartadas la imagen de 500x750 y la versión francesa."
+	},
+	"trailerEvidence": {
+		"source": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
+		"channel": "Netflix",
+		"verifiedOn": "2026-12-22"
+	},
+	"localValidation": {
+		"status": "passed-with-warnings",
+		"content": "validate:content --all --astro-check y build local aprobados con Node 22.24.0. Salida pública e indexabilidad verificadas.",
+		"browser": "Chromium escritorio y Pixel 7. Ficha, carrusel, ambos pósteres y 14 retratos cargaron en cada perfil.",
+		"people": "Dos directores y 12 participantes verificados. Los avisos por datos opcionales y fuentes de retrato no bloquean.",
+		"trailer": "YouTube oEmbed e identidad del tráiler aprobados.",
+		"copy": "Sinopsis, reseña y microficha redactadas desde cero."
+	}
+}

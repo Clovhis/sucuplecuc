@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-20. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-22. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2740
+Total de peliculas: 2742
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Total de peliculas: 2740
 | 2026 | Adolescencia, sexo y muerte en Campamento Miasma | adolescencia-sexo-y-muerte-en-campamento-miasma-2026 | Terror | MUBI | +17 |
 | 2026 | Aída y vuelta | aida-y-vuelta-2026 | Comedia | Prime Video | +13 |
 | 2026 | Ajuste de Cuentas | ajuste-de-cuentas-2026 | Accion | Paramount Plus | +16 |
+| 2026 | Al descubierto: La victoria inesperada de los Giants | al-descubierto-la-victoria-inesperada-de-los-giants-2026 | Documental | Netflix | +16 |
 | 2026 | Ali G: ¿Kién ez yo? | ali-g-kien-ez-yo-2026 | Comedia | Prime Video | +16 |
 | 2026 | Allen | allen-2026 | Ciencia ficcion | Netflix | +13 |
 | 2026 | Amarga Navidad | amarga-navidad-2026 | Drama | Otras plataformas | +13 |
@@ -105,6 +106,7 @@ Total de peliculas: 2740
 | 2026 | El Diario de Pilar en Amazonas | el-diario-de-pilar-en-amazonas-2026 | Animacion | Disney Plus | +6 |
 | 2026 | El drama | the-drama-2026 | Romance | Prime Video | +17 |
 | 2026 | El escándalo de Trustor desde dentro | el-escandalo-de-trustor-desde-dentro-2026 | Documental | Netflix | ATP |
+| 2026 | El espía que sabía demasiado poco | el-espia-que-sabia-demasiado-poco-2026 | Comedia | Netflix | +13 |
 | 2026 | El falsario | el-falsario-2026 | Drama | Netflix | +16 |
 | 2026 | El final de la calle Oak | el-final-de-la-calle-oak-2026 | Ciencia ficcion | HBO Max | ATP |
 | 2026 | El gato con sombrero | el-gato-con-sombrero-2026 | Animacion | Cine | ATP |
