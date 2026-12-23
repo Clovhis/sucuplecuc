@@ -1,0 +1,369 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sueno-de-libertad-2012",
+	"title": "Sueño de libertad",
+	"year": 2012,
+	"reviewedOn": "2026-12-23",
+	"createdOn": "2026-12-23",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/128250/cast",
+			"kind": "Créditos completos por API TMDB",
+			"checkedOn": "2026-12-23",
+			"fullCredits": true,
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.the-match-factory.com/catalogue/films/when-i-saw-you.html",
+			"kind": "Material de distribución y prensa",
+			"checkedOn": "2026-12-23"
+		},
+		{
+			"url": "https://www.berlinale.de/en/2013/programme/20131098.html",
+			"kind": "Ficha de la Berlinale y año original",
+			"checkedOn": "2026-12-23"
+		},
+		{
+			"url": "https://www.imdb.com/title/tt2369543/fullcredits/",
+			"kind": "Contraste por IMDb",
+			"checkedOn": "2026-12-23"
+		},
+		{
+			"url": "https://trigon-film.org/en/films/when-i-saw-you-lamma-shoftak/",
+			"kind": "Créditos del distribuidor suizo",
+			"checkedOn": "2026-12-23"
+		}
+	],
+	"credits": [
+		{
+			"name": "Annemarie Jacir",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Director",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56376",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://www.screendaily.com/annemarie-jacir/5047840.article",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1kGUirv96ZpOcNzkoK5xHeSrOcA.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/annemarie-jacir-tmdb-56376.jpg"
+			}
+		},
+		{
+			"name": "Mahmoud Asfa",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Tarek",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326937",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://elcinema.com/person/2028340/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portraitException": {
+				"category": "obscure-no-reliable-image",
+				"recognition": "obscure",
+				"recognitionBasis": {
+					"sourceUrl": "https://elcinema.com/person/2028340/",
+					"fact": "La filmografía individual verificable registra únicamente este papel y carece de retrato. Era un intérprete infantil en su debut."
+				},
+				"reason": "Se descarta la foto no corroborada de TMDB porque no coincide con el intérprete que identifica el material original. Las otras imágenes halladas son fotogramas de su papel infantil y no hay retrato público atribuible.",
+				"sourcesSearched": [
+					{
+						"url": "https://www.themoviedb.org/person/1326937",
+						"result": "El retrato publicado no presenta correspondencia visual comprobable con el intérprete del largometraje."
+					},
+					{
+						"url": "https://elcinema.com/person/2028340/",
+						"result": "La ficha árabe por identidad fílmica lista la participación sin un retrato individual."
+					},
+					{
+						"url": "https://charleroi-pourlapalestine.be/index.php/2014/03/12/when-i-saw-you-un-film-dannemarie-jacir/",
+						"result": "La imagen acreditada muestra al protagonista como Tarek; corresponde a un fotograma, no a un retrato profesional."
+					}
+				]
+			}
+		},
+		{
+			"name": "Ruba Bilal",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Ghaydaa",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/996262",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://www.berlinale.de/en/2013/programme/20131098.html",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jkCJlJKrNCTRfht4soCU1kBs9D0.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ruba-bilal-tmdb-996262.jpg"
+			}
+		},
+		{
+			"name": "Saleh Bakri",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Layth",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/42442",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://www.berlinale.de/en/2013/programme/20131098.html",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/nx5owXvKk9QPOXbluDZhtAaUlRB.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/saleh-bakri-tmdb-42442.jpg"
+			}
+		},
+		{
+			"name": "Anas Algaralleh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Mr. Nasser",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326938",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://elcinema.com/en/person/2078381/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media0110.elcinema.com/uploads/_320x_8077dba9153c34a3c54437dadc3aba5681366ace723a4249d43c6199d0cbdd65.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/anas-algaralleh-tmdb-1326938.jpg"
+			}
+		},
+		{
+			"name": "Ali Elayan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Abu Akram",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326939",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://elcinema.com/en/person/1105713/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media0110.elcinema.com/uploads/_320x_b09c1e566ad9a3108536ab6f4d91ff0ba496c7df2511f1aadfe867cbd5e64d2f.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ali-elayan-tmdb-1326939.jpg"
+			}
+		},
+		{
+			"name": "Ruba Shamshoum",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Zain",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326940",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://rubashamshoum.com/about/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://rubashamshoum.com/images/RubaShamshoum_About.webp",
+				"visuallyVerified": true,
+				"localPath": "/people/ruba-shamshoum-tmdb-1326940.jpg"
+			}
+		},
+		{
+			"name": "Ahmad Srour",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Touissant",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326941",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://trigon-film.org/en/films/when-i-saw-you-lamma-shoftak/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/4RWeLtC3pqfl2CjtVUgzDdYMM26.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/ahmad-srour-tmdb-1326941.jpg"
+			}
+		},
+		{
+			"name": "Husam Abed",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Al Arabi",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326943",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://mfavisualnarrative.sva.edu/community/husam-abed/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://mfavisualnarrative.sva.edu/app/uploads/2025/09/Husam-Abed-Smooth-Life-Photos-by-Agostinho-Fernandes-Macao-16-January-2017-Fringe-Macao-City-Festival.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/husam-abed-tmdb-1326943.jpg"
+			}
+		},
+		{
+			"name": "Fadia Abu Ayash",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Jihan",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326944",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5120481/",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "Interpretación secundaria como Jihan, con crédito confirmado. IMDb, Plex y TMDB sólo aportan filmografía y no apareció un retrato verificable por nombre, personaje o título.",
+			"portraitSearches": [
+				{
+					"url": "https://www.imdb.com/name/nm5120481/",
+					"result": "Perfil individual sin retrato público atribuible accesible."
+				},
+				{
+					"url": "https://watch.plex.tv/en-GB/person/fadia-abu-ayash",
+					"result": "Confirma el crédito de Jihan y no ofrece retrato individual."
+				}
+			]
+		},
+		{
+			"name": "Firas Taybeh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/128250/cast",
+			"screenRole": "Majed",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1326942",
+					"fact": "Identidad y crédito individual vinculado al largometraje de Annemarie Jacir."
+				},
+				{
+					"url": "https://www.berlinale.de/en/2013/programme/20131098.html",
+					"fact": "La segunda fuente coteja el nombre, la filmografía o el retrato del mismo profesional."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/fRIJ7vpZOnH0oY5KAuxCIWz3hVr.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/firas-taybeh-tmdb-1326942.jpg"
+			}
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se mantiene a los protagonistas, incluido Asfa con excepción documentada, y a los secundarios con retrato individual verificable. Sólo se omitió el crédito menor de Jihan.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Fadia Abu Ayash",
+				"role": "performer"
+			}
+		]
+	},
+	"platformEvidence": {
+		"platform": "MUBI",
+		"market": "AR",
+		"subscription": true,
+		"arrivalDate": "2026-12-23",
+		"updatedOn": "2026-12-23",
+		"url": "https://mubi.com/es/ar/films/when-i-saw-you",
+		"crossCheck": "https://www.justwatch.com/ar/pelicula/when-i-saw-you",
+		"evidence": "La propiedad pública consumable.available_at indica 2026-12-23T03:00:00Z y availability live en MUBI AR. JustWatch usa 2014 por la salida comercial. Berlinale y MUBI confirman el año original 2012."
+	},
+	"scoreEvidence": {
+		"type": "Popcornmeter",
+		"url": "https://www.rottentomatoes.com/m/when_i_saw_you",
+		"value": "72%",
+		"votes": "100+",
+		"conversion": "round(72/10)=7",
+		"score": 7,
+		"checkedOn": "2026-12-23"
+	},
+	"genreEvidence": {
+		"url": "https://www.berlinale.de/en/2013/programme/20131098.html",
+		"fact": "Desplazamiento y dinámica de una familia. El conflicto militar es contexto del drama y la banda sonora acompaña sin números narrativos."
+	},
+	"ratingEvidence": "Orientación editorial +13 por el contenido y el marco de violencia y desplazamiento. No se atribuye a MUBI ni al INCAA.",
+	"technicalIdentity": {
+		"originalArabic": "لما شفتك",
+		"romanized": "Lamma Shoftak",
+		"international": "When I Saw You",
+		"imdbId": "tt2369543",
+		"tmdbId": 128250,
+		"catalogOriginalTitleNote": "La ficha usa el título internacional del distribuidor y del tráiler oficial. MUBI identifica el título original como Lamma Shoftak."
+	},
+	"trailerEvidence": {
+		"url": "https://www.youtube.com/watch?v=tBXFBPwL8JI",
+		"source": "Philistine Films",
+		"fact": "El nombre internacional figura en el título. La descripción de la productora identifica el original romanizado y árabe."
+	},
+	"posterEvidence": {
+		"url": "https://image.tmdb.org/t/p/original/unNLdgx0r5BPPStyJhnwpsulmV5.jpg",
+		"identity": "https://www.themoviedb.org/movie/128250/images/posters",
+		"checkedOn": "2026-12-23"
+	}
+}

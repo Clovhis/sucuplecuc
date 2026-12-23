@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-22. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-23. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2742
+Total de peliculas: 2743
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -230,7 +230,7 @@ Total de peliculas: 2742
 | 2026 | Las cartas de la vida | las-cartas-de-la-vida-2026 | Drama | Netflix | +16 |
 | 2026 | Las damas primero | las-damas-primero-2026 | Comedia | Netflix | +16 |
 | 2026 | Las disculpas de Vicentina | las-disculpas-de-vicentina-2026 | Drama | Netflix | +16 |
-| 2026 | Las nuevas desventuras de Cliff Booth | las-nuevas-desventuras-de-cliff-booth-2026 | Thriller | Otras plataformas | +16 |
+| 2026 | Las nuevas desventuras de Cliff Booth | las-nuevas-desventuras-de-cliff-booth-2026 | Thriller | Netflix | +16 |
 | 2026 | Las ovejas detectives | las-ovejas-detectives-2026 | Comedia | Prime Video | +13 |
 | 2026 | Las redes sociales mataron a la estrella de cine | las-redes-sociales-mataron-a-la-estrella-de-cine-2026 | Documental | Prime Video | +13 |
 | 2026 | LEGO Friends: Heartlake el musical | lego-friends-heartlake-el-musical-2026 | Musical | Netflix | ATP |
@@ -308,7 +308,7 @@ Total de peliculas: 2742
 | 2026 | Parque Lezama | parque-lezama-2026 | Comedia | Netflix | +16 |
 | 2026 | PAW Patrol: La Dino Película | paw-patrol-la-dino-pelicula-2026 | Animacion | Prime Video | ATP |
 | 2026 | Peaky Blinders: El hombre inmortal | peaky-blinders-the-immortal-man-2026 | Drama | Netflix | +16 |
-| 2026 | Pepita la pistolera | pepita-la-pistolera-2026 | Crimen | Otras plataformas | +17 |
+| 2026 | Pepita la pistolera | pepita-la-pistolera-2026 | Crimen | Disney Plus | +17 |
 | 2026 | Perfectos mentirosos | perfectos-mentirosos-2026 | Thriller | Prime Video | +16 |
 | 2026 | Pinocho sin cuerdas | pinocho-sin-cuerdas-2026 | Terror | Otras plataformas | +17 |
 | 2026 | Poldi | poldi-2026 | Documental | Netflix | +13 |
@@ -1419,6 +1419,7 @@ Total de peliculas: 2742
 | 2012 | Puella Magi Madoka Magica: La película - Parte 2 | puella-magi-madoka-magica-la-pelicula-parte-2-2012 | Anime | Otras plataformas | +13 |
 | 2012 | Sin tregua | sin-tregua-2012 | Acción | Otras plataformas | +17 |
 | 2012 | Skyfall | skyfall-2012 | Accion | Prime Video | +12 |
+| 2012 | Sueño de libertad | sueno-de-libertad-2012 | Drama | MUBI | +13 |
 | 2012 | Tabú | tabu-2012 | Drama | MUBI | +13 |
 | 2012 | Ted | ted-2012 | Comedia | Prime Video | +16 |
 | 2012 | The Amazing Spider-Man | the-amazing-spider-man-2012 | Accion | Disney Plus | +13 |
