@@ -5,7 +5,7 @@ description: Gestionar publicaciones de X y preparar o publicar manualmente cont
 
 # Redes sociales de CinePosta
 
-Usá el MCP oficial `https://mcp.buffer.com/mcp` para las operaciones de los agentes. Cuentas: X `@cineposta`, Instagram `@cineposta.ar`, organización `My organization` de CinePosta. El catálogo y las notas del repositorio son las fuentes editoriales. Localizá su raíz (`C:\WebsitePeliculas` en la PC de Leo); no ejecutes comandos relativos a la carpeta de instalación de esta skill.
+Usá el MCP oficial `https://mcp.buffer.com/mcp` para las operaciones de los agentes. Cuentas: X `@cineposta`, Instagram `@cineposta.ar`, organización `My organization` de CinePosta. El catálogo y las notas del repositorio son las fuentes editoriales. Localizá su raíz (`D:\CinePosta\WebsitePeliculas` en la PC de Leo); no ejecutes comandos relativos a la carpeta de instalación de esta skill.
 
 ## Resolver el pedido y conectar
 
