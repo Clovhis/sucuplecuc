@@ -1,0 +1,469 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "poker-face-2022",
+	"title": "Poker Face",
+	"year": 2022,
+	"reviewedOn": "2026-12-24",
+	"createdOn": "2026-12-24",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/842934/cast",
+			"kind": "Créditos completos TMDB con dirección y reparto",
+			"checkedOn": "2026-12-24",
+			"fullCredits": true,
+			"relevantCreditCount": 22
+		},
+		{
+			"url": "https://www.stan.com.au/watch/poker-face-2022",
+			"kind": "Elenco y presentación de Stan Originals",
+			"checkedOn": "2026-12-24"
+		},
+		{
+			"url": "https://tv.apple.com/au/movie/poker-face/umc.cmc.73uyrbtoi2796ho7ia26o56u9",
+			"kind": "Ficha de reparto y personajes Apple TV",
+			"checkedOn": "2026-12-24"
+		}
+	],
+	"credits": [
+		{
+			"name": "Russell Crowe",
+			"role": "director",
+			"prominence": "lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Dirección",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/934",
+					"fact": "Perfil 934 de Russell Crowe vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000128/",
+					"fact": "Identificador IMDb de Russell Crowe corroborado por el perfil de TMDB 934."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Crowe%20on%20the%20Green%20Carpet%20at%20the%202025%20Zurich%20Film%20Festival%2006%20(cropped).jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/russell-crowe-nm0000128.jpg"
+			}
+		},
+		{
+			"name": "Russell Crowe",
+			"role": "performer",
+			"prominence": "lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Jake Foley",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/934",
+					"fact": "Perfil 934 de Russell Crowe vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000128/",
+					"fact": "Identificador IMDb de Russell Crowe corroborado por el perfil de TMDB 934."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Crowe%20on%20the%20Green%20Carpet%20at%20the%202025%20Zurich%20Film%20Festival%2006%20(cropped).jpg?width=1200",
+				"visuallyVerified": true,
+				"localPath": "/people/russell-crowe-nm0000128.jpg"
+			}
+		},
+		{
+			"name": "Liam Hemsworth",
+			"role": "performer",
+			"prominence": "co-lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Michael Nankervis",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/96066",
+					"fact": "Perfil 96066 de Liam Hemsworth vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2955013/",
+					"fact": "Identificador IMDb de Liam Hemsworth corroborado por el perfil de TMDB 96066."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/7UIm9RoBnlqS1uLlbElAY8urdWD.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/liam-hemsworth-nm2955013.jpg"
+			}
+		},
+		{
+			"name": "RZA",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Andrew Johnson",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/150",
+					"fact": "Perfil 150 de RZA vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0753526/",
+					"fact": "Identificador IMDb de RZA corroborado por el perfil de TMDB 150."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2PVYCKXb1X3PLawJNoYGLN1x0In.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/rza-tmdb-150.jpg"
+			}
+		},
+		{
+			"name": "Brooke Satchwell",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Nicole Foley",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1229578",
+					"fact": "Perfil 1229578 de Brooke Satchwell vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0766120/",
+					"fact": "Identificador IMDb de Brooke Satchwell corroborado por el perfil de TMDB 1229578."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/afjOGhUUthqL4pc4H3oGygP6FH8.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/brooke-satchwell-tmdb-1229578.jpg"
+			}
+		},
+		{
+			"name": "Aden Young",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Alex Harris",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/144081",
+					"fact": "Perfil 144081 de Aden Young vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0949237/",
+					"fact": "Identificador IMDb de Aden Young corroborado por el perfil de TMDB 144081."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/y7YoyvmNEJWZZP4UiDzPhz4zaPP.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/aden-young-tmdb-144081.jpg"
+			}
+		},
+		{
+			"name": "Steve Bastoni",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Paul",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/75121",
+					"fact": "Perfil 75121 de Steve Bastoni vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0060561/",
+					"fact": "Identificador IMDb de Steve Bastoni corroborado por el perfil de TMDB 75121."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gPCisCPAouIEHiO9P03O4SGIR3C.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/steve-bastoni-tmdb-75121.jpg"
+			}
+		},
+		{
+			"name": "Daniel MacPherson",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Sam Levine",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1229432",
+					"fact": "Perfil 1229432 de Daniel MacPherson vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0534205/",
+					"fact": "Identificador IMDb de Daniel MacPherson corroborado por el perfil de TMDB 1229432."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aBvJnrSlzXeU8K3glUa6XQ6nbuK.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/daniel-macpherson-tmdb-1229432.jpg"
+			}
+		},
+		{
+			"name": "Elsa Pataky",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Penelope",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/73269",
+					"fact": "Perfil 73269 de Elsa Pataky vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0665235/",
+					"fact": "Identificador IMDb de Elsa Pataky corroborado por el perfil de TMDB 73269."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/VxWaE3qO56PWTt4Hz3HkqrdgTd.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/elsa-pataky-tmdb-73269.jpg"
+			}
+		},
+		{
+			"name": "Jack Thompson",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Shaman Bill (Paje)",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12536",
+					"fact": "Perfil 12536 de Jack Thompson vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0860233/",
+					"fact": "Identificador IMDb de Jack Thompson corroborado por el perfil de TMDB 12536."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/GeyiTMB48UEGo2cpCAbxrNZ6vj.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jack-thompson-tmdb-12536.jpg"
+			}
+		},
+		{
+			"name": "Jacqueline McKenzie",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Doctor",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/28744",
+					"fact": "Perfil 28744 de Jacqueline McKenzie vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0571537/",
+					"fact": "Identificador IMDb de Jacqueline McKenzie corroborado por el perfil de TMDB 28744."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zr7AQBkbpmkYKpqBYt6PLhiahcW.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/jacqueline-mckenzie-tmdb-28744.jpg"
+			}
+		},
+		{
+			"name": "Lynn Gilmartin",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Allison Foley",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2321639",
+					"fact": "Perfil 2321639 de Lynn Gilmartin vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4943503/",
+					"fact": "Identificador IMDb de Lynn Gilmartin corroborado por el perfil de TMDB 2321639."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/p6PZzaUmtTpZqsTRZem5FcbI2eZ.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/lynn-gilmartin-tmdb-2321639.jpg"
+			}
+		},
+		{
+			"name": "Matt Nable",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Billy",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/123879",
+					"fact": "Perfil 123879 de Matt Nable vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2506835/",
+					"fact": "Identificador IMDb de Matt Nable corroborado por el perfil de TMDB 123879."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yI7D2pwoWlNKClPym5lKCVEevEe.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/matt-nable-tmdb-123879.jpg"
+			}
+		},
+		{
+			"name": "Benedict Hardie",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Styx",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1275904",
+					"fact": "Perfil 1275904 de Benedict Hardie vinculado a Poker Face (842934) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3715624/",
+					"fact": "Identificador IMDb de Benedict Hardie corroborado por el perfil de TMDB 1275904."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bf02Dz4LMV23scJC6c8P4R6xji6.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/benedict-hardie-tmdb-1275904.jpg"
+			}
+		},
+		{
+			"name": "Paul Tassone",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Victor",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Paul Tassone figura como Victor en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Molly Grace",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Rebecca Foley",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Molly Grace figura como Rebecca Foley en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Addam Bramich",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Chris",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Addam Bramich figura como Chris en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Jemima Quinn",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Political Staffer",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Jemima Quinn figura como Political Staffer en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Oscar Mitchell",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Teen Victor",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Oscar Mitchell figura como Teen Victor en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Zara Zoe",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Allira Morley (The Artist)",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Zara Zoe figura como Allira Morley (The Artist) en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Lucy Lock",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Debbie",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Lucy Lock figura como Debbie en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Caspar Hardaker",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/842934/cast",
+			"screenRole": "Arthur",
+			"decision": "omit",
+			"omissionReason": "Se recortó el reparto secundario después de Styx. Caspar Hardaker figura como Arthur en el tramo final de créditos, fuera de los trece papeles seleccionados para la ficha.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"rationale": "La ficha concentra la partida, los familiares de Jake y el asalto en trece papeles. Se revisaron también las apariciones finales y las versiones juveniles.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Paul Tassone",
+				"role": "performer"
+			},
+			{
+				"name": "Molly Grace",
+				"role": "performer"
+			},
+			{
+				"name": "Addam Bramich",
+				"role": "performer"
+			},
+			{
+				"name": "Jemima Quinn",
+				"role": "performer"
+			},
+			{
+				"name": "Oscar Mitchell",
+				"role": "performer"
+			},
+			{
+				"name": "Zara Zoe",
+				"role": "performer"
+			},
+			{
+				"name": "Lucy Lock",
+				"role": "performer"
+			},
+			{
+				"name": "Caspar Hardaker",
+				"role": "performer"
+			}
+		]
+	}
+}

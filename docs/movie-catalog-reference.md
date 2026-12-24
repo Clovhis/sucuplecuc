@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-23. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-24. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2743
+Total de peliculas: 2745
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ Total de peliculas: 2743
 | 2026 | Hijo de nadie | hijo-de-nadie-2026 | Drama | Apple TV + Flow | +13 |
 | 2026 | Hokum: La maldición de la bruja | hokum-la-maldicion-de-la-bruja-2026 | Terror | Prime Video | +17 |
 | 2026 | Hombres G: Los mejores años de nuestra vida | los-mejores-anos-de-nuestra-vida-2026 | Documental | Netflix | +16 |
-| 2026 | Hope: El primer impacto | hope-el-primer-impacto-2026 | Terror | Otras plataformas | +13 |
+| 2026 | Hope: El primer impacto | hope-el-primer-impacto-2026 | Terror | MUBI | +13 |
 | 2026 | Hoppers | hoppers-2026 | Animacion | Disney Plus | ATP |
 | 2026 | Hospital Británico | hospital-britanico-2026 | Documental | Otras plataformas | ATP |
 | 2026 | Idiotas | idiotas-2026 | Comedia | Prime Video + Apple TV | +18 |
@@ -503,7 +503,7 @@ Total de peliculas: 2743
 | 2025 | Islandia | islandia-2025 | Documental | Otras plataformas | +13 |
 | 2025 | Jay Kelly | jay-kelly-2025 | Drama | Netflix | +13 |
 | 2025 | Jurassic World Rebirth | jurassic-world-rebirth-2025 | Accion | HBO Max | +13 |
-| 2025 | Karate Kid: Legends | karate-kid-legends-2025 | Accion | HBO Max | +13 |
+| 2025 | Karate Kid: Legends | karate-kid-legends-2025 | Accion | Prime Video | +13 |
 | 2025 | Keeper | keeper-2025 | Terror | Prime Video | +16 |
 | 2025 | Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu | kobayashi-san-chi-no-maid-dragon-samishigariya-no-ryuu-2025 | Anime | Crunchyroll | +15 |
 | 2025 | KPop Demon Hunters | kpop-demon-hunters-2025 | Animacion | Netflix | ATP |
@@ -720,7 +720,7 @@ Total de peliculas: 2743
 | 2024 | Terrifier 3 | terrifier-3-2024 | Gore | HBO Max | +18 |
 | 2024 | The Apprentice (La historia de Trump) | the-apprentice-2024 | Historia | Otras plataformas | +17 |
 | 2024 | The Beekeeper | the-beekeeper-2024 | Accion | Prime Video + HBO Max | +16 |
-| 2024 | The Brutalist | the-brutalist-2024 | Drama | HBO Max | +16 |
+| 2024 | The Brutalist | the-brutalist-2024 | Drama | Prime Video | +16 |
 | 2024 | The Fall Guy | the-fall-guy-2024 | Accion | Netflix | +13 |
 | 2024 | The First Omen | the-first-omen-2024 | Terror | Disney Plus | +16 |
 | 2024 | The Idea of You | the-idea-of-you-2024 | Romance | Prime Video | +17 |
@@ -756,6 +756,7 @@ Total de peliculas: 2743
 | 2023 | El asesino del ritual | el-asesino-del-ritual-2023 | Drama | Prime Video | +16 |
 | 2023 | El clan de hierro | el-clan-de-hierro-2023 | Drama | Prime Video | +16 |
 | 2023 | El crítico de teatro | el-critico-de-teatro-2023 | Drama | Prime Video | +17 |
+| 2023 | El dolor más grande | el-dolor-mas-grande-2023 | Drama | Netflix | +16 |
 | 2023 | El hombre de los sueños | el-hombre-de-los-suenos-2023 | Comedia | Prime Video | +13 |
 | 2023 | El mal no existe | el-mal-no-existe-2023 | Drama | Otras plataformas | +13 |
 | 2023 | Elementos | elementos-2023 | Animacion | Disney Plus | ATP |
@@ -860,6 +861,7 @@ Total de peliculas: 2743
 | 2022 | Pearl | pearl-2022 | Terror | HBO Max | +13 |
 | 2022 | Pinocho | pinocho-2022 | Fantasia | Disney Plus | ATP |
 | 2022 | Pinocho de Guillermo del Toro | pinocho-de-guillermo-del-toro-2022 | Animacion | Netflix | +13 |
+| 2022 | Poker Face | poker-face-2022 | Thriller | Prime Video | +16 |
 | 2022 | Recuerdos del mal | recuerdos-del-mal-2022 | Terror | Prime Video | +13 |
 | 2022 | Red | red-2022 | Animacion | Disney Plus | ATP |
 | 2022 | Saint Omer, el pueblo contra Laurence Coly | saint-omer-el-pueblo-contra-laurence-coly-2022 | Drama | Otras plataformas | +16 |
@@ -1015,7 +1017,7 @@ Total de peliculas: 2743
 | 2019 | El Mercenario | el-mercenario-2019 | Accion | Prime Video + Apple TV | +17 |
 | 2019 | El sonido del metal | el-sonido-del-metal-2019 | Drama | Prime Video | +17 |
 | 2019 | El tiempo contigo | el-tiempo-contigo-2019 | Anime | Otras plataformas | ATP |
-| 2019 | Fast & Furious Presents: Hobbs & Shaw | fast-and-furious-presents-hobbs-and-shaw-2019 | Accion | Prime Video | +13 |
+| 2019 | Fast & Furious Presents: Hobbs & Shaw | fast-and-furious-presents-hobbs-and-shaw-2019 | Accion | Prime Video + HBO Max | +13 |
 | 2019 | Glass (Cristal) | glass-cristal-2019 | Thriller | Disney Plus | +13 |
 | 2019 | Gloria Bell | gloria-bell-2019 | Drama | Otras plataformas | +13 |
 | 2019 | How to Train Your Dragon: The Hidden World | how-to-train-your-dragon-the-hidden-world-2019 | Animacion | HBO Max + Netflix | ATP |
@@ -1134,7 +1136,7 @@ Total de peliculas: 2743
 | 2017 | Good Time: Viviendo al límite | good-time-viviendo-al-limite-2017 | Thriller | Prime Video | +16 |
 | 2017 | Guardians of the Galaxy Vol. 2 | guardians-of-the-galaxy-vol-2-2017 | Accion | Disney Plus | +13 |
 | 2017 | IT (Eso) | it-2017 | Terror | HBO Max | +16 |
-| 2017 | Jigsaw | jigsaw-2017 | Gore | Otras plataformas | +18 |
+| 2017 | Jigsaw | jigsaw-2017 | Gore | Mercado Play | +18 |
 | 2017 | John Wick: Chapter 2 | john-wick-chapter-2-2017 | Accion | Netflix | +16 |
 | 2017 | Justice League | justice-league-2017 | Accion | HBO Max | +13 |
 | 2017 | La cordillera | la-cordillera-2017 | Drama | HBO Max | +12 |
@@ -1219,7 +1221,7 @@ Total de peliculas: 2743
 | 2016 | Suicide Squad | suicide-squad-2016 | Accion | HBO Max | +13 |
 | 2016 | Sully | sully-2016 | Drama | HBO Max | +13 |
 | 2016 | Swiss Army Man | swiss-army-man-2016 | Comedia | Otras plataformas | +16 |
-| 2016 | Terrifier | terrifier-2016 | Gore | Otras plataformas | +18 |
+| 2016 | Terrifier | terrifier-2016 | Gore | Prime Video | +18 |
 | 2016 | The Angry Birds Movie | the-angry-birds-movie-2016 | Animacion | Netflix | ATP |
 | 2016 | The Do-Over | the-do-over-2016 | Comedia | Netflix | +16 |
 | 2016 | The Love Witch | the-love-witch-2016 | Terror | Prime Video | +13 |
@@ -1625,7 +1627,7 @@ Total de peliculas: 2743
 | 2008 | WALL-E | wall-e-2008 | Animacion | Disney Plus | ATP |
 | 2007 | Ahora son 13 | ahora-son-13-2007 | Accion | HBO Max | +13 |
 | 2007 | American Gangster | american-gangster-2007 | Crimen | Prime Video | +16 |
-| 2007 | Bee Movie: La historia de una abeja | bee-movie-la-historia-de-una-abeja-2007 | Animacion | Prime Video | ATP |
+| 2007 | Bee Movie: La historia de una abeja | bee-movie-la-historia-de-una-abeja-2007 | Animacion | Prime Video + Netflix | ATP |
 | 2007 | Cleaner | cleaner-2007 | Thriller | Otras plataformas | +13 |
 | 2007 | Crimen perfecto | crimen-perfecto-2007 | Thriller | Otras plataformas | +13 |
 | 2007 | Death Proof | death-proof-2007 | Thriller | Otras plataformas | +16 |
@@ -1905,9 +1907,9 @@ Total de peliculas: 2743
 | 2001 | El regreso de la momia | el-regreso-de-la-momia-2001 | Aventura | Netflix + HBO Max | +13 |
 | 2001 | Fantasmas de Marte | fantasmas-de-marte-2001 | Terror | Netflix | +17 |
 | 2001 | Ghost World | ghost-world-2001 | Comedia | Otras plataformas | +13 |
-| 2001 | Gosford Park: Crimen de medianoche | gosford-park-crimen-de-medianoche-2001 | Drama | Otras plataformas | +13 |
+| 2001 | Gosford Park: Crimen de medianoche | gosford-park-crimen-de-medianoche-2001 | Drama | Mercado Play | +13 |
 | 2001 | Hannibal | hannibal-2001 | Terror | Prime Video | +16 |
-| 2001 | Harry Potter y la piedra filosofal | harry-potter-and-the-sorcerers-stone-2001 | Aventura | HBO Max | ATP |
+| 2001 | Harry Potter y la piedra filosofal | harry-potter-and-the-sorcerers-stone-2001 | Aventura | HBO Max + Prime Video | ATP |
 | 2001 | Ichi the Killer | ichi-the-killer-2001 | Gore | Otras plataformas | +18 |
 | 2001 | Jason X: Martes 13, parte X | jason-x-2001 | Terror | HBO Max | +17 |
 | 2001 | Jurassic Park III | jurassic-park-iii-2001 | Aventura | Prime Video | +13 |
@@ -1993,7 +1995,7 @@ Total de peliculas: 2743
 | 1999 | Héroes fuera de órbita | heroes-fuera-de-orbita-1999 | Comedia | Apple TV | ATP |
 | 1999 | Huracán Carter | huracan-carter-1999 | Drama | Prime Video | +13 |
 | 1999 | La milla verde | la-milla-verde-1999 | Drama | HBO Max | +17 |
-| 1999 | La momia | la-momia-1999 | Aventura | Prime Video | +13 |
+| 1999 | La momia | la-momia-1999 | Aventura | Prime Video + Netflix | +13 |
 | 1999 | Magnolia | magnolia-1999 | Drama | HBO Max | +13 |
 | 1999 | Man on the Moon | man-on-the-moon-1999 | Drama | Otras plataformas | +13 |
 | 1999 | Matrix | the-matrix-1999 | Ciencia ficcion | HBO Max | +13 |
@@ -2093,7 +2095,7 @@ Total de peliculas: 2743
 | 1997 | Titanic | titanic-1997 | Drama | Disney Plus | +13 |
 | 1996 | A prueba de balas | bulletproof-1996 | Accion | Apple TV | +17 |
 | 1996 | Beavis y Butt-Head recorren América | beavis-y-butt-head-recorren-america-1996 | Animacion | Prime Video + Apple TV | +16 |
-| 1996 | Crash: Extraños placeres | crash-extranos-placeres-1996 | Drama | Otras plataformas | +18 |
+| 1996 | Crash: Extraños placeres | crash-extranos-placeres-1996 | Drama | Prime Video | +18 |
 | 1996 | Día de la independencia | dia-de-la-independencia-1996 | Accion | Disney Plus | +13 |
 | 1996 | El club de las Primeras Esposas | el-club-de-las-primeras-esposas-1996 | Comedia | Apple TV | ATP |
 | 1996 | El crisol | el-crisol-1996 | Drama | Disney Plus | +16 |

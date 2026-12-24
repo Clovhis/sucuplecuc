@@ -1597,6 +1597,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "guardians-of-the-galaxy-2014"
   ],
   "david-arquette": [
+    "el-dolor-mas-grande-2023",
     "scream-3-2000",
     "scream-2-1997",
     "scream-1996"
@@ -5740,6 +5741,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "unabomber-2026",
     "nuremberg-2025",
     "sombras-del-pasado-2024",
+    "poker-face-2022",
     "thor-love-and-thunder-2022",
     "noe-2014",
     "man-of-steel-2013",

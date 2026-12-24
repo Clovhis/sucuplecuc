@@ -1,0 +1,415 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-dolor-mas-grande-2023",
+	"title": "El dolor más grande",
+	"year": 2023,
+	"reviewedOn": "2026-12-24",
+	"createdOn": "2026-12-24",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1114926/cast",
+			"kind": "Créditos completos TMDB con dirección y reparto",
+			"checkedOn": "2026-12-24",
+			"fullCredits": true,
+			"relevantCreditCount": 22
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=nBoKlnaf_Bc",
+			"kind": "Tráiler oficial de Utopia",
+			"checkedOn": "2026-12-24"
+		},
+		{
+			"url": "https://www.netflix.com/ar/title/82022337",
+			"kind": "Netflix Argentina: título, año, clasificación y elenco",
+			"checkedOn": "2026-12-24"
+		}
+	],
+	"coverageReview": {
+		"rationale": "Se priorizan los dos hermanos, sus padres, el padrastro, Zoey y el sacerdote del funeral. Los papeles breves, las versiones infantiles y figuraciones quedan documentados aparte.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Ryan Bergara",
+				"role": "performer"
+			},
+			{
+				"name": "Mason Cufari",
+				"role": "performer"
+			},
+			{
+				"name": "Dee Beasnael",
+				"role": "performer"
+			},
+			{
+				"name": "Mimi Gianopulos",
+				"role": "performer"
+			},
+			{
+				"name": "Grey Henson",
+				"role": "performer"
+			},
+			{
+				"name": "Glo Tavarez",
+				"role": "performer"
+			},
+			{
+				"name": "Rob King",
+				"role": "performer"
+			},
+			{
+				"name": "Evangeline Johns",
+				"role": "performer"
+			},
+			{
+				"name": "Larry Pine",
+				"role": "performer"
+			},
+			{
+				"name": "Jim C. Ferris",
+				"role": "performer"
+			},
+			{
+				"name": "Robert King",
+				"role": "performer"
+			},
+			{
+				"name": "Sophia Bui",
+				"role": "performer"
+			},
+			{
+				"name": "Shannon Gannon",
+				"role": "performer"
+			},
+			{
+				"name": "Nora Harriet",
+				"role": "performer"
+			}
+		]
+	},
+	"credits": [
+		{
+			"name": "Robert Schwartzman",
+			"role": "director",
+			"prominence": "lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Dirección",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17242",
+					"fact": "Perfil 17242 de Robert Schwartzman vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0777521/",
+					"fact": "Identificador IMDb de Robert Schwartzman corroborado por el perfil de TMDB 17242."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aA0kVZY28PHOmCfWfDALS4oYZ6u.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/robert-schwartzman-tmdb-17242.jpg"
+			}
+		},
+		{
+			"name": "Nick Jonas",
+			"role": "performer",
+			"prominence": "lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Renn Wheeland",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/130565",
+					"fact": "Perfil 130565 de Nick Jonas vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2679917/",
+					"fact": "Identificador IMDb de Nick Jonas corroborado por el perfil de TMDB 130565."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20Jonas%20Cannes%202019%20(cropped).jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/nick-jonas-nm2679917.jpg"
+			}
+		},
+		{
+			"name": "Brittany Snow",
+			"role": "performer",
+			"prominence": "co-lead",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Leigh Wheeland",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/29221",
+					"fact": "Perfil 29221 de Brittany Snow vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0811242/",
+					"fact": "Identificador IMDb de Brittany Snow corroborado por el perfil de TMDB 29221."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uSQW2E7caOaXHBbvL2jdzGbwDwH.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/brittany-snow-tmdb-29221.jpg"
+			}
+		},
+		{
+			"name": "Alexandra Shipp",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Zoey Abbot",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1253199",
+					"fact": "Perfil 1253199 de Alexandra Shipp vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"fact": "Identificador IMDb de Alexandra Shipp corroborado por el perfil de TMDB 1253199.",
+					"url": "https://www.imdb.com/name/nm3381295/"
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/alexandra-shipp-tmdb-1253199.jpg"
+			}
+		},
+		{
+			"name": "David Arquette",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Rick Barona",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15234",
+					"fact": "Perfil 15234 de David Arquette vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000274/",
+					"fact": "Identificador IMDb de David Arquette corroborado por el perfil de TMDB 15234."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/74wJjoywG7zCrNMWbRxwoyOj7Ub.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/david-arquette-tmdb-15234.jpg"
+			}
+		},
+		{
+			"name": "Matt Walsh",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Darren Wheeland",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/59841",
+					"fact": "Perfil 59841 de Matt Walsh vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0909768/",
+					"fact": "Identificador IMDb de Matt Walsh corroborado por el perfil de TMDB 59841."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/fp1JsNbZyhJ3PHpwZJVDYRz1RGF.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/matt-walsh-tmdb-59841.jpg"
+			}
+		},
+		{
+			"name": "Elisabeth Shue",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Lily Wheeland",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1951",
+					"fact": "Perfil 1951 de Elisabeth Shue vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000223/",
+					"fact": "Identificador IMDb de Elisabeth Shue corroborado por el perfil de TMDB 1951."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elisabeth%20Shue%20at%20the%202009%20Tribeca%20Film%20Festival.jpg?width=640",
+				"visuallyVerified": true,
+				"localPath": "/people/elisabeth-shue-nm0000223.jpg"
+			}
+		},
+		{
+			"name": "Steve Park",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Father Dan",
+			"decision": "include",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4025",
+					"fact": "Perfil 4025 de Steve Park vinculado a The Good Half (1114926) en TMDB."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0661950/",
+					"fact": "Identificador IMDb de Steve Park corroborado por el perfil de TMDB 4025."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wDa3CYi7GPUcFBoi7Fg0fcCCXDc.jpg",
+				"visuallyVerified": true,
+				"localPath": "/people/steve-park-tmdb-4025.jpg"
+			}
+		},
+		{
+			"name": "Ryan Bergara",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Andy",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Ryan Bergara figura como Andy en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Mason Cufari",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Young Renn",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Mason Cufari figura como Young Renn en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Dee Beasnael",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Kim",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Dee Beasnael figura como Kim en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Mimi Gianopulos",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Parker",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Mimi Gianopulos figura como Parker en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Grey Henson",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Sam",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Grey Henson figura como Sam en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Glo Tavarez",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Waitress",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Glo Tavarez figura como Waitress en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Rob King",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Ticket Agent",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Rob King figura como Ticket Agent en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Evangeline Johns",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Old Woman",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Evangeline Johns figura como Old Woman en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Larry Pine",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Kevin",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Larry Pine figura como Kevin en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Jim C. Ferris",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Funeral Guy Bill",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Jim C. Ferris figura como Funeral Guy Bill en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Robert King",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Ticket Agent",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Robert King figura como Ticket Agent en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Sophia Bui",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Dinner Guest (uncredited)",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Sophia Bui figura como Dinner Guest (uncredited) en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Shannon Gannon",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Mourner (uncredited)",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Shannon Gannon figura como Mourner (uncredited) en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		},
+		{
+			"name": "Nora Harriet",
+			"role": "performer",
+			"prominence": "supporting",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1114926/cast",
+			"screenRole": "Nora (uncredited)",
+			"decision": "omit",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Se recortó el reparto secundario después del padre Dan. Nora Harriet figura como Nora (uncredited) en el tramo final de créditos, fuera de los siete papeles seleccionados para la ficha."
+		}
+	]
+}

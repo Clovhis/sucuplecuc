@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-20. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-24. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 822
-Total de vínculos de películas del catálogo: 5212
+Total de vínculos de películas del catálogo: 5214
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -216,7 +216,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Darío Levy | `dario-levy` | /personas/dario-levy/ | Actor | 1 | 5 |
 | Darren Aronofsky | `darren-aronofsky` | /personas/darren-aronofsky/ | Director / Guionista / Productor | 5 | 6 |
 | Dave Bautista | `dave-bautista` | /personas/dave-bautista/ | Actor | 7 | 3 |
-| David Arquette | `david-arquette` | /personas/david-arquette/ | Actor | 3 | 6 |
+| David Arquette | `david-arquette` | /personas/david-arquette/ | Actor | 4 | 6 |
 | David Ayer | `david-ayer` | /personas/david-ayer/ | Director / Guionista / Productor | 5 | 6 |
 | David Cronenberg | `david-cronenberg` | /personas/david-cronenberg/ | Director / Guionista | 9 | 5 |
 | David Fincher | `david-fincher` | /personas/david-fincher/ | Director | 11 | 6 |
@@ -715,7 +715,7 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Rosamund Pike | `rosamund-pike` | /personas/rosamund-pike/ | Actriz | 6 | 6 |
 | Rosario Bléfari | `rosario-blefari` | /personas/rosario-blefari/ | Actriz / Cantante / Escritora | 1 | 5 |
 | Rupert Grint | `rupert-grint` | /personas/rupert-grint/ | Actor | 10 | 6 |
-| Russell Crowe | `russell-crowe` | /personas/russell-crowe/ | Actor | 18 | 5 |
+| Russell Crowe | `russell-crowe` | /personas/russell-crowe/ | Actor | 19 | 5 |
 | Ryan Coogler | `ryan-coogler` | /personas/ryan-coogler/ | Director | 4 | 7 |
 | Ryan Gosling | `ryan-gosling` | /personas/ryan-gosling/ | Actor | 23 | 6 |
 | Ryan Reynolds | `ryan-reynolds` | /personas/ryan-reynolds/ | Actor | 12 | 6 |
