@@ -8,6 +8,7 @@ import EditorialHighlights from '../components/EditorialHighlights.astro';
 import HomeBrandLink from '../components/HomeBrandLink.astro';
 import ChristmasLogoGarland from '../components/ChristmasLogoGarland.astro';
 import CatalogMarquee from '../components/CatalogMarquee.astro';
+import ScreenChanges from '../components/ScreenChanges.astro';
 import CinemaReleaseCarousel from '../components/CinemaReleaseCarousel.astro';
 import CinemaNewsTicker from '../components/CinemaNewsTicker.astro';
 import HomePrimaryCatalog from '../components/HomePrimaryCatalog.astro';
@@ -434,6 +435,8 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 						listLabel="Estrenos de streaming con trailer disponible"
 						showPlatform={true}
 					/>
+
+					<ScreenChanges movies={movies} />
 
 					{
 						weeklyRecommendations.length > 0 && (

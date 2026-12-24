@@ -16,6 +16,14 @@ Recomendadas y próximos estrenos leen snapshots versionados que las cargas de p
 
 Próximos estrenos renueva su edición todos los días a la 01:00 de Argentina. El generador toma sólo fechas posteriores al día de ejecución en Argentina: los estrenos de hoy dejan de ser próximos al publicarse esa edición. Las cargas y los builds siguen leyendo el snapshot, sin retirarle videos ni sustituirlos por su cuenta. El autoplay, mute, selección y navegación siguen en `src/scripts/upcoming-suggestions.ts`; Actions actualiza el contenido, no reproduce videos. La selección puede repetirse si las fuentes no ofrecen nuevos estrenos o trailers; entre medianoche y la publicación diaria puede seguir visible la edición anterior.
 
+## Cambio de pantalla
+
+En cada build, `src/lib/screen-changes.ts` compara las versiones de las fichas en la historia de primer padre de Git. La fecha indica cuándo CinePosta registró el cambio en Argentina. Puede incluir correcciones de disponibilidad. La sección depende de las verificaciones argentinas de cada carga y no consulta proveedores en vivo.
+
+Se muestran hasta doce películas de los últimos catorce días calendario. Cada ficha aporta como máximo su último cambio de plataformas, siempre que coincida con el catálogo actual. El signo más indica que se conserva la plataforma anterior. La flecha y el tachado indican un reemplazo en la ficha. Cine corresponde a nuestra cartelera curada. Se admite el paso intermedio por Otras plataformas sólo si consta la salida de Cine en la misma ventana.
+
+Se omiten altas, cambios de orden o alias, bajas sin destino nuevo, fichas anteriores con dos servicios y movimientos con Apple TV por la ambigüedad entre suscripción y tienda. Cuando no hay resultados o falta Git se oculta la sección. Los builds de Pages y Playwright descargan 128 commits. Si ese historial abarca menos de catorce días, sólo se muestran cambios reconstruibles. No hay un cron ni un archivo generado adicional.
+
 ## Workflows conservados
 
 Todos los horarios son de Argentina, UTC-3. Los cron están escritos en UTC y no dependen del reloj de la computadora. GitHub puede demorar o excepcionalmente perder una ejecución programada; la hora es la de disparo solicitada, no una garantía de publicación al minuto. La validación y el deploy agregan tiempo.

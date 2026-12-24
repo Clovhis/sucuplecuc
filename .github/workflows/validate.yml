@@ -55,6 +55,9 @@ jobs:
       - name: Probar automatizaciones y ediciones del home
         run: npm run test:home-automation
 
+      - name: Probar cambios de plataforma del catalogo
+        run: node --experimental-strip-types --test scripts/screen-changes.test.mjs
+
       - name: Probar biblioteca de imagenes y generador de Reels
         run: |
           npm run test:social:library
@@ -103,7 +106,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          fetch-depth: 1
+          fetch-depth: 128 # Historial reciente para Cambio de pantalla
           persist-credentials: false
 
       - name: Setup Node
@@ -148,7 +151,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          fetch-depth: 1
+          fetch-depth: 128 # Historial reciente para Cambio de pantalla
           persist-credentials: false
 
       - name: Setup Node
