@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-24. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-25. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2745
+Total de peliculas: 2746
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -391,7 +391,7 @@ Total de peliculas: 2745
 | 2026 | The Swan: El reality más extremo | the-swan-el-reality-mas-extremo-2026 | Documental | Disney Plus | +16 |
 | 2026 | Tiempos de ilusión | tiempos-de-ilusion-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Tierra de crimen | tierra-de-crimen-2026 | Drama | Otras plataformas | +17 |
-| 2026 | Tierra de mi padre | tierra-de-mi-padre-2026 | Drama | Cine | ATP |
+| 2026 | Tierra de mi padre | tierra-de-mi-padre-2026 | Drama | MUBI | ATP |
 | 2026 | Todos los tonos del placer | todos-los-tonos-del-placer-2026 | Thriller | Apple TV | +16 |
 | 2026 | Tony | tony-2026 | Drama | Prime Video | +16 |
 | 2026 | Torrente Presidente | torrente-presidente-2026 | Comedia | Otras plataformas | +17 |
@@ -1356,6 +1356,7 @@ Total de peliculas: 2745
 | 2013 | Fuerza antigángster | fuerza-antigangster-2013 | Accion | Otras plataformas | +16 |
 | 2013 | Gravedad | gravedad-2013 | Drama | HBO Max | +13 |
 | 2013 | Her | her-2013 | Romance | HBO Max + Apple TV | +13 |
+| 2013 | Ida | ida-2013 | Drama | MUBI | +13 |
 | 2013 | Iron Man 3 | iron-man-3-2013 | Accion | Disney Plus | +13 |
 | 2013 | La gran revancha | la-gran-revancha-2013 | Comedia | Apple TV | +13 |
 | 2013 | La increíble vida de Walter Mitty | la-increible-vida-de-walter-mitty-2013 | Aventura | Disney Plus | ATP |
