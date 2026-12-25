@@ -8,13 +8,34 @@ import {
 	EDITORIAL_TEAM_PATH,
 	PRESS_EMAIL,
 	SITE_NAME,
+	SITE_URL,
 	createSimplePageStructuredData,
 } from '../lib/seo';
 
-const pageTitle = `Contacto | ${SITE_NAME}`;
+const pageTitle = `Contacto y promoción de cine independiente | ${SITE_NAME}`;
+const promotionId = 'cine-independiente';
+const promotionUrl = new URL(`${CONTACT_PATH}#${promotionId}`, SITE_URL).href;
+const price = 100;
+const days = 30;
 const pageDescription =
-	'Contacto de Cine Posta para consultas generales, prensa, correcciones editoriales y revisiones de material o datos.';
-const structuredData = createSimplePageStructuredData(CONTACT_PATH, pageTitle, pageDescription, 'ContactPage');
+	`Contacto y prensa de CinePosta. Promoción de cortos y largometrajes independientes por USD ${price}: nota patrocinada durante ${days} días y difusión en redes sociales.`;
+const promotion = {
+	'@type': 'Service',
+	'@id': promotionUrl,
+	url: promotionUrl,
+	name: [
+		{ '@language': 'es', '@value': 'Promoción de cortos y largometrajes independientes' },
+		{ '@language': 'en', '@value': 'Independent short and feature film promotion' },
+	],
+	description: [
+		{ '@language': 'es', '@value': `Nota patrocinada por ${days} días en CinePosta con difusión en redes sociales.` },
+		{ '@language': 'en', '@value': `Sponsored post on CinePosta for ${days} days with social media promotion.` },
+	],
+	provider: { '@type': 'Organization', name: SITE_NAME, email: PRESS_EMAIL },
+	offers: { '@type': 'Offer', price, priceCurrency: 'USD', url: promotionUrl },
+};
+const structuredData = createSimplePageStructuredData(CONTACT_PATH, pageTitle, pageDescription, 'ContactPage')
+	.map((entry) => entry['@type'] === 'ContactPage' ? { ...entry, mentions: promotion } : entry);
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription} structuredData={structuredData}>
@@ -68,7 +89,27 @@ const structuredData = createSimplePageStructuredData(CONTACT_PATH, pageTitle, p
 				<p>Si podés, usá el asunto <code>Cine Posta - Prensa</code> para ordenar mejor el contacto.</p>
 			</article>
 
-			<article class="about-page__card fade-up" style="--item-delay: 180ms;">
+			<article id={promotionId} class="about-page__card fade-up" style="--item-delay: 150ms;">
+				<h2>Para productores independientes</h2>
+				<p>
+					Si querés que difundamos tu corto o largometraje independiente con una nota en CinePosta,
+					el servicio es pago. Por <strong>USD {price}</strong>, publicamos la nota como
+					<strong>anuncio promocionado durante {days} días</strong> y la compartimos en nuestras redes sociales.
+				</p>
+				<p>Para coordinar la publicación, escribinos a <a href={`mailto:${PRESS_EMAIL}`}>{PRESS_EMAIL}</a>.</p>
+			</article>
+
+			<article lang="en" class="about-page__card fade-up" style="--item-delay: 180ms;">
+				<h2>For independent producers</h2>
+				<p>
+					We offer paid promotion for independent short and feature films. For <strong>USD {price}</strong>,
+					we publish a feature about your film on CinePosta, label it as a <strong>sponsored post</strong>
+					and keep it online for <strong>{days} days</strong>. We also share it on our social media channels.
+				</p>
+				<p>To arrange publication, email us at <a href={`mailto:${PRESS_EMAIL}`}>{PRESS_EMAIL}</a>.</p>
+			</article>
+
+			<article class="about-page__card fade-up" style="--item-delay: 210ms;">
 				<h2>Correcciones de datos</h2>
 				<p>
 					Si ves una fecha mal cargada, un elenco incompleto o una disponibilidad que quedó desactualizada, mandá el
