@@ -8,7 +8,7 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-25T11:22:37.482Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-26T10:50:55.327Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
 		"title": "Sanguine",
