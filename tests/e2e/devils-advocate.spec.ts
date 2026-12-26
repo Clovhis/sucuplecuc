@@ -7,7 +7,13 @@ test('El abogado del diablo publishes its verified score, people, poster and ten
 	await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://www.cineposta.com.ar/peliculas/${movie.slug}/`);
 	await expect(page.locator('.movie-detail__meta .badge')).toContainText('8 · Excelente');
 	await expect(page.locator('.movie-detail__review')).toContainText('Taylor Hackford');
-	for (const name of movie.mainCast) await expect(page.locator('.movie-detail__person-name-link').filter({ hasText: name }).first()).toBeVisible();
+	for (const name of movie.mainCast) {
+		await expect(page.getByRole('heading', { level: 3, name, exact: true })).toBeVisible();
+	}
+	// Only actors with published profiles have links.
+	for (const [name, slug] of [['Keanu Reeves', 'keanu-reeves'], ['Al Pacino', 'al-pacino'], ['Charlize Theron', 'charlize-theron']]) {
+		await expect(page.locator('.movie-detail__person-name-link').filter({ hasText: name })).toHaveAttribute('href', `/personas/${slug}/`);
+	}
 	const poster = page.locator('.movie-detail__poster img[data-cineposta-poster]');
 	await poster.scrollIntoViewIfNeeded();
 	const expectedSrc = new URL(`/${movie.poster}`, page.url()).href;

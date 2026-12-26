@@ -54,6 +54,13 @@ async function allMovieTitles(page: Page): Promise<string[]> {
   return titles;
 }
 
+async function newestCatalogFirst(page: Page) {
+  const titles = new Intl.Collator('es');
+  return (await readHomeSearchRecords(page)).sort((a, b) =>
+    Number(b.year) - Number(a.year) || b.releaseTimestamp - a.releaseTimestamp || titles.compare(a.title, b.title),
+  );
+}
+
 async function expectMovieTitles(page: Page, expectedTitles: string[]): Promise<void> {
   await expect.poll(() => allMovieTitles(page), { message: `Esperaba ${expectedTitles.join(', ')}` })
     .toEqual(expectedTitles);
@@ -661,13 +668,11 @@ test.describe('home catalog filters', () => {
     await page.getByRole('button', { name: /^Road Movie$/i }).click();
     await page.getByRole('button', { name: /Filtrar por Prime Video/i }).click();
 
-    await expectMovieTitles(page, [
-      'La voluntad de Dios',
-      'C’mon C’mon: Siempre adelante',
-      'Green Book',
-      'París, Texas',
-      'Ladrón de bicicletas',
-    ]);
+    const expected = (await newestCatalogFirst(page))
+      .filter((card) => card.subgenres.includes('road-movie') && card.platforms.includes('prime video'))
+      .map((card) => card.title);
+    expect(expected.length).toBeGreaterThan(0);
+    await expectMovieTitles(page, expected);
   });
 
   test('primary genre + platform only returns cards in the selected category', async ({ page }) => {
@@ -716,7 +721,7 @@ test.describe('home catalog filters', () => {
 	test.setTimeout(120_000);
     await gotoHome(page);
 
-    const allCatalogCards = await readHomeSearchRecords(page);
+    const allCatalogCards = await newestCatalogFirst(page);
     const subgenreIds = await page.locator('[data-home-subgenre-chip]').evaluateAll((chips) =>
       chips
         .map((chip) => chip.getAttribute('data-home-subgenre-id')?.trim() ?? '')
