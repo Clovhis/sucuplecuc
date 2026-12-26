@@ -64,7 +64,9 @@ jobs:
           npm run test:social:reel
 
       - name: Probar controles de publicación editorial diaria
-        run: npm run test:daily-editorial
+        run: |
+          npm run test:daily-editorial
+          node --test scripts/weekly-release-cli.test.mjs
 
       - name: Exigir revisión factual para nuevos recibos editoriales diarios
         run: npm run validate:editorial-reviews

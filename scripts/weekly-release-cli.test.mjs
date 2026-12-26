@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { chmodSync, cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
 import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 
@@ -138,27 +139,35 @@ function weeklyValidationFixture(directory, kind, date, { withPriorCinema = true
 	const draftPath = resolve(repo, `.tmp/cineposta-weekly/${kind}-${date}/draft.json`);
 	mkdirSync(resolve(draftPath, '..'), { recursive: true });
 	writeFileSync(draftPath, `${JSON.stringify(draft, null, 2)}\n`);
-	const bin = resolve(directory, 'bin');
 	const logPath = resolve(directory, 'child-commands.log');
-	mkdirSync(bin, { recursive: true });
-	const shell = (name, body) => {
-		const file = resolve(bin, name);
-		writeFileSync(file, `#!/bin/sh\n${body}\n`);
-		chmodSync(file, 0o755);
-	};
-	shell('npm', 'printf "npm %s\\n" "$*" >> "$WEEKLY_TEST_LOG"; exit 0');
-	shell('npx', 'printf "npx %s\\n" "$*" >> "$WEEKLY_TEST_LOG"; exit 0');
-	shell('node', 'case "$*" in *verify_posters.cjs*|*audit_recent_movies.cjs*) printf "%s\\n" "$*" >> "$WEEKLY_TEST_LOG"; exit 0;; esac\nexec "$WEEKLY_TEST_REAL_NODE" "$@"');
 	const preloadPath = resolve(directory, 'fixed-date.mjs');
 	const fixed = `${date}T15:00:00.000Z`;
-	writeFileSync(preloadPath, `const RealDate = Date; const fixed = ${JSON.stringify(fixed)}; globalThis.Date = class extends RealDate { constructor(...args) { super(...(args.length ? args : [fixed])); } static now() { return new RealDate(fixed).valueOf(); } };\n`);
+	// Intercept only validation tools. Keep real Git and exercise env filtering on Windows and Linux.
+	writeFileSync(preloadPath, `
+		import child from 'node:child_process';
+		import { syncBuiltinESMExports } from 'node:module';
+		import { appendFileSync } from 'node:fs';
+		const RealDate = Date;
+		const fixed = ${JSON.stringify(fixed)};
+		globalThis.Date = class extends RealDate {
+			constructor(...args) { super(...(args.length ? args : [fixed])); }
+			static now() { return new RealDate(fixed).valueOf(); }
+		};
+		const spawn = child.spawnSync;
+		child.spawnSync = (cmd, args, options) => {
+			if (!['npm', 'npx', 'node'].includes(cmd)) return spawn(cmd, args, options);
+			if (!options.env || options.env.BUFFER_API_KEY || options.env.GH_TOKEN || options.env.SUPABASE_SERVICE_ROLE_KEY ||
+				options.env.NODE_OPTIONS?.includes('--import')) throw Error('Validation inherited credentials or preloads');
+			appendFileSync(${JSON.stringify(logPath)}, [cmd, ...args].join(' ') + '\\n');
+			return { status: 0, stdout: '', stderr: '' };
+		};
+		syncBuiltinESMExports();
+	`);
 	const env = {
 		...process.env,
 		CINEPOSTA_WEEKLY_ROOT: repo,
-		WEEKLY_TEST_LOG: logPath,
-		WEEKLY_TEST_REAL_NODE: process.execPath,
-		PATH: `${bin}:${process.env.PATH}`,
-		NODE_OPTIONS: `--import=${preloadPath}`,
+		BUFFER_API_KEY: 'test-only', GH_TOKEN: 'test-only', SUPABASE_SERVICE_ROLE_KEY: 'test-only',
+		NODE_OPTIONS: `--import=${pathToFileURL(preloadPath).href}`,
 	};
 	return { repo, kind, date, draftPath, moviePath: resolve(repo, moviePath), intakePath: resolve(repo, intakePath), missingSlug, movieSlug, guideSlug, env, logPath };
 }

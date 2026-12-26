@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import { validationEnv } from './lib/validation-env.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -19,9 +20,7 @@ const lockPath = path.join(root, '.tmp/cineposta-weekly/run.lock');
 const receiptPath = `reports/weekly-releases/${kind}/${date}.json`;
 const fileDigest = file => createHash('sha256').update(readFileSync(path.join(root, file))).digest('hex');
 const run = (executable, args, { capture = false, allowFailure = false } = {}) => {
-	const env = executable === 'npm' && args[0] === 'run'
-		? { ...process.env, NODE_OPTIONS: `${process.env.NODE_OPTIONS || ''} --max-old-space-size=6144`.trim() }
-		: process.env;
+	const env = ['git', 'gh'].includes(executable) ? process.env : validationEnv(executable, args);
 	const result = spawnSync(executable, args, { cwd: root, env, encoding: 'utf8', stdio: capture ? 'pipe' : 'inherit', maxBuffer: 20 * 1024 * 1024 });
 	if (result.status !== 0 && !allowFailure) throw new Error(`${executable} ${args.join(' ')} falló (${result.status ?? result.error?.message}).`);
 	return capture ? result.stdout.trim() : result;

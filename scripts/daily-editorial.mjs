@@ -1,4 +1,5 @@
 import { execFileSync, spawnSync } from 'node:child_process';
+import { validationEnv } from './lib/validation-env.mjs';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, rmSync, lstatSync, renameSync, cpSync, readdirSync } from 'node:fs';
 import { dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,10 +28,8 @@ const contextPath = resolve(state, `${date}-context.json`);
 const processStart = pid => { try { return readFileSync(`/proc/${pid}/stat`, 'utf8').split(') ').at(-1).split(' ')[19]; } catch { return null; } };
 let metrics;
 const run = (command, args, cwd = work, capture = false) => {
-  if (capture) return execFileSync(command, args, { cwd, encoding: 'utf8', maxBuffer: 20 * 1024 * 1024 }).trim();
-  const env = command === 'npm' && args[0] === 'run'
-    ? { ...process.env, NODE_OPTIONS: `${process.env.NODE_OPTIONS || ''} --max-old-space-size=6144`.trim() }
-    : process.env;
+  const env = ['git', 'gh'].includes(command) ? process.env : validationEnv(command, args);
+  if (capture) return execFileSync(command, args, { cwd, env, encoding: 'utf8', maxBuffer: 20 * 1024 * 1024 }).trim();
   const result = spawnSync(command, args, { cwd, env, stdio: 'inherit' });
   if (result.status !== 0) throw new Error(`${command} ${args.join(' ')} falló (${result.status ?? result.error?.message}).`);
 };
@@ -42,7 +41,7 @@ const changes = base => [
 ];
 const fingerprint = files => Object.fromEntries(files.sort().map(file => [file, digest(readFileSync(resolve(work, file)))]));
 const log = message => console.log(`[cineposta ${date}] ${message}`);
-const httpsArgs = ['--fail', '--silent', '--show-error', '--location', '--max-time', '30', '--proto', '=https', '--proto-redir', '=https'];
+const httpsArgs = ['--disable', '--fail', '--silent', '--show-error', '--location', '--max-time', '30', '--proto', '=https', '--proto-redir', '=https'];
 const reviewDirectory = resolve(work, '.tmp/cineposta-daily');
 const reviewFile = resolve(reviewDirectory, 'factual-review.json');
 const reviewExecutionFile = resolve(reviewDirectory, 'native-review-execution.json');
@@ -452,7 +451,7 @@ async function validate(base) {
   try {
     // Same mandatory suite, timeouts and workers; use the project's existing
     // CI retry/trace policy from the first attempt, not after losing a build.
-    const result = spawnSync('npx', ['playwright', 'test', 'tests/e2e/editorial.spec.ts', 'tests/e2e/daily-editorial.spec.ts', '--project=desktop-chromium', '--project=mobile-chromium', '--workers=2'], { cwd: work, env: { ...process.env, CI: 'true' }, stdio: 'inherit' });
+    const result = spawnSync('npx', ['playwright', 'test', 'tests/e2e/editorial.spec.ts', 'tests/e2e/daily-editorial.spec.ts', '--project=desktop-chromium', '--project=mobile-chromium', '--workers=2'], { cwd: work, env: { ...validationEnv('npx', []), CI: 'true' }, stdio: 'inherit' });
     if (result.status !== 0) throw new Error('Playwright falló; conservar diagnóstico y corregir o revalidar, sin repetir builds intactos.');
     endBrowsers('passed');
   } catch (error) { endBrowsers('failed'); throw error; }
@@ -599,7 +598,7 @@ try {
         } else if (JSON.stringify(json(contextPath).selection) !== JSON.stringify(selection)) throw new Error('La selección Luna anunciada cambió durante la jornada; preservar los agentes y el checkpoint para resolver compatibilidad sin cambiar silenciosamente.');
         const ready = resolve(state, `${date}-dependencies-ready`);
         if (!existsSync(ready)) {
-          run('npm', ['ci']); run('npx', ['playwright', 'install', 'chromium']);
+          run('npm', ['ci', '--ignore-scripts']); run('npx', ['playwright', 'install', 'chromium']);
           writeFileSync(ready, 'ready\n');
         }
         if (day.value.status === 'switching_topic') finishSwitch();

@@ -5,10 +5,26 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { selectNativeLuna, validateNativeExecution } from './lib/cineposta-luna.mjs';
+import { validationEnv } from './lib/validation-env.mjs';
 import { argentinaDate, canonicalSource, validateDraft, assertPublicationScope } from './lib/daily-editorial-policy.mjs';
 import { addQualityFixture, approveQualityFixture, approveOriginalityFixture } from './test-helpers/editorial-quality-fixture.mjs';
 
 const model = (name, reasoningEfforts = ['medium', 'max']) => ({ model: name, reasoningEfforts });
+
+test('validation children keep public configuration without publication credentials or preloads', () => {
+  const source = Object.freeze({
+    Path: 'tools', PUBLIC_SUPABASE_URL: 'https://example.org', PUBLIC_SUPABASE_ANON_KEY: 'publishable',
+    GH_TOKEN: 'test', GITHUB_TOKEN: 'test', GIT_PUSH_TOKEN: 'test', BUFFER_API_KEY: 'test',
+    SUPABASE_SERVICE_ROLE_KEY: 'test', OPENAI_API_KEY: 'test', NODE_OPTIONS: '--import=example',
+    GIT_CONFIG_VALUE_0: 'test', UNEXPECTED_SECRET: 'test',
+  });
+  for (const [tool, args] of [['npm', ['ci']], ['npm', ['run', 'build']], ['node', []], ['npx', ['playwright']], ['curl', []]]) {
+    assert.deepEqual(validationEnv(tool, args, source), {
+      Path: 'tools', PUBLIC_SUPABASE_URL: 'https://example.org', PUBLIC_SUPABASE_ANON_KEY: 'publishable',
+      ...(tool === 'npm' && args[0] === 'run' ? { NODE_OPTIONS: '--max-old-space-size=6144' } : {}),
+    });
+  }
+});
 
 test('native catalog fixtures: latest numeric Luna is selected and other families are excluded', () => {
   assert.deepEqual(selectNativeLuna([model('gpt-6-luna'), model('gpt-6.9-luna'), model('gpt-6.10-luna'), model('gpt-99-sol')]), { model: 'gpt-6.10-luna', effort: 'max' });

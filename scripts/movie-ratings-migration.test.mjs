@@ -6,9 +6,11 @@ import { PGlite } from '@electric-sql/pglite';
 const db = new PGlite();
 const migration = await readFile(new URL('../supabase/sql/movie_ratings_1_to_10.sql', import.meta.url), 'utf8');
 const install = await readFile(new URL('../supabase/sql/movie_ratings.sql', import.meta.url), 'utf8');
+const hardening = await readFile(new URL('../supabase/migrations/20261226140933_harden_movie_rating_views.sql', import.meta.url), 'utf8');
+assert.ok(migration.replaceAll('\r', '').includes(hardening.replaceAll('\r', '').trim()));
 assert.ok(install.endsWith(migration), 'Fresh installation and incremental migration must expose the same API');
 try {
-	await db.exec('create role anon; create role authenticated;');
+	await db.exec('create role anon; create role authenticated; create role service_role;');
 	// PGlite has gen_random_uuid built in; Supabase installs pgcrypto separately.
 	const baseline = execFileSync('git', ['show', 'origin/main:supabase/sql/movie_ratings.sql'], { encoding: 'utf8' });
 	await db.exec(baseline.replace('create extension if not exists pgcrypto;', ''));
@@ -17,6 +19,7 @@ try {
 		('seven-samurai-1954', 'visitor-samurai-01', 5, '2026-10-17'),
 		('los-siete-samurais-1954', 'visitor-samurai-01', 3, '2026-10-16'),
 		('paprika-detective-de-los-suenos-2006', 'visitor-paprika-01', 4, '2026-10-17');`);
+	await db.exec(`begin; ${hardening} commit;`);
 	await db.exec(migration);
 	await db.exec(migration); // A retry must not double existing votes.
 	const one = async (sql) => (await db.query(sql)).rows[0];
@@ -38,6 +41,19 @@ try {
 	await db.exec("select public.submit_movie_rating('akira-1988', 'visitor-new-00001', 3);");
 	assert.equal((await one("select * from public.get_movie_rating_v2('akira-1988', 'visitor-new-00001')")).rating, 6, 'Cached clients must keep the legacy scale on updates');
 	await db.exec('reset role;');
+	for (const role of ['anon', 'authenticated']) {
+		await db.exec(`set role ${role};`);
+		for (const view of ['movie_rating_stats', 'movie_rating_stats_v2']) {
+			const summary = await one(`select * from public.${view} where movie_slug='akira-1988'`);
+			assert.deepEqual(Object.keys(summary), ['movie_slug', 'avg_rating', 'vote_count']);
+			assert.equal(summary.vote_count, 2);
+			assert.equal(Number(summary.avg_rating), view.endsWith('_v2') ? 7 : 3.5);
+		}
+		await assert.rejects(db.query('select * from cineposta_ratings_private.summary'), /permission denied/);
+		await assert.rejects(db.query('select visitor_token from public.movie_ratings'), /permission denied/);
+		await assert.rejects(db.query('update public.movie_ratings set rating=1'), /permission denied/);
+		await db.exec('reset role;');
+	}
 	await db.exec(install.replace('create extension if not exists pgcrypto;', ''));
 	assert.equal((await one("select * from public.get_movie_rating_v2('akira-1988', 'visitor-legacy-0001')")).rating, 8);
 
