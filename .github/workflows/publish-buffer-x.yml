@@ -31,20 +31,20 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout main
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
+          persist-credentials: false
           fetch-depth: 0
-          persist-credentials: true
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 22
           cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Verify post generator
         run: npm run test:buffer:x
@@ -69,6 +69,12 @@ jobs:
 
       - name: Commit operational publication history
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' || inputs.mode == 'publish-now' }}
+        env:
+          GIT_PUSH_TOKEN: ${{ github.token }}
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.https://github.com.helper
+          GIT_CONFIG_VALUE_0: >-
+            !f() { if [ "$1" = get ]; then printf 'username=x-access-token\npassword=%s\n' "$GIT_PUSH_TOKEN"; fi; }; f
         run: |
           expected_file='.github/cineposta-buffer-x-history.json'
           unexpected_files=$(git diff --name-only | grep -v "^${expected_file}$" || true)

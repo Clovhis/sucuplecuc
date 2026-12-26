@@ -38,10 +38,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
-      - uses: actions/setup-node@v6
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 22
       - name: Verificar el publicador
@@ -51,7 +52,7 @@ jobs:
           EDITORIAL_SLUG: ${{ inputs.slug }}
           PUBLISH_MODE: ${{ inputs.mode }}
           REQUIRE_ORIGINAL_TWEET: ${{ inputs.require_original_tweet }}
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY: ${{ inputs.mode == 'publish-now' && secrets.BUFFER_API_KEY || '' }}
           BUFFER_ORGANIZATION_ID: ${{ vars.BUFFER_ORGANIZATION_ID }}
           BUFFER_X_CHANNEL_ID: ${{ vars.BUFFER_X_CHANNEL_ID }}
         run: |
@@ -68,7 +69,7 @@ jobs:
           fi
       - name: Guardar comprobante de Buffer
         if: ${{ inputs.mode == 'publish-now' && always() }}
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: buffer-editorial-receipt
           path: buffer-editorial-receipt.json
@@ -77,6 +78,11 @@ jobs:
         if: ${{ inputs.mode == 'publish-now' && always() }}
         env:
           EDITORIAL_SLUG: ${{ inputs.slug }}
+          GIT_PUSH_TOKEN: ${{ github.token }}
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.https://github.com.helper
+          GIT_CONFIG_VALUE_0: >-
+            !f() { if [ "$1" = get ]; then printf 'username=x-access-token\npassword=%s\n' "$GIT_PUSH_TOKEN"; fi; }; f
         run: |
           if [ -f buffer-editorial-receipt.json ]; then
             mkdir -p reports/buffer-editorial
