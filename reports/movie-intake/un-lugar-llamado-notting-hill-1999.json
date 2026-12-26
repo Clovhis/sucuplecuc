@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "un-lugar-llamado-notting-hill-1999",
+	"title": "Un lugar llamado Notting Hill",
+	"year": 1999,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/509/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+			"kind": "Dirección y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Roger Michell",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/509/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7017",
+					"fact": "Roger Michell figura en los créditos de Notting Hill"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+					"fact": "Roger Michell participa en Notting Hill (1999)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/lZP8wowfwLZ0rIld95KSkmGQd23.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julia Roberts",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/509/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1204",
+					"fact": "Julia Roberts figura en los créditos de Notting Hill"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+					"fact": "Julia Roberts participa en Notting Hill (1999)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Roberts%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hugh Grant",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/509/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3291",
+					"fact": "Hugh Grant figura en los créditos de Notting Hill"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+					"fact": "Hugh Grant participa en Notting Hill (1999)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/dvV843fOuzsEPXHtFvdzsHpy1rC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rhys Ifans",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/509/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7026",
+					"fact": "Rhys Ifans figura en los créditos de Notting Hill"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+					"fact": "Rhys Ifans participa en Notting Hill (1999)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/5X8XcIqCDxsQYyHdx7mBwPVkSTs.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alec Baldwin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/509/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7447",
+					"fact": "Alec Baldwin figura en los créditos de Notting Hill"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/notting-hill",
+					"fact": "Alec Baldwin participa en Notting Hill (1999)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alec%20Baldwin%20Cannes%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

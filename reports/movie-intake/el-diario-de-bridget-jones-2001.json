@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-diario-de-bridget-jones-2001",
+	"title": "El diario de Bridget Jones",
+	"year": 2001,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/634/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+			"kind": "Dirección y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sharon Maguire",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9158",
+					"fact": "Sharon Maguire figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Sharon Maguire participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/1EoTNYeTO4msaxZGWcKdL4FDrbZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Renée Zellweger",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9137",
+					"fact": "Renée Zellweger figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Renée Zellweger participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ren%C3%A9e_Zellweger_Berlinale_2010_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Colin Firth",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5472",
+					"fact": "Colin Firth figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Colin Firth participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colin%20Firth%20by%20Gage%20Skidmore.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hugh Grant",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3291",
+					"fact": "Hugh Grant figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Hugh Grant participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/dvV843fOuzsEPXHtFvdzsHpy1rC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jim Broadbent",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/388",
+					"fact": "Jim Broadbent figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Jim Broadbent participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Broadbent%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gemma Jones",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/634/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9138",
+					"fact": "Gemma Jones figura en los créditos de Bridget Jones's Diary"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/el-diario-de-bridget-jones",
+					"fact": "Gemma Jones participa en Bridget Jones's Diary (2001)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gemma%20Jones%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

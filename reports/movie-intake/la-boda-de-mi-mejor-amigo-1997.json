@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-boda-de-mi-mejor-amigo-1997",
+	"title": "La boda de mi mejor amigo",
+	"year": 1997,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/8874/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-boda-de-mi-mejor-amigo-1997",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Paul John Hogan",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3045",
+					"fact": "Paul John Hogan figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Paul John Hogan — dirección en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/a9nTCDzLrnrEgD81WiRvZ4zN1VX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julia Roberts",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1204",
+					"fact": "Julia Roberts figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Julia Roberts — Julianne Potter en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Roberts%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dermot Mulroney",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20212",
+					"fact": "Dermot Mulroney figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Dermot Mulroney — Michael O'Neal en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dermot%20Mulroney%20at%20the%20premiere%20of%20August%20--%20Osage%20County%2C%20Toronto%20Film%20Festival%202013%20(9737560380).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cameron Diaz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6941",
+					"fact": "Cameron Diaz figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Cameron Diaz — Kimmy Wallace en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cameron%20Diaz%20at%20WWD%20Style%20Awards%202026-1998.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rupert Everett",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4757",
+					"fact": "Rupert Everett figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Rupert Everett — George Downes en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RupertEverett%20cropped-2.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carrie Preston",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8874/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7465",
+					"fact": "Carrie Preston figura en My Best Friend's Wedding (1997)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8874",
+					"fact": "Carrie Preston — Amanda Newhouse en La boda de mi mejor amigo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrie%20Preston%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

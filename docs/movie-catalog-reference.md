@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-25. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-26. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2746
+Total de peliculas: 2758
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -446,6 +446,7 @@ Total de peliculas: 2746
 | 2025 | Belén | belen-2025 | Drama | Prime Video | +17 |
 | 2025 | Black Bag | black-bag-2025 | Thriller | HBO Max | +13 |
 | 2025 | Blue Film | blue-film-2025 | Drama | Prime Video + Apple TV | +18 |
+| 2025 | Bridget Jones: Loca por él | bridget-jones-loca-por-el-2025 | Romance | Disney Plus | +13 |
 | 2025 | Bugonia | bugonia-2025 | Ciencia ficcion | HBO Max | +17 |
 | 2025 | Captain America: Brave New World | captain-america-brave-new-world-2025 | Accion | Disney Plus | +13 |
 | 2025 | Cazadores del fin del mundo | afterburn-zona-cero-2025 | Accion | Prime Video | +16 |
@@ -1191,6 +1192,7 @@ Total de peliculas: 2746
 | 2016 | Crímenes oscuros | crimenes-oscuros-2016 | Thriller | Otras plataformas | +18 |
 | 2016 | Deadpool | deadpool-2016 | Accion | Disney Plus | +17 |
 | 2016 | Doctor Strange | doctor-strange-2016 | Accion | Disney Plus | +13 |
+| 2016 | El bebé de Bridget Jones | el-bebe-de-bridget-jones-2016 | Romance | Otras plataformas | +13 |
 | 2016 | El ciudadano ilustre | el-ciudadano-ilustre-2016 | Comedia | Disney Plus | +13 |
 | 2016 | El conjuro 2 | el-conjuro-2-2016 | Terror | HBO Max | +16 |
 | 2016 | El extraño | el-extrano-2016 | Terror | Apple TV | +18 |
@@ -1759,6 +1761,7 @@ Total de peliculas: 2746
 | 2004 | 2046 | 2046-2004 | Drama | MUBI | +13 |
 | 2004 | Antes del atardecer | antes-del-atardecer-2004 | Romance | HBO Max | ATP |
 | 2004 | Blade: Trinity | blade-trinity-2004 | Accion | Prime Video | +16 |
+| 2004 | Bridget Jones: Sobreviviré | bridget-jones-sobrevivire-2004 | Romance | Otras plataformas | +13 |
 | 2004 | Catwoman | catwoman-2004 | Accion | Netflix | +13 |
 | 2004 | Como si fuera la primera vez | 50-first-dates-2004 | Comedia | Prime Video | ATP |
 | 2004 | Diario de una pasión | diario-de-una-pasion-2004 | Romance | HBO Max | +13 |
@@ -1806,6 +1809,7 @@ Total de peliculas: 2746
 | 2003 | 21 gramos | 21-gramos-2003 | Drama | HBO Max | +16 |
 | 2003 | Alex y Emma | alex-y-emma-2003 | Comedia romantica | Apple TV | +13 |
 | 2003 | Big Fish | big-fish-2003 | Drama | HBO Max | +13 |
+| 2003 | Cómo perder a un hombre en 10 días | como-perder-a-un-hombre-en-10-dias-2003 | Romance | Netflix + Paramount Plus | +13 |
 | 2003 | Crueldad intolerable | crueldad-intolerable-2003 | Comedia | Apple TV | +13 |
 | 2003 | Daredevil | daredevil-2003 | Accion | Disney Plus | +13 |
 | 2003 | Desapariciones | desapariciones-2003 | Drama | Otras plataformas | +13 |
@@ -1904,6 +1908,7 @@ Total de peliculas: 2746
 | 2001 | Día de entrenamiento | dia-de-entrenamiento-2001 | Crimen | HBO Max | +17 |
 | 2001 | Donnie Darko | donnie-darko-2001 | Ciencia ficcion | Prime Video | +13 |
 | 2001 | El creyente | el-creyente-2001 | Drama | Otras plataformas | +16 |
+| 2001 | El diario de Bridget Jones | el-diario-de-bridget-jones-2001 | Romance | Netflix | +13 |
 | 2001 | El hijo de la novia | el-hijo-de-la-novia-2001 | Drama | Disney Plus | +13 |
 | 2001 | El regreso de la momia | el-regreso-de-la-momia-2001 | Aventura | Netflix + HBO Max | +13 |
 | 2001 | Fantasmas de Marte | fantasmas-de-marte-2001 | Terror | Netflix | +17 |
@@ -1978,6 +1983,7 @@ Total de peliculas: 2746
 | 2000 | X-Men | x-men-2000 | Accion | Disney Plus | +13 |
 | 2000 | Yi Yi | yi-yi-2000 | Drama | Otras plataformas | +13 |
 | 2000 | Yo, yo mismo e Irene | yo-yo-mismo-e-irene-2000 | Comedia | Disney Plus | +16 |
+| 1999 | 10 cosas que odio de ti | 10-cosas-que-odio-de-ti-1999 | Romance | Disney Plus | +13 |
 | 1999 | Acordes y desacuerdos | sweet-and-lowdown-1999 | Drama | Prime Video | +13 |
 | 1999 | Al límite | bringing-out-the-dead-1999 | Drama | Disney Plus | +17 |
 | 1999 | Audition | audition-1999 | Terror | Otras plataformas | +18 |
@@ -2004,6 +2010,7 @@ Total de peliculas: 2746
 | 1999 | Mi viaje a Italia | my-voyage-to-italy-1999 | Documental | Otras plataformas | ATP |
 | 1999 | Mundo grúa | mundo-grua-1999 | Drama | Netflix + Flow | +13 |
 | 1999 | Nadie es perfecto | flawless-1999 | Drama | Prime Video + Apple TV | +16 |
+| 1999 | Novia fugitiva | novia-fugitiva-1999 | Romance | Otras plataformas | ATP |
 | 1999 | Ojos bien cerrados | ojos-bien-cerrados-1999 | Drama | Netflix | +13 |
 | 1999 | Silvia Prieto | silvia-prieto-1999 | Comedia | MUBI | +13 |
 | 1999 | Sleepy Hollow | sleepy-hollow-1999 | Terror | Mercado Play | +17 |
@@ -2017,6 +2024,7 @@ Total de peliculas: 2746
 | 1999 | Trabajo basura | trabajo-basura-1999 | Comedia | Disney Plus | +13 |
 | 1999 | Tres reyes | tres-reyes-1999 | Accion | Apple TV | +17 |
 | 1999 | Un domingo cualquiera | un-domingo-cualquiera-1999 | Drama | HBO Max | +17 |
+| 1999 | Un lugar llamado Notting Hill | un-lugar-llamado-notting-hill-1999 | Romance | Otras plataformas | +13 |
 | 1999 | Un papá genial | big-daddy-1999 | Comedia | HBO Max | +13 |
 | 1999 | Una terapia peligrosa | una-terapia-peligrosa-1999 | Comedia | HBO Max | +13 |
 | 1998 | Academia Rushmore | academia-rushmore-1998 | Comedia | Disney Plus | +17 |
@@ -2056,6 +2064,7 @@ Total de peliculas: 2746
 | 1998 | Seis días y siete noches | seis-dias-y-siete-noches-1998 | Comedia romántica | Disney Plus | +13 |
 | 1998 | Shakespeare in Love | shakespeare-in-love-1998 | Romance | Otras plataformas | +17 |
 | 1998 | The Faculty | the-faculty-1998 | Terror | Mercado Play | +16 |
+| 1998 | Tienes un e-mail | tienes-un-e-mail-1998 | Romance | HBO Max | ATP |
 | 1998 | Un romance peligroso | un-romance-peligroso-1998 | Drama | Apple TV | +13 |
 | 1997 | Air Force One (El avión del presidente) | air-force-one-el-avion-del-presidente-1997 | Accion | Disney Plus | +13 |
 | 1997 | Alien Resurrection | alien-resurrection-1997 | Ciencia ficcion | Disney Plus | +17 |
@@ -2083,6 +2092,7 @@ Total de peliculas: 2746
 | 1997 | Horizonte final | horizonte-final-1997 | Terror | Prime Video + Apple TV | +18 |
 | 1997 | Jackie Brown | jackie-brown-1997 | Crimen | Otras plataformas | +17 |
 | 1997 | Kundun | kundun-1997 | Drama | Otras plataformas | +13 |
+| 1997 | La boda de mi mejor amigo | la-boda-de-mi-mejor-amigo-1997 | Romance | HBO Max | +13 |
 | 1997 | La cortina de humo | la-cortina-de-humo-1997 | Comedia | Apple TV | +13 |
 | 1997 | La vida es bella | la-vida-es-bella-1997 | Drama | Otras plataformas | +13 |
 | 1997 | Los Ángeles al desnudo | los-angeles-al-desnudo-1997 | Crimen | Paramount Plus | +16 |
@@ -2171,6 +2181,7 @@ Total de peliculas: 2746
 | 1994 | Ace Ventura, un detective diferente | ace-ventura-un-detective-diferente-1994 | Comedia | Netflix | +13 |
 | 1994 | Balas sobre Broadway | bullets-over-broadway-1994 | Comedia | Prime Video | +13 |
 | 1994 | Chungking Express | chungking-express-1994 | Romance | MUBI | +13 |
+| 1994 | Cuatro bodas y un funeral | cuatro-bodas-y-un-funeral-1994 | Romance | Prime Video | +13 |
 | 1994 | Dependientes | dependientes-1994 | Comedia | Apple TV | +16 |
 | 1994 | Ed Wood | ed-wood-1994 | Biografica | Disney Plus | +17 |
 | 1994 | El cliente | el-cliente-1994 | Drama | Netflix | +13 |
@@ -2215,6 +2226,7 @@ Total de peliculas: 2746
 | 1993 | Mucho ruido y pocas nueces | mucho-ruido-y-pocas-nueces-1993 | Drama | Prime Video | +13 |
 | 1993 | Seis grados de separación | seis-grados-de-separacion-1993 | Drama | Prime Video | +13 |
 | 1993 | Señora Doubtfire: Papá de por vida | senora-doubtfire-papa-de-por-vida-1993 | Comedia | Disney Plus | +13 |
+| 1993 | Sintonía de amor | sintonia-de-amor-1993 | Romance | HBO Max | ATP |
 | 1993 | Super Mario Bros: La película | super-mario-bros-la-pelicula-1993 | Fantasia | Apple TV | ATP |
 | 1993 | Tango feroz: La leyenda de Tanguito | tango-feroz-la-leyenda-de-tanguito-1993 | Drama | Otras plataformas | +13 |
 | 1993 | Un día de furia | un-dia-de-furia-1993 | Drama | HBO Max | +16 |

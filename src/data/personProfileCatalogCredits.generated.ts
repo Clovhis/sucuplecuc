@@ -205,6 +205,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-buen-pastor-2006",
     "las-locuras-de-dick-y-jane-2005",
     "the-aviator-2004",
+    "un-lugar-llamado-notting-hill-1999",
     "exito-a-cualquier-precio-1992",
     "alice-1990",
     "la-caza-del-octubre-rojo-1990",
@@ -912,6 +913,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "como-ser-john-malkovich-1999",
     "un-domingo-cualquiera-1999",
     "algo-pasa-con-mary-1998",
+    "la-boda-de-mi-mejor-amigo-1997",
     "la-mascara-1994"
   ],
   "camila-peralta": [
@@ -1119,6 +1121,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "chiwetel-ejiofor": [
     "backrooms-2026",
+    "bridget-jones-loca-por-el-2025",
     "la-vida-de-chuck-2025",
     "venom-the-last-dance-2024",
     "doctor-strange-in-the-multiverse-of-madness-2022",
@@ -1389,10 +1392,13 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "colin-firth": [
     "el-dia-de-la-revelacion-2026",
+    "el-bebe-de-bridget-jones-2016",
     "magic-in-the-moonlight-2014",
     "the-king-s-speech-2010",
     "los-fantasmas-de-scrooge-2009",
+    "bridget-jones-sobrevivire-2004",
     "love-actually-2003",
+    "el-diario-de-bridget-jones-2001",
     "the-english-patient-1996"
   ],
   "colman-domingo": [
@@ -2018,6 +2024,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "buena-suerte-leo-grande-2022",
     "cruella-2021",
     "the-meyerowitz-stories-2017",
+    "el-bebe-de-bridget-jones-2016",
     "el-sueno-de-walt-disney-2013",
     "valiente-2012",
     "soy-leyenda-2007",
@@ -2674,11 +2681,16 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "arizona-baby-1987"
   ],
   "hugh-grant": [
+    "bridget-jones-loca-por-el-2025",
     "heretic-2024",
     "wonka-2023",
+    "bridget-jones-sobrevivire-2004",
     "love-actually-2003",
+    "el-diario-de-bridget-jones-2001",
     "small-time-crooks-2000",
+    "un-lugar-llamado-notting-hill-1999",
     "sentido-y-sensibilidad-1995",
+    "cuatro-bodas-y-un-funeral-1994",
     "lo-que-queda-del-dia-1993"
   ],
   "hugh-jackman": [
@@ -3573,7 +3585,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-dark-knight-rises-2012",
     "inception-2010",
     "500-dias-con-ella-2009",
-    "el-planeta-del-tesoro-2002"
+    "el-planeta-del-tesoro-2002",
+    "10-cosas-que-odio-de-ti-1999"
   ],
   "joseph-kosinski": [
     "f1-the-movie-2025",
@@ -3685,7 +3698,10 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-sonrisa-de-mona-lisa-2003",
     "la-gran-estafa-2001",
     "una-mujer-audaz-2000",
+    "novia-fugitiva-1999",
+    "un-lugar-llamado-notting-hill-1999",
     "quedate-a-mi-lado-1998",
+    "la-boda-de-mi-mejor-amigo-1997",
     "michael-collins-1996",
     "el-informe-pelicano-1993",
     "hook-1991",
@@ -3766,6 +3782,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "guerra-de-novias-2009",
     "como-locos-a-por-el-oro-2008",
     "alex-y-emma-2003",
+    "como-perder-a-un-hombre-en-10-dias-2003",
     "casi-famosos-2000"
   ],
   "kate-winslet": [
@@ -4501,6 +4518,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "interstellar-2014",
     "the-wolf-of-wall-street-2013",
     "como-locos-a-por-el-oro-2008",
+    "como-perder-a-un-hombre-en-10-dias-2003",
     "amistad-1997",
     "contacto-1997",
     "tiempo-de-matar-1996"
@@ -4528,8 +4546,10 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "meg-ryan": [
     "kate-leopold-2001",
     "colgadas-2000",
+    "tienes-un-e-mail-1998",
     "anastasia-1997",
     "en-honor-a-la-verdad-1996",
+    "sintonia-de-amor-1993",
     "joe-contra-el-volcan-1990",
     "cuando-harry-encontro-a-sally-1989"
   ],
@@ -5454,6 +5474,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "bailamos-2004",
     "chicago-2002",
     "infiel-2002",
+    "novia-fugitiva-1999",
     "lancelot-el-primer-caballero-1995",
     "mujer-bonita-1990",
     "oficial-y-caballero-1982",
@@ -5492,6 +5513,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "asi-nos-va-2014",
     "el-verano-de-sus-vidas-2012",
     "alex-y-emma-2003",
+    "sintonia-de-amor-1993",
     "algunos-hombres-buenos-1992",
     "misery-1990",
     "cuando-harry-encontro-a-sally-1989",
@@ -6433,10 +6455,12 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-milla-verde-1999",
     "toy-story-2-1999",
     "saving-private-ryan-1998",
+    "tienes-un-e-mail-1998",
     "apolo-13-1995",
     "toy-story-1995",
     "forrest-gump-1994",
     "filadelfia-1993",
+    "sintonia-de-amor-1993",
     "un-equipo-muy-especial-1992",
     "joe-contra-el-volcan-1990"
   ],

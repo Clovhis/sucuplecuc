@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tienes-un-e-mail-1998",
+	"title": "Tienes un e-mail",
+	"year": 1998,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/9489/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+			"kind": "Dirección y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Nora Ephron",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9248",
+					"fact": "Nora Ephron figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Nora Ephron participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/5m0iu8lT0TVu0nKk5eWOR7w2K0a.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Meg Ryan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5344",
+					"fact": "Meg Ryan figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Meg Ryan participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meg%20Ryan%202009%20portrait.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Hanks",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/31",
+					"fact": "Tom Hanks figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Tom Hanks participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Hanks%20at%20the%20Elvis%20Premiere%202022.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Greg Kinnear",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17141",
+					"fact": "Greg Kinnear figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Greg Kinnear participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GregKinnearTIFFSept2012%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Parker Posey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7489",
+					"fact": "Parker Posey figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Parker Posey participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parker%20Posey%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Steve Zahn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18324",
+					"fact": "Steve Zahn figura en los créditos de You've Got Mail"
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/tienes-un-e-mail",
+					"fact": "Steve Zahn participa en You've Got Mail (1998)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rwrPdKGwXnByxUVMxMf8Y7oswi3.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

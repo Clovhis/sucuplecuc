@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "10-cosas-que-odio-de-ti-1999",
+	"title": "10 cosas que odio de ti",
+	"year": 1999,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/4951/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/10-razones-para-odiarte",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Gil Junger",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/40243",
+					"fact": "Gil Junger figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Gil Junger — dirección en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/5KNcFU2kyy9v3ytppOZq6NGBkNW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Heath Ledger",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1810",
+					"fact": "Heath Ledger figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Heath Ledger — Patrick Verona en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/p2z2bURSg7nuMsN9P2s61e2RvNz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julia Stiles",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12041",
+					"fact": "Julia Stiles figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Julia Stiles — Katarina Stratford en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Stiles%20by%20David%20Shankbone%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joseph Gordon-Levitt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24045",
+					"fact": "Joseph Gordon-Levitt figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Joseph Gordon-Levitt — Cameron James en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Gordon%20Levitt%20Sundance%20Film%20Festival%202026%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Larisa Oleynik",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/40978",
+					"fact": "Larisa Oleynik figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Larisa Oleynik — Bianca Stratford en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/i3W6ztn8kTKAaZoLS77Tz9GhP7C.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gabrielle Union",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4951/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17773",
+					"fact": "Gabrielle Union figura en 10 Things I Hate About You (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4951",
+					"fact": "Gabrielle Union — Chastity en 10 cosas que odio de ti."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GabrielleUnionMay10.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

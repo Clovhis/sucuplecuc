@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "novia-fugitiva-1999",
+	"title": "Novia fugitiva",
+	"year": 1999,
+	"reviewedOn": "2026-12-26",
+	"createdOn": "2026-12-26",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/4806/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-26",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/novia-a-la-fuga",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-26"
+		}
+	],
+	"credits": [
+		{
+			"name": "Garry Marshall",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4806/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1201",
+					"fact": "Garry Marshall figura en Runaway Bride (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4806",
+					"fact": "Garry Marshall — dirección en Novia fugitiva."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garry%20Marshall%202013%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julia Roberts",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4806/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1204",
+					"fact": "Julia Roberts figura en Runaway Bride (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4806",
+					"fact": "Julia Roberts — Maggie Carpenter en Novia fugitiva."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Roberts%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Richard Gere",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4806/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1205",
+					"fact": "Richard Gere figura en Runaway Bride (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4806",
+					"fact": "Richard Gere — Ike Graham en Novia fugitiva."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joan Cusack",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4806/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3234",
+					"fact": "Joan Cusack figura en Runaway Bride (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4806",
+					"fact": "Joan Cusack — Peggy Flemming en Novia fugitiva."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan%20Cusack%20(h).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Héctor Elizondo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/4806/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1210",
+					"fact": "Héctor Elizondo figura en Runaway Bride (1999)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/4806",
+					"fact": "Héctor Elizondo — Fisher en Novia fugitiva."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%A9ctor%20Elizondo%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}
