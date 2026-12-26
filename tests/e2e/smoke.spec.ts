@@ -81,6 +81,23 @@ test('home page renders the catalog shell', async ({ page }) => {
 	expect(pageErrors).toEqual([]);
 });
 
+test('contact page offers bilingual GA4 reports and quotes by email without a public price', async ({ page }) => {
+	await page.goto('/contacto/#cine-independiente');
+	const section = page.locator('#cine-independiente');
+	for (const heading of ['Para productores independientes', 'For independent producers']) {
+		const card = section.getByRole('article').filter({ has: page.getByRole('heading', { name: heading }) });
+		await expect(card).toContainText('Google Analytics 4');
+		await expect(card).toContainText(/PDF.*Excel/);
+		await expect(card.getByRole('link')).toHaveAttribute('href', /^mailto:prensa@cineposta\.com\.ar\?subject=.+/);
+	}
+	await expect(section).not.toContainText(/USD|\$\s*\d/);
+	await expect(page.locator('meta[name="description"]')).not.toHaveAttribute('content', /USD|\$\s*\d/);
+	const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
+	expect(schemas.join('')).toContain('Google Analytics 4');
+	expect(schemas.join('')).not.toMatch(/"price(Currency)?"\s*:|USD/);
+	expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
+
 test('contact page exposes separate general and press channels', async ({ page }) => {
 	const response = await page.goto('/contacto/', { waitUntil: 'load' });
 

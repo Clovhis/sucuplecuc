@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reportes de CinePosta"
+  short_description: "Generá informes de tráfico y audiencia en ES o EN"
+  default_prompt: "Usá $cineposta-reportes para guardar en Descargas el informe de audiencia de los últimos 30 días completos."
