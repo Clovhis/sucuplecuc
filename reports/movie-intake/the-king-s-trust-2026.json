@@ -1,0 +1,88 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "the-king-s-trust-2026",
+	"title": "The King's Trust",
+	"year": 2026,
+	"reviewedOn": "2026-12-28",
+	"createdOn": "2026-12-28",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1843733/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-28",
+			"relevantCreditCount": 3
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/the-trust",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-28"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ashley Francis-Roy",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1843733/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4715800",
+					"fact": "Ashley Francis-Roy tiene el identificador TMDB 4715800 en la filmografía de The Trust."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1843733",
+					"fact": "Ashley Francis-Roy figura en The King's Trust en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images.squarespace-cdn.com/content/v1/62a2010ceb290f0a72149d30/a6df4eff-5f56-427c-82c9-a18dd24fa5ad/Ashley+Francis-Roy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Idris Elba",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1843733/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17605",
+					"fact": "Idris Elba tiene el identificador TMDB 17605 en la filmografía de The Trust."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1843733",
+					"fact": "Idris Elba figura en The King's Trust en Self / Narrator."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Idris%20Elba-4580%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carlos III del Reino Unido",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1843733/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/174981",
+					"fact": "Carlos III del Reino Unido tiene el identificador TMDB 174981 en la filmografía de The Trust."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1843733",
+					"fact": "Carlos III del Reino Unido figura en The King's Trust en Self."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/9WlQBs2v4QTbA1SOrlyyPG4MdN9.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

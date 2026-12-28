@@ -2728,6 +2728,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "babe-el-cerdito-valiente-1995"
   ],
   "humphrey-bogart": [
+    "bogart-la-vida-bajo-los-focos-2024",
     "la-reina-africana-1951",
     "el-tesoro-de-la-sierra-madre-1948",
     "el-sueno-eterno-1946",
@@ -2761,6 +2762,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "idris-elba": [
     "amos-del-universo-2026",
+    "the-king-s-trust-2026",
     "sonic-3-la-pelicula-2024",
     "sonic-2-la-pelicula-2022",
     "thor-love-and-thunder-2022",

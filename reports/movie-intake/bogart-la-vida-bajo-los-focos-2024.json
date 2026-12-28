@@ -1,0 +1,224 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "bogart-la-vida-bajo-los-focos-2024",
+	"title": "Bogart: la vida bajo los focos",
+	"year": 2024,
+	"reviewedOn": "2026-12-28",
+	"createdOn": "2026-12-28",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1297453/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-28",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/bogart-life-comes-in-flashes",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-28"
+		}
+	],
+	"credits": [
+		{
+			"name": "Kathryn Ferguson",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2181054",
+					"fact": "Kathryn Ferguson tiene el identificador TMDB 2181054 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Kathryn Ferguson figura en Bogart: la vida bajo los focos en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/tD5NMBvRWEdlR73tbsB4CSmtf3x.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Humphrey Bogart",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4110",
+					"fact": "Humphrey Bogart tiene el identificador TMDB 4110 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Humphrey Bogart figura en Bogart: la vida bajo los focos en Self (archive footage)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Humphrey%20Bogart%201945.JPG?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Enzo Squillino Jr.",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/71073",
+					"fact": "Enzo Squillino Jr. tiene el identificador TMDB 71073 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Enzo Squillino Jr. figura en Bogart: la vida bajo los focos en Humphrey Bogart."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/pXr0Vg3wrhyl32rFjCtYBojD2np.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leon Finnan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"omissionReason": "Recreación puntual de la juventud de Bogart frente a su extensa presencia de archivo.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Lauren Bacall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7570",
+					"fact": "Lauren Bacall tiene el identificador TMDB 7570 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Lauren Bacall figura en Bogart: la vida bajo los focos en Self (archive footage)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lauren%20Bacall%20by%20L%C3%A1szl%C3%B3%20Willinger%2C%201946.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ingrid Bergman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4111",
+					"fact": "Ingrid Bergman tiene el identificador TMDB 4111 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Ingrid Bergman figura en Bogart: la vida bajo los focos en Self (archive footage)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/jXEE0P6705JbMAJ2nwtHjmqkd5F.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Louise Brooks",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13904",
+					"fact": "Louise Brooks tiene el identificador TMDB 13904 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Louise Brooks figura en Bogart: la vida bajo los focos en archive footage."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/xmOZV5S0dgyyRAfoSsnIEENLV2d.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kerry Shale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/101034",
+					"fact": "Kerry Shale tiene el identificador TMDB 101034 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Kerry Shale figura en Bogart: la vida bajo los focos en Narrator."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/7IrOqC44j27MtUGjn3UwB2FRFWK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stephen H. Bogart",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"omissionReason": "Testimonio del hijo de la pareja dentro del recorrido biográfico.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Cherie Lunghi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1297453/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20768",
+					"fact": "Cherie Lunghi tiene el identificador TMDB 20768 en la filmografía de Bogart: Life Comes in Flashes."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1297453",
+					"fact": "Cherie Lunghi figura en Bogart: la vida bajo los focos en Louise Brooks (voice)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/LoIGKqUw3d58MrVsLpw22goYCK.jpg",
+				"visuallyVerified": true
+			}
+		}
+	],
+	"coverageReview": {
+		"omittedRelevantCredits": [
+			{
+				"name": "Leon Finnan",
+				"role": "performer"
+			},
+			{
+				"name": "Stephen H. Bogart",
+				"role": "performer"
+			}
+		],
+		"rationale": "Se incluyeron las voces narrativas y los protagonistas de los archivos de Hollywood. Las intervenciones breves de recreación o entrevista se detallan por separado."
+	}
+}

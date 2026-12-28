@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "chelot-2026",
+	"title": "Chelot",
+	"year": 2026,
+	"reviewedOn": "2026-12-28",
+	"createdOn": "2026-12-28",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1601174/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-28",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/chelot",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-28"
+		}
+	],
+	"credits": [
+		{
+			"name": "Adrian Teh",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1206402",
+					"fact": "Adrian Teh tiene el identificador TMDB 1206402 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Adrian Teh figura en Chelot en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/aKDSfexWXtqtctjsssqcp03HDZh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shukri Yahaya",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1279438",
+					"fact": "Shukri Yahaya tiene el identificador TMDB 1279438 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Shukri Yahaya figura en Chelot en Inspector Haqqim."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/AgxRZeOWbD0F9MuGnH9sIzdslNh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Beto Kusyairy",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1285331",
+					"fact": "Beto Kusyairy tiene el identificador TMDB 1285331 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Beto Kusyairy figura en Chelot en Azraf."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/4Pi8tzycj9JGmCpvqAlJlKDQE21.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shaheizy Sam",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/544531",
+					"fact": "Shaheizy Sam tiene el identificador TMDB 544531 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Shaheizy Sam figura en Chelot en Dato Bakri."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/9RIjl3jrBmyE2n1kwwlWq5eYNe2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nadhir Nasar",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3950797",
+					"fact": "Nadhir Nasar tiene el identificador TMDB 3950797 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Nadhir Nasar figura en Chelot en Chacko."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/bfeI7jufYhJUCtmR4S2Vu86ECFj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alicia Amin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2112172",
+					"fact": "Alicia Amin tiene el identificador TMDB 2112172 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Alicia Amin figura en Chelot en Zahra."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/2t1Q4S84i2k1AcCLfMPz7CoO4Vf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Azhan Rani",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1276005",
+					"fact": "Azhan Rani tiene el identificador TMDB 1276005 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Azhan Rani figura en Chelot en ACP Zafran."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/rPjVRhZz2i6eN579OK9osvezO1z.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Theebaan Govindasamy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2984543",
+					"fact": "Theebaan Govindasamy tiene el identificador TMDB 2984543 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Theebaan Govindasamy figura en Chelot en Desmond."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/3Io6DAwBR8JFRo6ahAszoUpOnkb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mustaqim Bahadon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1742616",
+					"fact": "Mustaqim Bahadon tiene el identificador TMDB 1742616 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Mustaqim Bahadon figura en Chelot en Fazri."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/65T3Ws5Ik5NtM8EpXidRnddDsOo.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amir Nafis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1601174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1977575",
+					"fact": "Amir Nafis tiene el identificador TMDB 1977575 en la filmografía de Chelot."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1601174",
+					"fact": "Amir Nafis figura en Chelot en Kabir."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/n1ktt94fDYP6G5XitadFuprno94.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,9 +1,9 @@
 # Catalogo de personas con ficha exclusiva
 
-Generado automaticamente el 2026-12-26. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
+Generado automaticamente el 2026-12-28. Fuente: src/data/personProfiles.ts y src/data/personProfileCatalogCredits.generated.ts
 
 Total de personas con ficha exclusiva: 822
-Total de vínculos de películas del catálogo: 5238
+Total de vínculos de películas del catálogo: 5240
 
 Si un nombre no aparece en esta lista, todavía no tiene página propia en el sitio.
 
@@ -350,10 +350,10 @@ Si un nombre no aparece en esta lista, todavía no tiene página propia en el si
 | Hugh Jackman | `hugh-jackman` | /personas/hugh-jackman/ | Actor | 21 | 7 |
 | Hugo Arana | `hugo-arana` | /personas/hugo-arana/ | Actor / Comediante | 1 | 5 |
 | Hugo Weaving | `hugo-weaving` | /personas/hugo-weaving/ | Actor | 6 | 3 |
-| Humphrey Bogart | `humphrey-bogart` | /personas/humphrey-bogart/ | Actor | 5 | 3 |
+| Humphrey Bogart | `humphrey-bogart` | /personas/humphrey-bogart/ | Actor | 6 | 3 |
 | Ian Holm | `ian-holm` | /personas/ian-holm/ | Actor | 9 | 3 |
 | Ian McKellen | `ian-mckellen` | /personas/ian-mckellen/ | Actor | 12 | 7 |
-| Idris Elba | `idris-elba` | /personas/idris-elba/ | Actor | 9 | 3 |
+| Idris Elba | `idris-elba` | /personas/idris-elba/ | Actor | 10 | 3 |
 | Ignacio Huang | `ignacio-huang` | /personas/ignacio-huang/ | Actor | 1 | 5 |
 | Inés Efrón | `ines-efron` | /personas/ines-efron/ | Actriz | 2 | 5 |
 | Inés Estévez | `ines-estevez` | /personas/ines-estevez/ | Actriz | 1 | 5 |

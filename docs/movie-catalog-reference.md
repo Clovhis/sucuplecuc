@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-26. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-28. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2758
+Total de peliculas: 2764
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@ Total de peliculas: 2758
 | 2026 | Carrera contra el tiempo | carrera-contra-el-tiempo-2026 | Thriller | Prime Video | +13 |
 | 2026 | Carrera de Bestias | carrera-de-bestias-2026 | Accion | Prime Video | +16 |
 | 2026 | Casa Grande | casa-grande-2026 | Drama | Apple TV | +16 |
+| 2026 | Chelot | chelot-2026 | Accion | Netflix | +16 |
 | 2026 | Chris y Martina: El set decisivo | chris-y-martina-el-set-decisivo-2026 | Documental | Netflix | +18 |
 | 2026 | CIN3 FILI4 | cin3-fili4-2026 | Drama | Otras plataformas | ATP |
 | 2026 | Clayface | clayface-2026 | Terror | Apple TV | +18 |
@@ -147,7 +148,7 @@ Total de peliculas: 2758
 | 2026 | Evil Dead: En llamas | evil-dead-en-llamas-2026 | Terror | HBO Max | +17 |
 | 2026 | Felicidades | felicidades-2026 | Comedia | Netflix | +16 |
 | 2026 | Fito Páez: El mundo cabe en una canción | fito-paez-el-mundo-cabe-en-una-cancion-2026 | Documental | Netflix | +13 |
-| 2026 | Frutos prohibidos | frutos-prohibidos-2026 | Terror | Prime Video + Apple TV | +17 |
+| 2026 | Frutos prohibidos | frutos-prohibidos-2026 | Terror | HBO Max + Apple TV | +17 |
 | 2026 | Fukushima: una pesadilla nuclear | fukushima-una-pesadilla-nuclear-2026 | Documental | HBO Max | +13 |
 | 2026 | Furia de los Thunderman | furia-de-los-thunderman-2026 | Comedia | Paramount Plus | ATP |
 | 2026 | Gandhari | gandhari-2026 | Thriller | Netflix | +16 |
@@ -276,6 +277,7 @@ Total de peliculas: 2758
 | 2026 | Minions & Monstruos | minions-monstruos-2026 | Animacion | Prime Video + Apple TV | ATP |
 | 2026 | Minotauro | minotauro-2026 | Drama | Otras plataformas | +13 |
 | 2026 | Misión Bolsa Mágica | mision-bolsa-magica-2026 | Comedia | Prime Video | ATP |
+| 2026 | Misiones cruzadas 2 | misiones-cruzadas-2-2026 | Accion | Netflix | +16 |
 | 2026 | Moana (Live Action) | moana-live-action-2026 | Aventura | Disney Plus | ATP |
 | 2026 | Modha Rathri | modha-rathri-2026 | Comedia | Netflix | +13 |
 | 2026 | Momentos decisivos: Generación 11-S | momentos-decisivos-generacion-11-s-2026 | Documental | Netflix | +16 |
@@ -383,6 +385,7 @@ Total de peliculas: 2758
 | 2026 | The Amazing Digital Circus: El último acto | the-amazing-digital-circus-el-ultimo-acto-2026 | Animacion | Otras plataformas | +13 |
 | 2026 | The Bride! | the-bride-2026 | Fantasia | HBO Max | +16 |
 | 2026 | The Furious: Pertaruhan Maruah | the-furious-pertaruhan-maruah-2026 | Acción | Netflix | +13 |
+| 2026 | The King's Trust | the-king-s-trust-2026 | Documental | Netflix | +10 |
 | 2026 | The Mandalorian and Grogu | the-mandalorian-and-grogu-2026 | Ciencia ficcion | Disney Plus | +13 |
 | 2026 | The Marked Woman | the-marked-woman-2026 | Thriller | Netflix | +16 |
 | 2026 | The Mosquito Bowl: Un partido en plena guerra | the-mosquito-bowl-un-partido-en-plena-guerra-2026 | Drama | Netflix | +16 |
@@ -391,7 +394,7 @@ Total de peliculas: 2758
 | 2026 | The Swan: El reality más extremo | the-swan-el-reality-mas-extremo-2026 | Documental | Disney Plus | +16 |
 | 2026 | Tiempos de ilusión | tiempos-de-ilusion-2026 | Comedia | Otras plataformas | ATP |
 | 2026 | Tierra de crimen | tierra-de-crimen-2026 | Drama | Otras plataformas | +17 |
-| 2026 | Tierra de mi padre | tierra-de-mi-padre-2026 | Drama | MUBI | ATP |
+| 2026 | Tierra de mi padre | tierra-de-mi-padre-2026 | Drama | Cine + MUBI | ATP |
 | 2026 | Todos los tonos del placer | todos-los-tonos-del-placer-2026 | Thriller | Apple TV | +16 |
 | 2026 | Tony | tony-2026 | Drama | Prime Video | +16 |
 | 2026 | Torrente Presidente | torrente-presidente-2026 | Comedia | Otras plataformas | +17 |
@@ -572,7 +575,7 @@ Total de peliculas: 2758
 | 2025 | Risa y la cabina del viento | risa-y-la-cabina-del-viento-2025 | Drama | Netflix | +12 |
 | 2025 | Roofman: Un buen ladrón | roofman-un-buen-ladron-2025 | Comedia | Prime Video | +13 |
 | 2025 | Rosario | rosario-2025 | Terror | Disney Plus | +13 |
-| 2025 | Sacrificio: Los elegidos | sacrificio-los-elegidos-2025 | Comedia | Otras plataformas | +13 |
+| 2025 | Sacrificio: Los elegidos | sacrificio-los-elegidos-2025 | Comedia | Prime Video | +13 |
 | 2025 | Sangre de Mi Sangre | sangre-de-mi-sangre-2025 | Thriller | Prime Video | +17 |
 | 2025 | Sarah's Oil: El oro negro | sarahs-oil-el-oro-negro-2025 | Drama | Prime Video | +13 |
 | 2025 | Scarlet | scarlet-2025 | Anime | HBO Max | +13 |
@@ -635,6 +638,7 @@ Total de peliculas: 2758
 | 2024 | Beetlejuice Beetlejuice | beetlejuice-beetlejuice-2024 | Comedia | HBO Max | +13 |
 | 2024 | Beverly Hills Cop: Axel F | beverly-hills-cop-axel-f-2024 | Accion | Netflix | +16 |
 | 2024 | Blitz | blitz-2024 | Drama | Apple TV | +13 |
+| 2024 | Bogart: la vida bajo los focos | bogart-la-vida-bajo-los-focos-2024 | Documental | Prime Video | +14 |
 | 2024 | Borderlands: El destino del universo está en juego | borderlands-el-destino-del-universo-esta-en-juego-2024 | Drama | Otras plataformas | +13 |
 | 2024 | Breve romance de ensueño | breve-romance-de-ensueno-2024 | Thriller | Apple TV | +16 |
 | 2024 | Carry-On | carry-on-2024 | Accion | Netflix | +13 |
@@ -726,6 +730,7 @@ Total de peliculas: 2758
 | 2024 | The First Omen | the-first-omen-2024 | Terror | Disney Plus | +16 |
 | 2024 | The Idea of You | the-idea-of-you-2024 | Romance | Prime Video | +17 |
 | 2024 | The Instigators | the-instigators-2024 | Comedia | Apple TV | +16 |
+| 2024 | The People's Joker | the-people-s-joker-2024 | Comedia | MUBI | +18 |
 | 2024 | The Wild Robot | the-wild-robot-2024 | Animacion | Prime Video | ATP |
 | 2024 | Thelma: La venganza nunca ha sido tan dulce | thelma-la-venganza-nunca-ha-sido-tan-dulce-2024 | Comedia | Prime Video | +13 |
 | 2024 | Topuria. Matador | topuria-matador-2024 | Documental | Paramount Plus | +14 |
@@ -953,6 +958,7 @@ Total de peliculas: 2758
 | 2021 | The Medium | the-medium-2021 | Terror | Prime Video | +17 |
 | 2021 | The Power of the Dog | the-power-of-the-dog-2021 | Drama | Netflix | +15 |
 | 2021 | The Suicide Squad | the-suicide-squad-2021 | Acción | HBO Max | +16 |
+| 2021 | The Year of the Everlasting Storm | the-year-of-the-everlasting-storm-2021 | Drama | MUBI | +18 |
 | 2021 | Thunder Force | thunder-force-2021 | Acción | Netflix | +13 |
 | 2021 | Titane | titane-2021 | Terror | MUBI | +18 |
 | 2021 | Un jefe en pañales 2: Negocios de familia | un-jefe-en-panales-2-negocios-de-familia-2021 | Animacion | Prime Video | ATP |
@@ -1833,7 +1839,7 @@ Total de peliculas: 2758
 | 2003 | Las trillizas de Belleville | las-trillizas-de-belleville-2003 | Animacion | Otras plataformas | ATP |
 | 2003 | Legalmente rubia 2 | legalmente-rubia-2-2003 | Comedia | Prime Video + Apple TV | +13 |
 | 2003 | Locos de ira | anger-management-2003 | Comedia | HBO Max | +13 |
-| 2003 | Love Actually | love-actually-2003 | Drama | Cine + Prime Video | +16 |
+| 2003 | Love Actually | love-actually-2003 | Drama | Prime Video | +16 |
 | 2003 | Memories of Murder (Crónica de un asesino en serie) | memories-of-murder-cronica-de-un-asesino-en-serie-2003 | Crimen | Otras plataformas | +18 |
 | 2003 | Oldboy | oldboy-2003 | Thriller | MUBI | +18 |
 | 2003 | Ong Bak: El guerrero Muay Thai | ong-bak-el-guerrero-muay-thai-2003 | Accion | Otras plataformas | +16 |
