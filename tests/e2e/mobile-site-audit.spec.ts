@@ -27,7 +27,7 @@ const scenarios = [
 ];
 
 test.describe('mobile-only whole-site audit', () => {
-	test('captures representative route templates and mobile UX metrics', async ({ page }, testInfo) => {
+	test('captures representative route templates and mobile UX metrics', async ({ context }, testInfo) => {
 		test.skip(!testInfo.project.name.startsWith('mobile-'), 'This audit is intentionally mobile-only.');
 		test.setTimeout(120_000);
 		const projectName = testInfo.project.name;
@@ -36,6 +36,8 @@ test.describe('mobile-only whole-site audit', () => {
 		const results: unknown[] = [];
 
 		for (const scenario of scenarios) {
+			const page = await context.newPage();
+			await page.emulateMedia({ reducedMotion: 'reduce' });
 			await page.setViewportSize(scenario.viewport);
 			const consoleErrors: string[] = [];
 			const onConsole = (message: { type(): string; text(): string }) => {
@@ -51,12 +53,13 @@ test.describe('mobile-only whole-site audit', () => {
 			await page.waitForTimeout(350);
 
 			const metrics = await page.evaluate(() => {
-				const visible = (element: Element) => {
-					const htmlElement = element as HTMLElement;
-					const style = getComputedStyle(htmlElement);
-					const rect = htmlElement.getBoundingClientRect();
-					return style.display !== 'none' && style.visibility !== 'hidden' && rect.width > 0 && rect.height > 0;
-				};
+				// Batch geometry reads before style checks on long pages such as the people directory.
+				const rendered = [...document.querySelectorAll<HTMLElement>('body *')].filter(element => {
+					const rect = element.getBoundingClientRect();
+					return rect.width > 0 && rect.height > 0;
+				});
+				const visibleElements = new Set(rendered.filter(element => getComputedStyle(element).visibility !== 'hidden'));
+				const visible = (element: HTMLElement) => visibleElements.has(element);
 
 				const targetSelector = 'button, input, select, textarea, summary, a';
 				const undersizedTargets = [...document.querySelectorAll<HTMLElement>(targetSelector)]
@@ -93,8 +96,7 @@ test.describe('mobile-only whole-site audit', () => {
 						};
 					});
 
-				const smallText = [...document.querySelectorAll<HTMLElement>('body *')]
-					.filter(visible)
+				const smallText = [...visibleElements]
 					.filter((element) => element.childNodes.length === 1 && element.childNodes[0]?.nodeType === Node.TEXT_NODE)
 					.map((element) => ({
 						selector: element.className || element.tagName.toLowerCase(),
@@ -104,8 +106,7 @@ test.describe('mobile-only whole-site audit', () => {
 					.filter((entry) => entry.text && entry.size < 12)
 					.slice(0, 30);
 
-				const fixedOrSticky = [...document.querySelectorAll<HTMLElement>('body *')]
-					.filter(visible)
+				const fixedOrSticky = [...visibleElements]
 					.filter((element) => ['fixed', 'sticky'].includes(getComputedStyle(element).position))
 					.map((element) => {
 						const rect = element.getBoundingClientRect();
@@ -142,16 +143,23 @@ test.describe('mobile-only whole-site audit', () => {
 
 			await page.screenshot({
 				path: join(outputDirectory, `${scenario.id}-${scenario.size}-top.png`),
-				animations: 'disabled',
 			});
 			await page.evaluate(() => window.scrollTo(0, Math.min(window.innerHeight * 1.5, document.documentElement.scrollHeight - window.innerHeight)));
 			await page.waitForTimeout(100);
 			await page.screenshot({
 				path: join(outputDirectory, `${scenario.id}-${scenario.size}-mid.png`),
-				animations: 'disabled',
 			});
 
 			page.off('console', onConsole);
+			await page.close();
+			const scenarioLabel = scenario.path + ' at ' + scenario.size;
+			expect.soft(response?.ok(), scenarioLabel).toBe(true);
+			expect.soft(metrics, scenarioLabel).toMatchObject({
+				mainCount: 1,
+				h1Count: 1,
+				hasViewportMeta: true,
+				hasHorizontalOverflow: false,
+			});
 			results.push({
 				id: scenario.id,
 				path: scenario.path,

@@ -9,6 +9,36 @@ async function openAdvancedFilters(page: import('@playwright/test').Page): Promi
   await expect(advancedFilters).toHaveAttribute('open', '');
 }
 
+test('mobile shortcuts stay reachable and return to search after scrolling', async ({ page }, testInfo) => {
+  test.skip(!testInfo.project.name.startsWith('mobile-'));
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  const shortcuts = page.locator('.home-mobile-nav');
+  const search = page.locator('[data-movie-search-input]');
+  await expect(search).toBeEnabled();
+
+  for (const width of [320, 390, 430, 600]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const primaryLinks = page.locator('.site-navigation__primary a');
+    const rows = await primaryLinks.evaluateAll(links => links.map(link => link.getBoundingClientRect().top));
+    expect(new Set(rows).size).toBe(1);
+    const logoFits = await page.locator('.site-header__brand').evaluate(brand => {
+      const image = brand.querySelector('img')!.getBoundingClientRect();
+      const frame = brand.getBoundingClientRect();
+      return image.top >= frame.top && image.bottom <= frame.bottom && image.width <= frame.width;
+    });
+    expect(logoFits).toBe(true);
+    await expect(page.locator('.movie-card').first()).toBeInViewport({ ratio: .25 });
+    await expect(shortcuts.getByRole('link')).toHaveCount(4);
+    await page.evaluate(() => window.scrollTo(0, 1500));
+    await expect(shortcuts).toBeInViewport({ ratio: 1 });
+    await shortcuts.getByRole('link', { name: 'Buscar películas' }).tap();
+    await expect(search).toBeFocused();
+    await expect(search).toBeInViewport({ ratio: 1 });
+  }
+});
+
 test('mobile home keeps touch targets and content within the viewport', async ({ page }, testInfo) => {
   test.skip(!testInfo.project.name.startsWith('mobile-'), 'This layout check is intentionally mobile-only.');
   await page.setViewportSize({ width: 390, height: 844 });
@@ -90,7 +120,7 @@ test('mobile quick filters stay aligned and legible at narrow widths', async ({ 
         labelsContained,
         scores: [...document.querySelectorAll<HTMLElement>('[data-home-score-chip]')].map((chip) => {
           const rect = chip.getBoundingClientRect();
-          const label = chip.querySelector<HTMLElement>('span');
+          const label = chip.querySelector<HTMLElement>('strong');
           const labelRect = label?.getBoundingClientRect();
           const labelFits = !label || Boolean(labelRect && labelRect.left >= rect.left && labelRect.right <= rect.right && labelRect.top >= rect.top && labelRect.bottom <= rect.bottom && label.scrollWidth <= label.clientWidth + 1);
           return { left: rect.left, right: rect.right, height: rect.height, labelFits };
@@ -106,6 +136,10 @@ test('mobile quick filters stay aligned and legible at narrow widths', async ({ 
     expect(Math.min(...layout.heights)).toBeGreaterThanOrEqual(44);
     expect(layout.labelsContained).toBeTruthy();
     expect(layout.scores).toHaveLength(5);
+    const scores = page.locator('[data-home-score-chip]');
+    for (const [index, name] of ['Todos', '7+ Muy buenas', '8+ Excelentes', '9+ Obras maestras', '10 Absolute Cinema'].entries()) {
+      await expect(scores.nth(index)).toHaveAccessibleName(name);
+    }
     expect(layout.scores.every((rect) => rect.left >= 0 && rect.right <= width && rect.height >= 44 && rect.labelFits)).toBeTruthy();
     expect(layout.pageContained).toBeTruthy();
   }

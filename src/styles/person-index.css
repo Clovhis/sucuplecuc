@@ -111,9 +111,12 @@ body.people-edition::after { display: none; }
 }
 @media (max-width: 44rem) {
 	.people-edition .people-index { gap: 1.5rem; }
-	.people-edition .people-index__hero { grid-template-columns: minmax(0, 1fr); }
+	.people-edition .people-index__hero { grid-template-columns: 46% 54%; row-gap: .75rem; padding-top: 1rem; }
+	.people-edition .people-index__hero-copy { display: contents; }
+	.people-edition .people-index__hero-copy > :not(.people-index__stats) { grid-column: 1 / -1; margin-inline: 1rem; }
+	.people-edition .people-index__stats { display: grid; gap: .35rem; padding: .5rem 0 1rem 1rem; border: 0; }
 	.people-edition .people-index__title { max-width: 20ch; font-size: clamp(1.8rem, 7.5vw, 2.5rem); }
-	.people-edition .people-index__hero-art::before { background: linear-gradient(180deg, #130d28, rgba(19, 13, 40, .65) 5%, transparent 22%); }
+	.people-edition .people-index__hero-art::before { background: linear-gradient(90deg, #130d28, transparent 18%), linear-gradient(180deg, #130d28, transparent 20%); }
 	.people-edition .people-index__dek { font-size: .95rem; }
 	.people-edition .people-index__field--sort { max-width: none; }
 	.people-edition .people-index__row-link { grid-template-columns: 70px minmax(0, 1fr); gap: .75rem; }

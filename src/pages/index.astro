@@ -203,7 +203,7 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 								id="movie-search-input"
 								class="movie-search__input"
 								type="search"
-								placeholder="Probá: terror de los 80, Kubrick, Brad Pitt en Netflix..."
+								placeholder="Probá: terror de los 80"
 								maxlength="300"
 								aria-describedby="movie-search-capability movie-search-help movie-search-interpretation"
 								autocomplete="off"
@@ -287,7 +287,11 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 							<img src={`${assetBase}brand/tiktok-logo.svg`} alt="" width="20" height="20" />
 						</a>
 						<a class="site-header__contact" href={CONTACT_PATH}>
-							Prensa / Contacto
+							<span>Prensa / Contacto</span>
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+								<rect x="2" y="4" width="20" height="16" rx="2" />
+								<path d="m3 6 9 7 9-7" />
+							</svg>
 						</a>
 					</div>
 					<p
@@ -306,6 +310,11 @@ const upcomingMovieSuggestion = upcomingMovieSuggestions[0] ?? null;
 
 	<main id="main-content" class="container home-catalog">
 		<nav class="home-mobile-nav" aria-label="Accesos rápidos en el sitio">
+			<a href="#movie-search-input" aria-label="Buscar películas">
+				<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+					<circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+				</svg>
+			</a>
 			<a href="#catalogo-filtros">Catálogo</a>
 			<a href="#cinema-release-carousel">En cines</a>
 			<a href={QUE_MIRO_HOY_PATH}>Qué vemos hoy</a>

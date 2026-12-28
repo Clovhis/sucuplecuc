@@ -41,7 +41,9 @@ const current = (href: string) => !href.includes('#') && Astro.url.pathname.star
       </a>)}
     </div>
     <details class="site-navigation__sections" open>
-      <summary>Secciones <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg></summary>
+      <summary aria-label="Secciones"><span>Secciones</span>
+        <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg></summary>
       <div class="site-navigation__links">
         {sections.map(link => <a class="site-navigation__link" href={link.href} aria-current={current(link.href)}>
           <svg viewBox="0 0 24 24" aria-hidden="true" set:html={link.icon} /><span>{link.label}</span>
@@ -183,8 +185,15 @@ const current = (href: string) => !href.includes('#') && Astro.url.pathname.star
     .site-navigation__primary { flex-wrap: wrap; gap: 0 .625rem; padding-right: 5rem; }
     .site-navigation__primary svg { display: none; }
   }
+  .menu-icon { display: none; }
+  @media (max-width: 380px) {
+    .site-navigation__sections > summary { width: 48px; justify-content: center; }
+    .site-navigation__sections > summary :is(span, svg:last-child) { display: none; }
+    .site-navigation__sections > summary .menu-icon { display: block; width: 22px; height: 22px; }
+    .site-navigation__primary { padding-right: 48px; }
+  }
   @media (max-width: 360px) {
     .site-navigation { font-size: .75rem; }
-    .site-navigation__primary { gap: 0 .5rem; padding-right: 4.25rem; }
+    .site-navigation__primary { gap: 0 .5rem; }
   }
 </style>

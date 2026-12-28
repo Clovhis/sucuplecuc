@@ -191,6 +191,7 @@ body.person-edition :is(#biografia, #premios, #filmografia) { scroll-margin-top:
 	body.person-edition .person-page__hero-main { display: contents; }
 	body.person-edition .person-page__portrait-copy { align-self: center; }
 	body.person-edition .person-page__title { font-size: clamp(1.6rem, 6vw, 2.2rem); line-height: 1.12; }
+	body.person-edition :is(.page-action, .person-page__jump-links a) { min-width: 44px; }
 	body.person-edition :is(.person-page__headline, .person-page__facts, .person-page__jump-links) { grid-column: 1 / -1; }
 	body.person-edition .person-page__headline { font-size: 1rem; }
 	body.person-edition .person-page__roles { font-size: .85rem; }

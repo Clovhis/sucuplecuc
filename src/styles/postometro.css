@@ -338,14 +338,16 @@ body.postometro-edition::after,
 }
 @media (max-width: 720px) {
 	.postometro-edition .postometro-page { gap: 1.5rem; }
-	.postometro-edition .postometro-hero { grid-template-columns: 1fr; }
-	.postometro-edition .postometro-hero__copy { max-width: none; padding: 1.25rem 1.25rem .5rem; gap: 1rem; }
+	.postometro-edition .postometro-hero { grid-template-columns: 40% 60%; row-gap: .75rem; padding-top: 1rem; }
+	.postometro-edition .postometro-hero__copy { display: contents; }
+	.postometro-edition .postometro-hero__copy > :not(.postometro-hero__stats) { grid-column: 1 / -1; margin-inline: 1rem; }
+	.postometro-edition .postometro-hero__stats { grid-template-columns: 1fr; gap: .5rem; margin: 0; padding: .5rem 0 1rem 1rem; border: 0; }
 	.postometro-edition .postometro-hero__title { font-size: clamp(2.3rem, 8vw, 3rem); max-width: 14ch; }
 	.postometro-edition .postometro-hero__copy > .postometro-hero__subtitle { font-size: .95rem; }
 	.postometro-edition .postometro-hero__art { max-width: none; }
 	.postometro-edition .postometro-hero__stats span { font-size: .75rem; }
 	.postometro-edition .postometro-shell { gap: 2rem; }
-	.postometro-edition .postometro-hero__art::before { background: linear-gradient(180deg, #130d28, rgba(19, 13, 40, .6) 3%, transparent 12%); }
+	.postometro-edition .postometro-hero__art::before { background: linear-gradient(90deg, #130d28, transparent 15%), linear-gradient(180deg, #130d28, rgba(19, 13, 40, .6) 3%, transparent 12%); }
 	.postometro-edition .postometro-empty__art::before { background: linear-gradient(180deg, #130d28, transparent 6%); }
 	.postometro-edition .postometro-choice-grid--mood { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.25rem; }
 	.postometro-edition .postometro-choice-grid--company { gap: 1.25rem; }
