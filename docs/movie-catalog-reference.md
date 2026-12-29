@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-28. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-29. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2764
+Total de peliculas: 2765
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -1904,6 +1904,7 @@ Total de peliculas: 2764
 | 2002 | The Lord of the Rings: The Two Towers | the-lord-of-the-rings-the-two-towers-2002 | Aventura | Disney Plus | +13 |
 | 2002 | Un final made in Hollywood | hollywood-ending-2002 | Comedia | Prime Video | +13 |
 | 2002 | Un oso rojo | un-oso-rojo-2002 | Crimen | HBO Max + Flow | +13 |
+| 2001 | + Bien | bien-2001 | Drama | Otras plataformas | +13 |
 | 2001 | 15 minutos | 15-minutos-2001 | Thriller | Netflix + Apple TV | +16 |
 | 2001 | A Beautiful Mind | a-beautiful-mind-2001 | Drama | Paramount Plus | +13 |
 | 2001 | A.I. Inteligencia Artificial | a-i-artificial-intelligence-2001 | Ciencia ficcion | Netflix | +13 |

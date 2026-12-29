@@ -1,0 +1,116 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "bien-2001",
+	"title": "+ Bien",
+	"year": 2001,
+	"createdOn": "2026-12-28",
+	"reviewedOn": "2026-12-28",
+	"billingSources": [
+		{
+			"url": "https://cinenacional.com/pelicula/bien",
+			"kind": "Reparto completo y nacionalidad argentina",
+			"fullCredits": true,
+			"checkedOn": "2026-12-28",
+			"relevantCreditCount": 4
+		},
+		{
+			"url": "https://letterboxd.com/film/bien/",
+			"kind": "Dirección, elenco y estreno",
+			"checkedOn": "2026-12-28"
+		}
+	],
+	"credits": [
+		{
+			"name": "Eduardo Capilla",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://cinenacional.com/pelicula/bien",
+			"identitySources": [
+				{
+					"url": "https://letterboxd.com/film/bien/",
+					"fact": "Eduardo Capilla figura en + Bien (2001)."
+				},
+				{
+					"url": "https://limagris.com/eduardo-capilla-presenta-estar-aprox-a-45-grados/",
+					"fact": "Eduardo Capilla identificado en su retrato."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://limagris.com/wp-content/uploads/2015/06/casilla.png",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gustavo Cerati",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://cinenacional.com/pelicula/bien",
+			"identitySources": [
+				{
+					"url": "https://letterboxd.com/film/bien/",
+					"fact": "Gustavo Cerati figura en + Bien (2001)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0148455/",
+					"fact": "Gustavo Cerati identificado en su retrato."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://m.media-amazon.com/images/M/MV5BNjE3ZjQ2ZmUtNDY5ZS00N2JhLThjM2QtZDU2MGRiOTc1OTQ2XkEyXkFqcGc@._V1_.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ruth Infarinato",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://cinenacional.com/pelicula/bien",
+			"identitySources": [
+				{
+					"url": "https://letterboxd.com/film/bien/",
+					"fact": "Ruth Infarinato figura en + Bien (2001)."
+				},
+				{
+					"url": "https://www.flickr.com/photos/40886152@N04/3830568807/",
+					"fact": "Ruth Infarinato identificado en su retrato."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://live.staticflickr.com/2508/3830568807_45ca6967ae_z.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Damián De Santo",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://cinenacional.com/pelicula/bien",
+			"identitySources": [
+				{
+					"url": "https://letterboxd.com/film/bien/",
+					"fact": "Damián De Santo figura en + Bien (2001)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0211482/",
+					"fact": "Damián De Santo identificado en su retrato."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://m.media-amazon.com/images/M/MV5BMmEzMThkOTEtMDE4ZC00Yzg5LWJmNTMtM2E5NWI1ZTY5NGYyXkEyXkFqcGc@._V1_.jpg",
+				"visuallyVerified": true
+			}
+		}
+	],
+	"evidence": {
+		"rating": "https://www.imdb.com/title/tt0301642/ 5.9/10 (60 votos), 2026-12-28, redondeo 6, muestra pequeña.",
+		"availability": "https://www.playpilot.com/ar/movie/bien-ppti1454b/ sin oferta AR confirmada tras buscar en JustWatch AR",
+		"trailer": "https://www.youtube.com/watch?v=sUuWZiVD2VU entrevista elegida por el usuario, título verificado por oEmbed",
+		"production": "Producción independiente por indicación del usuario. Cine Nacional acredita a Mónica Poggio. IMDb fullcredits devolvió 403.",
+		"country": "https://cinenacional.com/pelicula/bien Argentina, SAM13 C/R, 104 minutos, 15/11/2001."
+	}
+}
