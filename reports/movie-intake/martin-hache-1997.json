@@ -1,0 +1,186 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "martin-hache-1997",
+	"title": "Martín (Hache)",
+	"year": 1997,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/43429/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/martin-hache",
+			"kind": "JustWatch, créditos por identificador TMDB 43429 e IMDb tt0119626",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/martin_hache",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Adolfo Aristarain",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109356",
+					"fact": "Adolfo Aristarain tiene crédito en Martín (Hache) (1997) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0034899/",
+					"fact": "La ficha TMDB de Adolfo Aristarain (109356) vincula su filmografía con IMDb nm0034899."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo%20Aristarain%20en%20los%20Premios%20a%20la%20trayectoria%20del%20FNA.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Federico Luppi",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17094",
+					"fact": "Federico Luppi tiene crédito en Martín (Hache) (1997) por el papel de Martín."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0527002/",
+					"fact": "La ficha TMDB de Federico Luppi (17094) vincula su filmografía con IMDb nm0527002."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20Luppi.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Juan Diego Botto",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36632",
+					"fact": "Juan Diego Botto tiene crédito en Martín (Hache) (1997) por el papel de Hache."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0098709/",
+					"fact": "La ficha TMDB de Juan Diego Botto (36632) vincula su filmografía con IMDb nm0098709."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Juan%20Diego%20Botto-2%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eusebio Poncela",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/34629",
+					"fact": "Eusebio Poncela tiene crédito en Martín (Hache) (1997) por el papel de Dante."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0690303/",
+					"fact": "La ficha TMDB de Eusebio Poncela (34629) vincula su filmografía con IMDb nm0690303."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pCbXRk44XYJzWDzYybAco5dlGF7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cecilia Roth",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/953",
+					"fact": "Cecilia Roth tiene crédito en Martín (Hache) (1997) por el papel de Alicia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005386/",
+					"fact": "La ficha TMDB de Cecilia Roth (953) vincula su filmografía con IMDb nm0005386."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202024%20-%20Cecilia%20Roth.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ana María Picchio",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/589413",
+					"fact": "Ana María Picchio tiene crédito en Martín (Hache) (1997) por el papel de Blanca."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0681493/",
+					"fact": "La ficha TMDB de Ana María Picchio (589413) vincula su filmografía con IMDb nm0681493."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dmHyVLePGOpFITsx0W3j2Wg4ptm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sancho Gracia",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7352",
+					"fact": "Sancho Gracia tiene crédito en Martín (Hache) (1997) por el papel de José M.ª Navarro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0333466/",
+					"fact": "La ficha TMDB de Sancho Gracia (7352) vincula su filmografía con IMDb nm0333466."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ryZ6y9RFMatlJPbrJ3sC9Ncfv8t.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "José María Sacristán",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43429/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Schauve integra el entorno periférico del grupo de Madrid, fuera del conflicto entre los cuatro protagonistas."
+		}
+	]
+}

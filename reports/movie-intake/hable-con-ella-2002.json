@@ -1,0 +1,216 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "hable-con-ella-2002",
+	"title": "Hable con ella",
+	"year": 2002,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/64/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/hable-con-ella",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Pedro Almodóvar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/309",
+					"fact": "Pedro Almodóvar figura en Hable con ella (2002) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000264/",
+					"fact": "El perfil de Pedro Almodóvar en TMDB (309) enlaza el identificador IMDb nm0000264."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Almod%C3%B3var%201988.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Javier Cámara",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1610",
+					"fact": "Javier Cámara figura en Hable con ella (2002) como Benigno."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0194572/",
+					"fact": "El perfil de Javier Cámara en TMDB (1610) enlaza el identificador IMDb nm0194572."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pG2uOSwthuTXn8LAV2MTZbyOre9.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Darío Grandinetti",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3618",
+					"fact": "Darío Grandinetti figura en Hable con ella (2002) como Marco."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0334882/",
+					"fact": "El perfil de Darío Grandinetti en TMDB (3618) enlaza el identificador IMDb nm0334882."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/l1Gw8OLzw7FehGeQK7pZ5wJOIgF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leonor Watling",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/101",
+					"fact": "Leonor Watling figura en Hable con ella (2002) como Alicia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0914455/",
+					"fact": "El perfil de Leonor Watling en TMDB (101) enlaza el identificador IMDb nm0914455."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uyEM3c37lL90by5vmuOk0XZQ83O.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosario Flores",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/398",
+					"fact": "Rosario Flores figura en Hable con ella (2002) como Lydia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0282936/",
+					"fact": "El perfil de Rosario Flores en TMDB (398) enlaza el identificador IMDb nm0282936."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zS8UNKXADu6USCf6WXvNqo2OHMS.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mariola Fuentes",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/399",
+					"fact": "Mariola Fuentes figura en Hable con ella (2002) como Rosa."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0297443/",
+					"fact": "El perfil de Mariola Fuentes en TMDB (399) enlaza el identificador IMDb nm0297443."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cWElWUCtJ1ecAzs55ppm1kJR4Bd.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Geraldine Chaplin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/400",
+					"fact": "Geraldine Chaplin figura en Hable con ella (2002) como Katerina Bilova."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001036/",
+					"fact": "El perfil de Geraldine Chaplin en TMDB (400) enlaza el identificador IMDb nm0001036."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Geraldine%20Chaplin%2C%20Berlinale%202023.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pina Bausch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Pina Bausch participa en la función de danza que enmarca el relato."
+		},
+		{
+			"name": "Malou Airaudo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Malou Airaudo aparece en el fragmento de Café Müller."
+		},
+		{
+			"name": "Caetano Veloso",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/64/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Caetano Veloso interpreta una canción en una reunión."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Pina Bausch participa en la función de danza que enmarca el relato. Malou Airaudo aparece en el fragmento de Café Müller. Caetano Veloso interpreta una canción en una reunión.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Pina Bausch",
+				"role": "performer"
+			},
+			{
+				"name": "Malou Airaudo",
+				"role": "performer"
+			},
+			{
+				"name": "Caetano Veloso",
+				"role": "performer"
+			}
+		]
+	}
+}

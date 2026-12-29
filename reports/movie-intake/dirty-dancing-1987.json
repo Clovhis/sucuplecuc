@@ -1,0 +1,296 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "dirty-dancing-1987",
+	"title": "Dirty Dancing",
+	"year": 1987,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/88/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Emile Ardolino",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/716",
+					"fact": "Emile Ardolino figura en Dirty Dancing (1987) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001915/",
+					"fact": "El perfil de Emile Ardolino en TMDB (716) enlaza el identificador IMDb nm0001915."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Emile Ardolino."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zWQ87XisfPtlSHjnfl9XMCYZcu6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jennifer Grey",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/722",
+					"fact": "Jennifer Grey figura en Dirty Dancing (1987) como Baby Houseman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000426/",
+					"fact": "El perfil de Jennifer Grey en TMDB (722) enlaza el identificador IMDb nm0000426."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Jennifer Grey."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wxEmUKB5gQSrKyrOosIvZ7sh5VU.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Patrick Swayze",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/723",
+					"fact": "Patrick Swayze figura en Dirty Dancing (1987) como Johnny Castle."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000664/",
+					"fact": "El perfil de Patrick Swayze en TMDB (723) enlaza el identificador IMDb nm0000664."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Patrick Swayze."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ys8dRhQRsS0nLPTXXEHyuFhXCYO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jerry Orbach",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/725",
+					"fact": "Jerry Orbach figura en Dirty Dancing (1987) como Jake Houseman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001583/",
+					"fact": "El perfil de Jerry Orbach en TMDB (725) enlaza el identificador IMDb nm0001583."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Jerry Orbach."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/C0n4GfMUoesutHPbquKw9JANtW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cynthia Rhodes",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/724",
+					"fact": "Cynthia Rhodes figura en Dirty Dancing (1987) como Penny Johnson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0722407/",
+					"fact": "El perfil de Cynthia Rhodes en TMDB (724) enlaza el identificador IMDb nm0722407."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Cynthia Rhodes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/sqLHvm1kKfIn17RZDgzNVrhNrvK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jack Weston",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/726",
+					"fact": "Jack Weston figura en Dirty Dancing (1987) como Max Kellerman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0922967/",
+					"fact": "El perfil de Jack Weston en TMDB (726) enlaza el identificador IMDb nm0922967."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Jack Weston."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aLTp2ebfPCMcL14LxcQvWRy7k2M.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jane Brucker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/727",
+					"fact": "Jane Brucker figura en Dirty Dancing (1987) como Lisa Houseman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0115663/",
+					"fact": "El perfil de Jane Brucker en TMDB (727) enlaza el identificador IMDb nm0115663."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Jane Brucker."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/v9FOareCp5O6taJq6HrEyMcc6mY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kelly Bishop",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/728",
+					"fact": "Kelly Bishop figura en Dirty Dancing (1987) como Marjorie Houseman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0084105/",
+					"fact": "El perfil de Kelly Bishop en TMDB (728) enlaza el identificador IMDb nm0084105."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Kelly Bishop."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gYSCnHaLAQU4RCgoyqBBslK1Uy5.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lonny Price",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/729",
+					"fact": "Lonny Price figura en Dirty Dancing (1987) como Neil Kellerman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0697014/",
+					"fact": "El perfil de Lonny Price en TMDB (729) enlaza el identificador IMDb nm0697014."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Lonny Price."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jyZFeo6AFJSN7MPCn2v8WNTAZeb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Max Cantor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/88/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/730",
+					"fact": "Max Cantor figura en Dirty Dancing (1987) como Robbie Gould."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0134674/",
+					"fact": "El perfil de Max Cantor en TMDB (730) enlaza el identificador IMDb nm0134674."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+					"fact": "El listado de créditos de JustWatch para tt0092890 incluye a Max Cantor."
+				}
+			],
+			"omissionCategory": "no-safe-portrait",
+			"omissionReason": "El único retrato de Robbie Gould en TMDB parece un fotograma y la alternativa de Commons es un recorte escolar de su infancia.",
+			"portraitSearches": [
+				{
+					"url": "https://www.themoviedb.org/person/730",
+					"result": "Una sola imagen, parece un fotograma de Dirty Dancing."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0134674/",
+					"result": "La ficha indexada identifica al actor, sin un retrato individual aceptable."
+				},
+				{
+					"url": "https://commons.wikimedia.org/wiki/File:Max_Cantor_in_4th_grade,_1969.jpg",
+					"result": "Foto escolar a los diez años. Se descartó para el papel del camarero adulto."
+				}
+			]
+		}
+	],
+	"coverageReview": {
+		"rationale": "Ocho intérpretes principales cubren a la pareja de baile, Penny, la familia de Baby y los dueños del hotel. El rol de Robbie queda fuera tras agotar las opciones de retrato fiable.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Max Cantor",
+				"role": "performer"
+			}
+		]
+	}
+}

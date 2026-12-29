@@ -1,0 +1,219 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-metodo-2005",
+	"title": "El método",
+	"year": 2005,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/21043/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-metodo",
+			"kind": "JustWatch, créditos por identificador TMDB 21043 e IMDb tt0427582",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/the_method_2005",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Marcelo Piñeyro",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87014",
+					"fact": "Marcelo Piñeyro tiene crédito en El método (2005) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0686304/",
+					"fact": "La ficha TMDB de Marcelo Piñeyro (87014) vincula su filmografía con IMDb nm0686304."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcelo%20Pi%C3%B1eyro.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eduardo Noriega",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17093",
+					"fact": "Eduardo Noriega tiene crédito en El método (2005) por el papel de Carlos."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0635330/",
+					"fact": "La ficha TMDB de Eduardo Noriega (17093) vincula su filmografía con IMDb nm0635330."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Najwa Nimri",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16442",
+					"fact": "Najwa Nimri tiene crédito en El método (2005) por el papel de Nieves."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0632385/",
+					"fact": "La ficha TMDB de Najwa Nimri (16442) vincula su filmografía con IMDb nm0632385."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vs4OFxsN3s1dPacyp19JKRkJlb9.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eduard Fernández",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87015",
+					"fact": "Eduard Fernández tiene crédito en El método (2005) por el papel de Fernando."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0273464/",
+					"fact": "La ficha TMDB de Eduard Fernández (87015) vincula su filmografía con IMDb nm0273464."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pablo Echarri",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87016",
+					"fact": "Pablo Echarri tiene crédito en El método (2005) por el papel de Ricardo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0248371/",
+					"fact": "La ficha TMDB de Pablo Echarri (87016) vincula su filmografía con IMDb nm0248371."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/eJSTPr8uViInEncGVK73wIk9pCI.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ernesto Alterio",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27459",
+					"fact": "Ernesto Alterio tiene crédito en El método (2005) por el papel de Enrique."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0022764/",
+					"fact": "La ficha TMDB de Ernesto Alterio (27459) vincula su filmografía con IMDb nm0022764."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/8jcJoXh1Zc2OsxEoUViyqANJPjY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Natalia Verbeke",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27461",
+					"fact": "Natalia Verbeke tiene crédito en El método (2005) por el papel de Montse."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0893638/",
+					"fact": "La ficha TMDB de Natalia Verbeke (27461) vincula su filmografía con IMDb nm0893638."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/szL5HDE6s1mmGyuLBxcvTiMYZnA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Adriana Ozores",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/87017",
+					"fact": "Adriana Ozores tiene crédito en El método (2005) por el papel de Ana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0654841/",
+					"fact": "La ficha TMDB de Adriana Ozores (87017) vincula su filmografía con IMDb nm0654841."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6xxv8qvxDLpuaKFMMzXziOldkGK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carmelo Gómez",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/21043/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24975",
+					"fact": "Carmelo Gómez tiene crédito en El método (2005) por el papel de Julio."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0351029/",
+					"fact": "La ficha TMDB de Carmelo Gómez (24975) vincula su filmografía con IMDb nm0351029."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/g7qFMZyw2fEdnL2scTiEuWI5XYA.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,253 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "mar-adentro-2004",
+	"title": "Mar adentro",
+	"year": 2004,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1913/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/mar-adentro",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Alejandro Amenabar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19840",
+					"fact": "Alejandro Amenábar figura en Mar adentro (2004) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0024622/",
+					"fact": "El perfil de Alejandro Amenábar en TMDB (19840) enlaza el identificador IMDb nm0024622."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas_2025_-Alejandro_Amen%C3%A1bar_(cropped).jpg?width=960",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Javier Bardem",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3810",
+					"fact": "Javier Bardem figura en Mar adentro (2004) como Ramón Sampedro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000849/",
+					"fact": "El perfil de Javier Bardem en TMDB (3810) enlaza el identificador IMDb nm0000849."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MJK%2071654%20Javier%20Bardem%20(The%20Roads%20Not%20Taken%2C%20Berlinale%202020).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Belén Rueda",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19907",
+					"fact": "Belén Rueda figura en Mar adentro (2004) como Julia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0749104/",
+					"fact": "El perfil de Belén Rueda en TMDB (19907) enlaza el identificador IMDb nm0749104."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/aDsAbbf492dFKBuZ9Bd7sWo2Hfl.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lola Dueñas",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2759",
+					"fact": "Lola Dueñas figura en Mar adentro (2004) como Rosa."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0240318/",
+					"fact": "El perfil de Lola Dueñas en TMDB (2759) enlaza el identificador IMDb nm0240318."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202025%20-%20Lola%20Due%C3%B1as%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joan Dalmau",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19908",
+					"fact": "Joan Dalmau figura en Mar adentro (2004) como Joaquín."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0198155/",
+					"fact": "El perfil de Joan Dalmau en TMDB (19908) enlaza el identificador IMDb nm0198155."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zD2R9hzGFq5FCkLaJvarviR1ojZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josep Maria Pou",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19909",
+					"fact": "Josep Maria Pou figura en Mar adentro (2004) como Padre Francisco."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0693493/",
+					"fact": "El perfil de Josep Maria Pou en TMDB (19909) enlaza el identificador IMDb nm0693493."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dlrkGiYFUguEBdf19CLWHF1vGCj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mabel Rivera",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33409",
+					"fact": "Mabel Rivera figura en Mar adentro (2004) como Manuela."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0729345/",
+					"fact": "El perfil de Mabel Rivera en TMDB (33409) enlaza el identificador IMDb nm0729345."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qxz8C0UHfuGNTAQgMTuf40LbwWL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Celso Bugallo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16870",
+					"fact": "Celso Bugallo figura en Mar adentro (2004) como José."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0119438/",
+					"fact": "El perfil de Celso Bugallo en TMDB (16870) enlaza el identificador IMDb nm0119438."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qtwvr4et0jxNGKISJFDL0YmGRTY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Clara Segura",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33410",
+					"fact": "Clara Segura figura en Mar adentro (2004) como Gené."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1443814/",
+					"fact": "El perfil de Clara Segura en TMDB (33410) enlaza el identificador IMDb nm1443814."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AiDKfpPlgdiu7HHNwKkrDmr7h9O.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tamar Novas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33411",
+					"fact": "Tamar Novas figura en Mar adentro (2004) como Javi."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0636991/",
+					"fact": "El perfil de Tamar Novas en TMDB (33411) enlaza el identificador IMDb nm0636991."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202025%20-%20Tamar%20Novas%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alberto Jiménez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1913/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El papel de Germán pertenece al entorno de apoyo legal. Priorizamos a Julia y a Gené junto con el núcleo familiar y Rosa."
+		}
+	],
+	"coverageReview": {
+		"rationale": "El papel de Germán pertenece al entorno de apoyo legal. Priorizamos a Julia y a Gené junto con el núcleo familiar y Rosa.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Alberto Jiménez",
+				"role": "performer"
+			}
+		]
+	}
+}

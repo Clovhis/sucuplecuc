@@ -1,0 +1,186 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-mujer-sin-cabeza-2008",
+	"title": "La mujer sin cabeza",
+	"year": 2008,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/8898/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://apis.justwatch.com/graphql",
+			"kind": "JustWatch, créditos por identificador TMDB 8898 e IMDb tt1221141",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/headless_woman",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Lucrecia Martel",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56208",
+					"fact": "Lucrecia Martel tiene crédito en La mujer sin cabeza (2008) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0551506/",
+					"fact": "La ficha TMDB de Lucrecia Martel (56208) vincula su filmografía con IMDb nm0551506."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lucrecia_Martel_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "María Onetto",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27050",
+					"fact": "María Onetto tiene crédito en La mujer sin cabeza (2008) por el papel de Verónica."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1404505/",
+					"fact": "La ficha TMDB de María Onetto (27050) vincula su filmografía con IMDb nm1404505."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/m869UDThEKOUbYxDxw5384LMcFJ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Claudia Cantero",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27059",
+					"fact": "Claudia Cantero tiene crédito en La mujer sin cabeza (2008) por el papel de Josefina."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2547679/",
+					"fact": "La ficha TMDB de Claudia Cantero (27059) vincula su filmografía con IMDb nm2547679."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iZKNLHrvqHlFgzLwY3AEOnXzqmk.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "César Bordón",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/116362",
+					"fact": "César Bordón tiene crédito en La mujer sin cabeza (2008) por el papel de Marcos."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1320600/",
+					"fact": "La ficha TMDB de César Bordón (116362) vincula su filmografía con IMDb nm1320600."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/apFmSvAaVzZKGpk5H5yVcJtEEdr.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Guillermo Arengo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/50927",
+					"fact": "Guillermo Arengo tiene crédito en La mujer sin cabeza (2008) por el papel de Marcelo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1297986/",
+					"fact": "La ficha TMDB de Guillermo Arengo (50927) vincula su filmografía con IMDb nm1297986."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qXIlj1TSV6YLb67xhPwxv6eAdzL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Inés Efrón",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27058",
+					"fact": "Inés Efrón tiene crédito en La mujer sin cabeza (2008) por el papel de Candita."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2073156/",
+					"fact": "La ficha TMDB de Inés Efrón (27058) vincula su filmografía con IMDb nm2073156."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/In%C3%A9s%20Efron%20em%20Cannes%202007.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "María Vaner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27020",
+					"fact": "María Vaner tiene crédito en La mujer sin cabeza (2008) por el papel de Tia Lala."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0889027/",
+					"fact": "La ficha TMDB de María Vaner (27020) vincula su filmografía con IMDb nm0889027."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9nOXjdh5xlurqNxjrBa7odzLggI.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Genoud",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8898/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Juan Manuel tiene una participación breve en el entorno de Verónica y no está entre los seis personajes priorizados para el núcleo de familia."
+		}
+	]
+}

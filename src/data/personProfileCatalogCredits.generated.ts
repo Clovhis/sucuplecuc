@@ -86,6 +86,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "going-overboard-1989"
   ],
   "adolfo-aristarain": [
+    "lugares-comunes-2002",
+    "martin-hache-1997",
     "un-lugar-en-el-mundo-1992"
   ],
   "adria-arjona": [
@@ -254,6 +256,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "harry-potter-and-the-prisoner-of-azkaban-2004"
   ],
   "alfred-hitchcock": [
+    "los-pajaros-1963",
     "psycho-1960",
     "north-by-northwest-1959",
     "vertigo-1958",
@@ -418,7 +421,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "relajadas-y-muy-peligrosas-2026",
     "scary-movie-6-2026",
     "lluvia-de-hamburguesas-2-2013",
-    "lluvia-de-hamburguesas-2009"
+    "lluvia-de-hamburguesas-2009",
+    "perdidos-en-tokio-2003"
   ],
   "anna-kendrick": [
     "trolls-3-todos-juntos-2023",
@@ -497,6 +501,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "antonella-costa": [
     "romeo-y-ofelia-2024",
+    "diarios-de-motocicleta-2004",
     "garage-olimpo-1999"
   ],
   "antonio-banderas": [
@@ -505,6 +510,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-gato-con-botas-el-ultimo-deseo-2022",
     "uncharted-2022",
     "competencia-oficial-2021",
+    "dolor-y-gloria-2019",
     "caballero-de-copas-2015",
     "la-pelicula-de-bob-esponja-un-heroe-fuera-del-agua-2015",
     "el-gato-con-botas-2011",
@@ -514,7 +520,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "shrek-tercero-2007",
     "shrek-2-2004",
     "four-rooms-1995",
-    "filadelfia-1993"
+    "entrevista-con-el-vampiro-1994",
+    "filadelfia-1993",
+    "mujeres-al-borde-de-un-ataque-de-nervios-1988"
   ],
   "antonio-gasalla": [
     "esperando-la-carroza-1985"
@@ -566,14 +574,16 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "arturo-puig": [
     "encantador-2025",
     "los-justos-2024",
-    "tesis-sobre-un-homicidio-2013"
+    "tesis-sobre-un-homicidio-2013",
+    "lugares-comunes-2002"
   ],
   "asha-banks": [
     "your-fault-london-2026"
   ],
   "audrey-hepburn": [
     "always-1989",
-    "my-fair-lady-1964"
+    "my-fair-lady-1964",
+    "munequita-de-lujo-1961"
   ],
   "austin-abrams": [
     "la-caida-de-la-ballena-2026",
@@ -710,6 +720,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "fantastico-sr-fox-2009",
     "tierra-de-zombies-2009",
     "life-aquatic-2004",
+    "perdidos-en-tokio-2003",
     "academia-rushmore-1998",
     "ed-wood-1994",
     "hechizo-del-tiempo-1993",
@@ -768,6 +779,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "nixon-1995",
     "super-mario-bros-la-pelicula-1993",
     "hook-1991",
+    "quien-engano-a-roger-rabbit-1988",
     "brazil-la-pelicula-1985"
   ],
   "bong-joon-ho": [
@@ -817,7 +829,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "snatch-cerdos-y-diamantes-2000",
     "fight-club-1999",
     "doce-monos-1995",
-    "se7en-1995"
+    "se7en-1995",
+    "entrevista-con-el-vampiro-1994"
   ],
   "bradley-cooper": [
     "guardians-of-the-galaxy-vol-3-2023",
@@ -865,6 +878,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-supremacia-de-bourne-2004",
     "troya-2004",
     "identidad-desconocida-2002",
+    "la-llamada-2002",
     "academia-rushmore-1998",
     "el-boxeador-1997"
   ],
@@ -1120,11 +1134,13 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "cecilia-roth": [
     "kamchatka-2002",
     "todo-sobre-mi-madre-1999",
+    "martin-hache-1997",
     "un-lugar-en-el-mundo-1992"
   ],
   "cesar-bordon": [
     "canelones-2026",
-    "fragmentada-2023"
+    "fragmentada-2023",
+    "la-mujer-sin-cabeza-2008"
   ],
   "charles-dance": [
     "las-damas-primero-2026",
@@ -1321,6 +1337,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-familia-addams-1991",
     "back-to-the-future-part-iii-1990",
     "back-to-the-future-part-ii-1989",
+    "quien-engano-a-roger-rabbit-1988",
     "back-to-the-future-1985",
     "star-trek-iii-en-busca-de-spock-1984",
     "camino-del-sur-1978"
@@ -1419,7 +1436,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "claudio-rissi": [
     "los-justos-2024",
-    "cruzadas-2011"
+    "cruzadas-2011",
+    "lugares-comunes-2002"
   ],
   "clint-eastwood": [
     "la-mula-2018",
@@ -1647,7 +1665,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "canelones-2026"
   ],
   "dario-grandinetti": [
-    "rojo-2018"
+    "rojo-2018",
+    "hable-con-ella-2002",
+    "el-lado-oscuro-del-corazon-1992"
   ],
   "dario-levy": [
     "el-bonaerense-2002"
@@ -1741,6 +1761,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "beavis-y-butt-head-recorren-america-1996",
     "el-jorobado-de-notre-dame-1996",
     "algunos-hombres-buenos-1992",
+    "ghost-la-sombra-del-amor-1990",
     "nunca-fuimos-angeles-1989"
   ],
   "demian-rugna": [
@@ -2264,6 +2285,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "bonnie-y-clyde-1967"
   ],
   "federico-luppi": [
+    "lugares-comunes-2002",
+    "martin-hache-1997",
     "caballos-salvajes-1995",
     "cronos-1993",
     "un-lugar-en-el-mundo-1992",
@@ -2521,7 +2544,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "pirates-of-the-caribbean-at-worlds-end-2007",
     "pirates-of-the-caribbean-dead-mans-chest-2006",
     "el-hombre-del-tiempo-2005",
-    "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003"
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003",
+    "la-llamada-2002"
   ],
   "graciela-borges": [
     "annemarie-2026",
@@ -2883,7 +2907,9 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "ines-efron": [
     "lo-dejamos-aca-2026",
-    "medianeras-2011"
+    "medianeras-2011",
+    "la-mujer-sin-cabeza-2008",
+    "xxy-2007"
   ],
   "ines-estevez": [
     "el-ultimo-gigante-2026"
@@ -3141,7 +3167,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-francotirador-2015",
     "skyfall-2012",
     "vicky-cristina-barcelona-2008",
-    "no-country-for-old-men-2007"
+    "no-country-for-old-men-2007",
+    "mar-adentro-2004"
   ],
   "javier-drolas": [
     "las-buenas-intenciones-2019",
@@ -3153,7 +3180,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "jean-pierre-noher": [
     "queres-ser-mi-hijo-2026",
-    "la-caja-azul-2026"
+    "la-caja-azul-2026",
+    "diarios-de-motocicleta-2004"
   ],
   "jeff-bridges": [
     "minions-monstruos-2026",
@@ -3599,6 +3627,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "como-conquistar-hollywood-1995",
     "pulp-fiction-1994",
     "impacto-1981",
+    "grease-el-compadrito-1978",
     "fiebre-del-sabado-noche-1977",
     "carrie-1976"
   ],
@@ -3777,12 +3806,14 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "juan-diego-botto": [
     "los-aitas-2025",
-    "la-habitacion-de-al-lado-2024"
+    "la-habitacion-de-al-lado-2024",
+    "martin-hache-1997"
   ],
   "juan-jose-campanella": [
     "parque-lezama-2026",
     "mi-mejor-escena-2025",
     "el-cuento-de-las-comadrejas-2019",
+    "metegol-2013",
     "el-secreto-de-sus-ojos-2009",
     "luna-de-avellaneda-2004",
     "el-hijo-de-la-novia-2001"
@@ -4096,7 +4127,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "eternal-sunshine-of-the-spotless-mind-2004",
     "spider-man-2-2004",
     "la-sonrisa-de-mona-lisa-2003",
-    "jumanji-1995"
+    "jumanji-1995",
+    "entrevista-con-el-vampiro-1994"
   ],
   "kit-connor": [
     "heartstopper-para-siempre-2026",
@@ -4194,6 +4226,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "leonardo-sbaraglia": [
     "amarga-navidad-2026",
     "puan-2023",
+    "dolor-y-gloria-2019",
     "relatos-salvajes-2014",
     "plata-quemada-2000",
     "caballos-salvajes-1995",
@@ -4277,10 +4310,12 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "llamame-por-tu-nombre-2017"
   ],
   "lucia-puenzo": [
-    "pepita-la-pistolera-2026"
+    "pepita-la-pistolera-2026",
+    "xxy-2007"
   ],
   "lucrecia-martel": [
     "zama-2017",
+    "la-mujer-sin-cabeza-2008",
     "la-nina-santa-2004",
     "la-cienaga-2001"
   ],
@@ -4378,6 +4413,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "mara-bestelli": [],
   "marcelo-pineyro": [
+    "el-metodo-2005",
     "kamchatka-2002",
     "plata-quemada-2000",
     "caballos-salvajes-1995",
@@ -4738,6 +4774,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "barreda-2026",
     "el-angel-2018",
     "betibu-2014",
+    "diarios-de-motocicleta-2004",
     "la-nina-santa-2004",
     "luna-de-avellaneda-2004",
     "la-cienaga-2001"
@@ -5067,7 +5104,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "un-cuento-chino-2011"
   ],
   "nacha-guevara": [
-    "cruzadas-2011"
+    "cruzadas-2011",
+    "el-lado-oscuro-del-corazon-1992"
   ],
   "nahuel-perez-biscayart": [
     "el-jockey-2024",
@@ -5079,6 +5117,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "j-edgar-2011",
     "el-umbral-2005",
     "21-gramos-2003",
+    "la-llamada-2002",
     "mulholland-drive-2001"
   ],
   "natalia-meta": [
@@ -5259,6 +5298,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-aura-2005"
   ],
   "pablo-echarri": [
+    "el-metodo-2005",
     "plata-quemada-2000"
   ],
   "pablo-giorgelli": [
@@ -5269,6 +5309,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "pablo-rago": [
     "el-robo-del-siglo-2020",
+    "metegol-2013",
     "el-secreto-de-sus-ojos-2009"
   ],
   "pablo-razuk": [
@@ -5398,9 +5439,12 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "amarga-navidad-2026",
     "la-habitacion-de-al-lado-2024",
     "madres-paralelas-2021",
+    "dolor-y-gloria-2019",
     "la-piel-que-habito-2011",
     "volver-2006",
-    "todo-sobre-mi-madre-1999"
+    "hable-con-ella-2002",
+    "todo-sobre-mi-madre-1999",
+    "mujeres-al-borde-de-un-ataque-de-nervios-1988"
   ],
   "pedro-pascal": [
     "behemoth-una-vida-en-piezas-2026",
@@ -5415,6 +5459,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-invitacion-2026",
     "competencia-oficial-2021",
     "madres-paralelas-2021",
+    "dolor-y-gloria-2019",
     "to-rome-with-love-2012",
     "pirates-of-the-caribbean-on-stranger-tides-2011",
     "nine-2009",
@@ -5423,7 +5468,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "espiritus-ocultos-2003",
     "vanilla-sky-2001",
     "todos-los-bellos-caballos-2000",
-    "todo-sobre-mi-madre-1999"
+    "todo-sobre-mi-madre-1999",
+    "abre-los-ojos-1997"
   ],
   "pepe-soriano": [
     "funes-un-gran-amor-1993",
@@ -5637,6 +5683,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "un-cuento-chino-2011",
     "carancho-2010",
     "el-secreto-de-sus-ojos-2009",
+    "xxy-2007",
     "el-aura-2005",
     "luna-de-avellaneda-2004",
     "kamchatka-2002",
@@ -5870,6 +5917,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "la-muerte-le-sienta-bien-1992",
     "back-to-the-future-part-iii-1990",
     "back-to-the-future-part-ii-1989",
+    "quien-engano-a-roger-rabbit-1988",
     "back-to-the-future-1985"
   ],
   "robin-williams": [
@@ -6176,6 +6224,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-prestige-2006",
     "scoop-2006",
     "match-point-2005",
+    "perdidos-en-tokio-2003",
     "ghost-world-2001"
   ],
   "sean-astin": [
@@ -6645,6 +6694,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "magnolia-1999",
     "ojos-bien-cerrados-1999",
     "mission-impossible-1996",
+    "entrevista-con-el-vampiro-1994",
     "algunos-hombres-buenos-1992",
     "dias-de-trueno-1990",
     "rain-man-1988",
@@ -6796,6 +6846,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "top-gun-pasion-y-gloria-1986"
   ],
   "valeria-bertuccelli": [
+    "xxy-2007",
     "silvia-prieto-1999"
   ],
   "valeria-lois": [

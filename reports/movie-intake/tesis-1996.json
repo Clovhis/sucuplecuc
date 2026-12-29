@@ -1,0 +1,190 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tesis-1996",
+	"title": "Tesis",
+	"year": 1996,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/9299/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/tesis",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Alejandro Amenabar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19840",
+					"fact": "Alejandro Amenábar figura en Tesis (1996) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0024622/",
+					"fact": "El perfil de Alejandro Amenábar en TMDB (19840) enlaza el identificador IMDb nm0024622."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas_2025_-Alejandro_Amen%C3%A1bar_(cropped).jpg?width=960",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ana Torrent",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24976",
+					"fact": "Ana Torrent figura en Tesis (1996) como Ángela."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0868479/",
+					"fact": "El perfil de Ana Torrent en TMDB (24976) enlaza el identificador IMDb nm0868479."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202024%20-%20Ana%20Torrent.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Fele Martínez",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1602",
+					"fact": "Fele Martínez figura en Tesis (1996) como Chema."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0555093/",
+					"fact": "El perfil de Fele Martínez en TMDB (1602) enlaza el identificador IMDb nm0555093."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pqMnhHR6q2ipZVI0TwPZjjDo056.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eduardo Noriega",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17093",
+					"fact": "Eduardo Noriega figura en Tesis (1996) como Bosco."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0635330/",
+					"fact": "El perfil de Eduardo Noriega en TMDB (17093) enlaza el identificador IMDb nm0635330."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Xabier Elorriaga",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/30357",
+					"fact": "Xabier Elorriaga figura en Tesis (1996) como Castro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0255544/",
+					"fact": "El perfil de Xabier Elorriaga en TMDB (30357) enlaza el identificador IMDb nm0255544."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rPxfRfhEanQh74uSnYeijlRezPf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Miguel Picazo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37842",
+					"fact": "Miguel Picazo figura en Tesis (1996) como Figueroa."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0681467/",
+					"fact": "El perfil de Miguel Picazo en TMDB (37842) enlaza el identificador IMDb nm0681467."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3cnMncz91UyL8wvLenVQpIeRgMM.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosa Campillo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1385897",
+					"fact": "Rosa Campillo figura en Tesis (1996) como Yolanda."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0133029/",
+					"fact": "El perfil de Rosa Campillo en TMDB (1385897) enlaza el identificador IMDb nm0133029."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/txOhqvmUVHjgQ2daUVPwKurhRBW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nieves Herranz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/9299/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Sena interviene como hermana de Ángela en la casa. La selección sigue a quienes participan de la investigación y a la víctima."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Sena interviene como hermana de Ángela en la casa. La selección sigue a quienes participan de la investigación y a la víctima.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Nieves Herranz",
+				"role": "performer"
+			}
+		]
+	}
+}

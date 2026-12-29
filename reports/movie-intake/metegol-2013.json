@@ -1,0 +1,288 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "metegol-2013",
+	"title": "Metegol",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/153158/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/metegol",
+			"kind": "JustWatch, créditos por identificador TMDB 153158 e IMDb tt1634003",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/underdogs_2013",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Juan José Campanella",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84714",
+					"fact": "Juan José Campanella tiene crédito en Metegol (2013) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002728/",
+					"fact": "La ficha TMDB de Juan José Campanella (84714) vincula su filmografía con IMDb nm0002728."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Jos%C3%A9%20Camapanella%202019.jpg?width=480",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Masajnik",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1182534",
+					"fact": "David Masajnik tiene crédito en Metegol (2013) por el papel de Amadeo (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0556038/",
+					"fact": "La ficha TMDB de David Masajnik (1182534) vincula su filmografía con IMDb nm0556038."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4wG2ww0SlWBzhEfTe4kVElnKuSO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Juan José Campanella",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84714",
+					"fact": "Juan José Campanella tiene crédito en Metegol (2013) por el papel de Armando / Eusebio / Lechuga / Clark (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002728/",
+					"fact": "La ficha TMDB de Juan José Campanella (84714) vincula su filmografía con IMDb nm0002728."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Jos%C3%A9%20Camapanella%202019.jpg?width=480",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Diego Ramos",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1182533",
+					"fact": "Diego Ramos tiene crédito en Metegol (2013) por el papel de Grosso (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0708599/",
+					"fact": "La ficha TMDB de Diego Ramos (1182533) vincula su filmografía con IMDb nm0708599."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/kcbluHyiJijbVZuyrxcRwZzGe8e.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pablo Rago",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/93648",
+					"fact": "Pablo Rago tiene crédito en Metegol (2013) por el papel de Capi (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0706567/",
+					"fact": "La ficha TMDB de Pablo Rago (93648) vincula su filmografía con IMDb nm0706567."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cHzWuAHTi9di6s0BF5x6gOhxJ1g.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gabriel Almirón",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1182539",
+					"fact": "Gabriel Almirón tiene crédito en Metegol (2013) por el papel de Malparitti II (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0021938/",
+					"fact": "La ficha TMDB de Gabriel Almirón (1182539) vincula su filmografía con IMDb nm0021938."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xA66amTJvuLpaAjfPUsxv35vorn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Axel Kuschevatzky",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/938781",
+					"fact": "Axel Kuschevatzky tiene crédito en Metegol (2013) por el papel de Intendente (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1098024/",
+					"fact": "La ficha TMDB de Axel Kuschevatzky (938781) vincula su filmografía con IMDb nm1098024."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1JTLhOFZKvgcVe4Irt81xw2RsO4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lucía Maciel",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1182535",
+					"fact": "Lucía Maciel tiene crédito en Metegol (2013) por el papel de Laura (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1601387/",
+					"fact": "La ficha TMDB de Lucía Maciel (1182535) vincula su filmografía con IMDb nm1601387."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/soEZiybfaPNN24fTLMfu2ksAZw7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Marcos Mundstock",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/100138",
+					"fact": "Marcos Mundstock tiene crédito en Metegol (2013) por el papel de Ermitaño (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0612755/",
+					"fact": "La ficha TMDB de Marcos Mundstock (100138) vincula su filmografía con IMDb nm0612755."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rv7dTsnM92MYH0RPzhWd8zBRKw8.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Fabián Gianola",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1182538",
+					"fact": "Fabián Gianola tiene crédito en Metegol (2013) por el papel de Beto (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0316338/",
+					"fact": "La ficha TMDB de Fabián Gianola (1182538) vincula su filmografía con IMDb nm0316338."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/a1PiH8uBw0lDWeiugbAFDvDipjV.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Horacio Fontova",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1020145",
+					"fact": "Horacio Fontova tiene crédito en Metegol (2013) por el papel de Loco (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0285113/",
+					"fact": "La ficha TMDB de Horacio Fontova (1020145) vincula su filmografía con IMDb nm0285113."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dQezLI7HXJOlhzW4dWM7Qo4ZTal.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mariana Otero",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La voz del Grosso de chico sólo interviene en la rivalidad inicial. Se incluye a Diego Ramos como el futbolista adulto."
+		},
+		{
+			"name": "Diego Mesaglío",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El Central Liso es una de las voces de conjunto, detrás de los jugadores que encabezan el rescate."
+		},
+		{
+			"name": "Miguel Ángel Rodríguez",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153158/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El Capitán Liso integra el segundo equipo de la mesa. El foco del reparto se mantiene en Amadeo, Laura, el Grosso y los muñecos protagonistas."
+		}
+	]
+}

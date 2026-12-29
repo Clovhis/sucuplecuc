@@ -1,0 +1,195 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-lado-oscuro-del-corazon-1992",
+	"title": "El lado oscuro del corazón",
+	"year": 1992,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/74938/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://apis.justwatch.com/graphql",
+			"kind": "JustWatch, créditos por identificador TMDB 74938 e IMDb tt0104662",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/the_dark_side_of_the_heart",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Eliseo Subiela",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/81116",
+					"fact": "Eliseo Subiela tiene crédito en El lado oscuro del corazón (1992) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0836949/",
+					"fact": "La ficha TMDB de Eliseo Subiela (81116) vincula su filmografía con IMDb nm0836949."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yozVi3JYuQrPhLyi7CVG1KmkSLk.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Darío Grandinetti",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3618",
+					"fact": "Darío Grandinetti tiene crédito en El lado oscuro del corazón (1992) por el papel de Oliverio."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0334882/",
+					"fact": "La ficha TMDB de Darío Grandinetti (3618) vincula su filmografía con IMDb nm0334882."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/l1Gw8OLzw7FehGeQK7pZ5wJOIgF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sandra Ballesteros",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/536853",
+					"fact": "Sandra Ballesteros tiene crédito en El lado oscuro del corazón (1992) por el papel de Ana."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0050807/",
+					"fact": "La ficha TMDB de Sandra Ballesteros (536853) vincula su filmografía con IMDb nm0050807."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xMwEDNVzcAZb3WmhHP7SgYdU0ql.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nacha Guevara",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/262525",
+					"fact": "Nacha Guevara tiene crédito en El lado oscuro del corazón (1992) por el papel de Death."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0346485/",
+					"fact": "IMDb identifica a Nacha Guevara con The Dark Side of the Heart (1992), el título internacional de esta película."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nacha%20Guevara%20por%20Foto%20Estudio%20Luisita.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "André Melançon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/116938",
+					"fact": "André Melançon tiene crédito en El lado oscuro del corazón (1992) por el papel de Erik."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0577396/",
+					"fact": "La ficha TMDB de André Melançon (116938) vincula su filmografía con IMDb nm0577396."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hzn3KxT3aK1xKXMpCf7LtFI7MeN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jean Pierre Reguerraz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/122698",
+					"fact": "Jean Pierre Reguerraz tiene crédito en El lado oscuro del corazón (1992) por el papel de Gustavo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0716755/",
+					"fact": "La ficha TMDB de Jean Pierre Reguerraz (122698) vincula su filmografía con IMDb nm0716755."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/v8msXaHmvXBkwTiTeNd6F8NXWH.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mónica Galán",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/267827",
+					"fact": "Mónica Galán tiene crédito en El lado oscuro del corazón (1992) por el papel de Ex-wife."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0303577/",
+					"fact": "La ficha TMDB de Mónica Galán (267827) vincula su filmografía con IMDb nm0303577."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rMkdB669zGSGJAsdNeBWu6atTDO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Inés Vernengo",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El encuentro con la mujer ciega es episódico dentro de la búsqueda de Oliverio."
+		},
+		{
+			"name": "Mario Benedetti",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/74938/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Benedetti aparece como marinero en el cabaret, una participación especial de una sola escena."
+		}
+	]
+}

@@ -120,6 +120,33 @@ test('un título conocido no coincide por accidente con otra palabra o una etiqu
 	assert.deepEqual([...engine.search('Alien en Netflix').ranks.keys()], []);
 });
 
+test('una palabra de título tiene prioridad sobre correcciones, apellidos y personajes', async () => {
+	const search = await createMovieSearch([
+		movie('viaje', 'El hobbit: Un viaje inesperado', 2012, 'Peter Jackson', 'Martin Freeman', ['aventura'], ['prime video'], 8),
+		movie('smaug', 'La desolación de Smaug', 2013, 'Peter Jackson', 'Martin Freeman', ['aventura'], ['prime video'], 8, { normalizedOriginalTitle: 'the hobbit: the desolation of smaug' }),
+		movie('crimen', 'Crimen perfecto', 2007, 'Gregory Hoblit', 'Anthony Hopkins', ['thriller'], ['netflix'], 7),
+		movie('piedra', 'La piedra filosofal', 2001, 'Chris Columbus', 'Daniel Radcliffe', ['aventura'], [], 8, { searchAliases: 'harry potter y la piedra filosofal' }),
+		movie('actor', 'Otra historia', 2003, '', 'Ryan Potter', ['drama'], [], 7),
+		movie('robot', 'Un robot perdido', 2019, '', '', ['drama'], [], 8),
+		movie('personaje', 'Otra misión', 2018, '', '', ['drama'], [], 7, { searchCharacters: [{ character: 'Robot', actor: 'Ada Ruiz' }] }),
+		movie('spider', 'Spider-Man: De regreso a casa', 2017, '', '', ['accion'], [], 7),
+	]);
+	const ranked = (query) => [...search.search(query).ranks].sort((a, b) => a[1] - b[1]).map(([slug]) => slug);
+	for (const query of ['hobbit', 'El Hobbit', 'la trilogía del hobbit', 'pelis del hobbit en Prime', '"hobbit"']) {
+		assert.deepEqual(ranked(query).sort(), ['smaug', 'viaje'], query);
+		assert.doesNotMatch(search.search(query).explanation, /aproximada/);
+	}
+	assert.deepEqual(ranked('hobbit 2013'), ['smaug']);
+	assert.deepEqual(ranked('hobbit en Netflix'), []);
+	assert.deepEqual(ranked('hobit').slice(0, 2).sort(), ['smaug', 'viaje']);
+	assert.deepEqual(ranked('director Hoblit'), ['crimen']);
+	assert.deepEqual(ranked('Potter'), ['piedra', 'actor']);
+	assert.deepEqual(ranked('actor Potter'), ['actor']);
+	assert.deepEqual(ranked('robot').sort(), ['personaje', 'robot']);
+	assert.deepEqual(ranked('robot perdido'), ['robot']);
+	assert.deepEqual(ranked('spiderman'), ['spider']);
+});
+
 test('decodifica sin perder campos y rechaza formatos o referencias inválidas', async () => {
 	const source = [{ ...records[0], searchCharacters: [], normalizedMeta: '1980 · terror · hbo max jack nicholson', releaseTimestamp: 0, recentPremiere: false, url: '/peliculas/shining/', posterUrl: '/assets/posters/1980/shining.webp', meta: '1980 · Terror · HBO Max', cast: 'Jack Nicholson', card: { verdictLabel: 'Obra maestra', verdictClass: 'badge--recomendada', genreLabels: ['Terror'], audienceRating: '+16', cult: true, platformLabels: ['HBO Max'] } }];
 	assert.deepEqual(decodeHomeSearchIndex(encodeHomeSearchIndex(source)), source);

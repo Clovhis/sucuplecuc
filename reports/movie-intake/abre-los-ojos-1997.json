@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "abre-los-ojos-1997",
+	"title": "Abre los ojos",
+	"year": 1997,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1902/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/abre-los-ojos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Alejandro Amenabar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19840",
+					"fact": "Alejandro Amenábar figura en Abre los ojos (1997) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0024622/",
+					"fact": "El perfil de Alejandro Amenábar en TMDB (19840) enlaza el identificador IMDb nm0024622."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas_2025_-Alejandro_Amen%C3%A1bar_(cropped).jpg?width=960",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eduardo Noriega",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17093",
+					"fact": "Eduardo Noriega figura en Abre los ojos (1997) como César."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0635330/",
+					"fact": "El perfil de Eduardo Noriega en TMDB (17093) enlaza el identificador IMDb nm0635330."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Penélope Cruz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/955",
+					"fact": "Penélope Cruz figura en Abre los ojos (1997) como Sofía."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004851/",
+					"fact": "El perfil de Penélope Cruz en TMDB (955) enlaza el identificador IMDb nm0004851."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202024%20-%20Pen%C3%A9lope%20Cruz-2%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chete Lera",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19849",
+					"fact": "Chete Lera figura en Abre los ojos (1997) como Antonio."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0503443/",
+					"fact": "El perfil de Chete Lera en TMDB (19849) enlaza el identificador IMDb nm0503443."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zXYXiFDqKedLMYJyyTk8YWhp8pj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Fele Martínez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1602",
+					"fact": "Fele Martínez figura en Abre los ojos (1997) como Pelayo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0555093/",
+					"fact": "El perfil de Fele Martínez en TMDB (1602) enlaza el identificador IMDb nm0555093."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pqMnhHR6q2ipZVI0TwPZjjDo056.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Najwa Nimri",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16442",
+					"fact": "Najwa Nimri figura en Abre los ojos (1997) como Nuria."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0632385/",
+					"fact": "El perfil de Najwa Nimri en TMDB (16442) enlaza el identificador IMDb nm0632385."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vs4OFxsN3s1dPacyp19JKRkJlb9.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gérard Barray",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1902/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24404",
+					"fact": "Gérard Barray figura en Abre los ojos (1997) como Duvernois."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0056768/",
+					"fact": "El perfil de Gérard Barray en TMDB (24404) enlaza el identificador IMDb nm0056768."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mkdYGZprcyfiWxZniSYCcRwh4iu.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

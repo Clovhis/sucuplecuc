@@ -1,0 +1,300 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "grease-el-compadrito-1978",
+	"title": "Grease: El compadrito",
+	"year": 1978,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/621/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/grease",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Randal Kleiser",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8876",
+					"fact": "Randal Kleiser figura en Grease (1978) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0459170/",
+					"fact": "El perfil de Randal Kleiser en TMDB (8876) enlaza el identificador IMDb nm0459170."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Randal Kleiser."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/t0HFkRWh3K06XhyTuJTvsVAd0Hh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Olivia Newton-John",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8892",
+					"fact": "Olivia Newton-John figura en Grease (1978) como Sandy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000556/",
+					"fact": "El perfil de Olivia Newton-John en TMDB (8892) enlaza el identificador IMDb nm0000556."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Olivia Newton-John."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pPgHm4ToBirjWcuOTrEMxS82stP.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Travolta",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8891",
+					"fact": "John Travolta figura en Grease (1978) como Danny."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000237/",
+					"fact": "El perfil de John Travolta en TMDB (8891) enlaza el identificador IMDb nm0000237."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a John Travolta."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Travolta%2C%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stockard Channing",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8893",
+					"fact": "Stockard Channing figura en Grease (1978) como Rizzo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000330/",
+					"fact": "El perfil de Stockard Channing en TMDB (8893) enlaza el identificador IMDb nm0000330."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Stockard Channing."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockard%20Channing%201984%20crop.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jeff Conaway",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8894",
+					"fact": "Jeff Conaway figura en Grease (1978) como Kenickie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001063/",
+					"fact": "El perfil de Jeff Conaway en TMDB (8894) enlaza el identificador IMDb nm0001063."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Jeff Conaway."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wsgupkvJSLM1bOCOXGRtgyPtgAh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Barry Pearl",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8896",
+					"fact": "Barry Pearl figura en Grease (1978) como Doody."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0669046/",
+					"fact": "El perfil de Barry Pearl en TMDB (8896) enlaza el identificador IMDb nm0669046."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Barry Pearl."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/u8jLHqSn55zEMuNMIhgaQZr0UGN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Tucci",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8897",
+					"fact": "Michael Tucci figura en Grease (1978) como Sonny."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0875700/",
+					"fact": "El perfil de Michael Tucci en TMDB (8897) enlaza el identificador IMDb nm0875700."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Michael Tucci."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/crY7rHbFQpPVKHG4YA7ZXVvu2GZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kelly Ward",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8898",
+					"fact": "Kelly Ward figura en Grease (1978) como Putzie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0911660/",
+					"fact": "El perfil de Kelly Ward en TMDB (8898) enlaza el identificador IMDb nm0911660."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Kelly Ward."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7vrZcP2J3Y72F0qMhGtghuIKOkF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Didi Conn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8895",
+					"fact": "Didi Conn figura en Grease (1978) como Frenchy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0174883/",
+					"fact": "El perfil de Didi Conn en TMDB (8895) enlaza el identificador IMDb nm0174883."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Didi Conn."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/t4spvDpnHDN0R4VEaboqNiGZrEp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jamie Donnelly",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8899",
+					"fact": "Jamie Donnelly figura en Grease (1978) como Jan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0232721/",
+					"fact": "El perfil de Jamie Donnelly en TMDB (8899) enlaza el identificador IMDb nm0232721."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Jamie Donnelly."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3KS1DZLrijACWfs3QNRJwQWaRE3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dinah Manoff",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/621/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8900",
+					"fact": "Dinah Manoff figura en Grease (1978) como Marty."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001503/",
+					"fact": "El perfil de Dinah Manoff en TMDB (8900) enlaza el identificador IMDb nm0001503."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/grease",
+					"fact": "El listado de créditos de JustWatch para tt0077631 incluye a Dinah Manoff."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cisJ5KGz2CCHvZBMJ3aGySaa707.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

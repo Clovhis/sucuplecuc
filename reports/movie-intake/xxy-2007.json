@@ -1,0 +1,195 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "xxy-2007",
+	"title": "XXY",
+	"year": 2007,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/11148/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://apis.justwatch.com/graphql",
+			"kind": "JustWatch, créditos por identificador TMDB 11148 e IMDb tt0995829",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/xxy",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Lucía Puenzo",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/69309",
+					"fact": "Lucía Puenzo tiene crédito en XXY (2007) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0699932/",
+					"fact": "La ficha TMDB de Lucía Puenzo (69309) vincula su filmografía con IMDb nm0699932."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luc%C3%ADa.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Inés Efrón",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27058",
+					"fact": "Inés Efrón tiene crédito en XXY (2007) por el papel de Alex."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2073156/",
+					"fact": "La ficha TMDB de Inés Efrón (27058) vincula su filmografía con IMDb nm2073156."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/In%C3%A9s%20Efron%20em%20Cannes%202007.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Martín Piroyansky",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/69314",
+					"fact": "Martín Piroyansky tiene crédito en XXY (2007) por el papel de Álvaro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0685289/",
+					"fact": "La ficha TMDB de Martín Piroyansky (69314) vincula su filmografía con IMDb nm0685289."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/Zsanxa23zaoDu1FlcjTaB21o49.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ricardo Darín",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/69310",
+					"fact": "Ricardo Darín tiene crédito en XXY (2007) por el papel de Kraken."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0201857/",
+					"fact": "La ficha TMDB de Ricardo Darín (69310) vincula su filmografía con IMDb nm0201857."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alejandra%20Dar%C3%ADn%20y%20Ricardo%20Dar%C3%ADn%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Valeria Bertuccelli",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/69311",
+					"fact": "Valeria Bertuccelli tiene crédito en XXY (2007) por el papel de Suli."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0078452/",
+					"fact": "La ficha TMDB de Valeria Bertuccelli (69311) vincula su filmografía con IMDb nm0078452."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Valeria%20Bertuccelli-1%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Germán Palacios",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/69313",
+					"fact": "Germán Palacios tiene crédito en XXY (2007) por el papel de Ramiro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0657241/",
+					"fact": "La ficha TMDB de Germán Palacios (69313) vincula su filmografía con IMDb nm0657241."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4l2LkBDGmkH0Cf0e545TMzYzznY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carolina Peleritti",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1061660",
+					"fact": "Carolina Peleritti tiene crédito en XXY (2007) por el papel de Erika."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0671072/",
+					"fact": "La biografía de Carolina Pelleritti en IMDb confirma XXY y ¿Quién dice que es fácil?, ambas en su filmografía TMDB."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mXmkEe3e6rcAYnwjQexg8S9eTW8.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Guillermo Angelelli",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El rol de Juan queda fuera del núcleo de las dos familias que conviven en la costa."
+		},
+		{
+			"name": "César Troncoso",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/11148/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Washington tiene una intervención puntual respecto de la relación entre Alex y los adultos."
+		}
+	]
+}

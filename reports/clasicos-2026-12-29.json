@@ -1,0 +1,2517 @@
+[
+  {
+    "slug": "xxy-2007",
+    "title": "XXY",
+    "originalTitle": "XXY",
+    "year": 2007,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/xxy-2007.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/11148",
+    "imdb": "tt0995829",
+    "country": "AR, ES, FR",
+    "releaseDate": "2007-06-14",
+    "releaseSource": "https://www.themoviedb.org/movie/11148",
+    "audienceRating": "+16",
+    "ratingSource": "JustWatch AR 16",
+    "category": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "focus": "La autonomía de Alex y las tensiones con los padres sostienen el drama familiar.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/11148",
+      "https://www.rottentomatoes.com/m/xxy"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/wREgo3KR1wW6s0MxhsJO7AnKVOj.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1333,
+        2000
+      ],
+      "local": "assets/posters/2007/xxy-2007.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=cWcyZDMm1rE",
+    "video": "XXY (2007) | Trailer | Ricardo Darín | Valeria Bertuccelli | Germán Palacios",
+    "channel": "Film Movement",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/xxy-2007.json",
+    "castCharacters": 6,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Guillermo Angelelli",
+        "omissionReason": "El rol de Juan queda fuera del núcleo de las dos familias que conviven en la costa."
+      },
+      {
+        "name": "César Troncoso",
+        "omissionReason": "Washington tiene una intervención puntual respecto de la relación entre Alex y los adultos."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/buscar?q=XXY",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0995829",
+        "tmdbId": "11148"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/xxy",
+      "score": 80,
+      "count": "5,000+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 8,
+    "cinepostaScore": 8,
+    "confidence": "Muestra pública de 5,000+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Se conserva el resultado redondeado de dividir el porcentaje por 10.",
+    "awardsEvidence": [
+      "https://www.moreliafilmfest.com/gana-xxy-el-gran-premio-de-la-sic-25-05-07"
+    ],
+    "conversion": "round(80 / 10) = 8",
+    "genreSource": "https://www.themoviedb.org/movie/11148",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2007/xxy-2007.webp",
+    "optionalGaps": {
+      "Martín Piroyansky": [
+        "nationalityPrimary"
+      ],
+      "Germán Palacios": [
+        "nationalityPrimary"
+      ],
+      "Carolina Peleritti": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "metegol-2013",
+    "title": "Metegol",
+    "originalTitle": "Metegol",
+    "year": 2013,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/metegol-2013.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/153158",
+    "imdb": "tt1634003",
+    "country": "AR, ES",
+    "releaseDate": "2013-07-18",
+    "releaseSource": "https://www.themoviedb.org/movie/153158",
+    "audienceRating": "ATP",
+    "ratingSource": "JustWatch AR U",
+    "category": "Animacion",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Aventura",
+      "Deporte",
+      "Familia"
+    ],
+    "focus": "La aventura deportiva de los jugadores de metegol animados apunta al público familiar.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/153158",
+      "https://www.rottentomatoes.com/m/underdogs_2013"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": null,
+    "poster": "https://image.tmdb.org/t/p/original/lypC1Hi5H6jNCidQU5NG5bE7jrT.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        839,
+        1236
+      ],
+      "local": "assets/posters/2013/metegol-2013.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=A1rBLosVvGY",
+    "video": "Metegol (FULL TRAILER) - La nueva película de Campanella",
+    "channel": "Telefe",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/metegol-2013.json",
+    "castCharacters": 10,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Mariana Otero",
+        "omissionReason": "La voz del Grosso de chico sólo interviene en la rivalidad inicial. Se incluye a Diego Ramos como el futbolista adulto."
+      },
+      {
+        "name": "Diego Mesaglío",
+        "omissionReason": "El Central Liso es una de las voces de conjunto, detrás de los jugadores que encabezan el rescate."
+      },
+      {
+        "name": "Miguel Ángel Rodríguez",
+        "omissionReason": "El Capitán Liso integra el segundo equipo de la mesa. El foco del reparto se mantiene en Amadeo, Laura, el Grosso y los muñecos protagonistas."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/metegol",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt1634003",
+        "tmdbId": "153158"
+      }
+    },
+    "offers": [
+      "RENT MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Apple TV"
+    ],
+    "platformNote": "Apple TV Store Argentina. Alquiler o compra, no incluido en la suscripción. https://tv.apple.com/ar/movie/metegol/umc.cmc.gxou4rtg49pv2pohcqc4m0g0",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/underdogs_2013",
+      "score": 57,
+      "count": "500+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 6,
+    "cinepostaScore": 6,
+    "confidence": "Muestra pública de 500+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Se conserva el resultado redondeado de dividir el porcentaje por 10.",
+    "scoreMatch": "RT identifica la película de Campanella de 2013 con su título internacional Underdogs y el montaje para EE. UU. La ficha guarda duración y voces originales.",
+    "awardsEvidence": [],
+    "conversion": "round(57 / 10) = 6",
+    "genreSource": "https://www.themoviedb.org/movie/153158",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2013/metegol-2013.webp",
+    "optionalGaps": {
+      "David Masajnik": [
+        "birthDate",
+        "nationalityPrimary"
+      ],
+      "Diego Ramos": [
+        "nationalityPrimary"
+      ],
+      "Gabriel Almirón": [
+        "nationalityPrimary"
+      ],
+      "Axel Kuschevatzky": [
+        "nationalityPrimary"
+      ],
+      "Lucía Maciel": [
+        "nationalityPrimary"
+      ],
+      "Marcos Mundstock": [
+        "nationalityPrimary"
+      ],
+      "Fabián Gianola": [
+        "nationalityPrimary"
+      ],
+      "Horacio Fontova": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "diarios-de-motocicleta-2004",
+    "title": "Diarios de motocicleta",
+    "originalTitle": "Diarios de motocicleta",
+    "year": 2004,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/diarios-de-motocicleta-2004.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/1653",
+    "imdb": "tt0318462",
+    "country": "AR, FR, GB, US",
+    "releaseDate": "2004-07-29",
+    "releaseSource": "https://cinenacional.com/pelicula/diarios-de-motocicleta",
+    "audienceRating": "ATP",
+    "ratingSource": "JustWatch AR Atp",
+    "category": "Drama",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Biografía"
+    ],
+    "focus": "El viaje por Sudamérica funciona como aprendizaje del joven Guevara. El tema de Drexler no convierte el relato en un musical.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/1653",
+      "https://www.rottentomatoes.com/m/the_motorcycle_diaries"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/pkzizFMnwHks1yp7YrQhcZKwFk8.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1707,
+        2560
+      ],
+      "local": "assets/posters/2004/diarios-de-motocicleta-2004.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=Ygn1lNk_oTg",
+    "video": "DIARIOS DE MOTOCICLETA - Tráiler Español",
+    "channel": "Vértigo Films",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/diarios-de-motocicleta-2004.json",
+    "castCharacters": 7,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Lucas Oro",
+        "omissionReason": "Roberto participa en el entorno familiar de partida, representado por quienes encarnan a los padres de Ernesto."
+      },
+      {
+        "name": "Marina Glezer",
+        "omissionReason": "Celita interviene en el breve tramo familiar porteño previo al viaje."
+      },
+      {
+        "name": "Sofia Bertolotto",
+        "omissionReason": "Ana María es parte del grupo de hermanos de Ernesto, acotado al segmento familiar."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/diarios-de-motocicleta",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0318462",
+        "tmdbId": "1653"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/the_motorcycle_diaries",
+      "score": 92,
+      "count": "50,000+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "Muestra pública de 50,000+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Tope editorial 8. El contrapunto entre Granado y Guevara sostiene el viaje, pero la anticipación de la figura histórica simplifica el aprendizaje de Ernesto.",
+    "awardsEvidence": [
+      "https://www.oscars.org/oscars/ceremonies/2005",
+      "https://ipsnoticias.net/2005/02/cine-america-latina-primer-oscar-a-una-cancion-en-espanol/",
+      "https://www.festival-cannes.com/retrospective/2004/palmares/"
+    ],
+    "conversion": "round(92 / 10) = 9",
+    "genreSource": "https://www.themoviedb.org/movie/1653",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2004/diarios-de-motocicleta-2004.webp",
+    "optionalGaps": {
+      "Rodrigo de la Serna": [
+        "nationalityPrimary"
+      ],
+      "Mía Maestro": [
+        "nationalityPrimary"
+      ],
+      "Gustavo Bueno": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "el-lado-oscuro-del-corazon-1992",
+    "title": "El lado oscuro del corazón",
+    "originalTitle": "El lado oscuro del corazón",
+    "year": 1992,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/el-lado-oscuro-del-corazon-1992.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/74938",
+    "imdb": "tt0104662",
+    "country": "AR, CA",
+    "releaseDate": "1992-05-21",
+    "releaseSource": "https://www.themoviedb.org/movie/74938",
+    "audienceRating": "+16",
+    "ratingSource": "JustWatch AR 16",
+    "category": "Romance",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Fantasía",
+      "Comedia"
+    ],
+    "focus": "La fascinación de Oliverio por Ana organiza las fantasías y los cruces con la Muerte. Hay poesía recitada y escenas de cabaret.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/74938",
+      "https://www.rottentomatoes.com/m/the_dark_side_of_the_heart"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/yU95reztz6Shp787xZVmRVl1JyO.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1067,
+        1600
+      ],
+      "local": "assets/posters/1992/el-lado-oscuro-del-corazon-1992.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=GicyjiDOQKI",
+    "video": "El lado oscuro del corazon Trailer",
+    "channel": "Festival Internacional de Cine de Viña del Mar - FICVIÑA",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/el-lado-oscuro-del-corazon-1992.json",
+    "castCharacters": 6,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Inés Vernengo",
+        "omissionReason": "El encuentro con la mujer ciega es episódico dentro de la búsqueda de Oliverio."
+      },
+      {
+        "name": "Mario Benedetti",
+        "omissionReason": "Benedetti aparece como marinero en el cabaret, una participación especial de una sola escena."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/buscar?q=El%20lado%20oscuro%20del%20coraz%C3%B3n",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0104662",
+        "tmdbId": "74938"
+      }
+    },
+    "offers": [
+      "FLATRATE MovistarTV"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "JustWatch AR informa MovistarTV por suscripción. No hay etiqueta específica en CinePosta.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/the_dark_side_of_the_heart",
+      "score": 95,
+      "count": "2,500+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 10,
+    "cinepostaScore": 8,
+    "confidence": "Muestra pública de 2,500+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Tope editorial 8. La literalidad fantástica de los versos dejó imágenes reconocibles. Las reiteraciones de la fantasía de Oliverio y la desigual autonomía de las mujeres limitan el conjunto.",
+    "awardsEvidence": [],
+    "conversion": "round(95 / 10) = 10",
+    "genreSource": "https://www.themoviedb.org/movie/74938",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/1992/el-lado-oscuro-del-corazon-1992.webp",
+    "optionalGaps": {
+      "Eliseo Subiela": [
+        "nationalityPrimary"
+      ],
+      "Sandra Ballesteros": [
+        "nationalityPrimary"
+      ],
+      "André Melançon": [
+        "nationalityPrimary"
+      ],
+      "Jean Pierre Reguerraz": [
+        "nationalityPrimary"
+      ],
+      "Mónica Galán": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "martin-hache-1997",
+    "title": "Martín (Hache)",
+    "originalTitle": "Martín (Hache)",
+    "year": 1997,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/martin-hache-1997.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/43429",
+    "imdb": "tt0119626",
+    "country": "AR, ES",
+    "releaseDate": "1997-04-17",
+    "releaseSource": "https://cinenacional.com/pelicula/martin-hache",
+    "audienceRating": "+16",
+    "ratingSource": "JustWatch AR 16",
+    "category": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "focus": "La convivencia forzada en Madrid enfrenta a un padre con el hijo que apenas conoce.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/43429",
+      "https://www.rottentomatoes.com/m/martin_hache"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/2wnbPrkoYEZqcF6qYq2fbf9vhuU.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1192,
+        1600
+      ],
+      "local": "assets/posters/1997/martin-hache-1997.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=br5zK6srb2s",
+    "video": "\"Martín (Hache)\", de Adolfo Aristarain - Trailer",
+    "channel": "cinenacional",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/martin-hache-1997.json",
+    "castCharacters": 6,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "José María Sacristán",
+        "omissionReason": "Schauve integra el entorno periférico del grupo de Madrid, fuera del conflicto entre los cuatro protagonistas."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/martin-hache",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0119626",
+        "tmdbId": "43429"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/martin_hache",
+      "score": 92,
+      "count": "1,000+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "Muestra pública de 1,000+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Tope editorial 8. Luppi y Roth iluminan una fractura familiar con enorme eficacia. Los parlamentos autosuficientes quitan espacio a la mirada del hijo.",
+    "awardsEvidence": [],
+    "conversion": "round(92 / 10) = 9",
+    "genreSource": "https://www.themoviedb.org/movie/43429",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/1997/martin-hache-1997.webp",
+    "optionalGaps": {
+      "Eusebio Poncela": [
+        "nationalityPrimary"
+      ],
+      "Ana María Picchio": [
+        "nationalityPrimary"
+      ],
+      "Sancho Gracia": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "la-mujer-sin-cabeza-2008",
+    "title": "La mujer sin cabeza",
+    "originalTitle": "La mujer sin cabeza",
+    "year": 2008,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/la-mujer-sin-cabeza-2008.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/8898",
+    "imdb": "tt1221141",
+    "country": "AR, FR, IT, ES",
+    "releaseDate": "2008-08-21",
+    "releaseSource": "https://www.themoviedb.org/movie/8898",
+    "audienceRating": "+13",
+    "ratingSource": "JustWatch AR 13",
+    "category": "Drama",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "focus": "El misterio del golpe en la ruta sirve para explorar la culpa y la complicidad familiar. El año corresponde a la presentación en Cannes y al estreno, no al inicio de producción.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/8898",
+      "https://www.rottentomatoes.com/m/headless_woman",
+      "https://www.festival-cannes.com/en/f/la-mujer-sin-cabeza/"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/h2xAvBXT94gfpLI2eUoZtevWXoE.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1996,
+        3000
+      ],
+      "local": "assets/posters/2008/la-mujer-sin-cabeza-2008.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=YZuZ06rmdqI",
+    "video": "\"La mujer sin cabeza\", de Lucrecia Martel - Trailer",
+    "channel": "cinenacional",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/la-mujer-sin-cabeza-2008.json",
+    "castCharacters": 6,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Daniel Genoud",
+        "omissionReason": "Juan Manuel tiene una participación breve en el entorno de Verónica y no está entre los seis personajes priorizados para el núcleo de familia."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/buscar?q=La%20mujer%20sin%20cabeza",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt1221141",
+        "tmdbId": "8898"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/headless_woman",
+      "score": 55,
+      "count": "1,000+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 6,
+    "cinepostaScore": 6,
+    "confidence": "Muestra pública de 1,000+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Se conserva el resultado redondeado de dividir el porcentaje por 10.",
+    "scoreMatch": "RT muestra 2009 por el estreno estadounidense. Verificadas la identidad de Lucrecia Martel, Onetto y el resto del reparto. Cannes confirma 2008.",
+    "awardsEvidence": [],
+    "conversion": "round(55 / 10) = 6",
+    "genreSource": "https://www.themoviedb.org/movie/8898",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2008/la-mujer-sin-cabeza-2008.webp",
+    "optionalGaps": {
+      "María Onetto": [
+        "nationalityPrimary"
+      ],
+      "Claudia Cantero": [
+        "nationalityPrimary"
+      ],
+      "Guillermo Arengo": [
+        "nationalityPrimary"
+      ],
+      "María Vaner": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "el-metodo-2005",
+    "title": "El método",
+    "originalTitle": "El método",
+    "year": 2005,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/el-metodo-2005.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/21043",
+    "imdb": "tt0427582",
+    "country": "AR, IT, ES",
+    "releaseDate": "2006-03-16",
+    "releaseSource": "https://cinenacional.com/pelicula/el-metodo",
+    "audienceRating": "+13",
+    "ratingSource": "JustWatch AR 13",
+    "category": "Thriller",
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "focus": "El suspenso nace de las sucesivas eliminaciones de aspirantes al cargo y de la incertidumbre sobre quién controla la selección.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/21043",
+      "https://www.rottentomatoes.com/m/the_method_2005"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": null,
+    "poster": "https://image.tmdb.org/t/p/original/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1400,
+        2100
+      ],
+      "local": "assets/posters/2005/el-metodo-2005.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=fB-QcdI4ZnY",
+    "video": "EL MÉTODO — Trailer oficial | Una película de Marcelo Piñeyro (2005)",
+    "channel": "cinenacional",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/el-metodo-2005.json",
+    "castCharacters": 8,
+    "unresolved": 0,
+    "omitted": [],
+    "availability": "https://www.justwatch.com/ar/pelicula/el-metodo",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0427582",
+        "tmdbId": "21043"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/the_method_2005",
+      "score": 70,
+      "count": "10,000+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 7,
+    "cinepostaScore": 7,
+    "confidence": "Muestra pública de 10,000+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Se conserva el resultado redondeado de dividir el porcentaje por 10.",
+    "awardsEvidence": [],
+    "conversion": "round(70 / 10) = 7",
+    "genreSource": "https://www.themoviedb.org/movie/21043",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2005/el-metodo-2005.webp",
+    "optionalGaps": {
+      "Najwa Nimri": [
+        "nationalityPrimary"
+      ],
+      "Eduard Fernández": [
+        "nationalityPrimary"
+      ],
+      "Ernesto Alterio": [
+        "nationalityPrimary"
+      ],
+      "Natalia Verbeke": [
+        "nationalityPrimary"
+      ],
+      "Adriana Ozores": [
+        "nationalityPrimary"
+      ],
+      "Carmelo Gómez": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "lugares-comunes-2002",
+    "title": "Lugares comunes",
+    "originalTitle": "Lugares comunes",
+    "year": 2002,
+    "checkedOn": "2026-12-29",
+    "path": "src/data/movies/lugares-comunes-2002.json",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/32546",
+    "imdb": "tt0329330",
+    "country": "AR, ES",
+    "releaseDate": "2002-09-12",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/978-lugares-comunes/",
+    "audienceRating": "ATP",
+    "ratingSource": "JustWatch AR Atp",
+    "category": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "focus": "El retiro anticipado de Fernando pone en crisis los planes de una pareja de clase media.",
+    "genreEvidence": [
+      "https://www.themoviedb.org/movie/32546",
+      "https://www.rottentomatoes.com/m/lugares_comunes"
+    ],
+    "musical": false,
+    "war": false,
+    "meter": "Lagrimómetro",
+    "poster": "https://image.tmdb.org/t/p/original/twVLWw7okT2s6Wnn82Hsazl5EUa.jpg",
+    "posterTechnical": {
+      "http": 200,
+      "mime": "image/jpeg",
+      "size": [
+        1280,
+        1920
+      ],
+      "local": "assets/posters/2002/lugares-comunes-2002.webp",
+      "market": "Título argentino y diseño sin marcas agregadas ni banderas. Comparado con el arte TMDB del mismo ID."
+    },
+    "trailer": "https://www.youtube.com/watch?v=SMyPve0QSm8",
+    "video": "LUGARES COMUNES — Trailer oficial | Una película de Adolfo Aristarain (2002)",
+    "channel": "cinenacional",
+    "oembed": 200,
+    "creditReview": "reports/movie-intake/lugares-comunes-2002.json",
+    "castCharacters": 6,
+    "unresolved": 0,
+    "omitted": [
+      {
+        "name": "Osvaldo Santoro",
+        "omissionReason": "El director del colegio interviene en el marco laboral de Fernando al comienzo, fuera de la familia y el entorno de la mudanza."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/buscar?q=Lugares%20comunes",
+    "availabilityQuery": {
+      "url": "https://apis.justwatch.com/graphql",
+      "country": "AR",
+      "platform": "WEB",
+      "ids": {
+        "imdbId": "tt0329330",
+        "tmdbId": "32546"
+      }
+    },
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "platformNote": "Sin ofertas en la consulta AR por ID. No se afirma indisponibilidad total.",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/lugares_comunes",
+      "score": 89,
+      "count": "500+ Ratings"
+    },
+    "ratingType": "Rotten Tomatoes Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "Muestra pública de 500+ Ratings para la misma película, sin recorte por tamaño de muestra.",
+    "reason": "Tope editorial 8. La intimidad de Luppi y Sampietro es excepcional, aunque los discursos reiteran lo que la pareja ya expresa con sus actos.",
+    "awardsEvidence": [],
+    "conversion": "round(89 / 10) = 9",
+    "genreSource": "https://www.themoviedb.org/movie/32546",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "posterLocal": "assets/posters/2002/lugares-comunes-2002.webp",
+    "optionalGaps": {
+      "Mercedes Sampietro": [
+        "nationalityPrimary"
+      ],
+      "Carlos Santamaría": [
+        "nationalityPrimary"
+      ],
+      "Valentina Bassi": [
+        "nationalityPrimary"
+      ]
+    }
+  },
+  {
+    "slug": "hable-con-ella-2002",
+    "title": "Hable con ella",
+    "originalTitle": "Hable con ella",
+    "year": 2002,
+    "path": "src/data/movies/hable-con-ella-2002.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/64",
+    "imdb": "tt0287467",
+    "country": "ES",
+    "rating": "+16",
+    "category": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "focus": "Darío Grandinetti y Javier Cámara se hacen amigos entre visitas, guardias y confidencias en una clínica.",
+    "genreSource": "https://www.eldeseo.es/hable-con-ella/",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 2000,
+      "height": 3000,
+      "local": "assets/posters/2002/hable-con-ella-2002.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=zk_obe_xW0w",
+    "video": "Talk to Her | Hable con Ella (2002) Trailer | Directed by Pedro Almodóvar",
+    "channel": "avids | network",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "trailerSource": "Tráiler original conservado en canal de archivo audiovisual. No se acreditó un canal propio del estudio.",
+    "creditReview": "reports/movie-intake/hable-con-ella-2002.json",
+    "castCharacters": 6,
+    "omitted": [
+      {
+        "name": "Pina Bausch",
+        "omissionReason": "Pina Bausch participa en la función de danza que enmarca el relato."
+      },
+      {
+        "name": "Malou Airaudo",
+        "omissionReason": "Malou Airaudo aparece en el fragmento de Café Müller."
+      },
+      {
+        "name": "Caetano Veloso",
+        "omissionReason": "Caetano Veloso interpreta una canción en una reunión."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/hable-con-ella",
+    "offers": [
+      "BUY Apple TV Store",
+      "RENT Apple TV Store"
+    ],
+    "platforms": [
+      "Apple TV"
+    ],
+    "offerNotes": "Apple TV Store ofrece alquiler y compra.",
+    "officialAR": "https://tv.apple.com/ar/movie/hable-con-ella/umc.cmc.175p7uuermpc3qmbwu3bov601",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/talk_to_her",
+      "title": "Talk to Her",
+      "y": "2002",
+      "score": 92,
+      "count": "50,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(92 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 9,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "El Oscar al guion y su permanencia en el canon crítico del siglo XXI acompañan una construcción excepcional del punto de vista, que cuestiona la empatía con Benigno a través de la danza, la narración oral y el cine mudo. Conserva el 9.",
+    "editorialEvidence": "https://www.filmaffinity.com/es/film780724.html",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/2003",
+    "releaseDate": "2002-11-14",
+    "dateAndRatingSource": "https://www.cinesargentinos.com.ar/pelicula/1006-hable-con-ella/",
+    "canon": "https://www.austinfilm.org/2016/08/bbc-surveyed-177-critics-for-their-list-of-the-100-greatest-films-of-the-21st-century/",
+    "audienceRating": "+16",
+    "meter": "Lagrimómetro",
+    "posterLocal": "assets/posters/2002/hable-con-ella-2002.webp",
+    "optionalGaps": {
+      "Leonor Watling": [
+        "nationalityPrimary"
+      ],
+      "Rosario Flores": [
+        "nationalityPrimary"
+      ],
+      "Mariola Fuentes": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "mar-adentro-2004",
+    "title": "Mar adentro",
+    "originalTitle": "Mar adentro",
+    "year": 2004,
+    "path": "src/data/movies/mar-adentro-2004.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/1913",
+    "imdb": "tt0369702",
+    "country": "ES, FR, IT",
+    "releaseDate": "2005-02-03",
+    "rating": "+16",
+    "category": "Drama",
+    "genres": [
+      "Drama",
+      "Biografía"
+    ],
+    "focus": "Javier Bardem interpreta a Ramón Sampedro con bastante más picardía de la que promete el tema.",
+    "genreSource": "https://www.premiosgoya.com/pelicula/mar-adentro/",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 853,
+      "height": 1280,
+      "local": "assets/posters/2004/mar-adentro-2004.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=2la7WImym_Y",
+    "video": "MAR ADENTRO (Trailer Oficial Español)",
+    "channel": "Trailers S.A.",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "trailerSource": "Tráiler original conservado en canal de archivo audiovisual. No se acreditó un canal propio del estudio.",
+    "creditReview": "reports/movie-intake/mar-adentro-2004.json",
+    "castCharacters": 9,
+    "omitted": [
+      {
+        "name": "Alberto Jiménez",
+        "omissionReason": "El papel de Germán pertenece al entorno de apoyo legal. Priorizamos a Julia y a Gené junto con el núcleo familiar y Rosa."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/mar-adentro",
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "offerNotes": "Sin oferta en JustWatch AR. Netflix AR devolvió 404.",
+    "officialAR": "https://www.netflix.com/ar/title/70018295",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/sea_inside",
+      "title": "The Sea Inside",
+      "y": 2004,
+      "score": 92,
+      "count": "25,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(92 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "El Oscar internacional acredita su recepción. La partitura subraya el conflicto familiar más de lo necesario. Tope editorial 8.",
+    "editorialEvidence": "https://www.premiosgoya.com/pelicula/mar-adentro/",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/2005",
+    "dateAndRatingSource": "https://www.cinesargentinos.com.ar/pelicula/1458-mar-adentro/",
+    "audienceRating": "+16",
+    "meter": "Lagrimómetro",
+    "posterLocal": "assets/posters/2004/mar-adentro-2004.webp",
+    "optionalGaps": {
+      "Joan Dalmau": [
+        "nationalityPrimary"
+      ],
+      "Josep Maria Pou": [
+        "nationalityPrimary"
+      ],
+      "Celso Bugallo": [
+        "nationalityPrimary"
+      ],
+      "Clara Segura": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "abre-los-ojos-1997",
+    "title": "Abre los ojos",
+    "originalTitle": "Abre los ojos",
+    "year": 1997,
+    "path": "src/data/movies/abre-los-ojos-1997.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/1902",
+    "imdb": "tt0125659",
+    "country": "ES, FR, IT",
+    "releaseDate": "1999-04-29",
+    "rating": "16",
+    "category": "Thriller",
+    "genres": [
+      "Thriller",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "focus": "Una máscara, un psiquiatra y dos versiones difíciles de conciliar de la mujer que enamoró a Eduardo Noriega.",
+    "genreSource": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=27297",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 1544,
+      "height": 2100,
+      "local": "assets/posters/1997/abre-los-ojos-1997.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=cF9BRZdD9qo",
+    "video": "ABRE LOS OJOS de Alejandro Amenábar (tráiler)",
+    "channel": "Tráilers Españoles",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "trailerSource": "Tráiler original conservado en canal de archivo audiovisual. No se acreditó un canal propio del estudio.",
+    "creditReview": "reports/movie-intake/abre-los-ojos-1997.json",
+    "castCharacters": 6,
+    "omitted": [],
+    "availability": "https://www.justwatch.com/ar/pelicula/abre-los-ojos",
+    "offers": [
+      "FLATRATE MovistarTV"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "offerNotes": "Suscripción MovistarTV, sin etiqueta propia.",
+    "officialAR": null,
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/open_your_eyes_1999",
+      "title": "Open Your Eyes",
+      "y": 1997,
+      "score": 88,
+      "count": "25,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(88 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "La Gran Vía desierta y el trabajo de cámara sobre la percepción de César destacan frente a un desenlace demasiado explicativo. Tope editorial 8.",
+    "editorialEvidence": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=27297",
+    "audienceRating": "+16",
+    "meter": null,
+    "posterLocal": "assets/posters/1997/abre-los-ojos-1997.webp",
+    "optionalGaps": {
+      "Chete Lera": [
+        "nationalityPrimary"
+      ],
+      "Fele Martínez": [
+        "nationalityPrimary"
+      ],
+      "Najwa Nimri": [
+        "nationalityPrimary"
+      ],
+      "Gérard Barray": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "tesis-1996",
+    "title": "Tesis",
+    "originalTitle": "Tesis",
+    "year": 1996,
+    "path": "src/data/movies/tesis-1996.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/9299",
+    "imdb": "tt0117883",
+    "country": "ES",
+    "rating": "16",
+    "category": "Thriller",
+    "genres": [
+      "Thriller",
+      "Terror"
+    ],
+    "focus": "Ana Torrent necesita la colección de videos de Fele Martínez aunque le dé asco casi todo lo que él mira.",
+    "genreSource": "https://www.premiosgoya.com/pelicula/tesis/",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 2000,
+      "height": 3000,
+      "local": "assets/posters/1996/tesis-1996.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=Ku4CbW2m7Sg",
+    "video": "Tesis |1996| - Trailer (HD)",
+    "channel": "Trailers y Estrenos",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "trailerSource": "Tráiler original conservado en canal de archivo audiovisual. No se acreditó un canal propio del estudio.",
+    "creditReview": "reports/movie-intake/tesis-1996.json",
+    "castCharacters": 6,
+    "omitted": [
+      {
+        "name": "Nieves Herranz",
+        "omissionReason": "Sena interviene como hermana de Ángela en la casa. La selección sigue a quienes participan de la investigación y a la víctima."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/tesis",
+    "offers": [
+      "FLATRATE MovistarTV"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "offerNotes": "Suscripción MovistarTV, sin etiqueta propia.",
+    "officialAR": null,
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/thesis",
+      "title": "Thesis",
+      "y": 1996,
+      "score": 89,
+      "count": "5,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(89 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "Debut de gran impacto en el suspenso español por su uso del sonido, con varias coincidencias forzadas en la resolución policial. Tope editorial 8.",
+    "editorialEvidence": "https://www.premiosgoya.com/pelicula/tesis/",
+    "audienceRating": "+16",
+    "meter": null,
+    "posterLocal": "assets/posters/1996/tesis-1996.webp",
+    "optionalGaps": {
+      "Fele Martínez": [
+        "nationalityPrimary"
+      ],
+      "Xabier Elorriaga": [
+        "nationalityPrimary"
+      ],
+      "Miguel Picazo": [
+        "nationalityPrimary"
+      ],
+      "Rosa Campillo": [
+        "birthDate",
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "mujeres-al-borde-de-un-ataque-de-nervios-1988",
+    "title": "Mujeres al borde de un ataque de nervios",
+    "originalTitle": "Mujeres al borde de un ataque de nervios",
+    "year": 1988,
+    "path": "src/data/movies/mujeres-al-borde-de-un-ataque-de-nervios-1988.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/4203",
+    "imdb": "tt0095675",
+    "country": "ES",
+    "rating": "+13",
+    "category": "Comedia",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "focus": "Carmen Maura quiere hablar con su ex y termina haciéndose cargo hasta del lío policial de María Barranco.",
+    "genreSource": "https://www.criterion.com/films/29101",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 1513,
+      "height": 2269,
+      "local": "assets/posters/1988/mujeres-al-borde-de-un-ataque-de-nervios-1988.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=phcJmTvhzus",
+    "video": "Mujeres al borde de un ataque de nervios - Tráiler",
+    "channel": "YouTube Movies",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "trailerSource": "Tráiler difundido en canal de películas o distribuidor.",
+    "creditReview": "reports/movie-intake/mujeres-al-borde-de-un-ataque-de-nervios-1988.json",
+    "castCharacters": 9,
+    "omitted": [],
+    "availability": "https://www.justwatch.com/ar/pelicula/mujeres-al-borde-de-un-ataque-de-nervios",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "BUY Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "offerNotes": "Se priorizó la suscripción de MovistarTV, sin etiqueta propia. Apple TV Store y Amazon Video ofrecen alquiler y compra.",
+    "officialAR": null,
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/women_on_the_verge_of_a_nervous_breakdown",
+      "title": "Women on the Verge of a Nervous Breakdown",
+      "y": "1988",
+      "score": 89,
+      "count": "10,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(89 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 9,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "La precisión de la farsa coral, el uso de la voz grabada y la coreografía del espacio sostienen una referencia duradera de la comedia española, reconocida en Venecia y recuperada por Criterion. Conserva el 9.",
+    "editorialEvidence": "https://elpais.com/diario/1988/11/06/cultura/594774014_850215.html",
+    "releaseDate": "1989-01-26",
+    "dateAndRatingSource": "https://www.cinesargentinos.com.ar/pelicula/4761-mujeres-al-borde-de-un-ataque-de-nervios/",
+    "canon": "https://www.criterion.com/films/29101-women-on-the-verge-of-a-nervous-breakdown",
+    "audienceRating": "+13",
+    "meter": "Jajámetro",
+    "posterLocal": "assets/posters/1988/mujeres-al-borde-de-un-ataque-de-nervios-1988.webp",
+    "optionalGaps": {
+      "Julieta Serrano": [
+        "nationalityPrimary"
+      ],
+      "María Barranco": [
+        "nationalityPrimary"
+      ],
+      "Rossy de Palma": [
+        "nationalityPrimary"
+      ],
+      "Kiti Mánver": [
+        "nationalityPrimary"
+      ],
+      "Guillermo Montesinos": [
+        "nationalityPrimary"
+      ],
+      "Chus Lampreave": [
+        "nationalityPrimary"
+      ],
+      "Fernando Guillén": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "dolor-y-gloria-2019",
+    "title": "Dolor y gloria",
+    "originalTitle": "Dolor y gloria",
+    "year": 2019,
+    "path": "src/data/movies/dolor-y-gloria-2019.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/519010",
+    "imdb": "tt8291806",
+    "country": "ES",
+    "releaseDate": "2019-06-06",
+    "rating": "+16",
+    "category": "Drama",
+    "genres": [
+      "Drama"
+    ],
+    "focus": "Antonio Banderas vuelve a cruzarse con un actor al que le guarda rencor y con un amor al que todavía extraña.",
+    "genreSource": "https://www.festival-cannes.com/en/f/dolor-y-gloria/",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 2000,
+      "height": 3000,
+      "local": "assets/posters/2019/dolor-y-gloria-2019.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=4GMO3BgUIOk",
+    "video": "DOLOR Y GLORIA - Tráiler Oficial EN ESPAÑOL | Sony Pictures España",
+    "channel": "Sony Pictures España",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "trailerSource": "Tráiler difundido en canal de películas o distribuidor.",
+    "creditReview": "reports/movie-intake/dolor-y-gloria-2019.json",
+    "castCharacters": 8,
+    "omitted": [
+      {
+        "name": "Cecilia Roth",
+        "omissionReason": "La aparición de Zulema es breve dentro del recuerdo cinematográfico de Salvador."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/dolor-y-gloria",
+    "offers": [
+      "RENT MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Apple TV"
+    ],
+    "offerNotes": "Alquiler y compra en Apple TV Store, también hay operaciones transaccionales en otros proveedores.",
+    "officialAR": "https://tv.apple.com/ar/movie/dolor-y-gloria/umc.cmc.4p4qcvevhixdjlh6hd82tk8ih",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/pain_and_glory",
+      "title": "Pain and Glory",
+      "y": "2019",
+      "score": 91,
+      "count": "250+ Verified Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(91 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "El premio a Banderas y el diálogo entre memoria y rodaje sostienen su notable recepción. Aún hay menos perspectiva sobre su influencia duradera. Tope editorial 8.",
+    "editorialEvidence": "https://www.festival-cannes.com/en/f/dolor-y-gloria/",
+    "cannes": "https://www.festival-cannes.com/en/f/dolor-y-gloria/",
+    "dateAndRatingSource": "https://www.cinesargentinos.com.ar/pelicula/8236-dolor-y-gloria/",
+    "audienceRating": "+16",
+    "meter": "Lagrimómetro",
+    "posterLocal": "assets/posters/2019/dolor-y-gloria-2019.webp",
+    "optionalGaps": {
+      "Asier Etxeandia": [
+        "nationalityPrimary"
+      ],
+      "Nora Navas": [
+        "nationalityPrimary"
+      ],
+      "Julieta Serrano": [
+        "nationalityPrimary"
+      ],
+      "César Vicente": [
+        "nationalityPrimary"
+      ],
+      "Asier Flores": [
+        "birthDate",
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "contratiempo-2016",
+    "title": "Contratiempo",
+    "originalTitle": "Contratiempo",
+    "year": 2016,
+    "path": "src/data/movies/contratiempo-2016.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/411088",
+    "imdb": "tt4857264",
+    "country": "ES",
+    "originalYearEvidence": "Fantastic Fest, 23/09/2016. Coincide con JustWatch AR, IMDb e ICAA.",
+    "rating": "+13",
+    "category": "Thriller",
+    "genres": [
+      "Thriller",
+      "Misterio",
+      "Crimen"
+    ],
+    "focus": "Ana Wagener pone a prueba cada detalle de la coartada que ensaya Mario Casas.",
+    "genreSource": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=154415",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/2aDS5gmgvcw7P7BfoxqtnIktHDk.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/2aDS5gmgvcw7P7BfoxqtnIktHDk.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 2000,
+      "height": 3000,
+      "local": "assets/posters/2016/contratiempo-2016.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=4HOrjGQhpV4",
+    "video": "Contratiempo - Tráiler Oficial Castellano HD",
+    "channel": "Warner Bros. Pictures España",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "trailerSource": "Tráiler difundido en canal de películas o distribuidor.",
+    "creditReview": "reports/movie-intake/contratiempo-2016.json",
+    "castCharacters": 8,
+    "omitted": [],
+    "availability": "https://www.justwatch.com/ar/pelicula/contratiempo",
+    "offers": [],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "offerNotes": "Sin ofertas en JustWatch AR. Netflix AR muestra la ficha con isAvailable=false.",
+    "officialAR": "https://www.netflix.com/ar/title/80093106",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/the_invisible_guest",
+      "title": "The Invisible Guest",
+      "y": 2016,
+      "score": 87,
+      "count": "1,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(87 / 10) = 9",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "La tensión del interrogatorio supera a la verosimilitud de varios giros acumulados. Tope editorial 8.",
+    "editorialEvidence": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=154415",
+    "releaseDate": "2017-02-23",
+    "dateAndRatingSource": "https://www.cinesargentinos.com.ar/pelicula/7004-contratiempo/",
+    "audienceRating": "+13",
+    "meter": null,
+    "posterLocal": "assets/posters/2016/contratiempo-2016.webp",
+    "optionalGaps": {
+      "Oriol Paulo": [
+        "nationalityPrimary"
+      ],
+      "Ana Wagener": [
+        "nationalityPrimary"
+      ],
+      "Francesc Orella": [
+        "nationalityPrimary"
+      ],
+      "Paco Tous": [
+        "nationalityPrimary"
+      ],
+      "David Selvas": [
+        "nationalityPrimary"
+      ],
+      "Iñigo Gastesi": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "el-hoyo-2019",
+    "title": "El hoyo",
+    "originalTitle": "El hoyo",
+    "year": 2019,
+    "path": "src/data/movies/el-hoyo-2019.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/619264",
+    "imdb": "tt8228288",
+    "country": "ES",
+    "releaseDate": "2020-03-20",
+    "rating": "+18",
+    "category": "Ciencia ficcion",
+    "genres": [
+      "Ciencia ficción",
+      "Thriller",
+      "Drama",
+      "Terror"
+    ],
+    "focus": "Iván Massagué lleva un libro al encierro y Zorion Eguileor elige un objeto mucho más práctico.",
+    "genreSource": "https://www.premiosgoya.com/34-edicion/articulos/ver/galder-gaztelu-urrutia-obsesivamente-minucioso",
+    "musical": false,
+    "war": false,
+    "poster": "https://image.tmdb.org/t/p/original/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg",
+    "posterReview": {
+      "url": "https://image.tmdb.org/t/p/original/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "width": 1890,
+      "height": 2835,
+      "local": "assets/posters/2019/el-hoyo-2019.webp",
+      "review": "Arte en castellano de la película original, comprobado antes y después de localizar."
+    },
+    "trailer": "https://www.youtube.com/watch?v=EVtlxpusGpM",
+    "video": "EL HOYO (The Platform) | TRAILER | ESTRENO EN CINES 8 DE NOVIEMBRE",
+    "channel": "Basque Films",
+    "oEmbed": "OK",
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "trailerSource": "Tráiler difundido en canal de películas o distribuidor.",
+    "creditReview": "reports/movie-intake/el-hoyo-2019.json",
+    "castCharacters": 5,
+    "omitted": [
+      {
+        "name": "Zihara Llana",
+        "omissionReason": "Mali aparece brevemente en el tramo final. Se prioriza a quienes acompañan el recorrido por los niveles."
+      },
+      {
+        "name": "Mario Pardo",
+        "omissionReason": "La participación del amigo de Baharat es acotada a un encuentro del descenso."
+      }
+    ],
+    "availability": "https://www.justwatch.com/ar/pelicula/el-hoyo",
+    "offers": [
+      "FLATRATE Netflix"
+    ],
+    "platforms": [
+      "Netflix"
+    ],
+    "offerNotes": "Suscripción de Netflix AR confirmada con isAvailable=true.",
+    "officialAR": "https://www.netflix.com/ar/title/81128579",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/the_platform",
+      "title": "The Platform",
+      "y": 2019,
+      "score": 72,
+      "count": "2,500+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "conversion": "round(72 / 10) = 7",
+    "rounded": 7,
+    "cinepostaScore": 7,
+    "confidence": "RT, película identificada y muestra pública establecida. No requiere tope por incertidumbre.",
+    "reason": "El diseño vertical y el sonido del encierro rinden más que la alegoría explícita. Se conserva el redondeo de 7.",
+    "editorialEvidence": "https://www.premiosgoya.com/34-edicion/articulos/ver/galder-gaztelu-urrutia-obsesivamente-minucioso",
+    "audienceRating": "+18",
+    "meter": null,
+    "posterLocal": "assets/posters/2019/el-hoyo-2019.webp",
+    "optionalGaps": {
+      "Galder Gaztelu-Urrutia": [
+        "nationalityPrimary"
+      ],
+      "Iván Massagué": [
+        "nationalityPrimary"
+      ],
+      "Antonia San Juan": [
+        "nationalityPrimary"
+      ],
+      "Zorion Eguileor": [
+        "nationalityPrimary"
+      ],
+      "Emilio Buale": [
+        "nationalityPrimary"
+      ],
+      "Alexandra Masangkay": [
+        "nationalityPrimary"
+      ]
+    },
+    "unresolved": 0
+  },
+  {
+    "slug": "dirty-dancing-1987",
+    "title": "Dirty Dancing",
+    "originalTitle": "Dirty Dancing",
+    "year": 1987,
+    "path": "src/data/movies/dirty-dancing-1987.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/88",
+    "imdb": "tt0092890",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "rating": "+13",
+    "ratingSource": "TMDB US PG-13",
+    "category": "Romance",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "focus": "La pareja se conoce bailando. La coreografía lleva la relación desde los ensayos hasta el conflicto público con las familias.",
+    "poster": "https://image.tmdb.org/t/p/original/9Jw6jys7q9gjzVX5zm1z0gC8gY9.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1400x2100 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1987/dirty-dancing-1987.webp",
+    "trailer": "https://www.youtube.com/watch?v=0rzsa_KEoKs",
+    "video": "Dirty Dancing (1987 Movie) Official 35th Anniversary Trailer - Patrick Swayze, Jennifer Grey",
+    "channel": "Lionsgate Movies",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/dirty-dancing-1987.json",
+    "castCharacters": 8,
+    "availability": "https://www.justwatch.com/ar/pelicula/dirty-dancing-1987",
+    "offers": [
+      "FLATRATE Lionsgate+ Amazon Channel",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE Lionsgate+ Amazon Channel, adicional a Prime",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/dirty_dancing",
+      "title": "Dirty Dancing",
+      "y": "1987",
+      "score": 90,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "reason": "El baile narra la transformación de Baby con notable precisión. La resolución del conflicto social es más esquemática que la construcción de la pareja. Techo 8.",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/1988",
+    "releaseDate": "1988-07-07",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/4726-dirty-dancing/",
+    "conversion": "round(90 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+13",
+    "genreSource": "https://www.themoviedb.org/movie/88",
+    "meter": "Lagrimómetro",
+    "musical": true,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Emile Ardolino": [
+        "nationalityPrimary"
+      ],
+      "Jennifer Grey": [
+        "nationalityPrimary"
+      ],
+      "Patrick Swayze": [
+        "nationalityPrimary"
+      ],
+      "Jerry Orbach": [
+        "nationalityPrimary"
+      ],
+      "Cynthia Rhodes": [
+        "nationalityPrimary"
+      ],
+      "Jack Weston": [
+        "nationalityPrimary"
+      ],
+      "Jane Brucker": [
+        "nationalityPrimary"
+      ],
+      "Kelly Bishop": [
+        "nationalityPrimary"
+      ],
+      "Lonny Price": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [
+      {
+        "name": "Max Cantor",
+        "omissionReason": "El único retrato de Robbie Gould en TMDB parece un fotograma y la alternativa de Commons es un recorte escolar de su infancia."
+      }
+    ],
+    "unresolved": 0
+  },
+  {
+    "slug": "perdidos-en-tokio-2003",
+    "title": "Perdidos en Tokio",
+    "originalTitle": "Lost in Translation",
+    "year": 2003,
+    "path": "src/data/movies/perdidos-en-tokio-2003.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/153",
+    "imdb": "tt0335266",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "GB, US",
+    "releaseDate": "2004-02-05",
+    "rating": "+13",
+    "ratingSource": "https://www.cinesargentinos.com.ar/pelicula/1250-perdidos-en-tokio/",
+    "category": "Drama",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "focus": "La soledad de los dos protagonistas sostiene una relación ambigua. El karaoke es un episodio dentro del viaje.",
+    "poster": "https://image.tmdb.org/t/p/original/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 2000x3000 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/2003/perdidos-en-tokio-2003.webp",
+    "trailer": "https://www.youtube.com/watch?v=1s4YQqnbnM8",
+    "video": "Lost in Translation - Trailer",
+    "channel": "YouTube Movies",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/perdidos-en-tokio-2003.json",
+    "castCharacters": 5,
+    "availability": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE MovistarTV",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/lost_in_translation",
+      "title": "Lost in Translation",
+      "y": "2003",
+      "score": 85,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "reason": "Coppola hace de la distancia un motivo visual muy personal, pero la caricatura de la cultura anfitriona limita el retrato. Techo editorial 8.",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/2004",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/1250-perdidos-en-tokio/",
+    "conversion": "round(85 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+13",
+    "genreSource": "https://www.themoviedb.org/movie/153",
+    "meter": "Lagrimómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Sofia Coppola": [
+        "nationalityPrimary"
+      ],
+      "Akiko Takeshita": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "munequita-de-lujo-1961",
+    "title": "Muñequita de lujo",
+    "originalTitle": "Breakfast at Tiffany's",
+    "year": 1961,
+    "path": "src/data/movies/munequita-de-lujo-1961.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/164",
+    "imdb": "tt0054698",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "rating": "ATP",
+    "ratingSource": "TMDB GB PG",
+    "category": "Comedia romantica",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Drama"
+    ],
+    "focus": "Las peripecias de los dos vecinos conducen al enamoramiento. La interpretación aislada de Moon River no articula un musical.",
+    "poster": "https://image.tmdb.org/t/p/original/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1200x1800 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1961/munequita-de-lujo-1961.webp",
+    "trailer": "https://www.youtube.com/watch?v=Gb9VgXnRY0s",
+    "video": "Breakfast at Tiffany's | 60th Anniversary Re-Release | Paramount Pictures Australia",
+    "channel": "Paramount Pictures Australia",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/munequita-de-lujo-1961.json",
+    "castCharacters": 8,
+    "availability": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+    "offers": [
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Apple TV"
+    ],
+    "mode": "RENT / BUY Apple TV Store",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/breakfast_at_tiffanys",
+      "title": "Breakfast at Tiffany&#39;s",
+      "y": "1961",
+      "score": 91,
+      "count": "100,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "reason": "La puesta de la fiesta y Hepburn son memorables. La caricatura de Yunioshi y la simplificación del desenlace pesan en la valoración integral. Tope 8.",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/1962",
+    "conversion": "round(91 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "ATP",
+    "genreSource": "https://www.themoviedb.org/movie/164",
+    "meter": "Lagrimómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "George Peppard": [
+        "nationalityPrimary"
+      ],
+      "Patricia Neal": [
+        "nationalityPrimary"
+      ],
+      "Buddy Ebsen": [
+        "nationalityPrimary"
+      ],
+      "Martin Balsam": [
+        "nationalityPrimary"
+      ],
+      "José Luis de Vilallonga": [
+        "nationalityPrimary"
+      ],
+      "Alan Reed": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "ghost-la-sombra-del-amor-1990",
+    "title": "Ghost: La sombra del amor",
+    "originalTitle": "Ghost",
+    "year": 1990,
+    "path": "src/data/movies/ghost-la-sombra-del-amor-1990.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/251",
+    "imdb": "tt0099653",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "releaseDate": "1990-10-04",
+    "rating": "+13",
+    "ratingSource": "https://www.cinesargentinos.com.ar/pelicula/3220-ghost-la-sombra-del-amor/",
+    "category": "Romance",
+    "genres": [
+      "Romance",
+      "Fantasía",
+      "Thriller"
+    ],
+    "focus": "El duelo de Molly y la imposibilidad de contacto llevan el relato. La música acompaña el torno de alfarería sin reemplazar el diálogo.",
+    "poster": "https://image.tmdb.org/t/p/original/w9RaPHov8oM5cnzeE27isnFMsvS.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1000x1500 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1990/ghost-la-sombra-del-amor-1990.webp",
+    "trailer": "https://www.youtube.com/watch?v=jWvUTmvaOyU",
+    "video": "Ghost: 30th Anniversary | Official Trailer | Park Circus",
+    "channel": "Park Circus",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/ghost-la-sombra-del-amor-1990.json",
+    "castCharacters": 6,
+    "availability": "https://www.justwatch.com/ar/pelicula/ghost-mas-alla-del-amor",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE MovistarTV",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/1031086-ghost",
+      "title": "Ghost",
+      "y": "1990",
+      "score": 80,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 8,
+    "cinepostaScore": 8,
+    "reason": "Se mantiene el valor redondeado del público, con muestra amplia y sin excepción editorial.",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/1991",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/3220-ghost-la-sombra-del-amor/",
+    "conversion": "round(80 / 10) = 8",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+13",
+    "genreSource": "https://www.themoviedb.org/movie/251",
+    "meter": "Lagrimómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Patrick Swayze": [
+        "nationalityPrimary"
+      ],
+      "Rick Aviles": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "la-llamada-2002",
+    "title": "La llamada",
+    "originalTitle": "The Ring",
+    "year": 2002,
+    "path": "src/data/movies/la-llamada-2002.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/565",
+    "imdb": "tt0298130",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "releaseDate": "2003-01-30",
+    "rating": "+16",
+    "ratingSource": "TMDB AR 16",
+    "category": "Terror",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "focus": "Rachel sigue las pistas de una cinta maldita, con imágenes y apariciones que construyen el miedo sin números musicales.",
+    "poster": "https://image.tmdb.org/t/p/original/AeRpUynJKDpJveklBJipOYrVxCS.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1000x1500 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/2002/la-llamada-2002.webp",
+    "trailer": "https://www.youtube.com/watch?v=CG7BAY6_hsw",
+    "video": "The Ring - Official Trailer | 2002",
+    "channel": "ScreamFactoryTV",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/la-llamada-2002.json",
+    "castCharacters": 10,
+    "availability": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE MovistarTV",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/ring",
+      "title": "The Ring",
+      "y": "2002",
+      "score": 48,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 5,
+    "cinepostaScore": 5,
+    "reason": "Se mantiene el valor redondeado del público, con muestra amplia y sin excepción editorial.",
+    "conversion": "round(48 / 10) = 5",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+16",
+    "genreSource": "https://www.themoviedb.org/movie/565",
+    "meter": "Cagazómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Martin Henderson": [
+        "nationalityPrimary"
+      ],
+      "David Dorfman": [
+        "nationalityPrimary"
+      ],
+      "Lindsay Frost": [
+        "nationalityPrimary"
+      ],
+      "Amber Tamblyn": [
+        "nationalityPrimary"
+      ],
+      "Rachael Bella": [
+        "nationalityPrimary"
+      ],
+      "Daveigh Chase": [
+        "nationalityPrimary"
+      ],
+      "Shannon Cochran": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "los-pajaros-1963",
+    "title": "Los pájaros",
+    "originalTitle": "The Birds",
+    "year": 1963,
+    "path": "src/data/movies/los-pajaros-1963.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/571",
+    "imdb": "tt0056869",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "rating": "+13",
+    "ratingSource": "TMDB US PG-13",
+    "category": "Terror",
+    "genres": [
+      "Terror",
+      "Thriller"
+    ],
+    "focus": "El ataque de aves y la espera ante el colegio producen miedo por montaje y sonido. El canto de los escolares funciona como contrapunto.",
+    "poster": "https://image.tmdb.org/t/p/original/eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1800x2700 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1963/los-pajaros-1963.webp",
+    "trailer": "https://www.youtube.com/watch?v=lCxR7dlavwg",
+    "video": "The Birds Official Teaser Trailer #1 - Alfred Hitchcock Movie (1963) HD",
+    "channel": "Rotten Tomatoes Classic Trailers",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/los-pajaros-1963.json",
+    "castCharacters": 6,
+    "availability": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "FLATRATE HBO Max",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "HBO Max"
+    ],
+    "mode": "FLATRATE",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/1002448-birds",
+      "title": "The Birds",
+      "y": "1963",
+      "score": 83,
+      "count": "100,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 8,
+    "cinepostaScore": 8,
+    "reason": "Se mantiene el valor redondeado del público, con muestra amplia y sin excepción editorial.",
+    "conversion": "round(83 / 10) = 8",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+13",
+    "genreSource": "https://www.themoviedb.org/movie/571",
+    "meter": "Cagazómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Tippi Hedren": [
+        "nationalityPrimary"
+      ],
+      "Suzanne Pleshette": [
+        "nationalityPrimary"
+      ],
+      "Ethel Griffies": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "grease-el-compadrito-1978",
+    "title": "Grease: El compadrito",
+    "originalTitle": "Grease",
+    "year": 1978,
+    "path": "src/data/movies/grease-el-compadrito-1978.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/621",
+    "imdb": "tt0077631",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US, GB",
+    "rating": "ATP",
+    "ratingSource": "TMDB US PG",
+    "category": "Musical",
+    "genres": [
+      "Musical",
+      "Romance",
+      "Comedia"
+    ],
+    "focus": "Los dos relatos en paralelo sobre las vacaciones y los solos de Rizzo y Sandy hacen avanzar la acción cantada.",
+    "poster": "https://image.tmdb.org/t/p/original/2rM7fQKpb7cs1Iq7IBqub9LFDzJ.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 2000x3000 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1978/grease-el-compadrito-1978.webp",
+    "trailer": "https://www.youtube.com/watch?v=THd96gHV7Tg",
+    "video": "GREASE | Trailer | Paramount Movies",
+    "channel": "Paramount Movies",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/grease-el-compadrito-1978.json",
+    "castCharacters": 10,
+    "availability": "https://www.justwatch.com/ar/pelicula/grease",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE MovistarTV",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/grease",
+      "title": "Grease",
+      "y": "1978",
+      "score": 87,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "reason": "Las coreografías y la interpretación de Rizzo perduran mejor que la resolución del conflicto entre Danny y Sandy. Techo editorial 8.",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/5827-grease/",
+    "dateNote": "Omitida por discrepancia entre TMDB (12 de octubre) y Cines Argentinos (2 de noviembre) sobre el estreno de 1978.",
+    "conversion": "round(87 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "ATP",
+    "genreSource": "https://www.themoviedb.org/movie/621",
+    "meter": null,
+    "musical": true,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Randal Kleiser": [
+        "nationalityPrimary"
+      ],
+      "Olivia Newton-John": [
+        "nationalityPrimary"
+      ],
+      "Jeff Conaway": [
+        "nationalityPrimary"
+      ],
+      "Barry Pearl": [
+        "nationalityPrimary"
+      ],
+      "Michael Tucci": [
+        "nationalityPrimary"
+      ],
+      "Kelly Ward": [
+        "nationalityPrimary"
+      ],
+      "Didi Conn": [
+        "nationalityPrimary"
+      ],
+      "Jamie Donnelly": [
+        "nationalityPrimary"
+      ],
+      "Dinah Manoff": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "entrevista-con-el-vampiro-1994",
+    "title": "Entrevista con el vampiro",
+    "originalTitle": "Interview with the Vampire",
+    "year": 1994,
+    "path": "src/data/movies/entrevista-con-el-vampiro-1994.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/628",
+    "imdb": "tt0110148",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "releaseDate": "1994-12-22",
+    "rating": "+17",
+    "ratingSource": "TMDB US R",
+    "category": "Terror",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Fantasía"
+    ],
+    "focus": "El horror gótico surge del hambre de los vampiros y la condena de Claudia. Sin progresión cantada ni coreográfica.",
+    "poster": "https://image.tmdb.org/t/p/original/t7NU8IcmcNBrlunCxiycX9JV7Rp.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 2000x3000 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1994/entrevista-con-el-vampiro-1994.webp",
+    "trailer": "https://www.youtube.com/watch?v=qmFYu8x46VY",
+    "video": "Interview with the Vampire - Original Theatrical Trailer",
+    "channel": "Warner Bros. Rewind",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/entrevista-con-el-vampiro-1994.json",
+    "castCharacters": 8,
+    "availability": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+    "offers": [
+      "FLATRATE Amazon Prime Video",
+      "FLATRATE MovistarTV",
+      "FLATRATE HBO Max",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Prime Video",
+      "HBO Max"
+    ],
+    "mode": "FLATRATE",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/interview_with_the_vampire",
+      "title": "Interview With the Vampire",
+      "y": "1994",
+      "score": 86,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 8,
+    "reason": "La familia de vampiros y la puesta gótica se distinguen, pero la segunda parte pierde fuerza dramática al separarla. Techo editorial 8.",
+    "conversion": "round(86 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+17",
+    "genreSource": "https://www.themoviedb.org/movie/628",
+    "meter": "Cagazómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Domiziana Giordano": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "quien-engano-a-roger-rabbit-1988",
+    "title": "¿Quién engañó a Roger Rabbit?",
+    "originalTitle": "Who Framed Roger Rabbit",
+    "year": 1988,
+    "path": "src/data/movies/quien-engano-a-roger-rabbit-1988.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/856",
+    "imdb": "tt0096438",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US, GB",
+    "rating": "ATP",
+    "ratingSource": "JustWatch AR Atp",
+    "category": "Comedia",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Animación",
+      "Crimen"
+    ],
+    "focus": "Comedia policial híbrida con actores y dibujos. Las canciones de cabaret son actuaciones internas, no una narración musical.",
+    "poster": "https://image.tmdb.org/t/p/original/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1000x1500 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1988/quien-engano-a-roger-rabbit-1988.webp",
+    "trailer": "https://www.youtube.com/watch?v=XEIJpS26aAw",
+    "video": "WHO FRAMED ROGER RABBIT? (1988) | Trailer #1 | Amblin",
+    "channel": "Amblin Entertainment",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/quien-engano-a-roger-rabbit-1988.json",
+    "castCharacters": 8,
+    "availability": "https://www.justwatch.com/ar/pelicula/quien-engano-a-roger-rabbit",
+    "offers": [
+      "FLATRATE Disney Plus"
+    ],
+    "platforms": [
+      "Disney Plus"
+    ],
+    "mode": "FLATRATE",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/who_framed_roger_rabbit",
+      "title": "Who Framed Roger Rabbit",
+      "y": "1988",
+      "score": 85,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 9,
+    "cinepostaScore": 9,
+    "reason": "La interacción física entre animación y actores en movimiento, las luces y las sombras transformaron la puesta en escena del género. Conservada en el National Film Registry en 2016. Muestra amplia y canon sostenido, admite 9.",
+    "canon": "https://blogs.loc.gov/now-see-hear/2018/12/who-framed-roger-rabbit-national-film-registry-28/",
+    "oscars": "https://www.oscars.org/oscars/ceremonies/1989",
+    "releaseDate": "1988-12-22",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/3168--quien-engano-a-roger-rabbit-/",
+    "conversion": "round(85 / 10) = 9",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "ATP",
+    "genreSource": "https://www.themoviedb.org/movie/856",
+    "meter": "Jajámetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK, sin advertencias de búsqueda.",
+    "optionalGaps": {
+      "Joanna Cassidy": [
+        "nationalityPrimary"
+      ],
+      "Charles Fleischer": [
+        "nationalityPrimary"
+      ],
+      "Stubby Kaye": [
+        "nationalityPrimary"
+      ],
+      "Alan Tilvern": [
+        "nationalityPrimary"
+      ],
+      "Lou Hirsch": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "gremlins-1984",
+    "title": "Gremlins",
+    "originalTitle": "Gremlins",
+    "year": 1984,
+    "path": "src/data/movies/gremlins-1984.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/927",
+    "imdb": "tt0087363",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "releaseDate": "1984-08-23",
+    "rating": "+13",
+    "ratingSource": "https://www.cinesargentinos.com.ar/pelicula/4569-gremlins/",
+    "category": "Terror",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Fantasía"
+    ],
+    "focus": "El ataque de criaturas y el asedio doméstico tienen peso junto al humor negro. El canto colectivo en el cine es un gag.",
+    "poster": "https://image.tmdb.org/t/p/original/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 2000x3000 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1984/gremlins-1984.webp",
+    "trailer": "https://www.youtube.com/watch?v=WeNVftiefOE",
+    "video": "GREMLINS (1984) | Theatrical Trailer | Amblin",
+    "channel": "Amblin Entertainment",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/gremlins-1984.json",
+    "castCharacters": 10,
+    "availability": "https://www.justwatch.com/ar/pelicula/gremlins",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "FLATRATE HBO Max",
+      "RENT Amazon Video",
+      "BUY Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "HBO Max"
+    ],
+    "mode": "FLATRATE",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/gremlins",
+      "title": "Gremlins",
+      "y": "1984",
+      "score": 78,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 8,
+    "cinepostaScore": 8,
+    "reason": "Se mantiene el valor redondeado del público, con muestra amplia y sin excepción editorial.",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/4569-gremlins/",
+    "conversion": "round(78 / 10) = 8",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+13",
+    "genreSource": "https://www.themoviedb.org/movie/927",
+    "meter": "Cagazómetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Joe Dante": [
+        "nationalityPrimary"
+      ],
+      "Zach Galligan": [
+        "nationalityPrimary"
+      ],
+      "Hoyt Axton": [
+        "nationalityPrimary"
+      ],
+      "Frances Lee McCain": [
+        "nationalityPrimary"
+      ],
+      "Keye Luke": [
+        "nationalityPrimary"
+      ],
+      "Dick Miller": [
+        "nationalityPrimary"
+      ],
+      "Polly Holliday": [
+        "nationalityPrimary"
+      ],
+      "Frank Welker": [
+        "nationalityPrimary"
+      ],
+      "Howie Mandel": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  },
+  {
+    "slug": "american-pie-1999",
+    "title": "American Pie",
+    "originalTitle": "American Pie",
+    "year": 1999,
+    "path": "src/data/movies/american-pie-1999.json",
+    "checkedOn": "2026-12-29",
+    "duplicates": [],
+    "homonyms": [],
+    "tmdb": "https://www.themoviedb.org/movie/2105",
+    "imdb": "tt0163651",
+    "imdbLookup": "HTTP 202, contraste de créditos por TMDB y JustWatch AR",
+    "country": "US",
+    "releaseDate": "2000-01-13",
+    "rating": "+16",
+    "ratingSource": "https://www.cinesargentinos.com.ar/pelicula/4281-american-pie/",
+    "category": "Comedia",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "focus": "El pacto de los cuatro y el papelón de Jim organizan los gags. El coro pertenece a una subtrama, sin estructura musical.",
+    "poster": "https://image.tmdb.org/t/p/original/5P68by2Thn8wHAziyWGEw2O7hco.jpg",
+    "posterEvidence": "HTTP 200 image/jpeg 1000x1500 · arte original en inglés, sin banderas ni sellos",
+    "posterLocal": "assets/posters/1999/american-pie-1999.webp",
+    "trailer": "https://www.youtube.com/watch?v=Sithad108Og",
+    "video": "American Pie - Trailer",
+    "channel": "American Pie",
+    "oEmbed": "OK",
+    "creditReview": "reports/movie-intake/american-pie-1999.json",
+    "castCharacters": 12,
+    "availability": "https://www.justwatch.com/ar/pelicula/american-pie",
+    "offers": [
+      "FLATRATE MovistarTV",
+      "RENT Amazon Video",
+      "RENT Apple TV Store",
+      "BUY Amazon Video",
+      "BUY Apple TV Store"
+    ],
+    "platforms": [
+      "Otras plataformas"
+    ],
+    "mode": "FLATRATE MovistarTV",
+    "scoreSource": {
+      "url": "https://www.rottentomatoes.com/m/american_pie",
+      "title": "American Pie",
+      "y": "1999",
+      "score": 61,
+      "count": "250,000+ Ratings"
+    },
+    "ratingType": "Popcornmeter /100",
+    "rounded": 6,
+    "cinepostaScore": 6,
+    "reason": "Se mantiene el valor redondeado del público, con muestra amplia y sin excepción editorial.",
+    "releaseSource": "https://www.cinesargentinos.com.ar/pelicula/4281-american-pie/",
+    "conversion": "round(61 / 10) = 6",
+    "confidence": "Popcornmeter con recuento público establecido. Sin tope por tamaño de muestra.",
+    "audienceRating": "+16",
+    "genreSource": "https://www.themoviedb.org/movie/2105",
+    "meter": "Jajámetro",
+    "musical": false,
+    "war": false,
+    "trailerAudit": "oEmbed OK. La búsqueda adicional devolvió HTTP 302 en auditoría conjunta. Se comprobó la identidad del tráiler en el lote individual.",
+    "optionalGaps": {
+      "Chris Klein": [
+        "nationalityPrimary"
+      ],
+      "Shannon Elizabeth": [
+        "nationalityPrimary"
+      ],
+      "Eddie Kaye Thomas": [
+        "nationalityPrimary"
+      ],
+      "Eugene Levy": [
+        "nationalityPrimary"
+      ]
+    },
+    "omitted": [],
+    "unresolved": 0
+  }
+]

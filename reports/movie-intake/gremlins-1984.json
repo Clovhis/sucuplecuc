@@ -1,0 +1,300 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "gremlins-1984",
+	"title": "Gremlins",
+	"year": 1984,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/927/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Joe Dante",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4600",
+					"fact": "Joe Dante figura en Gremlins (1984) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001102/",
+					"fact": "El perfil de Joe Dante en TMDB (4600) enlaza el identificador IMDb nm0001102."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Joe Dante."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2Aev68oWboAC31dj8eJnEUzH41x.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zach Galligan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16170",
+					"fact": "Zach Galligan figura en Gremlins (1984) como Billy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002090/",
+					"fact": "El perfil de Zach Galligan en TMDB (16170) enlaza el identificador IMDb nm0002090."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Zach Galligan."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mIqahCZcPw63km6dFnm1B1coAiY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Phoebe Cates",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16171",
+					"fact": "Phoebe Cates figura en Gremlins (1984) como Kate."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000121/",
+					"fact": "El perfil de Phoebe Cates en TMDB (16171) enlaza el identificador IMDb nm0000121."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Phoebe Cates."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoebe%20Cates%20at%2081st%20Academy%20Awards.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hoyt Axton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16166",
+					"fact": "Hoyt Axton figura en Gremlins (1984) como Rand Peltzer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001924/",
+					"fact": "El perfil de Hoyt Axton en TMDB (16166) enlaza el identificador IMDb nm0001924."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Hoyt Axton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ko67ZaIC0rd6uaSOM619RjapQvO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Frances Lee McCain",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1070",
+					"fact": "Frances Lee McCain figura en Gremlins (1984) como Lynn Peltzer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0564589/",
+					"fact": "El perfil de Frances Lee McCain en TMDB (1070) enlaza el identificador IMDb nm0564589."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Frances Lee McCain."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/8KL73kRxsLDdrXPuMfiPET1EqH6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Corey Feldman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3034",
+					"fact": "Corey Feldman figura en Gremlins (1984) como Pete."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000397/",
+					"fact": "El perfil de Corey Feldman en TMDB (3034) enlaza el identificador IMDb nm0000397."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Corey Feldman."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corey%20Feldman%20Photo%20Op%20GalaxyCon%20Richmond%202023.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Keye Luke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16103",
+					"fact": "Keye Luke figura en Gremlins (1984) como Grandfather."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0525601/",
+					"fact": "El perfil de Keye Luke en TMDB (16103) enlaza el identificador IMDb nm0525601."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Keye Luke."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/fh9RufZ6VQjKGFVtXFr3wv2MYCd.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dick Miller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/102441",
+					"fact": "Dick Miller figura en Gremlins (1984) como Mr. Futterman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0588241/",
+					"fact": "El perfil de Dick Miller en TMDB (102441) enlaza el identificador IMDb nm0588241."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Dick Miller."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zyQXh8BkLg0DDo23pxJN2dy6Bqj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Polly Holliday",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11715",
+					"fact": "Polly Holliday figura en Gremlins (1984) como Mrs. Deagle."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0391072/",
+					"fact": "El perfil de Polly Holliday en TMDB (11715) enlaza el identificador IMDb nm0391072."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Polly Holliday."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/tBbYjz3zkxIze3q1cJeN8ITDSPS.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Frank Welker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15831",
+					"fact": "Frank Welker figura en Gremlins (1984) como Stripe / Mogwai / Gremlins (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0919798/",
+					"fact": "El perfil de Frank Welker en TMDB (15831) enlaza el identificador IMDb nm0919798."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Frank Welker."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Howie Mandel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/77920",
+					"fact": "Howie Mandel figura en Gremlins (1984) como Gizmo (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005177/",
+					"fact": "El perfil de Howie Mandel en TMDB (77920) enlaza el identificador IMDb nm0005177."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/gremlins",
+					"fact": "El listado de créditos de JustWatch para tt0087363 incluye a Howie Mandel."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lX5HyGJ6X6aVPwirx5Tt9CJcMzA.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

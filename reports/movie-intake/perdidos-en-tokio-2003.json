@@ -1,0 +1,175 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "perdidos-en-tokio-2003",
+	"title": "Perdidos en Tokio",
+	"year": 2003,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/153/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sofia Coppola",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1769",
+					"fact": "Sofia Coppola figura en Lost in Translation (2003) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001068/",
+					"fact": "El perfil de Sofia Coppola en TMDB (1769) enlaza el identificador IMDb nm0001068."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Sofia Coppola."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofia%20Coppola-3275%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Murray",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1532",
+					"fact": "Bill Murray figura en Lost in Translation (2003) como Bob Harris."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000195/",
+					"fact": "El perfil de Bill Murray en TMDB (1532) enlaza el identificador IMDb nm0000195."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Bill Murray."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Murray-8882.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Scarlett Johansson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1245",
+					"fact": "Scarlett Johansson figura en Lost in Translation (2003) como Charlotte."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0424060/",
+					"fact": "El perfil de Scarlett Johansson en TMDB (1245) enlaza el identificador IMDb nm0424060."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Scarlett Johansson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett%20Johansson-8588.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Giovanni Ribisi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1771",
+					"fact": "Giovanni Ribisi figura en Lost in Translation (2003) como John."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000610/",
+					"fact": "El perfil de Giovanni Ribisi en TMDB (1771) enlaza el identificador IMDb nm0000610."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Giovanni Ribisi."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GiovanniRibisiDec09.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anna Faris",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1772",
+					"fact": "Anna Faris figura en Lost in Translation (2003) como Kelly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0267506/",
+					"fact": "El perfil de Anna Faris en TMDB (1772) enlaza el identificador IMDb nm0267506."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Anna Faris."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Feed%20America%2C%20Cloudy%20with%20a%20Chance%20of%20Meatballs%202%2C%20Anna%20Faris%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Akiko Takeshita",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/153/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1770",
+					"fact": "Akiko Takeshita figura en Lost in Translation (2003) como Ms. Kawasaki."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1440108/",
+					"fact": "El perfil de Akiko Takeshita en TMDB (1770) enlaza el identificador IMDb nm1440108."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/lost-in-translation",
+					"fact": "El listado de créditos de JustWatch para tt0335266 incluye a Akiko Takeshita."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dKawZTpMtjAYZanVf20wr6a81sL.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,186 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "lugares-comunes-2002",
+	"title": "Lugares comunes",
+	"year": 2002,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/32546/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://apis.justwatch.com/graphql",
+			"kind": "JustWatch, créditos por identificador TMDB 32546 e IMDb tt0329330",
+			"checkedOn": "2026-12-29"
+		},
+		{
+			"url": "https://www.rottentomatoes.com/m/lugares_comunes",
+			"kind": "Rotten Tomatoes, contraste de dirección y reparto",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Adolfo Aristarain",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109356",
+					"fact": "Adolfo Aristarain tiene crédito en Lugares comunes (2002) por la dirección."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0034899/",
+					"fact": "La ficha TMDB de Adolfo Aristarain (109356) vincula su filmografía con IMDb nm0034899."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo%20Aristarain%20en%20los%20Premios%20a%20la%20trayectoria%20del%20FNA.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Federico Luppi",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17094",
+					"fact": "Federico Luppi tiene crédito en Lugares comunes (2002) por el papel de Fernando Robles."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0527002/",
+					"fact": "La ficha TMDB de Federico Luppi (17094) vincula su filmografía con IMDb nm0527002."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20Luppi.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mercedes Sampietro",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19820",
+					"fact": "Mercedes Sampietro tiene crédito en Lugares comunes (2002) por el papel de Liliana Rovira."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0760093/",
+					"fact": "La ficha TMDB de Mercedes Sampietro (19820) vincula su filmografía con IMDb nm0760093."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/5ZwykqdX9ClgABxC8d9VGSDW4kd.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Arturo Puig",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109359",
+					"fact": "Arturo Puig tiene crédito en Lugares comunes (2002) por el papel de Carlos Solla."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0700175/",
+					"fact": "La ficha TMDB de Arturo Puig (109359) vincula su filmografía con IMDb nm0700175."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/yGLOOCUXWSzMUO1qAWo4vm17wIw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carlos Santamaría",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109360",
+					"fact": "Carlos Santamaría tiene crédito en Lugares comunes (2002) por el papel de Pedro Robles."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0763231/",
+					"fact": "La ficha TMDB de Carlos Santamaría (109360) vincula su filmografía con IMDb nm0763231."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3Vlzyywvhw8jiDufLqbdzh5wC3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Valentina Bassi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109361",
+					"fact": "Valentina Bassi tiene crédito en Lugares comunes (2002) por el papel de Natacha."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0060287/",
+					"fact": "La ficha TMDB de Valentina Bassi (109361) vincula su filmografía con IMDb nm0060287."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mfcR4sIaM3BDT8d5EMJFTJmyBhJ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Claudio Rissi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1059972",
+					"fact": "Claudio Rissi tiene crédito en Lugares comunes (2002) por el papel de Demedio."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0728373/",
+					"fact": "La ficha TMDB de Claudio Rissi (1059972) vincula su filmografía con IMDb nm0728373."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claudio%20Rissi%20en%202015%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Osvaldo Santoro",
+			"role": "performer",
+			"prominence": "incidental",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32546/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "El director del colegio interviene en el marco laboral de Fernando al comienzo, fuera de la familia y el entorno de la mudanza."
+		}
+	]
+}

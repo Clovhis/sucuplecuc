@@ -1,0 +1,200 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-pajaros-1963",
+	"title": "Los pájaros",
+	"year": 1963,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/571/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Alfred Hitchcock",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2636",
+					"fact": "Alfred Hitchcock figura en The Birds (1963) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000033/",
+					"fact": "El perfil de Alfred Hitchcock en TMDB (2636) enlaza el identificador IMDb nm0000033."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Alfred Hitchcock."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitchcock%2C%20Alfred%2002.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tippi Hedren",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6929",
+					"fact": "Tippi Hedren figura en The Birds (1963) como Melanie Daniels."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001335/",
+					"fact": "El perfil de Tippi Hedren en TMDB (6929) enlaza el identificador IMDb nm0001335."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Tippi Hedren."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7BrleQqFVU4d0sMDDHLbeJfyqBf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rod Taylor",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8229",
+					"fact": "Rod Taylor figura en The Birds (1963) como Mitch Brenner."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001792/",
+					"fact": "El perfil de Rod Taylor en TMDB (8229) enlaza el identificador IMDb nm0001792."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Rod Taylor."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rod%20Taylor%20-%201963.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jessica Tandy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5698",
+					"fact": "Jessica Tandy figura en The Birds (1963) como Lydia Brenner."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001788/",
+					"fact": "El perfil de Jessica Tandy en TMDB (5698) enlaza el identificador IMDb nm0001788."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Jessica Tandy."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4qgLUP4sFC3xnzzcpyQcv8UKZAv.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Suzanne Pleshette",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8231",
+					"fact": "Suzanne Pleshette figura en The Birds (1963) como Annie Hayworth."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0687189/",
+					"fact": "El perfil de Suzanne Pleshette en TMDB (8231) enlaza el identificador IMDb nm0687189."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Suzanne Pleshette."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vSuO3CnNkoCefZVTpCARNfJPYhr.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Veronica Cartwright",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5047",
+					"fact": "Veronica Cartwright figura en The Birds (1963) como Cathy Brenner."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001021/",
+					"fact": "El perfil de Veronica Cartwright en TMDB (5047) enlaza el identificador IMDb nm0001021."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Veronica Cartwright."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alien%20C2E2%202024%204%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ethel Griffies",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8232",
+					"fact": "Ethel Griffies figura en The Birds (1963) como Mrs. Bundy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0341100/",
+					"fact": "El perfil de Ethel Griffies en TMDB (8232) enlaza el identificador IMDb nm0341100."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/los-pajaros",
+					"fact": "El listado de créditos de JustWatch para tt0056869 incluye a Ethel Griffies."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/tH9BgWKlYdSlmXPkINhQoasLcS1.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

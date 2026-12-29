@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "contratiempo-2016",
+	"title": "Contratiempo",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/411088/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/contratiempo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Oriol Paulo",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1051305",
+					"fact": "Oriol Paulo figura en Contratiempo (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1079062/",
+					"fact": "El perfil de Oriol Paulo en TMDB (1051305) enlaza el identificador IMDb nm1079062."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/mzX2gRv33Yo2T6Nq5iLgBWurlXw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mario Casas",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/82700",
+					"fact": "Mario Casas figura en Contratiempo (2016) como Adrián Doria."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1832584/",
+					"fact": "El perfil de Mario Casas en TMDB (82700) enlaza el identificador IMDb nm1832584."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaga%20Film%20Festival%202025%20-%20Mario%20Casas-2%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ana Wagener",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/34053",
+					"fact": "Ana Wagener figura en Contratiempo (2016) como Elvira."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0905676/",
+					"fact": "El perfil de Ana Wagener en TMDB (34053) enlaza el identificador IMDb nm0905676."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bDXE4wrVChAw0Sb6n1UPl2M6vat.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "José Coronado",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/110129",
+					"fact": "Jose Coronado figura en Contratiempo (2016) como Tomás Garrido."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0180580/",
+					"fact": "El perfil de Jose Coronado en TMDB (110129) enlaza el identificador IMDb nm0180580."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Premios%20Goya%202020%20-%20Jos%C3%A9%20Coronado%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bárbara Lennie",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/724188",
+					"fact": "Bárbara Lennie figura en Contratiempo (2016) como Laura Vidal."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1036659/",
+					"fact": "El perfil de Bárbara Lennie en TMDB (724188) enlaza el identificador IMDb nm1036659."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A1rbara%20Lennie%20at%20Premios%20Goya%202017%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Francesc Orella",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/28509",
+					"fact": "Francesc Orella figura en Contratiempo (2016) como Félix Leiva."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0649649/",
+					"fact": "El perfil de Francesc Orella en TMDB (28509) enlaza el identificador IMDb nm0649649."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ytUgaou1XcuAG6U6HXEFROBegTv.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Paco Tous",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1027740",
+					"fact": "Paco Tous figura en Contratiempo (2016) como Driver."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0869718/",
+					"fact": "El perfil de Paco Tous en TMDB (1027740) enlaza el identificador IMDb nm0869718."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uDGKTKKv9v2JRutCZJjKwpJVKOs.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Selvas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/942100",
+					"fact": "David Selvas figura en Contratiempo (2016) como Bruno."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0783591/",
+					"fact": "El perfil de David Selvas en TMDB (942100) enlaza el identificador IMDb nm0783591."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/sD2k0H5FLxk26VUHy62qLcJI18w.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Iñigo Gastesi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411088/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1665267",
+					"fact": "Iñigo Gastesi figura en Contratiempo (2016) como Daniel Garrido."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4837333/",
+					"fact": "IMDb identifica a Iñigo Gastesi como Daniel Garrido en Contratiempo (2016)."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/74Atas5KQFiWfYTvuGEIl9LKvt8.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

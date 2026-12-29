@@ -6,6 +6,25 @@ import { SEARCH_ACCEPTANCE_CASES, expectedRecords } from '../../scripts/search-a
 const field = '[data-movie-search-input]';
 const cards = '[data-movie-search-grid] [data-movie-card]';
 
+test('las sugerencias y la grilla conservan la saga al completar una palabra del título', async ({ page }) => {
+	const records = await openHome(page);
+	const trilogy = records.filter((movie) => movie.slug.startsWith('el-hobbit-'));
+	expect(trilogy).toHaveLength(3);
+	const suggestions = page.locator('[data-movie-search-suggestion]');
+	await page.locator(field).fill('hobbi');
+	await expect(suggestions.first()).toBeVisible();
+	await page.locator(field).press('t');
+	await expect.poll(() => new URL(page.url()).searchParams.get('q')).toBe('hobbit');
+	await expect(page.locator(cards)).toHaveCount(3);
+	const expected = trilogy.map((movie) => movie.url).sort();
+	expect(await page.locator(cards).evaluateAll(nodes => nodes.map(node => node.getAttribute('data-movie-url')).sort())).toEqual(expected);
+	expect(await suggestions.evaluateAll(nodes => nodes.slice(0, 3).map(node => node.getAttribute('href')).sort())).toEqual(expected);
+	await expect(page.locator('[data-movie-search-interpretation]')).toBeHidden();
+	await page.locator(field).fill('potter');
+	await expect(suggestions.first()).toHaveAttribute('href', /\/peliculas\/harry-potter-/);
+	await expect(page.locator(cards).first()).toHaveAttribute('data-movie-url', /\/peliculas\/harry-potter-/);
+});
+
 test('acceptance corpus resolves at least fifty independent real-catalog queries', async ({ page }) => {
 	test.setTimeout(120_000);
 	const records = await openHome(page);

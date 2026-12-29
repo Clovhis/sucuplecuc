@@ -1,0 +1,250 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "entrevista-con-el-vampiro-1994",
+	"title": "Entrevista con el vampiro",
+	"year": 1994,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/628/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Neil Jordan",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17016",
+					"fact": "Neil Jordan figura en Interview with the Vampire (1994) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001403/",
+					"fact": "El perfil de Neil Jordan en TMDB (17016) enlaza el identificador IMDb nm0001403."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Neil Jordan."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil%20Jordan%20by%20David%20Shankbone.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Cruise",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/500",
+					"fact": "Tom Cruise figura en Interview with the Vampire (1994) como Lestat."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000129/",
+					"fact": "El perfil de Tom Cruise en TMDB (500) enlaza el identificador IMDb nm0000129."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Tom Cruise."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Cruise%20at%2053rd%20Saturn%20Awards%202026-01.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brad Pitt",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/287",
+					"fact": "Brad Pitt figura en Interview with the Vampire (1994) como Louis."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000093/",
+					"fact": "El perfil de Brad Pitt en TMDB (287) enlaza el identificador IMDb nm0000093."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Brad Pitt."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Pitt%202019%20by%20Glenn%20Francis.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Antonio Banderas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3131",
+					"fact": "Antonio Banderas figura en Interview with the Vampire (1994) como Armand."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000104/",
+					"fact": "El perfil de Antonio Banderas en TMDB (3131) enlaza el identificador IMDb nm0000104."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Antonio Banderas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Banderas%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christian Slater",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2224",
+					"fact": "Christian Slater figura en Interview with the Vampire (1994) como Malloy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000225/",
+					"fact": "El perfil de Christian Slater en TMDB (2224) enlaza el identificador IMDb nm0000225."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Christian Slater."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Slater%20at%20the%2064th%20Berlin%20International%20Film%20Festival%2C%20February%202014.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stephen Rea",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9029",
+					"fact": "Stephen Rea figura en Interview with the Vampire (1994) como Santiago."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001653/",
+					"fact": "El perfil de Stephen Rea en TMDB (9029) enlaza el identificador IMDb nm0001653."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Stephen Rea."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Rea%20at%20JDIFF%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kirsten Dunst",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/205",
+					"fact": "Kirsten Dunst figura en Interview with the Vampire (1994) como Claudia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000379/",
+					"fact": "El perfil de Kirsten Dunst en TMDB (205) enlaza el identificador IMDb nm0000379."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Kirsten Dunst."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirsten%20Dunst%20(2017%20crop).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Domiziana Giordano",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9031",
+					"fact": "Domiziana Giordano figura en Interview with the Vampire (1994) como Madeleine."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0320323/",
+					"fact": "El perfil de Domiziana Giordano en TMDB (9031) enlaza el identificador IMDb nm0320323."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Domiziana Giordano."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/w99tdRPvDUw0rlbDWn6RWnM9Rq.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Thandiwe Newton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/628/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9030",
+					"fact": "Thandiwe Newton figura en Interview with the Vampire (1994) como Yvette."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0628601/",
+					"fact": "El perfil de Thandiwe Newton en TMDB (9030) enlaza el identificador IMDb nm0628601."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/entrevista-con-el-vampiro",
+					"fact": "El listado de créditos de JustWatch para tt0110148 incluye a Thandiwe Newton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Thandiwe_Newton_Peabody_Awards%2C_June_2021.png",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

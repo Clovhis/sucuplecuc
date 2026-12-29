@@ -1,0 +1,350 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "american-pie-1999",
+	"title": "American Pie",
+	"year": 1999,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/2105/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 13
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Paul Weitz",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3289",
+					"fact": "Paul Weitz figura en American Pie (1999) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0919369/",
+					"fact": "El perfil de Paul Weitz en TMDB (3289) enlaza el identificador IMDb nm0919369."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Paul Weitz."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Weitz%20at%202015%20Sundance%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Biggs",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21593",
+					"fact": "Jason Biggs figura en American Pie (1999) como Jim Levenstein."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004755/",
+					"fact": "El perfil de Jason Biggs en TMDB (21593) enlaza el identificador IMDb nm0004755."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Jason Biggs."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Biggs%20-%20Untitled%20Home%20Invasion%20Romance.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Klein",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21594",
+					"fact": "Chris Klein figura en American Pie (1999) como Chris 'Oz' Ostreicher."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005098/",
+					"fact": "El perfil de Chris Klein en TMDB (21594) enlaza el identificador IMDb nm0005098."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Chris Klein."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/56kCtPVfvjm5IRPa2GyaQHTPIOy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Thomas Ian Nicholas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21403",
+					"fact": "Thomas Ian Nicholas figura en American Pie (1999) como Kevin Meyers."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005272/",
+					"fact": "El perfil de Thomas Ian Nicholas en TMDB (21403) enlaza el identificador IMDb nm0005272."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Thomas Ian Nicholas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hQo2P9vwjJW6A1b327nl71a2JEW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alyson Hannigan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21595",
+					"fact": "Alyson Hannigan figura en American Pie (1999) como Michelle Flaherty."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004989/",
+					"fact": "El perfil de Alyson Hannigan en TMDB (21595) enlaza el identificador IMDb nm0004989."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Alyson Hannigan."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shannon Elizabeth",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21596",
+					"fact": "Shannon Elizabeth figura en American Pie (1999) como Nadia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002436/",
+					"fact": "El perfil de Shannon Elizabeth en TMDB (21596) enlaza el identificador IMDb nm0002436."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Shannon Elizabeth."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1H99EVPLMQx3C0DKrVCiFKPpDB5.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tara Reid",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1234",
+					"fact": "Tara Reid figura en American Pie (1999) como Victoria 'Vicky' Lathum."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005346/",
+					"fact": "El perfil de Tara Reid en TMDB (1234) enlaza el identificador IMDb nm0005346."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Tara Reid."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/3m75fMnLhgmRRKM9bLb9T5s75h.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eddie Kaye Thomas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52480",
+					"fact": "Eddie Kaye Thomas figura en American Pie (1999) como Paul Finch."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0858776/",
+					"fact": "El perfil de Eddie Kaye Thomas en TMDB (52480) enlaza el identificador IMDb nm0858776."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Eddie Kaye Thomas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/k8f8MK8KSOyLozl9pQGaSpYMbpM.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Seann William Scott",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57599",
+					"fact": "Seann William Scott figura en American Pie (1999) como Steve Stifler."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005405/",
+					"fact": "El perfil de Seann William Scott en TMDB (57599) enlaza el identificador IMDb nm0005405."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Seann William Scott."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seann%20William%20Scott%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eugene Levy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26510",
+					"fact": "Eugene Levy figura en American Pie (1999) como Jim's Father."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0506405/",
+					"fact": "El perfil de Eugene Levy en TMDB (26510) enlaza el identificador IMDb nm0506405."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Eugene Levy."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/epZE1ZohKhEFCdCKYFyvtJEj0I7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Natasha Lyonne",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10871",
+					"fact": "Natasha Lyonne figura en American Pie (1999) como Jessica."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005169/",
+					"fact": "El perfil de Natasha Lyonne en TMDB (10871) enlaza el identificador IMDb nm0005169."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Natasha Lyonne."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Natasha%20Lyonne%20-%20Dascha%20Polanco%20(14471678018)%20(Lyonne%20cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mena Suvari",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8211",
+					"fact": "Mena Suvari figura en American Pie (1999) como Heather."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002546/",
+					"fact": "El perfil de Mena Suvari en TMDB (8211) enlaza el identificador IMDb nm0002546."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Mena Suvari."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mena%20Suvari%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped2).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jennifer Coolidge",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2105/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/38334",
+					"fact": "Jennifer Coolidge figura en American Pie (1999) como Stifler's Mom."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0177639/",
+					"fact": "El perfil de Jennifer Coolidge en TMDB (38334) enlaza el identificador IMDb nm0177639."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/american-pie",
+					"fact": "El listado de créditos de JustWatch para tt0163651 incluye a Jennifer Coolidge."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/hcpbV0dY4ZJxmZi1WcAWe8euqV2.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

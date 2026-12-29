@@ -85,7 +85,7 @@ function oneTypo(a: string, b: string): boolean {
 	return shorter.slice(i) === longer.slice(i + 1);
 }
 
-export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new Set(), names?: ReadonlySet<string>, directors?: ReadonlySet<string>): ParsedMovieQuery {
+export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new Set(), names?: ReadonlySet<string>, directors?: ReadonlySet<string>, titleWords?: ReadonlySet<string>): ParsedMovieQuery {
 	let query = normalizeQuery(raw.slice(0, 300));
 	const parsed: ParsedMovieQuery = { text: '', castMember: '', minMinutes: null, maxMinutes: null, genres: [], editorialFilters: [], subgenres: [], platforms: [], recentPremiere: false, premiereVenue: null, minYear: null, maxYear: null, minScore: null, maxScore: null, role: null, labels: [], excludedGenres: [], excludedSubgenres: [], excludedPlatforms: [], phrases: [] };
 	const intersectRange = (minKey: 'minYear' | 'minScore' | 'minMinutes', maxKey: 'maxYear' | 'maxScore' | 'maxMinutes', min: number | null, max: number | null): void => {
@@ -112,6 +112,7 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 		}
 	}
 	query = tokens.join(' ');
+	query = query.replace(/^(?:la )?(?:saga|trilogia) (?:de |del )?(?=\S)/, '');
 	query = query.replace(premierePattern, (_, venue?: string) => {
 		parsed.recentPremiere = true;
 		if (venue) parsed.premiereVenue = /^(?:plataforma|streaming)/.test(venue) ? 'streaming' : 'cine';
@@ -183,6 +184,8 @@ export function parseMovieQuery(raw: string, titles: ReadonlySet<string> = new S
 	// Longest phrases first keeps "comedia romántica" and CINE.AR intact.
 	query = query.replace(exactFacetPattern, (_, _boundary: string, negation: string, phrase: string) => addFacet(aliasesByPhrase.get(phrase)!, Boolean(negation)));
 	query = query.replace(/(^|[\s,.])(?:(sin|excepto|ni)\s+)?(\p{L}{5,})(?=$|[\s,.])/gu, (original, _boundary: string, negation: string, token: string) => {
+		// A literal title word like "robot" is stronger evidence than a typo for "robos".
+		if (!negation && (titleWords?.has(token) || names?.has(token))) return original;
 		const candidates = typoFacetAliases.filter((alias) => oneTypo(token, alias.phrase));
 		const unique = new Map(candidates.map((alias) => [`${alias.kind}:${alias.value}`, alias]));
 		return unique.size === 1 ? addFacet(candidates[0], Boolean(negation)) : original;
@@ -252,6 +255,8 @@ export function matchesPersonName(name: string, query: string): boolean {
 export async function createMovieSearch(records: HomeMovieRecord[]) {
 	const recordsBySlug = new Map(records.map((entry) => [entry.slug, entry]));
 	const titles = new Set<string>();
+	const titleWords = new Set<string>();
+	const titleFields = ['normalizedTitle', 'normalizedOriginalTitle', 'searchAliases'];
 	const names = new Set<string>();
 	const directors = new Set<string>();
 	const directorCounts = new Map<string, number>();
@@ -260,8 +265,18 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 	const characterNames = new Set<string>();
 	for (const entry of records) {
 		const values = [entry.normalizedTitle, entry.normalizedOriginalTitle, ...entry.searchAliases.split(' | ')];
-		for (const title of values) if (title) { titles.add(normalizeQuery(title)); titles.add(normalizeTitle(title)); }
-		recordTitles.set(entry.slug, values.map(normalizeTitle));
+		// Index joined spellings of hyphenated titles (Spider-Man, X-Men) locally.
+		for (const title of new Set(values)) {
+			const joined = title.replace(/(\p{L})[-–—](?=\p{L})/gu, '$1');
+			if (joined !== title) values.push(joined);
+		}
+		const normalizedTitles = values.map(normalizeTitle);
+		for (const title of values) if (title) titles.add(normalizeQuery(title));
+		for (const title of normalizedTitles) if (title) {
+			titles.add(title);
+			for (const word of title.split(' ')) if (word.length >= 4) titleWords.add(word);
+		}
+		recordTitles.set(entry.slug, normalizedTitles);
 		for (const credit of entry.searchCharacters ?? []) {
 			for (const name of characterTerms(credit)) {
 				const normalized = normalizeQuery(name);
@@ -291,7 +306,11 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 	});
 	// The synopsis remains searchable by a literal scan; indexing it multiplies
 	// postings, startup cost and fuzzy false positives without helping title/credit queries.
-	await index.addAllAsync(records.map((entry) => ({ ...entry, searchCharacters: (entry.searchCharacters ?? []).flatMap((credit) => characterTerms(credit)).map(normalizeQuery).join(' | ') })), { chunkSize: 200 });
+	await index.addAllAsync(records.map((entry) => ({
+		...entry,
+		searchAliases: recordTitles.get(entry.slug)!.slice(2).join(' | '),
+		searchCharacters: (entry.searchCharacters ?? []).flatMap((credit) => characterTerms(credit)).map(normalizeQuery).join(' | '),
+	})), { chunkSize: 200 });
 	let lastQuery = '';
 	let cached: MovieSearchResult | undefined;
 	return {
@@ -300,7 +319,7 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 			const query = normalizeQuery(raw.slice(0, 300));
 			if (cached && query === lastQuery) return cached;
 			lastQuery = query;
-			const parsed = parseMovieQuery(query, titles, protectedNames, directors);
+			const parsed = parseMovieQuery(query, titles, protectedNames, directors, titleWords);
 			const creditTerms = words(parsed.text);
 			if (!creditTerms.length && (parsed.role || !parsed.labels.length)) {
 				const explanation = parsed.role === 'searchDirector' ? 'Agregá el nombre de quien dirigió la película.' :
@@ -308,21 +327,28 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 				cached = { ranks: new Map(), parsed, explanation, characterMatches: new Map() };
 				return cached;
 			}
+			const knownTitleWord = titleWords.has(parsed.text);
 			let person = names.has(parsed.text) ? parsed.text : '';
-			if (!person && parsed.text.length >= 5 && !titles.has(parsed.text)) {
+			if (!person && (parsed.role || !knownTitleWord) && parsed.text.length >= 5 && !titles.has(parsed.text) && !parsed.phrases.length) {
 				const candidates = [-1, 0, 1].flatMap((offset) => namesByLength.get(parsed.text.length + offset) ?? []).filter((name) => oneTypo(name, parsed.text));
-				if (candidates.length === 1) person = candidates[0];
+				// Don't restrict an ambiguous spelling to credits if a title is just as close.
+				if (candidates.length === 1 && (parsed.role || !index.search(parsed.text, { fields: titleFields, prefix: true, fuzzy: 1 }).length)) person = candidates[0];
 			}
 			// "de Spielberg" indicates direction when the name is a known director;
 			// an explicit actor/actress instruction always wins.
 			if (!parsed.role && directors.has(person) && (directorCounts.get(person) ?? 0) >= 2 && (directorCounts.get(person) ?? 0) > 2 * (castCounts.get(person) ?? 0) && /\bde\s/.test(query)) parsed.role = 'searchDirector';
 			const titleQuery = !parsed.role && (titles.has(parsed.text) || titles.has(normalizeTitle(parsed.text)));
-			const fields = parsed.role ? [parsed.role] : titleQuery ? ['normalizedTitle', 'normalizedOriginalTitle', 'searchAliases'] : person ? ['searchDirector', 'searchCast'] : undefined;
+			// A word can belong to a title AND be a surname or a character. Keep
+			// both kinds of results unless the user explicitly asked for a role.
+			const titleWord = !parsed.role && knownTitleWord;
+			const fields = parsed.role ? [parsed.role] : titleQuery ? titleFields : person && !titleWord ? ['searchDirector', 'searchCast'] : undefined;
 			const characterQuery = !parsed.role && characterNames.has(normalizeQuery(parsed.text));
 			const personPattern = person && fields && !titleQuery ? new RegExp(`(^|[^\\p{L}])${escapeRegex(person)}($|[^\\p{L}])`, 'u') : null;
-			const phraseTitles = parsed.phrases.map(normalizeTitle);
+			const phraseTitles = parsed.phrases.map((phrase) => ` ${normalizeTitle(phrase)} `);
 			const eligible = records.filter((entry) => matchesParsedQuery(entry, parsed) &&
-				(!parsed.phrases.length || parsed.phrases.every((phrase, i) => entry.searchable.includes(phrase) || recordTitles.get(entry.slug)?.includes(phraseTitles[i]) || (entry.searchCharacters ?? []).some((credit) => characterTerms(credit).some((name) => normalizeQuery(name) === phrase)))) &&
+				(!parsed.phrases.length || parsed.phrases.every((phrase, i) => entry.searchable.includes(phrase) ||
+					recordTitles.get(entry.slug)?.some((title) => ` ${title} `.includes(phraseTitles[i])) ||
+					(entry.searchCharacters ?? []).some((credit) => characterTerms(credit).some((name) => normalizeQuery(name) === phrase)))) &&
 				(!personPattern || fields!.some((field) => personPattern.test(entry[field as 'searchDirector' | 'searchCast']))) &&
 				(!parsed.role || person || !creditTerms.length || entry[parsed.role].split(parsed.role === 'searchCast' ? ' | ' : /\s*(?:,|\/|&| and | y )\s*/).some((name) => creditTerms.every((term) => words(name).some((part) => part === term || (term.length >= 3 && part.startsWith(term)) || (term.length >= 4 && oneTypo(part, term)))))));
 			const eligibleIds = new Set(eligible.map((entry) => entry.slug));
@@ -331,36 +357,37 @@ export async function createMovieSearch(records: HomeMovieRecord[]) {
 			const text = words(parsed.text).join(' ');
 			const normalizedText = normalizeTitle(parsed.text);
 			if (text) {
-				const options = { fields: fields ?? ['normalizedTitle', 'normalizedOriginalTitle', 'searchAliases', 'searchDirector', 'searchCast'], filter: (result: { id: string | number }) => eligibleIds.has(String(result.id)), prefix: (term: string) => term.length >= 3 && !parsed.phrases.length };
+				const options = { fields: fields ?? [...titleFields, 'searchDirector', 'searchCast'], filter: (result: { id: string | number }) => eligibleIds.has(String(result.id)), prefix: (term: string) => term.length >= 3 && !parsed.phrases.length };
 				let results = index.search(text, options);
-				if (!results.length && !titleQuery && !parsed.phrases.length && words(text).some((word) => word.length >= 4)) {
+				if (!results.length && !titleQuery && !titleWord && !characterQuery && !parsed.phrases.length && words(text).some((word) => word.length >= 4)) {
 					results = index.search(text, { ...options, fuzzy: (term) => term.length >= 6 ? 2 : term.length >= 4 ? 1 : false, maxFuzzy: 2 });
 					fuzzy = results.length > 0;
 				}
 				for (const result of results) {
-					const matchingTitles = (recordTitles.get(String(result.id)) ?? []).filter((title) => result.terms.every((term) => words(title).includes(term)));
-					const rank = fuzzy && matchingTitles.length ? 80 + Math.min(...matchingTitles.map((title) => words(title).length)) + 1 / (1 + result.score) : 200 - 140 * result.score / (20 + result.score);
+					const matchingTitles = fuzzy ? (recordTitles.get(String(result.id)) ?? []).filter((title) => result.terms.every((term) => title.split(' ').includes(term))) : [];
+					const rank = matchingTitles.length ? 80 + Math.min(...matchingTitles.map((title) => words(title).length)) + 1 / (1 + result.score) : 200 - 140 * result.score / (20 + result.score);
 					ranks.set(String(result.id), rank);
 				}
 			}
 			for (const entry of eligible) {
 				if (!text) { ranks.set(entry.slug, 200); continue; }
-				// Preserve literal substring matches, including synopsis. Unknown text
-				// can also match all its terms literally, but never fuzzily in synopsis.
-				const literal = !fields && entry.searchable.includes(query.replaceAll('"', ''));
+				// Keep literal synopsis matches for free text, without adding incidental
+				// mentions to a known title word, e.g. "hobbits" for "hobbit".
+				const literal = !fields && !titleWord && entry.searchable.includes(query.replaceAll('"', ''));
 				if (literal && !ranks.has(entry.slug)) ranks.set(entry.slug, 220);
 				if (ranks.has(entry.slug)) {
 					if ((!fields || titleQuery) && recordTitles.get(entry.slug)?.includes(normalizedText)) ranks.set(entry.slug, 0);
+					else if (titleWord && recordTitles.get(entry.slug)?.some((title) => title.split(' ').includes(parsed.text))) ranks.set(entry.slug, 5);
 					else if ((!fields || titleQuery) && recordTitles.get(entry.slug)?.some((title) => title.startsWith(normalizedText))) ranks.set(entry.slug, 20);
 				}
 			}
-			if (!ranks.size && !fields && !parsed.phrases.length && text) {
+			if (!ranks.size && !fields && !titleWord && !parsed.phrases.length && text) {
 				const terms = words(text);
 				for (const entry of eligible) if (terms.every((term) => entry.searchable.includes(term))) ranks.set(entry.slug, 240);
 			}
 			const characterMatches = new Map<string, { actor: string; character: string }[]>();
 			if (characterQuery) {
-				if (!titleQuery && !person) ranks.clear();
+				if (!titleQuery && !person && !titleWord) ranks.clear();
 				// Only full, verified names or aliases qualify; no fuzzy or prefix character matches.
 				const characterResults = index.search(text, { fields: ['searchCharacters'], combineWith: 'AND', prefix: false, fuzzy: false });
 				for (const result of characterResults) {

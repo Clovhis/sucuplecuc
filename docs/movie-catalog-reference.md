@@ -2,7 +2,7 @@
 
 Generado automaticamente el 2026-12-29. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2867
+Total de peliculas: 2894
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -1018,9 +1018,11 @@ Total de peliculas: 2867
 | 2019 | Contra lo imposible | contra-lo-imposible-2019 | Drama | Disney Plus | ATP |
 | 2019 | Dark Phoenix | dark-phoenix-2019 | Accion | Disney Plus | +13 |
 | 2019 | Diamantes en bruto | uncut-gems-2019 | Crimen | Netflix | +16 |
+| 2019 | Dolor y gloria | dolor-y-gloria-2019 | Drama | Apple TV | +16 |
 | 2019 | Dumbo | dumbo-2019 | Fantasia | Disney Plus | ATP |
 | 2019 | El cuento de las comadrejas | el-cuento-de-las-comadrejas-2019 | Comedia | Flow | +13 |
 | 2019 | El faro | el-faro-2019 | Terror | MUBI + Prime Video | +16 |
+| 2019 | El hoyo | el-hoyo-2019 | Ciencia ficcion | Netflix | +18 |
 | 2019 | El Mercenario | el-mercenario-2019 | Accion | Prime Video + Apple TV | +17 |
 | 2019 | El rey león | el-rey-leon-2019 | Animacion | Disney Plus | ATP |
 | 2019 | El sonido del metal | el-sonido-del-metal-2019 | Drama | Prime Video | +17 |
@@ -1210,6 +1212,7 @@ Total de peliculas: 2867
 | 2016 | Capitán Kóblic | capitan-koblic-2016 | Drama | Otras plataformas | +16 |
 | 2016 | Captain America: Civil War | captain-america-civil-war-2016 | Accion | Disney Plus | +13 |
 | 2016 | Cazafantasmas | cazafantasmas-2016 | Comedia | Prime Video + HBO Max | +13 |
+| 2016 | Contratiempo | contratiempo-2016 | Thriller | Otras plataformas | +13 |
 | 2016 | Crímenes oscuros | crimenes-oscuros-2016 | Thriller | Otras plataformas | +18 |
 | 2016 | Deadpool | deadpool-2016 | Accion | Disney Plus | +17 |
 | 2016 | Doctor Strange | doctor-strange-2016 | Accion | Disney Plus | +13 |
@@ -1422,6 +1425,7 @@ Total de peliculas: 2867
 | 2013 | Malavita | malavita-2013 | Comedia | Apple TV | +16 |
 | 2013 | Mamá | mama-2013 | Terror | HBO Max | +13 |
 | 2013 | Man of Steel | man-of-steel-2013 | Accion | HBO Max | +13 |
+| 2013 | Metegol | metegol-2013 | Animacion | Apple TV | ATP |
 | 2013 | Mi villano favorito 2 | mi-villano-favorito-2-2013 | Animacion | Prime Video + Disney Plus | ATP |
 | 2013 | Monsters University | monsters-university-2013 | Animacion | Disney Plus | ATP |
 | 2013 | Oblivion | oblivion-2013 | Ciencia ficcion | Netflix + HBO Max | +13 |
@@ -1692,6 +1696,7 @@ Total de peliculas: 2867
 | 2008 | Iron Man | iron-man-2008 | Accion | Disney Plus | +13 |
 | 2008 | Kung Fu Panda | kung-fu-panda-2008 | Animacion | Netflix + HBO Max | ATP |
 | 2008 | La boda de Rachel | la-boda-de-rachel-2008 | Drama | HBO Max | +13 |
+| 2008 | La mujer sin cabeza | la-mujer-sin-cabeza-2008 | Drama | Otras plataformas | +13 |
 | 2008 | Las crónicas de Narnia: El príncipe Caspian | las-cronicas-de-narnia-el-principe-caspian-2008 | Aventura | Disney Plus | ATP |
 | 2008 | Leonera | leonera-2008 | Drama | Netflix | +13 |
 | 2008 | Madagascar 2 | madagascar-2-2008 | Animacion | Prime Video | ATP |
@@ -1768,6 +1773,7 @@ Total de peliculas: 2867
 | 2007 | Sweeney Todd: The Demon Barber of Fleet Street | sweeney-todd-the-demon-barber-of-fleet-street-2007 | Musical | HBO Max | +17 |
 | 2007 | Transformers | transformers-2007 | Accion | Netflix + Disney Plus | +13 |
 | 2007 | Una pareja explosiva 3 | una-pareja-explosiva-3-2007 | Comedia | Prime Video + HBO Max | +13 |
+| 2007 | XXY | xxy-2007 | Drama | Otras plataformas | +16 |
 | 2007 | Yo los declaro marido y Larry | i-now-pronounce-you-chuck-and-larry-2007 | Comedia | Apple TV | +13 |
 | 2007 | Zodíaco | zodiaco-2007 | Thriller | HBO Max | +17 |
 | 2006 | Amigos con dinero | amigos-con-dinero-2006 | Comedia | Otras plataformas | +16 |
@@ -1822,6 +1828,7 @@ Total de peliculas: 2867
 | 2005 | El aura | el-aura-2005 | Thriller | HBO Max | +18 |
 | 2005 | El escondite | el-escondite-2005 | Terror | Disney Plus | +16 |
 | 2005 | El hombre del tiempo | el-hombre-del-tiempo-2005 | Drama | Apple TV | +13 |
+| 2005 | El método | el-metodo-2005 | Thriller | Otras plataformas | +13 |
 | 2005 | El señor de la guerra | el-senor-de-la-guerra-2005 | Crimen | Prime Video | +18 |
 | 2005 | El umbral | el-umbral-2005 | Thriller | Otras plataformas | +16 |
 | 2005 | Elektra | elektra-2005 | Accion | Prime Video | +13 |
@@ -1861,6 +1868,7 @@ Total de peliculas: 2867
 | 2004 | Chicas pesadas | chicas-pesadas-2004 | Comedia | Otras plataformas | +13 |
 | 2004 | Como si fuera la primera vez | 50-first-dates-2004 | Comedia | Prime Video | ATP |
 | 2004 | Diario de una pasión | diario-de-una-pasion-2004 | Romance | HBO Max | +13 |
+| 2004 | Diarios de motocicleta | diarios-de-motocicleta-2004 | Drama | Otras plataformas | ATP |
 | 2004 | Dos rubias de pelo en pecho | dos-rubias-de-pelo-en-pecho-2004 | Comedia | HBO Max | ATP |
 | 2004 | El abrazo partido | el-abrazo-partido-2004 | Comedia | HBO Max | +13 |
 | 2004 | El aviador | the-aviator-2004 | Drama | Otras plataformas | +13 |
@@ -1885,6 +1893,7 @@ Total de peliculas: 2867
 | 2004 | Life Aquatic | life-aquatic-2004 | Comedia | Disney Plus | +13 |
 | 2004 | Los Fockers: La familia de mi esposo | la-familia-de-mi-esposo-2004 | Comedia | Disney Plus | +13 |
 | 2004 | Luna de Avellaneda | luna-de-avellaneda-2004 | Drama | Netflix | +14 |
+| 2004 | Mar adentro | mar-adentro-2004 | Drama | Otras plataformas | +16 |
 | 2004 | Melinda and Melinda | melinda-and-melinda-2004 | Drama | Disney Plus | +13 |
 | 2004 | Million Dollar Baby | million-dollar-baby-2004 | Drama | Prime Video | +13 |
 | 2004 | Napoleon Dynamite | napoleon-dynamite-2004 | Comedia | Otras plataformas | +13 |
@@ -1935,6 +1944,7 @@ Total de peliculas: 2867
 | 2003 | Oldboy | oldboy-2003 | Thriller | MUBI | +18 |
 | 2003 | Ong Bak: El guerrero Muay Thai | ong-bak-el-guerrero-muay-thai-2003 | Accion | Otras plataformas | +16 |
 | 2003 | Pacto de justicia | pacto-de-justicia-2003 | Western | Otras plataformas | +16 |
+| 2003 | Perdidos en Tokio | perdidos-en-tokio-2003 | Drama | Otras plataformas | +13 |
 | 2003 | Pirates of the Caribbean: The Curse of the Black Pearl | pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003 | Aventura | Disney Plus | ATP |
 | 2003 | Río místico | rio-mistico-2003 | Crimen | HBO Max | +16 |
 | 2003 | Sentirse como en casa | the-blues-feel-like-going-home-2003 | Documental | Otras plataformas | ATP |
@@ -1967,6 +1977,7 @@ Total de peliculas: 2867
 | 2002 | En defensa del honor | en-defensa-del-honor-2002 | Drama | Apple TV | +17 |
 | 2002 | Exterminio | exterminio-2002 | Terror | HBO Max | +18 |
 | 2002 | Gangs of New York | gangs-of-new-york-2002 | Drama | Otras plataformas | +17 |
+| 2002 | Hable con ella | hable-con-ella-2002 | Drama | Apple TV | +16 |
 | 2002 | Halloween: Resurrection | halloween-resurrection-2002 | Terror | Otras plataformas | +17 |
 | 2002 | Harry Potter and the Chamber of Secrets | harry-potter-and-the-chamber-of-secrets-2002 | Aventura | HBO Max | ATP |
 | 2002 | Haru en el reino de los gatos | haru-en-el-reino-de-los-gatos-2002 | Anime | Netflix | ATP |
@@ -1982,7 +1993,9 @@ Total de peliculas: 2867
 | 2002 | La era de hielo | la-era-de-hielo-2002 | Animacion | Disney Plus | ATP |
 | 2002 | La habitación del pánico | la-habitacion-del-panico-2002 | Thriller | HBO Max | +13 |
 | 2002 | La herencia del Sr. Deeds | mr-deeds-2002 | Comedia | HBO Max | +16 |
+| 2002 | La llamada | la-llamada-2002 | Terror | Otras plataformas | +16 |
 | 2002 | Lilo & Stitch | lilo-stitch-2002 | Animacion | Disney Plus | ATP |
+| 2002 | Lugares comunes | lugares-comunes-2002 | Drama | Otras plataformas | ATP |
 | 2002 | Minority Report | minority-report-2002 | Ciencia ficcion | Disney Plus + Apple TV | +13 |
 | 2002 | Noches blancas (Insomnia) | insomnia-2002 | Thriller | Otras plataformas | +13 |
 | 2002 | Ocho noches de locura | eight-crazy-nights-2002 | Animación | Apple TV | +13 |
@@ -2087,6 +2100,7 @@ Total de peliculas: 2867
 | 1999 | 10 cosas que odio de ti | 10-cosas-que-odio-de-ti-1999 | Romance | Disney Plus | +13 |
 | 1999 | Acordes y desacuerdos | sweet-and-lowdown-1999 | Drama | Prime Video | +13 |
 | 1999 | Al límite | bringing-out-the-dead-1999 | Drama | Disney Plus | +17 |
+| 1999 | American Pie | american-pie-1999 | Comedia | Otras plataformas | +16 |
 | 1999 | Audition | audition-1999 | Terror | Otras plataformas | +18 |
 | 1999 | Belleza americana | american-beauty-1999 | Drama | Paramount Plus + Apple TV | +13 |
 | 1999 | Buen trabajo | buen-trabajo-1999 | Drama | Otras plataformas | +13 |
@@ -2169,6 +2183,7 @@ Total de peliculas: 2867
 | 1998 | Tienes un e-mail | tienes-un-e-mail-1998 | Romance | HBO Max | ATP |
 | 1998 | Un romance peligroso | un-romance-peligroso-1998 | Drama | Apple TV | +13 |
 | 1998 | Una pareja explosiva | una-pareja-explosiva-1998 | Comedia | HBO Max | +13 |
+| 1997 | Abre los ojos | abre-los-ojos-1997 | Thriller | Otras plataformas | +16 |
 | 1997 | Air Force One (El avión del presidente) | air-force-one-el-avion-del-presidente-1997 | Accion | Disney Plus | +13 |
 | 1997 | Alien Resurrection | alien-resurrection-1997 | Ciencia ficcion | Disney Plus | +17 |
 | 1997 | Amistad | amistad-1997 | Drama | Otras plataformas | +17 |
@@ -2199,6 +2214,7 @@ Total de peliculas: 2867
 | 1997 | La cortina de humo | la-cortina-de-humo-1997 | Comedia | Apple TV | +13 |
 | 1997 | La vida es bella | la-vida-es-bella-1997 | Drama | Otras plataformas | +13 |
 | 1997 | Los Ángeles al desnudo | los-angeles-al-desnudo-1997 | Crimen | Paramount Plus | +16 |
+| 1997 | Martín (Hache) | martin-hache-1997 | Drama | Otras plataformas | +16 |
 | 1997 | Mentiroso, mentiroso | mentiroso-mentiroso-1997 | Comedia | Apple TV | +13 |
 | 1997 | Perfect Blue | perfect-blue-1997 | Anime | HBO Max | +16 |
 | 1997 | Princess Mononoke | princess-mononoke-1997 | Anime | Netflix | ATP |
@@ -2232,6 +2248,7 @@ Total de peliculas: 2867
 | 1996 | Retrato de una dama | retrato-de-una-dama-1996 | Drama | Otras plataformas | +13 |
 | 1996 | Romeo + Julieta de William Shakespeare | romeo-julieta-de-william-shakespeare-1996 | Romance | Disney Plus | +13 |
 | 1996 | Scream (Vigila quién llama) | scream-1996 | Terror | Paramount Plus + Mercado Play | +16 |
+| 1996 | Tesis | tesis-1996 | Thriller | Otras plataformas | +16 |
 | 1996 | Tiempo de matar | tiempo-de-matar-1996 | Drama | Disney Plus | +17 |
 | 1996 | Tin Cup | tin-cup-1996 | Comedia romántica | HBO Max | +13 |
 | 1996 | Todos dicen I Love You | everyone-says-i-love-you-1996 | Musical | Prime Video | +13 |
@@ -2292,6 +2309,7 @@ Total de peliculas: 2867
 | 1994 | El cliente | el-cliente-1994 | Drama | Netflix | +13 |
 | 1994 | El cuervo | el-cuervo-1994 | Accion | Otras plataformas | +18 |
 | 1994 | El especialista | el-especialista-1994 | Accion | HBO Max | +16 |
+| 1994 | Entrevista con el vampiro | entrevista-con-el-vampiro-1994 | Terror | Prime Video + HBO Max | +17 |
 | 1994 | Forrest Gump | forrest-gump-1994 | Comedia | Paramount Plus + Mercado Play | +13 |
 | 1994 | Frankenstein de Mary Shelley | frankenstein-de-mary-shelley-1994 | Drama | Apple TV | +13 |
 | 1994 | Hoop Dreams | hoop-dreams-1994 | Documental | Otras plataformas | ATP |
@@ -2346,6 +2364,7 @@ Total de peliculas: 2867
 | 1992 | Drácula de Bram Stoker | dracula-de-bram-stoker-1992 | Terror | Netflix | +18 |
 | 1992 | El ejército de las tinieblas | el-ejercito-de-las-tinieblas-1992 | Comedia | Prime Video + Apple TV | +17 |
 | 1992 | El juego de Hollywood | el-juego-de-hollywood-1992 | Drama | Otras plataformas | +13 |
+| 1992 | El lado oscuro del corazón | el-lado-oscuro-del-corazon-1992 | Romance | Otras plataformas | +16 |
 | 1992 | El último mohicano | el-ultimo-mohicano-1992 | Acción | Netflix | +13 |
 | 1992 | Éxito a cualquier precio | exito-a-cualquier-precio-1992 | Drama | Otras plataformas | +17 |
 | 1992 | Hard Boiled | hard-boiled-1992 | Accion | Otras plataformas | +16 |
@@ -2398,6 +2417,7 @@ Total de peliculas: 2867
 | 1990 | Edward Scissorhands | edward-scissorhands-1990 | Fantasia | Disney Plus | +13 |
 | 1990 | El padrino. Parte III | el-padrino-parte-iii-1990 | Drama | Paramount Plus | +17 |
 | 1990 | Extermineitors II: La venganza del dragón | extermineitors-ii-la-venganza-del-dragon-1990 | Comedia | Otras plataformas | ATP |
+| 1990 | Ghost: La sombra del amor | ghost-la-sombra-del-amor-1990 | Romance | Otras plataformas | +13 |
 | 1990 | Joe contra el volcán | joe-contra-el-volcan-1990 | Romance | HBO Max | +13 |
 | 1990 | La caza del Octubre Rojo | la-caza-del-octubre-rojo-1990 | Accion | Netflix | ATP |
 | 1990 | La escalera de Jacob | la-escalera-de-jacob-1990 | Terror | Otras plataformas | +18 |
@@ -2442,6 +2462,7 @@ Total de peliculas: 2867
 | 1989 | The Punisher | the-punisher-1989 | Accion | Disney Plus | +17 |
 | 1989 | Tiempos de gloria | tiempos-de-gloria-1989 | Drama | Apple TV | +16 |
 | 1989 | Viernes 13. Parte VIII: Jason vuelve... para siempre | friday-the-13th-part-viii-jason-takes-manhattan-1989 | Terror | Otras plataformas | +18 |
+| 1988 | ¿Quién engañó a Roger Rabbit? | quien-engano-a-roger-rabbit-1988 | Comedia | Disney Plus | ATP |
 | 1988 | Acusados | acusados-1988 | Drama | Apple TV | +18 |
 | 1988 | Akira | akira-1988 | Anime | Apple TV | +17 |
 | 1988 | Armas de mujer | armas-de-mujer-1988 | Comedia | Disney Plus | +16 |
@@ -2465,6 +2486,7 @@ Total de peliculas: 2867
 | 1988 | Los búfalos de Durham | los-bufalos-de-durham-1988 | Comedia romántica | Prime Video | +16 |
 | 1988 | Los fantasmas atacan al jefe | los-fantasmas-atacan-al-jefe-1988 | Comedia | Prime Video + Apple TV | +13 |
 | 1988 | Mi vecino Totoro | my-neighbor-totoro-1988 | Anime | Netflix | ATP |
+| 1988 | Mujeres al borde de un ataque de nervios | mujeres-al-borde-de-un-ataque-de-nervios-1988 | Comedia | Otras plataformas | +13 |
 | 1988 | Muñeco diabólico | child-s-play-1988 | Terror | Prime Video | +16 |
 | 1988 | Oliver y su pandilla | oliver-y-su-pandilla-1988 | Animacion | Disney Plus | ATP |
 | 1988 | Otra mujer | another-woman-1988 | Drama | Otras plataformas | +13 |
@@ -2478,6 +2500,7 @@ Total de peliculas: 2867
 | 1987 | Baby, tú vales mucho | baby-tu-vales-mucho-1987 | Comedia | Prime Video + Apple TV | ATP |
 | 1987 | Depredador | depredador-1987 | Accion | Disney Plus | +16 |
 | 1987 | Días de radio | radio-days-1987 | Comedia | Prime Video | ATP |
+| 1987 | Dirty Dancing | dirty-dancing-1987 | Romance | Otras plataformas | +13 |
 | 1987 | El cielo sobre Berlín | el-cielo-sobre-berlin-1987 | Drama | Otras plataformas | +13 |
 | 1987 | El imperio del sol | empire-of-the-sun-1987 | Drama | Otras plataformas | +13 |
 | 1987 | La chaqueta metálica | la-chaqueta-metalica-1987 | Drama | HBO Max | +18 |
@@ -2543,6 +2566,7 @@ Total de peliculas: 2867
 | 1984 | En un lugar del corazón | en-un-lugar-del-corazon-1984 | Drama | Apple TV | ATP |
 | 1984 | Enamorarse | enamorarse-1984 | Romance | Prime Video + Apple TV | +13 |
 | 1984 | Érase una vez en América | erase-una-vez-en-america-1984 | Drama | Otras plataformas | +16 |
+| 1984 | Gremlins | gremlins-1984 | Terror | HBO Max | +13 |
 | 1984 | Indiana Jones and the Temple of Doom | indiana-jones-and-the-temple-of-doom-1984 | Aventura | Paramount Plus | ATP |
 | 1984 | Karate Kid, el momento de la verdad | karate-kid-el-momento-de-la-verdad-1984 | Accion | HBO Max | ATP |
 | 1984 | La historia sin fin | la-historia-sin-fin-1984 | Fantasia | Apple TV | ATP |
@@ -2634,6 +2658,7 @@ Total de peliculas: 2867
 | 1978 | Días del cielo | dias-del-cielo-1978 | Drama | Apple TV | +13 |
 | 1978 | El cazador | the-deer-hunter-1978 | Drama | Apple TV | +13 |
 | 1978 | El último vals | the-last-waltz-1978 | Documental | MUBI | ATP |
+| 1978 | Grease: El compadrito | grease-el-compadrito-1978 | Musical | Otras plataformas | ATP |
 | 1978 | Interiors | interiors-1978 | Drama | Prime Video | +16 |
 | 1978 | La noche de Halloween | halloween-1978 | Terror | Otras plataformas | +17 |
 | 1978 | Sin anestesia | sin-anestesia-1978 | Drama | MUBI | +13 |
@@ -2749,6 +2774,7 @@ Total de peliculas: 2867
 | 1963 | El gatopardo | el-gatopardo-1963 | Drama | Disney Plus | +13 |
 | 1963 | La gran evasión | la-gran-evasion-1963 | Accion | Apple TV | ATP |
 | 1963 | La pantera rosa | la-pantera-rosa-1963 | Comedia | Prime Video | ATP |
+| 1963 | Los pájaros | los-pajaros-1963 | Terror | HBO Max | +13 |
 | 1963 | Ocho y medio | fellini-ocho-y-medio-1963 | Drama | Otras plataformas | +13 |
 | 1963 | Tom Jones | tom-jones-1963 | Comedia | HBO Max | +13 |
 | 1962 | Cléo de 5 a 7 | cleo-de-5-a-7-1962 | Drama | MUBI | +13 |
@@ -2758,6 +2784,7 @@ Total de peliculas: 2867
 | 1962 | Matar a un ruiseñor | matar-a-un-ruisenor-1962 | Drama | Apple TV | ATP |
 | 1961 | 101 dálmatas | 101-dalmatas-1961 | Animacion | Disney Plus | ATP |
 | 1961 | El buscavidas | el-buscavidas-1961 | Drama | Disney Plus | +13 |
+| 1961 | Muñequita de lujo | munequita-de-lujo-1961 | Comedia romantica | Apple TV | ATP |
 | 1961 | West Side Story | west-side-story-1961 | Drama | Prime Video | +13 |
 | 1960 | Al final de la escapada | al-final-de-la-escapada-1960 | Drama | Apple TV | +16 |
 | 1960 | El apartamento | the-apartment-1960 | Comedia romantica | Apple TV | +13 |

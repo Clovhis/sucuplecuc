@@ -1,0 +1,232 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "dolor-y-gloria-2019",
+	"title": "Dolor y gloria",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/519010/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/dolor-y-gloria",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Pedro Almodóvar",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/309",
+					"fact": "Pedro Almodóvar figura en Dolor y gloria (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000264/",
+					"fact": "El perfil de Pedro Almodóvar en TMDB (309) enlaza el identificador IMDb nm0000264."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Almod%C3%B3var%201988.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Antonio Banderas",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3131",
+					"fact": "Antonio Banderas figura en Dolor y gloria (2019) como Salvador Mallo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000104/",
+					"fact": "El perfil de Antonio Banderas en TMDB (3131) enlaza el identificador IMDb nm0000104."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Banderas%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Asier Etxeandia",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/102228",
+					"fact": "Asier Etxeandia figura en Dolor y gloria (2019) como Alberto Crespo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1292111/",
+					"fact": "El perfil de Asier Etxeandia en TMDB (102228) enlaza el identificador IMDb nm1292111."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pi0zU6nfgUk7tulpgZaVtVZqHBY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leonardo Sbaraglia",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19803",
+					"fact": "Leonardo Sbaraglia figura en Dolor y gloria (2019) como Federico Delgado."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0768614/",
+					"fact": "El perfil de Leonardo Sbaraglia en TMDB (19803) enlaza el identificador IMDb nm0768614."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Sbaraglia%20en%20la%20presentaci%C3%B3n%20de%20la%20segunda%20temporada%20de%20%E2%80%9C99%2C99%25.%20La%20ciencia%20de%20las%20Abuelas%E2%80%9D%20(16670703837)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nora Navas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/226431",
+					"fact": "Nora Navas figura en Dolor y gloria (2019) como Mercedes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1155977/",
+					"fact": "El perfil de Nora Navas en TMDB (226431) enlaza el identificador IMDb nm1155977."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/kTvfxyKoWUoxgsTSIRHs8dgdD3A.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julieta Serrano",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/25257",
+					"fact": "Julieta Serrano figura en Dolor y gloria (2019) como Old Jacinta."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0785565/",
+					"fact": "El perfil de Julieta Serrano en TMDB (25257) enlaza el identificador IMDb nm0785565."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3eVHZ5gieSxNYUJRXaYLDaljDQO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Penélope Cruz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/955",
+					"fact": "Penélope Cruz figura en Dolor y gloria (2019) como Jacinta."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004851/",
+					"fact": "El perfil de Penélope Cruz en TMDB (955) enlaza el identificador IMDb nm0004851."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goyas%202024%20-%20Pen%C3%A9lope%20Cruz-2%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "César Vicente",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2231204",
+					"fact": "César Vicente figura en Dolor y gloria (2019) como Eduardo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10169302/",
+					"fact": "El perfil de César Vicente en TMDB (2231204) enlaza el identificador IMDb nm10169302."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/bGnQnttEvXQG2Yqd2bpYE32sLE2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Asier Flores",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2231203",
+					"fact": "Asier Flores figura en Dolor y gloria (2019) como Young Salvador."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm10169301/",
+					"fact": "El perfil de Asier Flores en TMDB (2231203) enlaza el identificador IMDb nm10169301."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/a4D8SZ1bV3n6Nz2HstyvlrNTW26.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cecilia Roth",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/519010/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La aparición de Zulema es breve dentro del recuerdo cinematográfico de Salvador."
+		}
+	],
+	"coverageReview": {
+		"rationale": "La aparición de Zulema es breve dentro del recuerdo cinematográfico de Salvador.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Cecilia Roth",
+				"role": "performer"
+			}
+		]
+	}
+}

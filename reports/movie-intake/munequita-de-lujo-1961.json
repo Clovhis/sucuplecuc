@@ -1,0 +1,250 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "munequita-de-lujo-1961",
+	"title": "Muñequita de lujo",
+	"year": 1961,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/164/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Blake Edwards",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1927",
+					"fact": "Blake Edwards figura en Breakfast at Tiffany's (1961) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001175/",
+					"fact": "El perfil de Blake Edwards en TMDB (1927) enlaza el identificador IMDb nm0001175."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Blake Edwards."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blake%20Edwards%201966.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Audrey Hepburn",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1932",
+					"fact": "Audrey Hepburn figura en Breakfast at Tiffany's (1961) como Holly Golightly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000030/",
+					"fact": "El perfil de Audrey Hepburn en TMDB (1932) enlaza el identificador IMDb nm0000030."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Audrey Hepburn."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wg3RRHA5jV755dV0ksQ9g0Nc2xE.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "George Peppard",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1933",
+					"fact": "George Peppard figura en Breakfast at Tiffany's (1961) como Paul Varjak."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000577/",
+					"fact": "El perfil de George Peppard en TMDB (1933) enlaza el identificador IMDb nm0000577."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a George Peppard."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/td2SN1HGqgGsWLi4YhReMYvH2ik.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Patricia Neal",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1934",
+					"fact": "Patricia Neal figura en Breakfast at Tiffany's (1961) como 2E Failenson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0623658/",
+					"fact": "El perfil de Patricia Neal en TMDB (1934) enlaza el identificador IMDb nm0623658."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Patricia Neal."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/spdaTjYnm2TfYsOUYIM9zGdr4Ym.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Buddy Ebsen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1935",
+					"fact": "Buddy Ebsen figura en Breakfast at Tiffany's (1961) como Doc Golightly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001171/",
+					"fact": "El perfil de Buddy Ebsen en TMDB (1935) enlaza el identificador IMDb nm0001171."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Buddy Ebsen."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iY3zvIzWDhsrcYoL6jjGONp4Wjv.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Martin Balsam",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1936",
+					"fact": "Martin Balsam figura en Breakfast at Tiffany's (1961) como O.J. Berman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000842/",
+					"fact": "El perfil de Martin Balsam en TMDB (1936) enlaza el identificador IMDb nm0000842."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Martin Balsam."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2q7xs6j6vGll3pc9Mm6TUEvvwBf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "José Luis de Vilallonga",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1942",
+					"fact": "José Luis de Vilallonga figura en Breakfast at Tiffany's (1961) como José da Silva Pereira."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0897808/",
+					"fact": "El perfil de José Luis de Vilallonga en TMDB (1942) enlaza el identificador IMDb nm0897808."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a José Luis de Vilallonga."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iMNDTL2oTnoqKt1SdvFA3YXLY2G.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alan Reed",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1944",
+					"fact": "Alan Reed figura en Breakfast at Tiffany's (1961) como Sally Tomato."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0715284/",
+					"fact": "El perfil de Alan Reed en TMDB (1944) enlaza el identificador IMDb nm0715284."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Alan Reed."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ilsEwVPUTQ6f9qSdRtraGhZ5BG6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mickey Rooney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/164/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1937",
+					"fact": "Mickey Rooney figura en Breakfast at Tiffany's (1961) como Mr. Yunioshi."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001682/",
+					"fact": "El perfil de Mickey Rooney en TMDB (1937) enlaza el identificador IMDb nm0001682."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/desayuno-con-diamantes",
+					"fact": "El listado de créditos de JustWatch para tt0054698 incluye a Mickey Rooney."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/eYuayEC3xhXQf3Z1Cy6AVMEcgZb.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

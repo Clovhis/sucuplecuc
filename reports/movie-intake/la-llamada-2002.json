@@ -1,0 +1,300 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-llamada-2002",
+	"title": "La llamada",
+	"year": 2002,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/565/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Gore Verbinski",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1704",
+					"fact": "Gore Verbinski figura en The Ring (2002) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0893659/",
+					"fact": "El perfil de Gore Verbinski en TMDB (1704) enlaza el identificador IMDb nm0893659."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Gore Verbinski."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Verbinski%20gore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Naomi Watts",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3489",
+					"fact": "Naomi Watts figura en The Ring (2002) como Rachel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0915208/",
+					"fact": "El perfil de Naomi Watts en TMDB (3489) enlaza el identificador IMDb nm0915208."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Naomi Watts."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naomi%20Watts%20(36037832511)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Martin Henderson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26291",
+					"fact": "Martin Henderson figura en The Ring (2002) como Noah."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0376540/",
+					"fact": "El perfil de Martin Henderson en TMDB (26291) enlaza el identificador IMDb nm0376540."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Martin Henderson."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/avJFARzEPaB24rKQUYLinGQqilL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Dorfman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26292",
+					"fact": "David Dorfman figura en The Ring (2002) como Aidan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0233562/",
+					"fact": "El perfil de David Dorfman en TMDB (26292) enlaza el identificador IMDb nm0233562."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a David Dorfman."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6DoBfsNmZnbwGbjHXPTx1sVG48U.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brian Cox",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1248",
+					"fact": "Brian Cox figura en The Ring (2002) como Richard Morgan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004051/",
+					"fact": "El perfil de Brian Cox en TMDB (1248) enlaza el identificador IMDb nm0004051."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Brian Cox."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Cox%20Edinburgh%202025.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jane Alexander",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13724",
+					"fact": "Jane Alexander figura en The Ring (2002) como Dr. Grasnik."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000737/",
+					"fact": "El perfil de Jane Alexander en TMDB (13724) enlaza el identificador IMDb nm0000737."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Jane Alexander."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/5nWLBhNH6tQGVskI89J45C7LU2o.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lindsay Frost",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26294",
+					"fact": "Lindsay Frost figura en The Ring (2002) como Ruth."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0296534/",
+					"fact": "El perfil de Lindsay Frost en TMDB (26294) enlaza el identificador IMDb nm0296534."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Lindsay Frost."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jUnwp3mM3LUrPjHYS1N5v2Kb5PL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amber Tamblyn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20354",
+					"fact": "Amber Tamblyn figura en The Ring (2002) como Katie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0848554/",
+					"fact": "El perfil de Amber Tamblyn en TMDB (20354) enlaza el identificador IMDb nm0848554."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Amber Tamblyn."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aywagGColqhlF15DROxnC35tpAQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rachael Bella",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26293",
+					"fact": "Rachael Bella figura en The Ring (2002) como Rebecca."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0068622/",
+					"fact": "El perfil de Rachael Bella en TMDB (26293) enlaza el identificador IMDb nm0068622."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Rachael Bella."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/oB0339VrlKSbC92ovYhjtBEJhNu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daveigh Chase",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1580",
+					"fact": "Daveigh Chase figura en The Ring (2002) como Samara."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0153738/",
+					"fact": "El perfil de Daveigh Chase en TMDB (1580) enlaza el identificador IMDb nm0153738."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Daveigh Chase."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/l9myMfL05C2xccHpsUmGMP3ISgL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shannon Cochran",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/565/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2525",
+					"fact": "Shannon Cochran figura en The Ring (2002) como Anna Morgan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0168213/",
+					"fact": "El perfil de Shannon Cochran en TMDB (2525) enlaza el identificador IMDb nm0168213."
+				},
+				{
+					"url": "https://www.justwatch.com/ar/pelicula/the-ring-la-senal",
+					"fact": "El listado de créditos de JustWatch para tt0298130 incluye a Shannon Cochran."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4Som3LsajmNzQNrzVs1t6dsuEog.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

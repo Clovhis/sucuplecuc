@@ -1,0 +1,182 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-hoyo-2019",
+	"title": "El hoyo",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/619264/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-hoyo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Galder Gaztelu-Urrutia",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2374023",
+					"fact": "Galder Gaztelu-Urrutia figura en El hoyo (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2008067/",
+					"fact": "El perfil de Galder Gaztelu-Urrutia en TMDB (2374023) enlaza el identificador IMDb nm2008067."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rAPQ6GjKHbmD0zuwizhu5g3GlCB.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Iván Massagué",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/31422",
+					"fact": "Ivan Massagué figura en El hoyo (2019) como Goreng."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1293644/",
+					"fact": "El perfil de Ivan Massagué en TMDB (31422) enlaza el identificador IMDb nm1293644."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dmnJo2sGlfFjtKb8FDPlNjRhfyc.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Antonia San Juan",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/961",
+					"fact": "Antonia San Juan figura en El hoyo (2019) como Imoguiri."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0760665/",
+					"fact": "El perfil de Antonia San Juan en TMDB (961) enlaza el identificador IMDb nm0760665."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/A4rhAimrDiTfTVsXNqiJ2clVpx4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zorion Eguileor",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/970993",
+					"fact": "Zorion Eguileor figura en El hoyo (2019) como Trimagasi."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1445349/",
+					"fact": "El perfil de Zorion Eguileor en TMDB (970993) enlaza el identificador IMDb nm1445349."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vKv31N3RKzwd82REqsl37aOeXcr.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emilio Buale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1031961",
+					"fact": "Emilio Buale figura en El hoyo (2019) como Baharat."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0117763/",
+					"fact": "El perfil de Emilio Buale en TMDB (1031961) enlaza el identificador IMDb nm0117763."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/fh5hrdqgNoahnMMdt5UK6sZbarV.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alexandra Masangkay",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1640347",
+					"fact": "Alexandra Masangkay figura en El hoyo (2019) como Miharu."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4724329/",
+					"fact": "El perfil de Alexandra Masangkay en TMDB (1640347) enlaza el identificador IMDb nm4724329."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iwbCGsSwxkBgJFs90F2PCHJsGpP.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zihara Llana",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "Mali aparece brevemente en el tramo final. Se prioriza a quienes acompañan el recorrido por los niveles."
+		},
+		{
+			"name": "Mario Pardo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/619264/cast",
+			"omissionCategory": "lesser-role",
+			"omissionReason": "La participación del amigo de Baharat es acotada a un encuentro del descenso."
+		}
+	],
+	"coverageReview": {
+		"rationale": "Mali aparece brevemente en el tramo final. Se prioriza a quienes acompañan el recorrido por los niveles. La participación del amigo de Baharat es acotada a un encuentro del descenso.",
+		"omittedRelevantCredits": [
+			{
+				"name": "Zihara Llana",
+				"role": "performer"
+			},
+			{
+				"name": "Mario Pardo",
+				"role": "performer"
+			}
+		]
+	}
+}

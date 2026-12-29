@@ -2,6 +2,16 @@
 const title = (query, slug) => ({ query, kind: 'title', top: slug });
 const set = (query, where) => ({ query, kind: 'set', where });
 export const SEARCH_ACCEPTANCE_CASES = [
+	set('hobbit', { titlePrefix: 'hobbit' }),
+	set('pelis del Hobbit', { titlePrefix: 'hobbit' }),
+	set('la trilogía del Hobbit', { titlePrefix: 'hobbit' }),
+	set('hobbit 2013', { titlePrefix: 'hobbit', minYear: 2013, maxYear: 2013 }),
+	set('hobbit en Prime', { titlePrefix: 'hobbit', platforms: ['prime video'] }),
+	set('director Gregory Hoblit', { director: 'gregory hoblit' }),
+	title('Spiderman', 'spider-man-2002'), title('Robot salvaje', 'the-wild-robot-2024'),
+	title('Volver al futuro III', 'back-to-the-future-part-iii-1990'),
+	title('Harry Potter y el cáliz de fuego', 'harry-potter-and-the-goblet-of-fire-2005'),
+	title('Rápidos y furiosos 9', 'f9-the-fast-saga-2021'),
 	title('Андрей Рублёв', 'andrei-rublev-1966'), title('Batman la película', 'batman-1966'),
 	title('Boyhood: Momentos de una Vida', 'boyhood-2014'), title('Cabalgata', 'cavalcade-1933'),
 	title('Una pareja despareja', 'i-love-you-phillip-morris-2009'), title('Phillip Morris ¡Te quiero!', 'i-love-you-phillip-morris-2009'),
