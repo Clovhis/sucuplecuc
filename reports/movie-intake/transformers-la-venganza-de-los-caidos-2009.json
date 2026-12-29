@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "transformers-la-venganza-de-los-caidos-2009",
+	"title": "Transformers: La venganza de los caídos",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/8373/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/transformers-la-venganza-de-los-caidos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Michael Bay",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/865",
+					"fact": "Michael Bay figura en Transformers: Revenge of the Fallen (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000881/",
+					"fact": "El perfil de Michael Bay en TMDB (865) enlaza el identificador IMDb nm0000881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael.bay.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shia LaBeouf",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10959",
+					"fact": "Shia LaBeouf figura en Transformers: Revenge of the Fallen (2009) como Sam Witwicky."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0479471/",
+					"fact": "El perfil de Shia LaBeouf en TMDB (10959) enlaza el identificador IMDb nm0479471."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/egvlIdeizCkSkuHVoDuuduIThFA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Megan Fox",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19537",
+					"fact": "Megan Fox figura en Transformers: Revenge of the Fallen (2009) como Mikaela Banes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1083271/",
+					"fact": "El perfil de Megan Fox en TMDB (19537) enlaza el identificador IMDb nm1083271."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Megan_Fox_-_Jennifer's_Body.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Cullen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19540",
+					"fact": "Peter Cullen figura en Transformers: Revenge of the Fallen (2009) como Optimus Prime (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0191520/",
+					"fact": "El perfil de Peter Cullen en TMDB (19540) enlaza el identificador IMDb nm0191520."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Cullen%20Photo%20Op%20GalaxyCon%20Richmond%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hugo Weaving",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1331",
+					"fact": "Hugo Weaving figura en Transformers: Revenge of the Fallen (2009) como Megatron (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0915989/",
+					"fact": "El perfil de Hugo Weaving en TMDB (1331) enlaza el identificador IMDb nm0915989."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lSC8Et0PYi5zeQb3IpPkFje7hgR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tony Todd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19384",
+					"fact": "Tony Todd figura en Transformers: Revenge of the Fallen (2009) como Fallen (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0865302/",
+					"fact": "El perfil de Tony Todd en TMDB (19384) enlaza el identificador IMDb nm0865302."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Todd%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Duhamel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8373/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19536",
+					"fact": "Josh Duhamel figura en Transformers: Revenge of the Fallen (2009) como Major Lennox."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0241049/",
+					"fact": "El perfil de Josh Duhamel en TMDB (19536) enlaza el identificador IMDb nm0241049."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Duhamel%20SXSW%202017%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

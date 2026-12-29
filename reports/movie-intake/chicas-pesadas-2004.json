@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "chicas-pesadas-2004",
+	"title": "Chicas pesadas",
+	"year": 2004,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/10625/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/chicas-malas",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Mark Waters",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54050",
+					"fact": "Mark Waters figura en Mean Girls (2004) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0914132/",
+					"fact": "El perfil de Mark Waters en TMDB (54050) enlaza el identificador IMDb nm0914132."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/afouy66zeJ1hn7fcjLp8QkcTeQJ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lindsay Lohan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/49265",
+					"fact": "Lindsay Lohan figura en Mean Girls (2004) como Cady Heron."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0517820/",
+					"fact": "El perfil de Lindsay Lohan en TMDB (49265) enlaza el identificador IMDb nm0517820."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9orbe4F0T16K8P0hWqn6vd6czMj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rachel McAdams",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53714",
+					"fact": "Rachel McAdams figura en Mean Girls (2004) como Regina George."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1046097/",
+					"fact": "El perfil de Rachel McAdams en TMDB (53714) enlaza el identificador IMDb nm1046097."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20McAdams%20-%20Walk%20of%20Fame.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lizzy Caplan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51988",
+					"fact": "Lizzy Caplan figura en Mean Girls (2004) como Janis Ian."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0135221/",
+					"fact": "El perfil de Lizzy Caplan en TMDB (51988) enlaza el identificador IMDb nm0135221."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cHs9pPpjcEMpWrGmrAYAn0QOE78.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lacey Chabert",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/22082",
+					"fact": "Lacey Chabert figura en Mean Girls (2004) como Gretchen Wieners."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000327/",
+					"fact": "El perfil de Lacey Chabert en TMDB (22082) enlaza el identificador IMDb nm0000327."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amanda Seyfried",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/71070",
+					"fact": "Amanda Seyfried figura en Mean Girls (2004) como Karen Smith."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1086543/",
+					"fact": "El perfil de Amanda Seyfried en TMDB (71070) enlaza el identificador IMDb nm1086543."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amanda%20Seyfried%20at%20Berlinale%202024%2C%20cropped.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Franzese",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/32598",
+					"fact": "Daniel Franzese figura en Mean Girls (2004) como Damian."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0291881/",
+					"fact": "El perfil de Daniel Franzese en TMDB (32598) enlaza el identificador IMDb nm0291881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1eSMg903Pr8PGSdMKGrLOOJ6Zjo.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonathan Bennett",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/76996",
+					"fact": "Jonathan Bennett figura en Mean Girls (2004) como Aaron Samuels."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1057932/",
+					"fact": "El perfil de Jonathan Bennett en TMDB (76996) enlaza el identificador IMDb nm1057932."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yvtVNM9UEse9Qmv8ZGvUGBTsxKd.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tina Fey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10625/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56323",
+					"fact": "Tina Fey figura en Mean Girls (2004) como Ms. Norbury."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0275486/",
+					"fact": "El perfil de Tina Fey en TMDB (56323) enlaza el identificador IMDb nm0275486."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rwg0frGWZjIbFnzDVM0NPBCFY9U.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-pequenos-fockers-2010",
+	"title": "Los pequeños Fockers",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/39451/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/ahora-los-padres-son-ellos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Paul Weitz",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3289",
+					"fact": "Paul Weitz figura en Little Fockers (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0919369/",
+					"fact": "El perfil de Paul Weitz en TMDB (3289) enlaza el identificador IMDb nm0919369."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Weitz%20at%202015%20Sundance%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Stiller",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7399",
+					"fact": "Ben Stiller figura en Little Fockers (2010) como Greg Focker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001774/",
+					"fact": "El perfil de Ben Stiller en TMDB (7399) enlaza el identificador IMDb nm0001774."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert De Niro",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/380",
+					"fact": "Robert De Niro figura en Little Fockers (2010) como Jack Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000134/",
+					"fact": "El perfil de Robert De Niro en TMDB (380) enlaza el identificador IMDb nm0000134."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20De%20Niro%20Cannes%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Teri Polo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10399",
+					"fact": "Teri Polo figura en Little Fockers (2010) como Pam Byrnes-Focker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001632/",
+					"fact": "El perfil de Teri Polo en TMDB (10399) enlaza el identificador IMDb nm0001632."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5xVk9bfMOeJxKmAGJddOhcNp2rX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Owen Wilson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/887",
+					"fact": "Owen Wilson figura en Little Fockers (2010) como Kevin Rawley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005562/",
+					"fact": "El perfil de Owen Wilson en TMDB (887) enlaza el identificador IMDb nm0005562."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Owen%20Wilson%20Cannes%202011%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dustin Hoffman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4483",
+					"fact": "Dustin Hoffman figura en Little Fockers (2010) como Bernie Focker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000163/",
+					"fact": "El perfil de Dustin Hoffman en TMDB (4483) enlaza el identificador IMDb nm0000163."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dustin%20Hoffman%20at%20the%202025%20Toronto%20International%20Film%20Festival.%2002%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Barbra Streisand",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39451/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10400",
+					"fact": "Barbra Streisand figura en Little Fockers (2010) como Rozalin Focker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000659/",
+					"fact": "El perfil de Barbra Streisand en TMDB (10400) enlaza el identificador IMDb nm0000659."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3bvQAWe7lEk8FHXZm3q1iCKNcQ.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "transformers-el-ultimo-caballero-2017",
+	"title": "Transformers: El último caballero",
+	"year": 2017,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/335988/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/transformers-el-ultimo-caballero",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Michael Bay",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/865",
+					"fact": "Michael Bay figura en Transformers: The Last Knight (2017) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000881/",
+					"fact": "El perfil de Michael Bay en TMDB (865) enlaza el identificador IMDb nm0000881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael.bay.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Wahlberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13240",
+					"fact": "Mark Wahlberg figura en Transformers: The Last Knight (2017) como Cade Yeager."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000242/",
+					"fact": "El perfil de Mark Wahlberg en TMDB (13240) enlaza el identificador IMDb nm0000242."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Wahlberg%202021.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Laura Haddock",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/209578",
+					"fact": "Laura Haddock figura en Transformers: The Last Knight (2017) como Viviane Wembly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2652095/",
+					"fact": "El perfil de Laura Haddock en TMDB (209578) enlaza el identificador IMDb nm2652095."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6kRUvA7N3pMzznG9PdiqCOvxhGQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Cullen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19540",
+					"fact": "Peter Cullen figura en Transformers: The Last Knight (2017) como Optimus Prime (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0191520/",
+					"fact": "El perfil de Peter Cullen en TMDB (19540) enlaza el identificador IMDb nm0191520."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Cullen%20Photo%20Op%20GalaxyCon%20Richmond%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anthony Hopkins",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4173",
+					"fact": "Anthony Hopkins figura en Transformers: The Last Knight (2017) como Sir Edmund Burton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000164/",
+					"fact": "El perfil de Anthony Hopkins en TMDB (4173) enlaza el identificador IMDb nm0000164."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Erik Aadahl",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1378695",
+					"fact": "Erik Aadahl figura en Transformers: The Last Knight (2017) como Bumblebee (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0007321/",
+					"fact": "El perfil de Erik Aadahl en TMDB (1378695) enlaza el identificador IMDb nm0007321."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/c02IxbuxyZR93j0gaothnjw1lsZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Duhamel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/335988/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19536",
+					"fact": "Josh Duhamel figura en Transformers: The Last Knight (2017) como Colonel William Lennox."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0241049/",
+					"fact": "El perfil de Josh Duhamel en TMDB (19536) enlaza el identificador IMDb nm0241049."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Duhamel%20SXSW%202017%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

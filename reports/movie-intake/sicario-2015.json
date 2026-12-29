@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sicario-2015",
+	"title": "Sicario",
+	"year": 2015,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/273481/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/sicario",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Denis Villeneuve",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/137427",
+					"fact": "Denis Villeneuve figura en Sicario (2015) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0898288/",
+					"fact": "El perfil de Denis Villeneuve en TMDB (137427) enlaza el identificador IMDb nm0898288."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DVilleneuveRFH121024%20(12%20of%2023)%20(54061976489)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emily Blunt",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5081",
+					"fact": "Emily Blunt figura en Sicario (2015) como Kate Macer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1289434/",
+					"fact": "El perfil de Emily Blunt en TMDB (5081) enlaza el identificador IMDb nm1289434."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Benicio del Toro",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1121",
+					"fact": "Benicio del Toro figura en Sicario (2015) como Alejandro Gillick."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001125/",
+					"fact": "El perfil de Benicio del Toro en TMDB (1121) enlaza el identificador IMDb nm0001125."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benicio%20Del%20Toro%20-%20Guardians%20of%20the%20Galaxy%20premiere%20-%20July%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Brolin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16851",
+					"fact": "Josh Brolin figura en Sicario (2015) como Matt Graver."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000982/",
+					"fact": "El perfil de Josh Brolin en TMDB (16851) enlaza el identificador IMDb nm0000982."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Brolin%20TIFF%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Victor Garber",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8536",
+					"fact": "Victor Garber figura en Sicario (2015) como Dave Jennings."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001255/",
+					"fact": "El perfil de Victor Garber en TMDB (8536) enlaza el identificador IMDb nm0001255."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/FdhXl8qxsKgj22Ip99SRM9jUx1.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jon Bernthal",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19498",
+					"fact": "Jon Bernthal figura en Sicario (2015) como Ted."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1256532/",
+					"fact": "El perfil de Jon Bernthal en TMDB (19498) enlaza el identificador IMDb nm1256532."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon%20Bernthal%20(53983124020).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Kaluuya",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/273481/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/206919",
+					"fact": "Daniel Kaluuya figura en Sicario (2015) como Reggie Wayne."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2257207/",
+					"fact": "El perfil de Daniel Kaluuya en TMDB (206919) enlaza el identificador IMDb nm2257207."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jj2kZqJobjom36wlhlYhc38nTwN.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

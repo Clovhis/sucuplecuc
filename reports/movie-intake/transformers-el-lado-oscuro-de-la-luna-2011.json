@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "transformers-el-lado-oscuro-de-la-luna-2011",
+	"title": "Transformers: El lado oscuro de la luna",
+	"year": 2011,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/38356/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/transformers-el-lado-oscuro-de-la-luna",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Michael Bay",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/865",
+					"fact": "Michael Bay figura en Transformers: Dark of the Moon (2011) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000881/",
+					"fact": "El perfil de Michael Bay en TMDB (865) enlaza el identificador IMDb nm0000881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael.bay.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shia LaBeouf",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10959",
+					"fact": "Shia LaBeouf figura en Transformers: Dark of the Moon (2011) como Sam Witwicky."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0479471/",
+					"fact": "El perfil de Shia LaBeouf en TMDB (10959) enlaza el identificador IMDb nm0479471."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/egvlIdeizCkSkuHVoDuuduIThFA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosie Huntington-Whiteley",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/236048",
+					"fact": "Rosie Huntington-Whiteley figura en Transformers: Dark of the Moon (2011) como Carly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2492819/",
+					"fact": "El perfil de Rosie Huntington-Whiteley en TMDB (236048) enlaza el identificador IMDb nm2492819."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/8CutB9jkotpcGfTy7qpD5rQHLwt.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Cullen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19540",
+					"fact": "Peter Cullen figura en Transformers: Dark of the Moon (2011) como Optimus Prime (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0191520/",
+					"fact": "El perfil de Peter Cullen en TMDB (19540) enlaza el identificador IMDb nm0191520."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Cullen%20Photo%20Op%20GalaxyCon%20Richmond%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leonard Nimoy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1749",
+					"fact": "Leonard Nimoy figura en Transformers: Dark of the Moon (2011) como Sentinel Prime (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000559/",
+					"fact": "El perfil de Leonard Nimoy en TMDB (1749) enlaza el identificador IMDb nm0000559."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Nimoy%20Mission%20Impossible.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Turturro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1241",
+					"fact": "John Turturro figura en Transformers: Dark of the Moon (2011) como Simmons."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001806/",
+					"fact": "El perfil de John Turturro en TMDB (1241) enlaza el identificador IMDb nm0001806."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Turturro%202017.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Frances McDormand",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/38356/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3910",
+					"fact": "Frances McDormand figura en Transformers: Dark of the Moon (2011) como Mearing."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000531/",
+					"fact": "El perfil de Frances McDormand en TMDB (3910) enlaza el identificador IMDb nm0000531."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances%20McDormand%202015%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

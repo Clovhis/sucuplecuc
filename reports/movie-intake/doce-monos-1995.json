@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "doce-monos-1995",
+	"title": "Doce monos",
+	"year": 1995,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/63/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/12-monos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Terry Gilliam",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/280",
+					"fact": "Terry Gilliam figura en Twelve Monkeys (1995) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000416/",
+					"fact": "El perfil de Terry Gilliam en TMDB (280) enlaza el identificador IMDb nm0000416."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/7qBkaXxANmnb6hqQCBc4iWqXEL6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bruce Willis",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62",
+					"fact": "Bruce Willis figura en Twelve Monkeys (1995) como James Cole."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000246/",
+					"fact": "El perfil de Bruce Willis en TMDB (62) enlaza el identificador IMDb nm0000246."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Willis%20by%20Gage%20Skidmore%203.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Madeleine Stowe",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/289",
+					"fact": "Madeleine Stowe figura en Twelve Monkeys (1995) como Dr. Kathryn Railly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000656/",
+					"fact": "El perfil de Madeleine Stowe en TMDB (289) enlaza el identificador IMDb nm0000656."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madeleine%20Stowe%20at%20Artists%20for%20Peace%20and%20Justice%202014%20Festival%20Gala%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brad Pitt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/287",
+					"fact": "Brad Pitt figura en Twelve Monkeys (1995) como Jeffrey Goines."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000093/",
+					"fact": "El perfil de Brad Pitt en TMDB (287) enlaza el identificador IMDb nm0000093."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Pitt%202019%20by%20Glenn%20Francis.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christopher Plummer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/290",
+					"fact": "Christopher Plummer figura en Twelve Monkeys (1995) como Dr. Goines."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001626/",
+					"fact": "El perfil de Christopher Plummer en TMDB (290) enlaza el identificador IMDb nm0001626."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Plummer%201964.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Morse",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52",
+					"fact": "David Morse figura en Twelve Monkeys (1995) como Dr. Peters."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001556/",
+					"fact": "El perfil de David Morse en TMDB (52) enlaza el identificador IMDb nm0001556."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Morse%20(2015).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jon Seda",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/63/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/288",
+					"fact": "Jon Seda figura en Twelve Monkeys (1995) como Jose."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0781218/",
+					"fact": "El perfil de Jon Seda en TMDB (288) enlaza el identificador IMDb nm0781218."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4Wwgtvieu2j4f6AHqUMgnDFufa5.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

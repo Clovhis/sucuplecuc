@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "percy-jackson-y-el-mar-de-los-monstruos-2013",
+	"title": "Percy Jackson y el mar de los monstruos",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/76285/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/percy-jackson-y-el-mar-de-los-monstruos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Thor Freudenthal",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109857",
+					"fact": "Thor Freudenthal figura en Percy Jackson: Sea of Monsters (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0294457/",
+					"fact": "El perfil de Thor Freudenthal en TMDB (109857) enlaza el identificador IMDb nm0294457."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9nYi50GXME1QRhl38vqIaMxrptC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Logan Lerman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33235",
+					"fact": "Logan Lerman figura en Percy Jackson: Sea of Monsters (2013) como Percy Jackson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0503567/",
+					"fact": "El perfil de Logan Lerman en TMDB (33235) enlaza el identificador IMDb nm0503567."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logan%20Lerman.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brandon T. Jackson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53336",
+					"fact": "Brandon T. Jackson figura en Percy Jackson: Sea of Monsters (2013) como Grover Underwood."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1040365/",
+					"fact": "El perfil de Brandon T. Jackson en TMDB (53336) enlaza el identificador IMDb nm1040365."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vkaHkhqqBreqAXARXspFvcjMuiu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alexandra Daddario",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109513",
+					"fact": "Alexandra Daddario figura en Percy Jackson: Sea of Monsters (2013) como Annabeth Chase."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1275259/",
+					"fact": "El perfil de Alexandra Daddario en TMDB (109513) enlaza el identificador IMDb nm1275259."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qhRbElEUJQQ70vCnNSl50YWT1uW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Douglas Smith",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/60077",
+					"fact": "Douglas Smith figura en Percy Jackson: Sea of Monsters (2013) como Tyson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0808022/",
+					"fact": "El perfil de Douglas Smith en TMDB (60077) enlaza el identificador IMDb nm0808022."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rHZPWNxjIrpiHQnEOttscjTVvnm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leven Rambin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/207401",
+					"fact": "Leven Rambin figura en Percy Jackson: Sea of Monsters (2013) como Clarisse La Rue."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1628079/",
+					"fact": "El perfil de Leven Rambin en TMDB (207401) enlaza el identificador IMDb nm1628079."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leven%20Rambin.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jake Abel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76285/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/105727",
+					"fact": "Jake Abel figura en Percy Jackson: Sea of Monsters (2013) como Luke Castellan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1831976/",
+					"fact": "El perfil de Jake Abel en TMDB (105727) enlaza el identificador IMDb nm1831976."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ijog1BFmm4BgZGnScwoYJKkwAcO.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

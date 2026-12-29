@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "quien-son-los-miller-2013",
+	"title": "¿Quién *&$%! son los Miller?",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/138832/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/somos-los-miller",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Rawson Marshall Thurber",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57633",
+					"fact": "Rawson Marshall Thurber figura en We're the Millers (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1098493/",
+					"fact": "El perfil de Rawson Marshall Thurber en TMDB (57633) enlaza el identificador IMDb nm1098493."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/bFtVBwPGiQfhSbZbZdGFuP1acw1.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jennifer Aniston",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4491",
+					"fact": "Jennifer Aniston figura en We're the Millers (2013) como Rose O'Reilly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000098/",
+					"fact": "El perfil de Jennifer Aniston en TMDB (4491) enlaza el identificador IMDb nm0000098."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JenniferAnistonHWoFFeb2012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Sudeikis",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58224",
+					"fact": "Jason Sudeikis figura en We're the Millers (2013) como David Clark."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0837177/",
+					"fact": "El perfil de Jason Sudeikis en TMDB (58224) enlaza el identificador IMDb nm0837177."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Sudeikis%20-%20How%20to%20Start.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Roberts",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/34847",
+					"fact": "Emma Roberts figura en We're the Millers (2013) como Casey Mathis."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0731075/",
+					"fact": "El perfil de Emma Roberts en TMDB (34847) enlaza el identificador IMDb nm0731075."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uywAcH9PkPgEF1tOBlNPqeqhVZL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Will Poulter",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/93491",
+					"fact": "Will Poulter figura en We're the Millers (2013) como Kenny Rossmore."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2401020/",
+					"fact": "El perfil de Will Poulter en TMDB (93491) enlaza el identificador IMDb nm2401020."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Will%20Poulter%20Sundance%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ed Helms",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27105",
+					"fact": "Ed Helms figura en We're the Millers (2013) como Brad Gurdlinger."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1159180/",
+					"fact": "El perfil de Ed Helms en TMDB (27105) enlaza el identificador IMDb nm1159180."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nick Offerman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138832/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17039",
+					"fact": "Nick Offerman figura en We're the Millers (2013) como Don Fitzgerald."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0644406/",
+					"fact": "El perfil de Nick Offerman en TMDB (17039) enlaza el identificador IMDb nm0644406."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20Offerman%202013%20Headshot%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

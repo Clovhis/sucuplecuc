@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "mi-pobre-angelito-2-perdido-en-nueva-york-1992",
+	"title": "Mi pobre angelito 2: Perdido en Nueva York",
+	"year": 1992,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/772/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/solo-en-casa-2-perdido-en-nueva-york",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Chris Columbus",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10965",
+					"fact": "Chris Columbus figura en Home Alone 2: Lost in New York (1992) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001060/",
+					"fact": "El perfil de Chris Columbus en TMDB (10965) enlaza el identificador IMDb nm0001060."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Columbus%20-%20Home%20Alone%2035th.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Macaulay Culkin",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11510",
+					"fact": "Macaulay Culkin figura en Home Alone 2: Lost in New York (1992) como Kevin."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000346/",
+					"fact": "El perfil de Macaulay Culkin en TMDB (11510) enlaza el identificador IMDb nm0000346."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joe Pesci",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4517",
+					"fact": "Joe Pesci figura en Home Alone 2: Lost in New York (1992) como Harry."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000582/",
+					"fact": "El perfil de Joe Pesci en TMDB (4517) enlaza el identificador IMDb nm0000582."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JoePesci-2009.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Stern",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11511",
+					"fact": "Daniel Stern figura en Home Alone 2: Lost in New York (1992) como Marv."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0827663/",
+					"fact": "El perfil de Daniel Stern en TMDB (11511) enlaza el identificador IMDb nm0827663."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Daniel_Stern_July_9%2C_2014_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Catherine O'Hara",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11514",
+					"fact": "Catherine O'Hara figura en Home Alone 2: Lost in New York (1992) como Kate."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001573/",
+					"fact": "El perfil de Catherine O'Hara en TMDB (11514) enlaza el identificador IMDb nm0001573."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Heard",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11512",
+					"fact": "John Heard figura en Home Alone 2: Lost in New York (1992) como Peter."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001334/",
+					"fact": "El perfil de John Heard en TMDB (11512) enlaza el identificador IMDb nm0001334."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnHeardActor2010.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brenda Fricker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/772/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18345",
+					"fact": "Brenda Fricker figura en Home Alone 2: Lost in New York (1992) como Pigeon Lady."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002084/",
+					"fact": "El perfil de Brenda Fricker en TMDB (18345) enlaza el identificador IMDb nm0002084."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qE1d7gjcH0dvrS5RViNmagCjb85.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

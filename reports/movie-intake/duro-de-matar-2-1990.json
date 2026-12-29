@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "duro-de-matar-2-1990",
+	"title": "Duro de matar 2",
+	"year": 1990,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1573/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-jungla-2-alerta-roja",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Renny Harlin",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16938",
+					"fact": "Renny Harlin figura en Die Hard 2 (1990) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001317/",
+					"fact": "El perfil de Renny Harlin en TMDB (16938) enlaza el identificador IMDb nm0001317."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Renny%20Harlin%202%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bruce Willis",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62",
+					"fact": "Bruce Willis figura en Die Hard 2 (1990) como John McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000246/",
+					"fact": "El perfil de Bruce Willis en TMDB (62) enlaza el identificador IMDb nm0000246."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Willis%20by%20Gage%20Skidmore%203.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bonnie Bedelia",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7673",
+					"fact": "Bonnie Bedelia figura en Die Hard 2 (1990) como Holly McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000889/",
+					"fact": "El perfil de Bonnie Bedelia en TMDB (7673) enlaza el identificador IMDb nm0000889."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonnie%20Bedelia%201974.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "William Sadler",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6573",
+					"fact": "William Sadler figura en Die Hard 2 (1990) como Stuart."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0006669/",
+					"fact": "El perfil de William Sadler en TMDB (6573) enlaza el identificador IMDb nm0006669."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Amos",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/22384",
+					"fact": "John Amos figura en Die Hard 2 (1990) como Major Grant."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0025309/",
+					"fact": "El perfil de John Amos en TMDB (22384) enlaza el identificador IMDb nm0025309."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/b2zYGkMG28wYDHC9CunfYAeoeMQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Franco Nero",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/22383",
+					"fact": "Franco Nero figura en Die Hard 2 (1990) como General Ramon Esperanza."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0626259/",
+					"fact": "El perfil de Franco Nero en TMDB (22383) enlaza el identificador IMDb nm0626259."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7jDXqw5bCxh9KemuxYZhkNhxEYA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "William Atherton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1573/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7676",
+					"fact": "William Atherton figura en Die Hard 2 (1990) como Richard Thornberg."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0040472/",
+					"fact": "El perfil de William Atherton en TMDB (7676) enlaza el identificador IMDb nm0040472."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2009%20CUN%20Award%20Party%20William%20Atherton%20008.JPG?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

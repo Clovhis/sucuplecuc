@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "maze-runner-correr-o-morir-2014",
+	"title": "Maze Runner: Correr o morir",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/198663/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-corredor-del-laberinto",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Wes Ball",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1179066",
+					"fact": "Wes Ball figura en The Maze Runner (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1226871/",
+					"fact": "El perfil de Wes Ball en TMDB (1179066) enlaza el identificador IMDb nm1226871."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iqJSo3z2R3URuwOVj6JJeBfQwib.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dylan O'Brien",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/527393",
+					"fact": "Dylan O'Brien figura en The Maze Runner (2014) como Thomas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3729721/",
+					"fact": "El perfil de Dylan O'Brien en TMDB (527393) enlaza el identificador IMDb nm3729721."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jr08zI0cwDA1kW2iSeeRzwMwRvO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kaya Scodelario",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/115150",
+					"fact": "Kaya Scodelario figura en The Maze Runner (2014) como Teresa Agnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2546012/",
+					"fact": "El perfil de Kaya Scodelario en TMDB (115150) enlaza el identificador IMDb nm2546012."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4SgZ9Th41WpzUYMyfy0NnJodRtE.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Thomas Brodie-Sangster",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/25663",
+					"fact": "Thomas Brodie-Sangster figura en The Maze Runner (2014) como Newt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1032473/",
+					"fact": "El perfil de Thomas Brodie-Sangster en TMDB (25663) enlaza el identificador IMDb nm1032473."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/tapXeOg3wnezcjm2ENox0lL2b25.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ki Hong Lee",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1310760",
+					"fact": "Ki Hong Lee figura en The Maze Runner (2014) como Minho."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3859624/",
+					"fact": "El perfil de Ki Hong Lee en TMDB (1310760) enlaza el identificador IMDb nm3859624."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/Ws4cNaHHX4tNddh7mw4zIBZyPb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Will Poulter",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/93491",
+					"fact": "Will Poulter figura en The Maze Runner (2014) como Gally."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2401020/",
+					"fact": "El perfil de Will Poulter en TMDB (93491) enlaza el identificador IMDb nm2401020."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Will%20Poulter%20Sundance%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Aml Ameen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/198663/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/78062",
+					"fact": "Aml Ameen figura en The Maze Runner (2014) como Alby."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1543989/",
+					"fact": "El perfil de Aml Ameen en TMDB (78062) enlaza el identificador IMDb nm1543989."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/46V5p1lIsWu1A1nCiJAFJ5dOiPq.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

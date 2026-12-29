@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "malefica-duena-del-mal-2019",
+	"title": "Maléfica: Dueña del mal",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/420809/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/malefica-maestra-del-mal",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Joachim Rønning",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20307",
+					"fact": "Joachim Rønning figura en Maleficent: Mistress of Evil (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1461392/",
+					"fact": "El perfil de Joachim Rønning en TMDB (20307) enlaza el identificador IMDb nm1461392."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xzICGCcXFI7p5dNRyDnqdiUwFuI.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Angelina Jolie",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11701",
+					"fact": "Angelina Jolie figura en Maleficent: Mistress of Evil (2019) como Maleficent."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001401/",
+					"fact": "El perfil de Angelina Jolie en TMDB (11701) enlaza el identificador IMDb nm0001401."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelina%20Jolie-643531%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Elle Fanning",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18050",
+					"fact": "Elle Fanning figura en Maleficent: Mistress of Evil (2019) como Princess Aurora."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1102577/",
+					"fact": "El perfil de Elle Fanning en TMDB (18050) enlaza el identificador IMDb nm1102577."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elle%20Fanning%20at%20the%202025%20Cannes%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Harris Dickinson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1716493",
+					"fact": "Harris Dickinson figura en Maleficent: Mistress of Evil (2019) como Prince Phillip."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm6170168/",
+					"fact": "El perfil de Harris Dickinson en TMDB (1716493) enlaza el identificador IMDb nm6170168."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harris%20Dickinson%20(2025)%20B.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michelle Pfeiffer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1160",
+					"fact": "Michelle Pfeiffer figura en Maleficent: Mistress of Evil (2019) como Queen Ingrith."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000201/",
+					"fact": "El perfil de Michelle Pfeiffer en TMDB (1160) enlaza el identificador IMDb nm0000201."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Pfeiffer%20Ant-Man%20%26%20The%20Wasp%20premiere%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sam Riley",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/32987",
+					"fact": "Sam Riley figura en Maleficent: Mistress of Evil (2019) como Diaval."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0727165/",
+					"fact": "El perfil de Sam Riley en TMDB (32987) enlaza el identificador IMDb nm0727165."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hhcP4bUe4jpxPam6vBMikCxMD4k.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chiwetel Ejiofor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420809/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5294",
+					"fact": "Chiwetel Ejiofor figura en Maleficent: Mistress of Evil (2019) como Conall."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0252230/",
+					"fact": "El perfil de Chiwetel Ejiofor en TMDB (5294) enlaza el identificador IMDb nm0252230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiwetel%20Ejiofor%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

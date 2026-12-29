@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "300-2007",
+	"title": "300",
+	"year": 2007,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1271/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/300",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Zack Snyder",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15217",
+					"fact": "Zack Snyder figura en 300 (2007) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0811583/",
+					"fact": "El perfil de Zack Snyder en TMDB (15217) enlaza el identificador IMDb nm0811583."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iD0GDqkvJXDXiNEZej198hjt3Tt.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gerard Butler",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17276",
+					"fact": "Gerard Butler figura en 300 (2007) como King Leonidas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0124930/",
+					"fact": "El perfil de Gerard Butler en TMDB (17276) enlaza el identificador IMDb nm0124930."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/i54XoxYieuff2w6MwyfwVUBvmR0.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lena Headey",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17286",
+					"fact": "Lena Headey figura en 300 (2007) como Gorgo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0372176/",
+					"fact": "El perfil de Lena Headey en TMDB (17286) enlaza el identificador IMDb nm0372176."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Headey%2C%20Lena%20(2007)%20(headshot).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dominic West",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17287",
+					"fact": "Dominic West figura en 300 (2007) como Theron."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0922035/",
+					"fact": "El perfil de Dominic West en TMDB (17287) enlaza el identificador IMDb nm0922035."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dominic%20West%20(6577113511)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Wenham",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1371",
+					"fact": "David Wenham figura en 300 (2007) como Dilios/Narrator."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0920992/",
+					"fact": "El perfil de David Wenham en TMDB (1371) enlaza el identificador IMDb nm0920992."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Wenham%20April%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Vincent Regan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9831",
+					"fact": "Vincent Regan figura en 300 (2007) como Captain."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0716490/",
+					"fact": "El perfil de Vincent Regan en TMDB (9831) enlaza el identificador IMDb nm0716490."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7VHu79GciN5QlQTmWdBS86eE2mu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Fassbender",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17288",
+					"fact": "Michael Fassbender figura en 300 (2007) como Stelios."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1055413/",
+					"fact": "El perfil de Michael Fassbender en TMDB (17288) enlaza el identificador IMDb nm1055413."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Fassbender%20at%20the%2083rd%20Venice%20International%20Film%20Festival%20(3).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rodrigo Santoro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1271/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17289",
+					"fact": "Rodrigo Santoro figura en 300 (2007) como Xerxes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0763928/",
+					"fact": "El perfil de Rodrigo Santoro en TMDB (17289) enlaza el identificador IMDb nm0763928."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/d3MaF9SPHDn2PMYHuqdnO0Csik6.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

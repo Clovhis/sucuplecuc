@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-saga-crepusculo-amanecer-parte-1-2011",
+	"title": "La saga Crepúsculo: Amanecer - Parte 1",
+	"year": 2011,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/50619/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-saga-crepusculo-amanecer-parte-1",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Bill Condon",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15557",
+					"fact": "Bill Condon figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0174374/",
+					"fact": "El perfil de Bill Condon en TMDB (15557) enlaza el identificador IMDb nm0174374."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dk7EK0mbUxgoDr7ki9kgYHu4cZs.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Stewart",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37917",
+					"fact": "Kristen Stewart figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Bella Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0829576/",
+					"fact": "El perfil de Kristen Stewart en TMDB (37917) enlaza el identificador IMDb nm0829576."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ryhCjTGqS6G6OprbR0qUEH355lA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Pattinson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11288",
+					"fact": "Robert Pattinson figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Edward Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1500155/",
+					"fact": "El perfil de Robert Pattinson en TMDB (11288) enlaza el identificador IMDb nm1500155."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Pattinson%20Venice%20Film%20Festival%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Taylor Lautner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84214",
+					"fact": "Taylor Lautner figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Jacob Black."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1210124/",
+					"fact": "El perfil de Taylor Lautner en TMDB (84214) enlaza el identificador IMDb nm1210124."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Lautner%20Comic-Con%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Billy Burke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21029",
+					"fact": "Billy Burke figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Charlie Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0121605/",
+					"fact": "El perfil de Billy Burke en TMDB (21029) enlaza el identificador IMDb nm0121605."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AoyN5a1TNRa4OCeylcXusQM1bD4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Facinelli",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56857",
+					"fact": "Peter Facinelli figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Dr. Carlisle Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004906/",
+					"fact": "El perfil de Peter Facinelli en TMDB (56857) enlaza el identificador IMDb nm0004906."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mmha3A5INmromiCsN8FBSLScVpZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Sheen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/50619/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3968",
+					"fact": "Michael Sheen figura en The Twilight Saga: Breaking Dawn - Part 1 (2011) como Aro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0790688/",
+					"fact": "El perfil de Michael Sheen en TMDB (3968) enlaza el identificador IMDb nm0790688."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/nGxIcIcfJjdPN3k8zFabtA1gRqL.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

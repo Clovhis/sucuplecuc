@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "gigantes-de-acero-2011",
+	"title": "Gigantes de acero",
+	"year": 2011,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/39254/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/acero-puro",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Shawn Levy",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17825",
+					"fact": "Shawn Levy figura en Real Steel (2011) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0506613/",
+					"fact": "El perfil de Shawn Levy en TMDB (17825) enlaza el identificador IMDb nm0506613."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uZ40wDFzxPmzROJl9KxPgEGv9ME.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hugh Jackman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6968",
+					"fact": "Hugh Jackman figura en Real Steel (2011) como Charlie Kenton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0413168/",
+					"fact": "El perfil de Hugh Jackman en TMDB (6968) enlaza el identificador IMDb nm0413168."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugh%20Jackman%20Is%20This%20Thing%20On-68%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dakota Goyo",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/234479",
+					"fact": "Dakota Goyo figura en Real Steel (2011) como Max Kenton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2023672/",
+					"fact": "El perfil de Dakota Goyo en TMDB (234479) enlaza el identificador IMDb nm2023672."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xHfxZDILa8JRZu5OoaXKiDa781o.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Evangeline Lilly",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19034",
+					"fact": "Evangeline Lilly figura en Real Steel (2011) como Bailey Tallet."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1431940/",
+					"fact": "El perfil de Evangeline Lilly en TMDB (19034) enlaza el identificador IMDb nm1431940."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pJHX2jd7ytre3NQbF9nlyWUqxH3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Durand",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/79072",
+					"fact": "Kevin Durand figura en Real Steel (2011) como Ricky."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0243806/",
+					"fact": "El perfil de Kevin Durand en TMDB (79072) enlaza el identificador IMDb nm0243806."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hINvryvce5tpod6kTnUg9ZTH8wg.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anthony Mackie",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53650",
+					"fact": "Anthony Mackie figura en Real Steel (2011) como Finn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1107001/",
+					"fact": "El perfil de Anthony Mackie en TMDB (53650) enlaza el identificador IMDb nm1107001."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Anthony%20Mackie%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hope Davis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/39254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15250",
+					"fact": "Hope Davis figura en Real Steel (2011) como Aunt Debra."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0204706/",
+					"fact": "El perfil de Hope Davis en TMDB (15250) enlaza el identificador IMDb nm0204706."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hope%20Davis%202010.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

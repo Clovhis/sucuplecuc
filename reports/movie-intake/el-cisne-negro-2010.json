@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-cisne-negro-2010",
+	"title": "El cisne negro",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/44214/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/cisne-negro",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Darren Aronofsky",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6431",
+					"fact": "Darren Aronofsky figura en Black Swan (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004716/",
+					"fact": "El perfil de Darren Aronofsky en TMDB (6431) enlaza el identificador IMDb nm0004716."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Darren_Aronofsky_GIFF_2013.jpeg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Natalie Portman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/524",
+					"fact": "Natalie Portman figura en Black Swan (2010) como Nina Sayers / The Swan Queen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000204/",
+					"fact": "El perfil de Natalie Portman en TMDB (524) enlaza el identificador IMDb nm0000204."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/NataliePortman.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mila Kunis",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18973",
+					"fact": "Mila Kunis figura en Black Swan (2010) como Lily / The Black Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005109/",
+					"fact": "El perfil de Mila Kunis en TMDB (18973) enlaza el identificador IMDb nm0005109."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mila%20Kunis%20TIFF%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Vincent Cassel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1925",
+					"fact": "Vincent Cassel figura en Black Swan (2010) como Thomas Leroy / The Gentleman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001993/",
+					"fact": "El perfil de Vincent Cassel en TMDB (1925) enlaza el identificador IMDb nm0001993."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/ivUQfhn5olOmR5hthN8C8GThBV4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Barbara Hershey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10767",
+					"fact": "Barbara Hershey figura en Black Swan (2010) como Erica Sayers / The Queen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001347/",
+					"fact": "El perfil de Barbara Hershey en TMDB (10767) enlaza el identificador IMDb nm0001347."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbara%20Hershey%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Winona Ryder",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1920",
+					"fact": "Winona Ryder figura en Black Swan (2010) como Beth Macintyre / The Dying Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000213/",
+					"fact": "El perfil de Winona Ryder en TMDB (1920) enlaza el identificador IMDb nm0000213."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Winona%20Ryder-63849.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Benjamin Millepied",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/44214/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/970088",
+					"fact": "Benjamin Millepied figura en Black Swan (2010) como David Moreau / The Prince."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1018521/",
+					"fact": "El perfil de Benjamin Millepied en TMDB (970088) enlaza el identificador IMDb nm1018521."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dUolMP3dmuks23usx3sRfB8qKqx.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

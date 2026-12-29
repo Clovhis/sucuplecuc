@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-indestructibles-3-2014",
+	"title": "Los indestructibles 3",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/138103/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/los-mercenarios-3",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Patrick Hughes",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/143059",
+					"fact": "Patrick Hughes figura en The Expendables 3 (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0400850/",
+					"fact": "El perfil de Patrick Hughes en TMDB (143059) enlaza el identificador IMDb nm0400850."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/1yTU7U9HVchCQ1KO66noEKuK5J2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sylvester Stallone",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16483",
+					"fact": "Sylvester Stallone figura en The Expendables 3 (2014) como Barney Ross."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000230/",
+					"fact": "El perfil de Sylvester Stallone en TMDB (16483) enlaza el identificador IMDb nm0000230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvester%20Stallone%20Cannes%202019.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Statham",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/976",
+					"fact": "Jason Statham figura en The Expendables 3 (2014) como Lee Christmas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005458/",
+					"fact": "El perfil de Jason Statham en TMDB (976) enlaza el identificador IMDb nm0005458."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Statham%202018.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Harrison Ford",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3",
+					"fact": "Harrison Ford figura en The Expendables 3 (2014) como Max Drummer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000148/",
+					"fact": "El perfil de Harrison Ford en TMDB (3) enlaza el identificador IMDb nm0000148."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrison%20Ford%20-%20Televerse%202025-03.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Arnold Schwarzenegger",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1100",
+					"fact": "Arnold Schwarzenegger figura en The Expendables 3 (2014) como Trench."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000216/",
+					"fact": "El perfil de Arnold Schwarzenegger en TMDB (1100) enlaza el identificador IMDb nm0000216."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Schwarzenegger%202025%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mel Gibson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2461",
+					"fact": "Mel Gibson figura en The Expendables 3 (2014) como Conrad Stonebanks."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000154/",
+					"fact": "El perfil de Mel Gibson en TMDB (2461) enlaza el identificador IMDb nm0000154."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mel%20Gibson%20Cannes%202016%202.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Wesley Snipes",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/138103/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10814",
+					"fact": "Wesley Snipes figura en The Expendables 3 (2014) como Doc."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000648/",
+					"fact": "El perfil de Wesley Snipes en TMDB (10814) enlaza el identificador IMDb nm0000648."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wesley%20Snipes%20(41969097750)%20(cropped).jpg?width=120",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

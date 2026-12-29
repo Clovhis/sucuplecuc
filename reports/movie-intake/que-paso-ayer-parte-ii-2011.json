@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "que-paso-ayer-parte-ii-2011",
+	"title": "¿Qué pasó ayer? Parte II",
+	"year": 2011,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/45243/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/resacon-2-ahora-en-tailandia",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Todd Phillips",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57130",
+					"fact": "Todd Phillips figura en The Hangover Part II (2011) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0680846/",
+					"fact": "El perfil de Todd Phillips en TMDB (57130) enlaza el identificador IMDb nm0680846."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/A6FPht87DiqXzp456WjakLi2AtP.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bradley Cooper",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51329",
+					"fact": "Bradley Cooper figura en The Hangover Part II (2011) como Phil Wenneck."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0177896/",
+					"fact": "El perfil de Bradley Cooper en TMDB (51329) enlaza el identificador IMDb nm0177896."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bradley%20Cooper.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ed Helms",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27105",
+					"fact": "Ed Helms figura en The Hangover Part II (2011) como Stu Price."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1159180/",
+					"fact": "El perfil de Ed Helms en TMDB (27105) enlaza el identificador IMDb nm1159180."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zach Galifianakis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58225",
+					"fact": "Zach Galifianakis figura en The Hangover Part II (2011) como Alan Garner."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0302108/",
+					"fact": "El perfil de Zach Galifianakis en TMDB (58225) enlaza el identificador IMDb nm0302108."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zach%20Galifianakis%202012%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Justin Bartha",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21180",
+					"fact": "Justin Bartha figura en The Hangover Part II (2011) como Doug Billings."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0058581/",
+					"fact": "El perfil de Justin Bartha en TMDB (21180) enlaza el identificador IMDb nm0058581."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AalKjN8nR8RZ8g6ZdWV2smnQq4d.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mason Lee",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/543138",
+					"fact": "Mason Lee figura en The Hangover Part II (2011) como Teddy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0497853/",
+					"fact": "El perfil de Mason Lee en TMDB (543138) enlaza el identificador IMDb nm0497853."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zVJfscd1rBPCXOMnsqTmlohCo8i.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ken Jeong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/45243/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/83586",
+					"fact": "Ken Jeong figura en The Hangover Part II (2011) como Mr. Chow."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0421822/",
+					"fact": "El perfil de Ken Jeong en TMDB (83586) enlaza el identificador IMDb nm0421822."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "maze-runner-prueba-de-fuego-2015",
+	"title": "Maze Runner: Prueba de fuego",
+	"year": 2015,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/294254/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-corredor-del-laberinto-las-pruebas",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Wes Ball",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1179066",
+					"fact": "Wes Ball figura en Maze Runner: The Scorch Trials (2015) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1226871/",
+					"fact": "El perfil de Wes Ball en TMDB (1179066) enlaza el identificador IMDb nm1226871."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iqJSo3z2R3URuwOVj6JJeBfQwib.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dylan O'Brien",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/527393",
+					"fact": "Dylan O'Brien figura en Maze Runner: The Scorch Trials (2015) como Thomas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3729721/",
+					"fact": "El perfil de Dylan O'Brien en TMDB (527393) enlaza el identificador IMDb nm3729721."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/jr08zI0cwDA1kW2iSeeRzwMwRvO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kaya Scodelario",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/115150",
+					"fact": "Kaya Scodelario figura en Maze Runner: The Scorch Trials (2015) como Teresa Agnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2546012/",
+					"fact": "El perfil de Kaya Scodelario en TMDB (115150) enlaza el identificador IMDb nm2546012."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4SgZ9Th41WpzUYMyfy0NnJodRtE.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Thomas Brodie-Sangster",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/25663",
+					"fact": "Thomas Brodie-Sangster figura en Maze Runner: The Scorch Trials (2015) como Newt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1032473/",
+					"fact": "El perfil de Thomas Brodie-Sangster en TMDB (25663) enlaza el identificador IMDb nm1032473."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/tapXeOg3wnezcjm2ENox0lL2b25.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Giancarlo Esposito",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4808",
+					"fact": "Giancarlo Esposito figura en Maze Runner: The Scorch Trials (2015) como Jorge."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0002064/",
+					"fact": "El perfil de Giancarlo Esposito en TMDB (4808) enlaza el identificador IMDb nm0002064."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ki Hong Lee",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1310760",
+					"fact": "Ki Hong Lee figura en Maze Runner: The Scorch Trials (2015) como Minho."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3859624/",
+					"fact": "El perfil de Ki Hong Lee en TMDB (1310760) enlaza el identificador IMDb nm3859624."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/Ws4cNaHHX4tNddh7mw4zIBZyPb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dexter Darden",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/294254/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1036196",
+					"fact": "Dexter Darden figura en Maze Runner: The Scorch Trials (2015) como Frypan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2766708/",
+					"fact": "El perfil de Dexter Darden en TMDB (1036196) enlaza el identificador IMDb nm2766708."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4Io5JOdl17GtCaXt0ZBv0p6IEEk.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

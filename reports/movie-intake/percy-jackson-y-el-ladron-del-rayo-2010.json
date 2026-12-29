@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "percy-jackson-y-el-ladron-del-rayo-2010",
+	"title": "Percy Jackson y el ladrón del rayo",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/32657/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/percy-jackson-y-el-ladron-del-rayo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Chris Columbus",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10965",
+					"fact": "Chris Columbus figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001060/",
+					"fact": "El perfil de Chris Columbus en TMDB (10965) enlaza el identificador IMDb nm0001060."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Columbus%20-%20Home%20Alone%2035th.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Logan Lerman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33235",
+					"fact": "Logan Lerman figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Percy Jackson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0503567/",
+					"fact": "El perfil de Logan Lerman en TMDB (33235) enlaza el identificador IMDb nm0503567."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logan%20Lerman.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brandon T. Jackson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53336",
+					"fact": "Brandon T. Jackson figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Grover Underwood."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1040365/",
+					"fact": "El perfil de Brandon T. Jackson en TMDB (53336) enlaza el identificador IMDb nm1040365."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vkaHkhqqBreqAXARXspFvcjMuiu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alexandra Daddario",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109513",
+					"fact": "Alexandra Daddario figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Annabeth Chase."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1275259/",
+					"fact": "El perfil de Alexandra Daddario en TMDB (109513) enlaza el identificador IMDb nm1275259."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qhRbElEUJQQ70vCnNSl50YWT1uW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jake Abel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/105727",
+					"fact": "Jake Abel figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Luke Castellan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1831976/",
+					"fact": "El perfil de Jake Abel en TMDB (105727) enlaza el identificador IMDb nm1831976."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ijog1BFmm4BgZGnScwoYJKkwAcO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pierce Brosnan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/517",
+					"fact": "Pierce Brosnan figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Mr. Brunner / Chiron."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000112/",
+					"fact": "El perfil de Pierce Brosnan en TMDB (517) enlaza el identificador IMDb nm0000112."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PierceBrosnan-byPhilipRomano.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sean Bean",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/32657/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/48",
+					"fact": "Sean Bean figura en Percy Jackson & the Olympians: The Lightning Thief (2010) como Zeus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000293/",
+					"fact": "El perfil de Sean Bean en TMDB (48) enlaza el identificador IMDb nm0000293."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AV0A6306%20Sean%20Bean%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "transformers-la-era-de-la-extincion-2014",
+	"title": "Transformers: La era de la extinción",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/91314/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/transformers-la-era-de-la-extincion",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Michael Bay",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/865",
+					"fact": "Michael Bay figura en Transformers: Age of Extinction (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000881/",
+					"fact": "El perfil de Michael Bay en TMDB (865) enlaza el identificador IMDb nm0000881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael.bay.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Wahlberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13240",
+					"fact": "Mark Wahlberg figura en Transformers: Age of Extinction (2014) como Cade Yeager."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000242/",
+					"fact": "El perfil de Mark Wahlberg en TMDB (13240) enlaza el identificador IMDb nm0000242."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Wahlberg%202021.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Cullen",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19540",
+					"fact": "Peter Cullen figura en Transformers: Age of Extinction (2014) como Optimus Prime (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0191520/",
+					"fact": "El perfil de Peter Cullen en TMDB (19540) enlaza el identificador IMDb nm0191520."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Cullen%20Photo%20Op%20GalaxyCon%20Richmond%202020.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stanley Tucci",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2283",
+					"fact": "Stanley Tucci figura en Transformers: Age of Extinction (2014) como Joshua Joyce."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001804/",
+					"fact": "El perfil de Stanley Tucci en TMDB (2283) enlaza el identificador IMDb nm0001804."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ConclaveBFILFF101024%20(9%20of%2044)%20(54062519935)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kelsey Grammer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7090",
+					"fact": "Kelsey Grammer figura en Transformers: Age of Extinction (2014) como Harold Attinger."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001288/",
+					"fact": "El perfil de Kelsey Grammer en TMDB (7090) enlaza el identificador IMDb nm0001288."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelsey%20Grammer%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nicola Peltz Beckham",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/61186",
+					"fact": "Nicola Peltz Beckham figura en Transformers: Age of Extinction (2014) como Tessa Yeager."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2443758/",
+					"fact": "El perfil de Nicola Peltz Beckham en TMDB (61186) enlaza el identificador IMDb nm2443758."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xSctMpDivZZ7AbYTRup8cGCW3H4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jack Reynor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/91314/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1007683",
+					"fact": "Jack Reynor figura en Transformers: Age of Extinction (2014) como Shane Dyson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2930503/",
+					"fact": "El perfil de Jack Reynor en TMDB (1007683) enlaza el identificador IMDb nm2930503."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Reynor%20DIFF%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

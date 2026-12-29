@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "divergente-2014",
+	"title": "Divergente",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/157350/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/divergente",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Neil Burger",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17329",
+					"fact": "Neil Burger figura en Divergent (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1139726/",
+					"fact": "El perfil de Neil Burger en TMDB (17329) enlaza el identificador IMDb nm1139726."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vTNNx4d3uy6v30DmWCRcqeBxeGb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shailene Woodley",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/94185",
+					"fact": "Shailene Woodley figura en Divergent (2014) como Tris."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0940362/",
+					"fact": "El perfil de Shailene Woodley en TMDB (94185) enlaza el identificador IMDb nm0940362."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shailene%20Woodley%202018%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Theo James",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/587020",
+					"fact": "Theo James figura en Divergent (2014) como Four."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3772243/",
+					"fact": "El perfil de Theo James en TMDB (587020) enlaza el identificador IMDb nm3772243."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ashley Judd",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15852",
+					"fact": "Ashley Judd figura en Divergent (2014) como Natalie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000171/",
+					"fact": "El perfil de Ashley Judd en TMDB (15852) enlaza el identificador IMDb nm0000171."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashley%20Judd%20SXSW%202024.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jai Courtney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/224181",
+					"fact": "Jai Courtney figura en Divergent (2014) como Eric."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2541974/",
+					"fact": "El perfil de Jai Courtney en TMDB (224181) enlaza el identificador IMDb nm2541974."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jai%20Courtney%201%202012.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ray Stevenson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56614",
+					"fact": "Ray Stevenson figura en Divergent (2014) como Marcus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0829032/",
+					"fact": "El perfil de Ray Stevenson en TMDB (56614) enlaza el identificador IMDb nm0829032."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/msafbswGI6uisRuNvQ8a1wMF5Ca.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoë Kravitz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37153",
+					"fact": "Zoë Kravitz figura en Divergent (2014) como Christina."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2368789/",
+					"fact": "El perfil de Zoë Kravitz en TMDB (37153) enlaza el identificador IMDb nm2368789."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoe%20Kravitz%202020%20dvna%20studio.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Miles Teller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/996701",
+					"fact": "Miles Teller figura en Divergent (2014) como Peter."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1886602/",
+					"fact": "El perfil de Miles Teller en TMDB (996701) enlaza el identificador IMDb nm1886602."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles%20Teller%20March%2018%2C%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ansel Elgort",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1159982",
+					"fact": "Ansel Elgort figura en Divergent (2014) como Caleb."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5052065/",
+					"fact": "El perfil de Ansel Elgort en TMDB (1159982) enlaza el identificador IMDb nm5052065."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pbU6qz8eudly20UE6u9T7jUXTgT.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kate Winslet",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/157350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/204",
+					"fact": "Kate Winslet figura en Divergent (2014) como Jeanine."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000701/",
+					"fact": "El perfil de Kate Winslet en TMDB (204) enlaza el identificador IMDb nm0000701."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KateWinslet%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

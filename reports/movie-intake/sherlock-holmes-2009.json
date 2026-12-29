@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sherlock-holmes-2009",
+	"title": "Sherlock Holmes",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/10528/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/sherlock-holmes",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Guy Ritchie",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/956",
+					"fact": "Guy Ritchie figura en Sherlock Holmes (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005363/",
+					"fact": "El perfil de Guy Ritchie en TMDB (956) enlaza el identificador IMDb nm0005363."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GuyRitchiebyKathyHutchins.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Downey Jr.",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3223",
+					"fact": "Robert Downey Jr. figura en Sherlock Holmes (2009) como Sherlock Holmes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000375/",
+					"fact": "El perfil de Robert Downey Jr. en TMDB (3223) enlaza el identificador IMDb nm0000375."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Downey%20Jr%202014%20Comic%20Con%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jude Law",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9642",
+					"fact": "Jude Law figura en Sherlock Holmes (2009) como Dr. John Watson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000179/",
+					"fact": "El perfil de Jude Law en TMDB (9642) enlaza el identificador IMDb nm0000179."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jude%20Law%20-%20Headshot.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rachel McAdams",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53714",
+					"fact": "Rachel McAdams figura en Sherlock Holmes (2009) como Irene Adler."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1046097/",
+					"fact": "El perfil de Rachel McAdams en TMDB (53714) enlaza el identificador IMDb nm1046097."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20McAdams%20-%20Walk%20of%20Fame.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Strong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2983",
+					"fact": "Mark Strong figura en Sherlock Holmes (2009) como Lord Henry Blackwood."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0835016/",
+					"fact": "El perfil de Mark Strong en TMDB (2983) enlaza el identificador IMDb nm0835016."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3cNmatYsoifytg7TfQhI1EHow3v.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eddie Marsan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1665",
+					"fact": "Eddie Marsan figura en Sherlock Holmes (2009) como Inspector Lestrade."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0550371/",
+					"fact": "El perfil de Eddie Marsan en TMDB (1665) enlaza el identificador IMDb nm0550371."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EddieMarsan09TIFF%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Maillet",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10528/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/112692",
+					"fact": "Robert Maillet figura en Sherlock Holmes (2009) como Dredger."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0537631/",
+					"fact": "El perfil de Robert Maillet en TMDB (112692) enlaza el identificador IMDb nm0537631."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2P5kMGJm4iIJvocwuwM9IbJqoah.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

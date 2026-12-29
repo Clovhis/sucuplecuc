@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-indestructibles-2010",
+	"title": "Los indestructibles",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/27578/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/los-mercenarios",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sylvester Stallone",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16483",
+					"fact": "Sylvester Stallone figura en The Expendables (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000230/",
+					"fact": "El perfil de Sylvester Stallone en TMDB (16483) enlaza el identificador IMDb nm0000230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvester%20Stallone%20Cannes%202019.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sylvester Stallone",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16483",
+					"fact": "Sylvester Stallone figura en The Expendables (2010) como Barney Ross."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000230/",
+					"fact": "El perfil de Sylvester Stallone en TMDB (16483) enlaza el identificador IMDb nm0000230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvester%20Stallone%20Cannes%202019.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Statham",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/976",
+					"fact": "Jason Statham figura en The Expendables (2010) como Lee Christmas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005458/",
+					"fact": "El perfil de Jason Statham en TMDB (976) enlaza el identificador IMDb nm0005458."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Statham%202018.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jet Li",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1336",
+					"fact": "Jet Li figura en The Expendables (2010) como Yin Yang."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001472/",
+					"fact": "El perfil de Jet Li en TMDB (1336) enlaza el identificador IMDb nm0001472."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fd%2Fpeople%2Fda9048265fbccdd17e3b1db81840493f.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dolph Lundgren",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16644",
+					"fact": "Dolph Lundgren figura en The Expendables (2010) como Gunner Jensen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000185/",
+					"fact": "El perfil de Dolph Lundgren en TMDB (16644) enlaza el identificador IMDb nm0000185."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolph%20Lundgren%202018.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eric Roberts",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21315",
+					"fact": "Eric Roberts figura en The Expendables (2010) como James Monroe."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000616/",
+					"fact": "El perfil de Eric Roberts en TMDB (21315) enlaza el identificador IMDb nm0000616."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/NiWg1TaUcal7xn1ZQeyA2dLd5F.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Randy Couture",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/27578/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/74748",
+					"fact": "Randy Couture figura en The Expendables (2010) como Toll Road."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1330276/",
+					"fact": "El perfil de Randy Couture en TMDB (74748) enlaza el identificador IMDb nm1330276."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/pmdPaQBWufFVwVxJYofLcERZr1l.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

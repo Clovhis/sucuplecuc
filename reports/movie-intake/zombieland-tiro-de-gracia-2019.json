@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "zombieland-tiro-de-gracia-2019",
+	"title": "Zombieland: Tiro de gracia",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/338967/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/zombieland-mata-y-remata",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ruben Fleischer",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/91268",
+					"fact": "Ruben Fleischer figura en Zombieland: Double Tap (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0281508/",
+					"fact": "El perfil de Ruben Fleischer en TMDB (91268) enlaza el identificador IMDb nm0281508."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3JLxOPFTLigSy8FjFjDyMwD9GIp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jesse Eisenberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/44735",
+					"fact": "Jesse Eisenberg figura en Zombieland: Double Tap (2019) como Columbus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0251986/",
+					"fact": "El perfil de Jesse Eisenberg en TMDB (44735) enlaza el identificador IMDb nm0251986."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/60th%20Karlovy%20Vary%20International%20Film%20Festival%2C%20Jesse%20Eisenberg%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Woody Harrelson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57755",
+					"fact": "Woody Harrelson figura en Zombieland: Double Tap (2019) como Tallahassee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000437/",
+					"fact": "El perfil de Woody Harrelson en TMDB (57755) enlaza el identificador IMDb nm0000437."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Woody%20Harrelson%20191020-N-NU281-1028%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Stone",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54693",
+					"fact": "Emma Stone figura en Zombieland: Double Tap (2019) como Wichita."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1297015/",
+					"fact": "El perfil de Emma Stone en TMDB (54693) enlaza el identificador IMDb nm1297015."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Stone%20at%20the%202025%20Cannes%20Film%20Festival%2004.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Abigail Breslin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17140",
+					"fact": "Abigail Breslin figura en Zombieland: Double Tap (2019) como Little Rock."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1113550/",
+					"fact": "El perfil de Abigail Breslin en TMDB (17140) enlaza el identificador IMDb nm1113550."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abigail%20Breslin%20by%20Gage%20Skidmore.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoey Deutch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1059597",
+					"fact": "Zoey Deutch figura en Zombieland: Double Tap (2019) como Madison."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3614913/",
+					"fact": "El perfil de Zoey Deutch en TMDB (1059597) enlaza el identificador IMDb nm3614913."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoey%20Deutch%20at%20Golden%20Globes%20Red%20Carpet%202020%20(cropped).png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Avan Jogia",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/338967/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/212934",
+					"fact": "Avan Jogia figura en Zombieland: Double Tap (2019) como Berkeley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2240326/",
+					"fact": "El perfil de Avan Jogia en TMDB (212934) enlaza el identificador IMDb nm2240326."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7BX0Lg39bHlgtvWZpszTr1YjTAW.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

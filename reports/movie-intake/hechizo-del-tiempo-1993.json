@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "hechizo-del-tiempo-1993",
+	"title": "Hechizo del tiempo",
+	"year": 1993,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/137/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/atrapado-en-el-tiempo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Harold Ramis",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1524",
+					"fact": "Harold Ramis figura en Groundhog Day (1993) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000601/",
+					"fact": "El perfil de Harold Ramis en TMDB (1524) enlaza el identificador IMDb nm0000601."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HaroldRamisOct2009.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Murray",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1532",
+					"fact": "Bill Murray figura en Groundhog Day (1993) como Phil."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000195/",
+					"fact": "El perfil de Bill Murray en TMDB (1532) enlaza el identificador IMDb nm0000195."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Murray-8882.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Andie MacDowell",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1533",
+					"fact": "Andie MacDowell figura en Groundhog Day (1993) como Rita."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000510/",
+					"fact": "El perfil de Andie MacDowell en TMDB (1533) enlaza el identificador IMDb nm0000510."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Elliott",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1534",
+					"fact": "Chris Elliott figura en Groundhog Day (1993) como Larry."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0254402/",
+					"fact": "El perfil de Chris Elliott en TMDB (1534) enlaza el identificador IMDb nm0254402."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Elliott%20by%20Gage%20Skidmore%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stephen Tobolowsky",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/537",
+					"fact": "Stephen Tobolowsky figura en Groundhog Day (1993) como Ned."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0864997/",
+					"fact": "El perfil de Stephen Tobolowsky en TMDB (537) enlaza el identificador IMDb nm0864997."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/uL8yfcm0dCFYFQt052kczVQVvac.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brian Doyle-Murray",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1535",
+					"fact": "Brian Doyle-Murray figura en Groundhog Day (1993) como Buster."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0236519/",
+					"fact": "El perfil de Brian Doyle-Murray en TMDB (1535) enlaza el identificador IMDb nm0236519."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3RFH00449ppcwA0tkD1uqDvP865.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Marita Geraghty",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1536",
+					"fact": "Marita Geraghty figura en Groundhog Day (1993) como Nancy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0313882/",
+					"fact": "El perfil de Marita Geraghty en TMDB (1536) enlaza el identificador IMDb nm0313882."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/trncDdjDlN81VrMNPr71ZZVZFCR.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

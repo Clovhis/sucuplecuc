@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "yo-antes-de-ti-2016",
+	"title": "Yo antes de ti",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/296096/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/antes-de-ti",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Thea Sharrock",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1096867",
+					"fact": "Thea Sharrock figura en Me Before You (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4824763/",
+					"fact": "El perfil de Thea Sharrock en TMDB (1096867) enlaza el identificador IMDb nm4824763."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thea%20Sharrock%20in%202016%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emilia Clarke",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1223786",
+					"fact": "Emilia Clarke figura en Me Before You (2016) como Louisa 'Lou' Clark."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3592338/",
+					"fact": "El perfil de Emilia Clarke en TMDB (1223786) enlaza el identificador IMDb nm3592338."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iFY6t7Ux9r70WB7Sp0TTVz6eGtm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sam Claflin",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/237455",
+					"fact": "Sam Claflin figura en Me Before You (2016) como William 'Will' Traynor."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3510471/",
+					"fact": "El perfil de Sam Claflin en TMDB (237455) enlaza el identificador IMDb nm3510471."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Claflin.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Janet McTeer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/47627",
+					"fact": "Janet McTeer figura en Me Before You (2016) como Camilla Traynor."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005216/",
+					"fact": "El perfil de Janet McTeer en TMDB (47627) enlaza el identificador IMDb nm0005216."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3hpdKWwKi0a3bokZfTPeMKY4Jrr.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Charles Dance",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4391",
+					"fact": "Charles Dance figura en Me Before You (2016) como Stephen Traynor."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001097/",
+					"fact": "El perfil de Charles Dance en TMDB (4391) enlaza el identificador IMDb nm0001097."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Dance%202012%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brendan Coyle",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/74056",
+					"fact": "Brendan Coyle figura en Me Before You (2016) como Bernard Clark."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0185354/",
+					"fact": "El perfil de Brendan Coyle en TMDB (74056) enlaza el identificador IMDb nm0185354."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/x62gQenNH3fVHfDkTL0UDyVFHgo.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jenna Coleman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/296096/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1080542",
+					"fact": "Jenna Coleman figura en Me Before You (2016) como Katrina 'Treena' Clark."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1982510/",
+					"fact": "El perfil de Jenna Coleman en TMDB (1080542) enlaza el identificador IMDb nm1982510."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9W77ENR6EAFbg8UjgeAl3F43rFy.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-lado-luminoso-de-la-vida-2012",
+	"title": "El lado luminoso de la vida",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/82693/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-lado-bueno-de-las-cosas",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "David O. Russell",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17883",
+					"fact": "David O. Russell figura en Silver Linings Playbook (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0751102/",
+					"fact": "El perfil de David O. Russell en TMDB (17883) enlaza el identificador IMDb nm0751102."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20O.%20Russell%20avp%202014.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bradley Cooper",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51329",
+					"fact": "Bradley Cooper figura en Silver Linings Playbook (2012) como Pat Solitano Jr.."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0177896/",
+					"fact": "El perfil de Bradley Cooper en TMDB (51329) enlaza el identificador IMDb nm0177896."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bradley%20Cooper.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jennifer Lawrence",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72129",
+					"fact": "Jennifer Lawrence figura en Silver Linings Playbook (2012) como Tiffany Maxwell."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2225369/",
+					"fact": "El perfil de Jennifer Lawrence en TMDB (72129) enlaza el identificador IMDb nm2225369."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Lawrence%2C%20Cannes%20Film%20Festival%202025.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert De Niro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/380",
+					"fact": "Robert De Niro figura en Silver Linings Playbook (2012) como Pat Solitano Sr.."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000134/",
+					"fact": "El perfil de Robert De Niro en TMDB (380) enlaza el identificador IMDb nm0000134."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20De%20Niro%20Cannes%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jacki Weaver",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/67837",
+					"fact": "Jacki Weaver figura en Silver Linings Playbook (2012) como Dolores Solitano."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0915865/",
+					"fact": "El perfil de Jacki Weaver en TMDB (67837) enlaza el identificador IMDb nm0915865."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anupam Kher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6217",
+					"fact": "Anupam Kher figura en Silver Linings Playbook (2012) como Dr. Cliff Patel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0451600/",
+					"fact": "El perfil de Anupam Kher en TMDB (6217) enlaza el identificador IMDb nm0451600."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Tucker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82693/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/66",
+					"fact": "Chris Tucker figura en Silver Linings Playbook (2012) como Danny McDaniels."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000676/",
+					"fact": "El perfil de Chris Tucker en TMDB (66) enlaza el identificador IMDb nm0000676."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rE5OaSWp45pNpMm2TYbAwLgYoCn.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

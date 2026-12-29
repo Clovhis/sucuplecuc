@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "frozen-2-2019",
+	"title": "Frozen 2",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/330457/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/frozen-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jennifer Lee",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1120694",
+					"fact": "Jennifer Lee figura en Frozen II (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1601644/",
+					"fact": "El perfil de Jennifer Lee en TMDB (1120694) enlaza el identificador IMDb nm1601644."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cRxBIe0sa2JcBtczzysV4aFUaEy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Buck",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15774",
+					"fact": "Chris Buck figura en Frozen II (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0118333/",
+					"fact": "El perfil de Chris Buck en TMDB (15774) enlaza el identificador IMDb nm0118333."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ponaYm3Xr1Pki8JVDSIzfA4NkNw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Bell",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/40462",
+					"fact": "Kristen Bell figura en Frozen II (2019) como Anna (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0068338/",
+					"fact": "El perfil de Kristen Bell en TMDB (40462) enlaza el identificador IMDb nm0068338."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/rP74dJXl7EjinGM0shQtUOlH5s2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Idina Menzel",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19394",
+					"fact": "Idina Menzel figura en Frozen II (2019) como Elsa (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0579953/",
+					"fact": "El perfil de Idina Menzel en TMDB (19394) enlaza el identificador IMDb nm0579953."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/eGsyJmAZNV5tUU4RYy2DIRlFVpW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Gad",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54415",
+					"fact": "Josh Gad figura en Frozen II (2019) como Olaf (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1265802/",
+					"fact": "El perfil de Josh Gad en TMDB (54415) enlaza el identificador IMDb nm1265802."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Evan Rachel Wood",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/38940",
+					"fact": "Evan Rachel Wood figura en Frozen II (2019) como Iduna (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0939697/",
+					"fact": "El perfil de Evan Rachel Wood en TMDB (38940) enlaza el identificador IMDb nm0939697."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EvanRachelWood.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonathan Groff",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/221611",
+					"fact": "Jonathan Groff figura en Frozen II (2019) como Kristoff / Sven / Reindeers (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2676147/",
+					"fact": "El perfil de Jonathan Groff en TMDB (221611) enlaza el identificador IMDb nm2676147."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sterling K. Brown",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/330457/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1225953",
+					"fact": "Sterling K. Brown figura en Frozen II (2019) como Mattias (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1250791/",
+					"fact": "El perfil de Sterling K. Brown en TMDB (1225953) enlaza el identificador IMDb nm1250791."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sterling%20K%20Brown%20-%20Paradise.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

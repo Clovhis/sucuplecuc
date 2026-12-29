@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-aventura-extraordinaria-2012",
+	"title": "Una aventura extraordinaria",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/87827/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-vida-de-pi",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ang Lee",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1614",
+					"fact": "Ang Lee figura en Life of Pi (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000487/",
+					"fact": "El perfil de Ang Lee en TMDB (1614) enlaza el identificador IMDb nm0000487."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jrmdsPZI5WT4rmOl20Gb1Y2femb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Suraj Sharma",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/933160",
+					"fact": "Suraj Sharma figura en Life of Pi (2012) como Pi Patel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4139037/",
+					"fact": "El perfil de Suraj Sharma en TMDB (933160) enlaza el identificador IMDb nm4139037."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zM1GN7rnzdhoIK3FBXaBCOx7igy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Irrfan Khan",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/76793",
+					"fact": "Irrfan Khan figura en Life of Pi (2012) como Adult Pi Patel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0451234/",
+					"fact": "El perfil de Irrfan Khan en TMDB (76793) enlaza el identificador IMDb nm0451234."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qkA9PpWJRw3rNjVkWfNZdwLvRZx.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ayush Tandon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/935504",
+					"fact": "Ayush Tandon figura en Life of Pi (2012) como Pi Patel (11-12 Years)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4853568/",
+					"fact": "El perfil de Ayush Tandon en TMDB (935504) enlaza el identificador IMDb nm4853568."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iVq1xDK3dYPSAulHdDW2JiIlco1.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Adil Hussain",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/227849",
+					"fact": "Adil Hussain figura en Life of Pi (2012) como Santosh Patel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1300009/",
+					"fact": "El perfil de Adil Hussain en TMDB (227849) enlaza el identificador IMDb nm1300009."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/eCWVa1pH7mmz0i9Q0l4VEKs7g6m.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tabu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/55062",
+					"fact": "Tabu figura en Life of Pi (2012) como Gita Patel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0007102/",
+					"fact": "El perfil de Tabu en TMDB (55062) enlaza el identificador IMDb nm0007102."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cvt5nvCHr1ICf5u8A2mlzLQ8LsV.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rafe Spall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/87827/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/28847",
+					"fact": "Rafe Spall figura en Life of Pi (2012) como Writer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1245863/",
+					"fact": "El perfil de Rafe Spall en TMDB (28847) enlaza el identificador IMDb nm1245863."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

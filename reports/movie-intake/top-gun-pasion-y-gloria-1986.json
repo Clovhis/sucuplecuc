@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "top-gun-pasion-y-gloria-1986",
+	"title": "Top Gun: Pasión y gloria",
+	"year": 1986,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/744/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/vesper",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Tony Scott",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/893",
+					"fact": "Tony Scott figura en Top Gun (1986) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001716/",
+					"fact": "El perfil de Tony Scott en TMDB (893) enlaza el identificador IMDb nm0001716."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/5PYRgW97xk9iNVC8dS0seoIliRR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Cruise",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/500",
+					"fact": "Tom Cruise figura en Top Gun (1986) como Maverick."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000129/",
+					"fact": "El perfil de Tom Cruise en TMDB (500) enlaza el identificador IMDb nm0000129."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Cruise%20at%2053rd%20Saturn%20Awards%202026-01.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kelly McGillis",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11084",
+					"fact": "Kelly McGillis figura en Top Gun (1986) como Charlie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000534/",
+					"fact": "El perfil de Kelly McGillis en TMDB (11084) enlaza el identificador IMDb nm0000534."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KellyMcGillisSept10TIFF.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Val Kilmer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5576",
+					"fact": "Val Kilmer figura en Top Gun (1986) como Ice."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000174/",
+					"fact": "El perfil de Val Kilmer en TMDB (5576) enlaza el identificador IMDb nm0000174."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Val%20Kilmer%20Cannes.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anthony Edwards",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11085",
+					"fact": "Anthony Edwards figura en Top Gun (1986) como Goose."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000381/",
+					"fact": "El perfil de Anthony Edwards en TMDB (11085) enlaza el identificador IMDb nm0000381."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20Edwards%202018%20-%201%20in%206%20181029-F-VX890-1029%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Skerritt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4139",
+					"fact": "Tom Skerritt figura en Top Gun (1986) como Viper."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000643/",
+					"fact": "El perfil de Tom Skerritt en TMDB (4139) enlaza el identificador IMDb nm0000643."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Skerritt%202014%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Ironside",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/744/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11086",
+					"fact": "Michael Ironside figura en Top Gun (1986) como Jester."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000461/",
+					"fact": "El perfil de Michael Ironside en TMDB (11086) enlaza el identificador IMDb nm0000461."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Ironside%20WOH-06%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

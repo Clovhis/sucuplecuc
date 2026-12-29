@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-ilusionistas-2-2016",
+	"title": "Los ilusionistas 2",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/291805/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/ahora-me-ves-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jon M. Chu",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54507",
+					"fact": "Jon M. Chu figura en Now You See Me 2 (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0160840/",
+					"fact": "El perfil de Jon M. Chu en TMDB (54507) enlaza el identificador IMDb nm0160840."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/85kOxm7w4nGRwyhquj9wtUM8KUW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jesse Eisenberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/44735",
+					"fact": "Jesse Eisenberg figura en Now You See Me 2 (2016) como J. Daniel Atlas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0251986/",
+					"fact": "El perfil de Jesse Eisenberg en TMDB (44735) enlaza el identificador IMDb nm0251986."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/60th%20Karlovy%20Vary%20International%20Film%20Festival%2C%20Jesse%20Eisenberg%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Ruffalo",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/103",
+					"fact": "Mark Ruffalo figura en Now You See Me 2 (2016) como Dylan Rhodes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0749263/",
+					"fact": "El perfil de Mark Ruffalo en TMDB (103) enlaza el identificador IMDb nm0749263."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Ruffalo%20(36201774756)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Woody Harrelson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57755",
+					"fact": "Woody Harrelson figura en Now You See Me 2 (2016) como Merritt McKinney / Chase McKinney."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000437/",
+					"fact": "El perfil de Woody Harrelson en TMDB (57755) enlaza el identificador IMDb nm0000437."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Woody%20Harrelson%20191020-N-NU281-1028%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dave Franco",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54697",
+					"fact": "Dave Franco figura en Now You See Me 2 (2016) como Jack Wilder."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2002649/",
+					"fact": "El perfil de Dave Franco en TMDB (54697) enlaza el identificador IMDb nm2002649."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Franco%202016%20Comic%20Con.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Radcliffe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10980",
+					"fact": "Daniel Radcliffe figura en Now You See Me 2 (2016) como Walter Mabry."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0705356/",
+					"fact": "El perfil de Daniel Radcliffe en TMDB (10980) enlaza el identificador IMDb nm0705356."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Radcliffe%20in%20July%202015.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lizzy Caplan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51988",
+					"fact": "Lizzy Caplan figura en Now You See Me 2 (2016) como Lula."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0135221/",
+					"fact": "El perfil de Lizzy Caplan en TMDB (51988) enlaza el identificador IMDb nm0135221."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cHs9pPpjcEMpWrGmrAYAn0QOE78.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Morgan Freeman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/192",
+					"fact": "Morgan Freeman figura en Now You See Me 2 (2016) como Thaddeus Bradley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000151/",
+					"fact": "El perfil de Morgan Freeman en TMDB (192) enlaza el identificador IMDb nm0000151."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Academy_Award-winning_actor_Morgan_Freeman_narrates_for_the_opening_ceremony_(26904746425)_(cropped)_3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Caine",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/291805/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3895",
+					"fact": "Michael Caine figura en Now You See Me 2 (2016) como Arthur Tressler."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000323/",
+					"fact": "El perfil de Michael Caine en TMDB (3895) enlaza el identificador IMDb nm0000323."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Caine%20-%20Viennale%202012%20a%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

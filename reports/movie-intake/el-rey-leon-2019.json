@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-rey-leon-2019",
+	"title": "El rey león",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/420818/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-rey-leon-2019",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jon Favreau",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15277",
+					"fact": "Jon Favreau figura en The Lion King (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0269463/",
+					"fact": "El perfil de Jon Favreau en TMDB (15277) enlaza el identificador IMDb nm0269463."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon%20Favreau%202016.jpeg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chiwetel Ejiofor",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5294",
+					"fact": "Chiwetel Ejiofor figura en The Lion King (2019) como Scar (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0252230/",
+					"fact": "El perfil de Chiwetel Ejiofor en TMDB (5294) enlaza el identificador IMDb nm0252230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiwetel%20Ejiofor%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Oliver",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84292",
+					"fact": "John Oliver figura en The Lion King (2019) como Zazu (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1056659/",
+					"fact": "El perfil de John Oliver en TMDB (84292) enlaza el identificador IMDb nm1056659."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wI7LRInWUT3RgCByYx69wRMqgsy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Donald Glover",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/119589",
+					"fact": "Donald Glover figura en The Lion King (2019) como Simba (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2255973/",
+					"fact": "El perfil de Donald Glover en TMDB (119589) enlaza el identificador IMDb nm2255973."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jqVkQfeeEmdga1G0jpBwwXXwwSK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "James Earl Jones",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15152",
+					"fact": "James Earl Jones figura en The Lion King (2019) como Mufasa (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000469/",
+					"fact": "El perfil de James Earl Jones en TMDB (15152) enlaza el identificador IMDb nm0000469."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Earl%20Jones%20Baltimore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Kani",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51878",
+					"fact": "John Kani figura en The Lion King (2019) como Rafiki (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0434712/",
+					"fact": "El perfil de John Kani en TMDB (51878) enlaza el identificador IMDb nm0434712."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/g7tqg3q128a5O2qXMCwVnXsow9I.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alfre Woodard",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1981",
+					"fact": "Alfre Woodard figura en The Lion King (2019) como Sarabi (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005569/",
+					"fact": "El perfil de Alfre Woodard en TMDB (1981) enlaza el identificador IMDb nm0005569."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfre%20Woodard%20-%202019%2002.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Beyoncé",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/14386",
+					"fact": "Beyoncé figura en The Lion King (2019) como Nala (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0461498/",
+					"fact": "El perfil de Beyoncé en TMDB (14386) enlaza el identificador IMDb nm0461498."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/c3uLX5V71MCt44akUsllSO1y1wR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Seth Rogen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/420818/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19274",
+					"fact": "Seth Rogen figura en The Lion King (2019) como Pumbaa (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0736622/",
+					"fact": "El perfil de Seth Rogen en TMDB (19274) enlaza el identificador IMDb nm0736622."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seth%20Rogen%20-%20Good%20Fortune%20LA%20Premiere.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

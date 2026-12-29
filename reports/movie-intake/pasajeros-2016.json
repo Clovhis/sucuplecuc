@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "pasajeros-2016",
+	"title": "Pasajeros",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/274870/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/passengers",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Morten Tyldum",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/77965",
+					"fact": "Morten Tyldum figura en Passengers (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0878763/",
+					"fact": "El perfil de Morten Tyldum en TMDB (77965) enlaza el identificador IMDb nm0878763."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Morten%20Tyldum%20Fade%20In%2000.58%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jennifer Lawrence",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72129",
+					"fact": "Jennifer Lawrence figura en Passengers (2016) como Aurora Lane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2225369/",
+					"fact": "El perfil de Jennifer Lawrence en TMDB (72129) enlaza el identificador IMDb nm2225369."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer%20Lawrence%2C%20Cannes%20Film%20Festival%202025.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Pratt",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/73457",
+					"fact": "Chris Pratt figura en Passengers (2016) como Jim Preston."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0695435/",
+					"fact": "El perfil de Chris Pratt en TMDB (73457) enlaza el identificador IMDb nm0695435."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pratt%202018.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Sheen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3968",
+					"fact": "Michael Sheen figura en Passengers (2016) como Arthur."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0790688/",
+					"fact": "El perfil de Michael Sheen en TMDB (3968) enlaza el identificador IMDb nm0790688."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/nGxIcIcfJjdPN3k8zFabtA1gRqL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Laurence Fishburne",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2975",
+					"fact": "Laurence Fishburne figura en Passengers (2016) como Gus Mancuso."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000401/",
+					"fact": "El perfil de Laurence Fishburne en TMDB (2975) enlaza el identificador IMDb nm0000401."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurence%20Fishburne%20at%2053rd%20Saturn%20Awards%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Andy Garcia",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1271",
+					"fact": "Andy Garcia figura en Passengers (2016) como Captain Norris."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000412/",
+					"fact": "El perfil de Andy Garcia en TMDB (1271) enlaza el identificador IMDb nm0000412."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Garcia%202013%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Vince Foster",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/274870/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1497467",
+					"fact": "Vince Foster figura en Passengers (2016) como Executive Officer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2365632/",
+					"fact": "El perfil de Vince Foster en TMDB (1497467) enlaza el identificador IMDb nm2365632."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yY3ZG0lD7KqPetn6UvXNsnJswEO.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

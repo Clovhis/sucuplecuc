@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-diablo-viste-a-la-moda-2006",
+	"title": "El diablo viste a la moda",
+	"year": 2006,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/350/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-diablo-viste-de-prada",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "David Frankel",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5065",
+					"fact": "David Frankel figura en The Devil Wears Prada (2006) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0291205/",
+					"fact": "El perfil de David Frankel en TMDB (5065) enlaza el identificador IMDb nm0291205."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Frankel%2C%20director%20of%20hit%20films%20THE%20DEVIL%20WEARS%20PRADA%20and%20MARLEY%20%26%20ME.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Meryl Streep",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5064",
+					"fact": "Meryl Streep figura en The Devil Wears Prada (2006) como Miranda Priestly."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000658/",
+					"fact": "El perfil de Meryl Streep en TMDB (5064) enlaza el identificador IMDb nm0000658."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meryl%20Streep-%20Press%20conference%20for%20the%20film%20%22The%20Devil%20Wears%20Prada%202%22%20-%2055194765350%20(cropped1).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anne Hathaway",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1813",
+					"fact": "Anne Hathaway figura en The Devil Wears Prada (2006) como Andy Sachs."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004266/",
+					"fact": "El perfil de Anne Hathaway en TMDB (1813) enlaza el identificador IMDb nm0004266."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AnneHathaway-byPhilipRomano3.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emily Blunt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5081",
+					"fact": "Emily Blunt figura en The Devil Wears Prada (2006) como Emily."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1289434/",
+					"fact": "El perfil de Emily Blunt en TMDB (5081) enlaza el identificador IMDb nm1289434."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stanley Tucci",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2283",
+					"fact": "Stanley Tucci figura en The Devil Wears Prada (2006) como Nigel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001804/",
+					"fact": "El perfil de Stanley Tucci en TMDB (2283) enlaza el identificador IMDb nm0001804."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ConclaveBFILFF101024%20(9%20of%2044)%20(54062519935)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Simon Baker",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1284159",
+					"fact": "Simon Baker figura en The Devil Wears Prada (2006) como Christian Thompson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0048932/",
+					"fact": "El perfil de Simon Baker en TMDB (1284159) enlaza el identificador IMDb nm0048932."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/oay0Lo2zl0lJdguptxgx1BK9Xq7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Adrian Grenier",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/350/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5090",
+					"fact": "Adrian Grenier figura en The Devil Wears Prada (2006) como Nate."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004978/",
+					"fact": "El perfil de Adrian Grenier en TMDB (5090) enlaza el identificador IMDb nm0004978."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ghSzUkiw7OjRq0poNOlCjbXbdU6.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

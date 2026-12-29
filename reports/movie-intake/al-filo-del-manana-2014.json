@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "al-filo-del-manana-2014",
+	"title": "Al filo del mañana",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/137113/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/al-filo-del-manana",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Doug Liman",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11694",
+					"fact": "Doug Liman figura en Edge of Tomorrow (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0510731/",
+					"fact": "El perfil de Doug Liman en TMDB (11694) enlaza el identificador IMDb nm0510731."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/5pPcmwI7GMZ45CyrYLJ3n0IXm6e.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Cruise",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/500",
+					"fact": "Tom Cruise figura en Edge of Tomorrow (2014) como Cage."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000129/",
+					"fact": "El perfil de Tom Cruise en TMDB (500) enlaza el identificador IMDb nm0000129."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Cruise%20at%2053rd%20Saturn%20Awards%202026-01.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emily Blunt",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5081",
+					"fact": "Emily Blunt figura en Edge of Tomorrow (2014) como Rita."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1289434/",
+					"fact": "El perfil de Emily Blunt en TMDB (5081) enlaza el identificador IMDb nm1289434."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brendan Gleeson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2039",
+					"fact": "Brendan Gleeson figura en Edge of Tomorrow (2014) como General Brigham."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0322407/",
+					"fact": "El perfil de Brendan Gleeson en TMDB (2039) enlaza el identificador IMDb nm0322407."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brendan%20Gleeson.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Paxton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2053",
+					"fact": "Bill Paxton figura en Edge of Tomorrow (2014) como Master Sergeant Farell."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000200/",
+					"fact": "El perfil de Bill Paxton en TMDB (2053) enlaza el identificador IMDb nm0000200."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Paxton%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonas Armstrong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/119224",
+					"fact": "Jonas Armstrong figura en Edge of Tomorrow (2014) como Skinner."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1765073/",
+					"fact": "El perfil de Jonas Armstrong en TMDB (119224) enlaza el identificador IMDb nm1765073."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7Ia8Dfhqa2bH43NeKSZiPZ9wHAF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tony Way",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/137113/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/147255",
+					"fact": "Tony Way figura en Edge of Tomorrow (2014) como Kimmel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0915453/",
+					"fact": "El perfil de Tony Way en TMDB (147255) enlaza el identificador IMDb nm0915453."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/u48ePSGsP1ww2VmPgNXgog3IM83.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

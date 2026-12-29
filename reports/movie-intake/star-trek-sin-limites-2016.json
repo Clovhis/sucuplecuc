@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "star-trek-sin-limites-2016",
+	"title": "Star Trek: Sin límites",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/188927/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/star-trek-mas-alla",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Justin Lin",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58189",
+					"fact": "Justin Lin figura en Star Trek Beyond (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0510912/",
+					"fact": "El perfil de Justin Lin en TMDB (58189) enlaza el identificador IMDb nm0510912."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/w0ryazdt8iS3GBrjXfv0FIwvUGY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Pine",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62064",
+					"fact": "Chris Pine figura en Star Trek Beyond (2016) como Captain James T. Kirk."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1517976/",
+					"fact": "El perfil de Chris Pine en TMDB (62064) enlaza el identificador IMDb nm1517976."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pine%20(Cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zachary Quinto",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17306",
+					"fact": "Zachary Quinto figura en Star Trek Beyond (2016) como Commander Spock."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0704270/",
+					"fact": "El perfil de Zachary Quinto en TMDB (17306) enlaza el identificador IMDb nm0704270."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lNRhutc6s5soEAsPAird3W3sZdy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Karl Urban",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1372",
+					"fact": "Karl Urban figura en Star Trek Beyond (2016) como Dr. Leonard 'Bones' McCoy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0881631/",
+					"fact": "El perfil de Karl Urban en TMDB (1372) enlaza el identificador IMDb nm0881631."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Urban%20at%2053rd%20Saturn%20Awards%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoe Saldaña",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8691",
+					"fact": "Zoe Saldaña figura en Star Trek Beyond (2016) como Lieutenant Nyota Uhura."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0757855/",
+					"fact": "El perfil de Zoe Saldaña en TMDB (8691) enlaza el identificador IMDb nm0757855."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Simon Pegg",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11108",
+					"fact": "Simon Pegg figura en Star Trek Beyond (2016) como Lieutenant Commander Montgomery 'Scotty' Scott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0670408/",
+					"fact": "El perfil de Simon Pegg en TMDB (11108) enlaza el identificador IMDb nm0670408."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Pegg%20(54585791866)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Cho",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/188927/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/68842",
+					"fact": "John Cho figura en Star Trek Beyond (2016) como Lieutenant Hikaru Sulu."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0158626/",
+					"fact": "El perfil de John Cho en TMDB (68842) enlaza el identificador IMDb nm0158626."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rpOg0d6sGdmyF7f4Plb9GNTHWbc.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

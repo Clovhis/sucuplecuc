@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "malefica-2014",
+	"title": "Maléfica",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/102651/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/malefica",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Robert Stromberg",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1032536",
+					"fact": "Robert Stromberg figura en Maleficent (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0834902/",
+					"fact": "El perfil de Robert Stromberg en TMDB (1032536) enlaza el identificador IMDb nm0834902."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wmg5MgMd3Kx9Tk7QQbV9GLg30yd.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Angelina Jolie",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11701",
+					"fact": "Angelina Jolie figura en Maleficent (2014) como Maleficent."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001401/",
+					"fact": "El perfil de Angelina Jolie en TMDB (11701) enlaza el identificador IMDb nm0001401."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelina%20Jolie-643531%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Elle Fanning",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18050",
+					"fact": "Elle Fanning figura en Maleficent (2014) como Aurora."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1102577/",
+					"fact": "El perfil de Elle Fanning en TMDB (18050) enlaza el identificador IMDb nm1102577."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elle%20Fanning%20at%20the%202025%20Cannes%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Imelda Staunton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11356",
+					"fact": "Imelda Staunton figura en Maleficent (2014) como Knotgrass."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001767/",
+					"fact": "El perfil de Imelda Staunton en TMDB (11356) enlaza el identificador IMDb nm0001767."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Imelda%20Staunton%2C%20October%202019.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sharlto Copley",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/82191",
+					"fact": "Sharlto Copley figura en Maleficent (2014) como Stefan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1663205/",
+					"fact": "El perfil de Sharlto Copley en TMDB (82191) enlaza el identificador IMDb nm1663205."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/em89OJJvBRX7kNJJPASmNKQujsC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lesley Manville",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72305",
+					"fact": "Lesley Manville figura en Maleficent (2014) como Flittle."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0544334/",
+					"fact": "El perfil de Lesley Manville en TMDB (72305) enlaza el identificador IMDb nm0544334."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie%20Manville%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Juno Temple",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/102651/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/36594",
+					"fact": "Juno Temple figura en Maleficent (2014) como Thistletwit."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1017334/",
+					"fact": "El perfil de Juno Temple en TMDB (36594) enlaza el identificador IMDb nm1017334."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juno%20Temple%20at%20Sundance%202011.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

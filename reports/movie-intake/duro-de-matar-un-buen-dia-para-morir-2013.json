@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "duro-de-matar-un-buen-dia-para-morir-2013",
+	"title": "Duro de matar: Un buen día para morir",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/47964/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-jungla-un-buen-dia-para-morir",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "John Moore",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12028",
+					"fact": "John Moore figura en A Good Day to Die Hard (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0601382/",
+					"fact": "El perfil de John Moore en TMDB (12028) enlaza el identificador IMDb nm0601382."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/n3czTYjeuJHaTLvMHllnT35uhnF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bruce Willis",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62",
+					"fact": "Bruce Willis figura en A Good Day to Die Hard (2013) como John McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000246/",
+					"fact": "El perfil de Bruce Willis en TMDB (62) enlaza el identificador IMDb nm0000246."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Willis%20by%20Gage%20Skidmore%203.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jai Courtney",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/224181",
+					"fact": "Jai Courtney figura en A Good Day to Die Hard (2013) como Jack McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2541974/",
+					"fact": "El perfil de Jai Courtney en TMDB (224181) enlaza el identificador IMDb nm2541974."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jai%20Courtney%201%202012.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sebastian Koch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8197",
+					"fact": "Sebastian Koch figura en A Good Day to Die Hard (2013) como Yuri Komarov."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0462407/",
+					"fact": "El perfil de Sebastian Koch en TMDB (8197) enlaza el identificador IMDb nm0462407."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sebastian%20Koch%202011.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Yuliya Snigir",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/80998",
+					"fact": "Yuliya Snigir figura en A Good Day to Die Hard (2013) como Irina Komarov."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2568364/",
+					"fact": "El perfil de Yuliya Snigir en TMDB (80998) enlaza el identificador IMDb nm2568364."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/doOsxPl6VPJaLnXJoz4VIfADrVC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Radivoje Bukvić",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/230400",
+					"fact": "Radivoje Bukvić figura en A Good Day to Die Hard (2013) como Alik."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1366568/",
+					"fact": "El perfil de Radivoje Bukvić en TMDB (230400) enlaza el identificador IMDb nm1366568."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/64B4gbIM5RsoPDBhKcMa0AmN8xQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cole Hauser",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/47964/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6614",
+					"fact": "Cole Hauser figura en A Good Day to Die Hard (2013) como Mike Collins."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0369513/",
+					"fact": "El perfil de Cole Hauser en TMDB (6614) enlaza el identificador IMDb nm0369513."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole%20Hauser.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "kong-la-isla-calavera-2017",
+	"title": "Kong: La isla Calavera",
+	"year": 2017,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/293167/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/kong-la-isla-calavera",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jordan Vogt-Roberts",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/236539",
+					"fact": "Jordan Vogt-Roberts figura en Kong: Skull Island (2017) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3611349/",
+					"fact": "El perfil de Jordan Vogt-Roberts en TMDB (236539) enlaza el identificador IMDb nm3611349."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wHySqvxNrI0WEdH3bFPU1nHdY7x.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Hiddleston",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/91606",
+					"fact": "Tom Hiddleston figura en Kong: Skull Island (2017) como Captain James Conrad."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1089991/",
+					"fact": "El perfil de Tom Hiddleston en TMDB (91606) enlaza el identificador IMDb nm1089991."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Hiddleston%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Samuel L. Jackson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2231",
+					"fact": "Samuel L. Jackson figura en Kong: Skull Island (2017) como Lieutenant Colonel Preston Packard."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000168/",
+					"fact": "El perfil de Samuel L. Jackson en TMDB (2231) enlaza el identificador IMDb nm0000168."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SamuelLJackson.jpg?width=800",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Goodman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1230",
+					"fact": "John Goodman figura en Kong: Skull Island (2017) como Bill Randa."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000422/",
+					"fact": "El perfil de John Goodman en TMDB (1230) enlaza el identificador IMDb nm0000422."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Goodman%202014.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brie Larson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/60073",
+					"fact": "Brie Larson figura en Kong: Skull Island (2017) como Mason Weaver."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0488953/",
+					"fact": "El perfil de Brie Larson en TMDB (60073) enlaza el identificador IMDb nm0488953."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jing Tian",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1151657",
+					"fact": "Jing Tian figura en Kong: Skull Island (2017) como San Lin."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1320897/",
+					"fact": "El perfil de Jing Tian en TMDB (1151657) enlaza el identificador IMDb nm1320897."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7jP3VMJOMjx90EalALHnlWKU36n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Toby Kebbell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/293167/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20286",
+					"fact": "Toby Kebbell figura en Kong: Skull Island (2017) como Maj. Jack Chapman / Kong Mo-Cap Services."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1527905/",
+					"fact": "El perfil de Toby Kebbell en TMDB (20286) enlaza el identificador IMDb nm1527905."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/mlYytYJvoEHmhDH2enLtES1098Q.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

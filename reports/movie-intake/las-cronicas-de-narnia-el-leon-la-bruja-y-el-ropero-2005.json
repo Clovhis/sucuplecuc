@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "las-cronicas-de-narnia-el-leon-la-bruja-y-el-ropero-2005",
+	"title": "Las crónicas de Narnia: El león, la bruja y el ropero",
+	"year": 2005,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/411/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/las-cronicas-de-narnia-el-leon-la-bruja-y-el-armario",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Andrew Adamson",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5524",
+					"fact": "Andrew Adamson figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0011470/",
+					"fact": "El perfil de Andrew Adamson en TMDB (5524) enlaza el identificador IMDb nm0011470."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qqIAVKAe5LHRbPyZUlptsqlo4Kb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Georgie Henley",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5526",
+					"fact": "Georgie Henley figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como Lucy Pevensie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1670137/",
+					"fact": "El perfil de Georgie Henley en TMDB (5526) enlaza el identificador IMDb nm1670137."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dW7ZQfrm2A4rVtZrIPbWOUXNvsJ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Skandar Keynes",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5527",
+					"fact": "Skandar Keynes figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como Edmund Pevensie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1342727/",
+					"fact": "El perfil de Skandar Keynes en TMDB (5527) enlaza el identificador IMDb nm1342727."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pIdgY16c6AzmCD31pXlCR9SjLlM.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "William Moseley",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5528",
+					"fact": "William Moseley figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como Peter Pevensie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0608440/",
+					"fact": "El perfil de William Moseley en TMDB (5528) enlaza el identificador IMDb nm0608440."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/skssqN3yL90iK5b9DtSg6fEQn1f.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anna Popplewell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5529",
+					"fact": "Anna Popplewell figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como Susan Pevensie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0691600/",
+					"fact": "El perfil de Anna Popplewell en TMDB (5529) enlaza el identificador IMDb nm0691600."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7GXEPxNCbc6EtnulCEPWnEvKJIN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tilda Swinton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3063",
+					"fact": "Tilda Swinton figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como White Witch."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0842770/",
+					"fact": "El perfil de Tilda Swinton en TMDB (3063) enlaza el identificador IMDb nm0842770."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tilda%20Swinton%20by%20Gage%20Skidmore%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Liam Neeson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/411/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3896",
+					"fact": "Liam Neeson figura en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) como Aslan (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000553/",
+					"fact": "El perfil de Liam Neeson en TMDB (3896) enlaza el identificador IMDb nm0000553."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Liam%20Neeson%20Deauville%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

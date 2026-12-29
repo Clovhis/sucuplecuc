@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-pareja-explosiva-2-2001",
+	"title": "Una pareja explosiva 2",
+	"year": 2001,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/5175/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/hora-punta-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Brett Ratner",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11091",
+					"fact": "Brett Ratner figura en Rush Hour 2 (2001) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0711840/",
+					"fact": "El perfil de Brett Ratner en TMDB (11091) enlaza el identificador IMDb nm0711840."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/y40YzrI2ooWiWxfisx6zCZGueEu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jackie Chan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18897",
+					"fact": "Jackie Chan figura en Rush Hour 2 (2001) como Yan Naing Lee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000329/",
+					"fact": "El perfil de Jackie Chan en TMDB (18897) enlaza el identificador IMDb nm0000329."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie%20Chan%20-%202025%20Locarno%20Film%20Festival.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Tucker",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/66",
+					"fact": "Chris Tucker figura en Rush Hour 2 (2001) como James Carter."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000676/",
+					"fact": "El perfil de Chris Tucker en TMDB (66) enlaza el identificador IMDb nm0000676."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rE5OaSWp45pNpMm2TYbAwLgYoCn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Lone",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11389",
+					"fact": "John Lone figura en Rush Hour 2 (2001) como Ricky Tan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0518821/",
+					"fact": "El perfil de John Lone en TMDB (11389) enlaza el identificador IMDb nm0518821."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cO62O0mZGCvR0y5zM5oI2rUDhto.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Roselyn Sánchez",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/41901",
+					"fact": "Roselyn Sánchez figura en Rush Hour 2 (2001) como Isabella Molina."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0761052/",
+					"fact": "El perfil de Roselyn Sánchez en TMDB (41901) enlaza el identificador IMDb nm0761052."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1VRrjBuOX3TaIp90wj40OILWNVB.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zhang Ziyi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1339",
+					"fact": "Zhang Ziyi figura en Rush Hour 2 (2001) como Hu Li."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0955471/",
+					"fact": "El perfil de Zhang Ziyi en TMDB (1339) enlaza el identificador IMDb nm0955471."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2F6%2Fpeople%2F6ecd8cdac039daa6af9a79a295370960.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alan King",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5175/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7169",
+					"fact": "Alan King figura en Rush Hour 2 (2001) como Steve Reign."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0454418/",
+					"fact": "El perfil de Alan King en TMDB (7169) enlaza el identificador IMDb nm0454418."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wq3yjC2S2SMxjs4tAAuryJ91Hum.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

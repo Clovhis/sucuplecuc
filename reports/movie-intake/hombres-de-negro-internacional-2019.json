@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "hombres-de-negro-internacional-2019",
+	"title": "Hombres de negro: Internacional",
+	"year": 2019,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/479455/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/men-in-black-international",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "F. Gary Gray",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37932",
+					"fact": "F. Gary Gray figura en Men in Black: International (2019) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0336620/",
+					"fact": "El perfil de F. Gary Gray en TMDB (37932) enlaza el identificador IMDb nm0336620."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F.%20Gary%20Gray%20(21226277825).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Hemsworth",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/74568",
+					"fact": "Chris Hemsworth figura en Men in Black: International (2019) como Agent H."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1165110/",
+					"fact": "El perfil de Chris Hemsworth en TMDB (74568) enlaza el identificador IMDb nm1165110."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tessa Thompson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62561",
+					"fact": "Tessa Thompson figura en Men in Black: International (2019) como Agent M."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1935086/",
+					"fact": "El perfil de Tessa Thompson en TMDB (62561) enlaza el identificador IMDb nm1935086."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tessa%20Thompson%20by%20Gage%20Skidmore%203.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kumail Nanjiani",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/466505",
+					"fact": "Kumail Nanjiani figura en Men in Black: International (2019) como Pawny (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3529685/",
+					"fact": "El perfil de Kumail Nanjiani en TMDB (466505) enlaza el identificador IMDb nm3529685."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rebecca Ferguson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/933238",
+					"fact": "Rebecca Ferguson figura en Men in Black: International (2019) como Riza."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0272581/",
+					"fact": "El perfil de Rebecca Ferguson en TMDB (933238) enlaza el identificador IMDb nm0272581."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20Ferguson%20A%20House%20of%20Dynamite-67%20(cropped2).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rafe Spall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/28847",
+					"fact": "Rafe Spall figura en Men in Black: International (2019) como Agent C."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1245863/",
+					"fact": "El perfil de Rafe Spall en TMDB (28847) enlaza el identificador IMDb nm1245863."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Thompson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/479455/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7056",
+					"fact": "Emma Thompson figura en Men in Black: International (2019) como Agent O."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000668/",
+					"fact": "El perfil de Emma Thompson en TMDB (7056) enlaza el identificador IMDb nm0000668."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Thompson%20at%20the%2078th%20Locarno%20Film%20Festival%20photocall%2001.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "jumanji-en-la-selva-2017",
+	"title": "Jumanji: En la selva",
+	"year": 2017,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/353486/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/jumanji-bienvenidos-a-la-jungla",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jake Kasdan",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51851",
+					"fact": "Jake Kasdan figura en Jumanji: Welcome to the Jungle (2017) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0440458/",
+					"fact": "El perfil de Jake Kasdan en TMDB (51851) enlaza el identificador IMDb nm0440458."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6nRHjTSi2ZP0P1xZr5HA3GlzXmn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dwayne Johnson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18918",
+					"fact": "Dwayne Johnson figura en Jumanji: Welcome to the Jungle (2017) como Spencer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0425005/",
+					"fact": "El perfil de Dwayne Johnson en TMDB (18918) enlaza el identificador IMDb nm0425005."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Hart",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/55638",
+					"fact": "Kevin Hart figura en Jumanji: Welcome to the Jungle (2017) como Fridge."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0366389/",
+					"fact": "El perfil de Kevin Hart en TMDB (55638) enlaza el identificador IMDb nm0366389."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Hart%202014%20(cropped%202).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jack Black",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/70851",
+					"fact": "Jack Black figura en Jumanji: Welcome to the Jungle (2017) como Bethany."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0085312/",
+					"fact": "El perfil de Jack Black en TMDB (70851) enlaza el identificador IMDb nm0085312."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TenaciousDO2160623%20(38%20of%2062)%20Jack%20Black.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Karen Gillan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/543261",
+					"fact": "Karen Gillan figura en Jumanji: Welcome to the Jungle (2017) como Martha."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2394794/",
+					"fact": "El perfil de Karen Gillan en TMDB (543261) enlaza el identificador IMDb nm2394794."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karen%20Gillan%20(53197567618).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rhys Darby",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/82666",
+					"fact": "Rhys Darby figura en Jumanji: Welcome to the Jungle (2017) como Nigel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1055302/",
+					"fact": "El perfil de Rhys Darby en TMDB (82666) enlaza el identificador IMDb nm1055302."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ThatXmasBFILFF191024%20(18%20of%20119)%20(54100566838)%20(Rhys%20Darby)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bobby Cannavale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/353486/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21127",
+					"fact": "Bobby Cannavale figura en Jumanji: Welcome to the Jungle (2017) como Van Pelt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0134072/",
+					"fact": "El perfil de Bobby Cannavale en TMDB (21127) enlaza el identificador IMDb nm0134072."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobby%20Cannavale%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

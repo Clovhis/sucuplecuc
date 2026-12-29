@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "leal-2016",
+	"title": "Leal",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/262504/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-serie-divergente-leal",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Robert Schwentke",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57270",
+					"fact": "Robert Schwentke figura en Allegiant (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0777881/",
+					"fact": "El perfil de Robert Schwentke en TMDB (57270) enlaza el identificador IMDb nm0777881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Schwentke%20(2018).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shailene Woodley",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/94185",
+					"fact": "Shailene Woodley figura en Allegiant (2016) como Beatrice 'Tris' Prior."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0940362/",
+					"fact": "El perfil de Shailene Woodley en TMDB (94185) enlaza el identificador IMDb nm0940362."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shailene%20Woodley%202018%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Theo James",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/587020",
+					"fact": "Theo James figura en Allegiant (2016) como Tobias 'Four' Eaton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3772243/",
+					"fact": "El perfil de Theo James en TMDB (587020) enlaza el identificador IMDb nm3772243."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Miles Teller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/996701",
+					"fact": "Miles Teller figura en Allegiant (2016) como Peter Hayes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1886602/",
+					"fact": "El perfil de Miles Teller en TMDB (996701) enlaza el identificador IMDb nm1886602."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles%20Teller%20March%2018%2C%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoë Kravitz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37153",
+					"fact": "Zoë Kravitz figura en Allegiant (2016) como Christina."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2368789/",
+					"fact": "El perfil de Zoë Kravitz en TMDB (37153) enlaza el identificador IMDb nm2368789."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoe%20Kravitz%202020%20dvna%20studio.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Naomi Watts",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3489",
+					"fact": "Naomi Watts figura en Allegiant (2016) como Evelyn Johnson-Eaton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0915208/",
+					"fact": "El perfil de Naomi Watts en TMDB (3489) enlaza el identificador IMDb nm0915208."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naomi%20Watts%20(36037832511)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jeff Daniels",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8447",
+					"fact": "Jeff Daniels figura en Allegiant (2016) como David."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001099/",
+					"fact": "El perfil de Jeff Daniels en TMDB (8447) enlaza el identificador IMDb nm0001099."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Daniels%20at%20PaleyFest%202013.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

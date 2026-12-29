@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-hobbit-la-batalla-de-los-cinco-ejercitos-2014",
+	"title": "El hobbit: La batalla de los cinco ejércitos",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/122917/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-hobbit-la-batalla-de-los-cinco-ejercitos",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Peter Jackson",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/108",
+					"fact": "Peter Jackson figura en The Hobbit: The Battle of the Five Armies (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001392/",
+					"fact": "El perfil de Peter Jackson en TMDB (108) enlaza el identificador IMDb nm0001392."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Jackson%20ONZ%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ian McKellen",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1327",
+					"fact": "Ian McKellen figura en The Hobbit: The Battle of the Five Armies (2014) como Gandalf the Grey."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005212/",
+					"fact": "El perfil de Ian McKellen en TMDB (1327) enlaza el identificador IMDb nm0005212."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/McKellenRichmnd040219-5%20(46275370484)%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Martin Freeman",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7060",
+					"fact": "Martin Freeman figura en The Hobbit: The Battle of the Five Armies (2014) como Bilbo Baggins."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0293509/",
+					"fact": "El perfil de Martin Freeman en TMDB (7060) enlaza el identificador IMDb nm0293509."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Freeman-5341.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Richard Armitage",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/30315",
+					"fact": "Richard Armitage figura en The Hobbit: The Battle of the Five Armies (2014) como Thorin Oakenshield."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0035514/",
+					"fact": "El perfil de Richard Armitage en TMDB (30315) enlaza el identificador IMDb nm0035514."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/oNoKjTOUNUiJ01UNQSCQDkt5EHi.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Orlando Bloom",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/114",
+					"fact": "Orlando Bloom figura en The Hobbit: The Battle of the Five Armies (2014) como Legolas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0089217/",
+					"fact": "El perfil de Orlando Bloom en TMDB (114) enlaza el identificador IMDb nm0089217."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orlando%20Bloom%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped2).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Evangeline Lilly",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19034",
+					"fact": "Evangeline Lilly figura en The Hobbit: The Battle of the Five Armies (2014) como Tauriel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1431940/",
+					"fact": "El perfil de Evangeline Lilly en TMDB (19034) enlaza el identificador IMDb nm1431940."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pJHX2jd7ytre3NQbF9nlyWUqxH3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Luke Evans",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/114019",
+					"fact": "Luke Evans figura en The Hobbit: The Battle of the Five Armies (2014) como Bard."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1812656/",
+					"fact": "El perfil de Luke Evans en TMDB (114019) enlaza el identificador IMDb nm1812656."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luke%20Evans%20in%202018%20(cropped%204).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lee Pace",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72095",
+					"fact": "Lee Pace figura en The Hobbit: The Battle of the Five Armies (2014) como King Thranduil."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1195855/",
+					"fact": "El perfil de Lee Pace en TMDB (72095) enlaza el identificador IMDb nm1195855."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee%20Pace%20Paris%20Fashion%20Week%20Spring%20Summer%202020.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Benedict Cumberbatch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/122917/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/71580",
+					"fact": "Benedict Cumberbatch figura en The Hobbit: The Battle of the Five Armies (2014) como Smaug / Sauron (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1212722/",
+					"fact": "El perfil de Benedict Cumberbatch en TMDB (71580) enlaza el identificador IMDb nm1212722."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BCumberbatch%20Comic-Con%202019.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

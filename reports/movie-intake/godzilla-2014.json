@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "godzilla-2014",
+	"title": "Godzilla",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/124905/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/godzilla-2014",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Gareth Edwards",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/129894",
+					"fact": "Gareth Edwards figura en Godzilla (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2284484/",
+					"fact": "El perfil de Gareth Edwards en TMDB (129894) enlaza el identificador IMDb nm2284484."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9yyQHl0ATKz2uymdS8kOzwsa5PU.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Aaron Taylor-Johnson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27428",
+					"fact": "Aaron Taylor-Johnson figura en Godzilla (2014) como Ford Brody."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1093951/",
+					"fact": "El perfil de Aaron Taylor-Johnson en TMDB (27428) enlaza el identificador IMDb nm1093951."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahm%20Emanuel%2C%20Aaron%20Taylor-Johnson%20and%20Brad%20Pitt%20at%20'Bullet%20Train'%20event%20at%20Tokyo%20Station%202022-08-23%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Elizabeth Olsen",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/550843",
+					"fact": "Elizabeth Olsen figura en Godzilla (2014) como Elle Brody."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0647634/",
+					"fact": "El perfil de Elizabeth Olsen en TMDB (550843) enlaza el identificador IMDb nm0647634."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Juliette Binoche",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1137",
+					"fact": "Juliette Binoche figura en Godzilla (2014) como Sandra Brody."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000300/",
+					"fact": "El perfil de Juliette Binoche en TMDB (1137) enlaza el identificador IMDb nm0000300."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliette%20Binoche%20at%20Berlinale%202026-2.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bryan Cranston",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17419",
+					"fact": "Bryan Cranston figura en Godzilla (2014) como Joe Brody."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0186505/",
+					"fact": "El perfil de Bryan Cranston en TMDB (17419) enlaza el identificador IMDb nm0186505."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ken Watanabe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3899",
+					"fact": "Ken Watanabe figura en Godzilla (2014) como Dr. Ishiro Serizawa."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0913822/",
+					"fact": "El perfil de Ken Watanabe en TMDB (3899) enlaza el identificador IMDb nm0913822."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ken%20Watanabe%202007%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sally Hawkins",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/124905/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/39658",
+					"fact": "Sally Hawkins figura en Godzilla (2014) como Dr. Vivienne Graham."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1020089/",
+					"fact": "El perfil de Sally Hawkins en TMDB (39658) enlaza el identificador IMDb nm1020089."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1dtDq82dM2YQ17lBL4ZKPJo5LKw.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

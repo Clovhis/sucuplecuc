@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-sospechosos-de-siempre-1995",
+	"title": "Los sospechosos de siempre",
+	"year": 1995,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/629/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/sospechosos-habituales",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Bryan Singer",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9032",
+					"fact": "Bryan Singer figura en The Usual Suspects (1995) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001741/",
+					"fact": "El perfil de Bryan Singer en TMDB (9032) enlaza el identificador IMDb nm0001741."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Brian_Singer_%22International_Competition_Jury%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(22427114066)_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Stephen Baldwin",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9045",
+					"fact": "Stephen Baldwin figura en The Usual Suspects (1995) como McManus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000286/",
+					"fact": "El perfil de Stephen Baldwin en TMDB (9045) enlaza el identificador IMDb nm0000286."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/34GOuRYIkAcKW8newjrnYeC1QPK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Gabriel Byrne",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5168",
+					"fact": "Gabriel Byrne figura en The Usual Suspects (1995) como Keaton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000321/",
+					"fact": "El perfil de Gabriel Byrne en TMDB (5168) enlaza el identificador IMDb nm0000321."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Byrne%202010.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Benicio del Toro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1121",
+					"fact": "Benicio del Toro figura en The Usual Suspects (1995) como Fenster."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001125/",
+					"fact": "El perfil de Benicio del Toro en TMDB (1121) enlaza el identificador IMDb nm0001125."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benicio%20Del%20Toro%20-%20Guardians%20of%20the%20Galaxy%20premiere%20-%20July%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Pollak",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7166",
+					"fact": "Kevin Pollak figura en The Usual Suspects (1995) como Hockney."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001629/",
+					"fact": "El perfil de Kevin Pollak en TMDB (7166) enlaza el identificador IMDb nm0001629."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/ss4vL5itVF1I2AEC64k1vb79GEq.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Spacey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1979",
+					"fact": "Kevin Spacey figura en The Usual Suspects (1995) como Verbal."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000228/",
+					"fact": "El perfil de Kevin Spacey en TMDB (1979) enlaza el identificador IMDb nm0000228."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Spacey-9243%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chazz Palminteri",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/629/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9046",
+					"fact": "Chazz Palminteri figura en The Usual Suspects (1995) como Dave Kujan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001590/",
+					"fact": "El perfil de Chazz Palminteri en TMDB (9046) enlaza el identificador IMDb nm0001590."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chazz%20Palminteri%202011%20Shankbone.JPG?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

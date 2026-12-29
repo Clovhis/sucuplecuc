@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "titanes-del-pacifico-2013",
+	"title": "Titanes del Pacífico",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/68726/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/pacific-rim",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Guillermo del Toro",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10828",
+					"fact": "Guillermo del Toro figura en Pacific Rim (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0868219/",
+					"fact": "El perfil de Guillermo del Toro en TMDB (10828) enlaza el identificador IMDb nm0868219."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guillermo%20del%20Toro%20at%20the%202026%20Sundance%20Film%20Festival%2001%20(cropped).jpg?width=960",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Charlie Hunnam",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56365",
+					"fact": "Charlie Hunnam figura en Pacific Rim (2013) como Raleigh Becket."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0402271/",
+					"fact": "El perfil de Charlie Hunnam en TMDB (56365) enlaza el identificador IMDb nm0402271."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/5WIDrnY25Ps2RYu0zIzHSVuSt5n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rinko Kikuchi",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18054",
+					"fact": "Rinko Kikuchi figura en Pacific Rim (2013) como Mako Mori."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0452860/",
+					"fact": "El perfil de Rinko Kikuchi en TMDB (18054) enlaza el identificador IMDb nm0452860."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lv4UuorZtC37VaFAHO205u4lS73.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Idris Elba",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17605",
+					"fact": "Idris Elba figura en Pacific Rim (2013) como Stacker Pentecost."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0252961/",
+					"fact": "El perfil de Idris Elba en TMDB (17605) enlaza el identificador IMDb nm0252961."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Idris%20Elba-4580%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Max Martini",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/94864",
+					"fact": "Max Martini figura en Pacific Rim (2013) como Herc Hansen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0242882/",
+					"fact": "El perfil de Max Martini en TMDB (94864) enlaza el identificador IMDb nm0242882."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gehOxb2cgNjcRnbAxaCUnFFJvAY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Clifton Collins Jr.",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5365",
+					"fact": "Clifton Collins Jr. figura en Pacific Rim (2013) como Tendo Choi."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004286/",
+					"fact": "El perfil de Clifton Collins Jr. en TMDB (5365) enlaza el identificador IMDb nm0004286."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xfD0scqaPvAxKCPHYLo8553Le5g.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ron Perlman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/68726/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2372",
+					"fact": "Ron Perlman figura en Pacific Rim (2013) como Hannibal Chau."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000579/",
+					"fact": "El perfil de Ron Perlman en TMDB (2372) enlaza el identificador IMDb nm0000579."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron%20Perlman%20(53604595844).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

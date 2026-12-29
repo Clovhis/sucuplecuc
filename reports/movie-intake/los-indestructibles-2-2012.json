@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-indestructibles-2-2012",
+	"title": "Los indestructibles 2",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/76163/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/los-mercenarios-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Simon West",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12786",
+					"fact": "Simon West figura en The Expendables 2 (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0922346/",
+					"fact": "El perfil de Simon West en TMDB (12786) enlaza el identificador IMDb nm0922346."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reims%20polar%202025%201560875%20(simon%20west).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sylvester Stallone",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16483",
+					"fact": "Sylvester Stallone figura en The Expendables 2 (2012) como Barney Ross."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000230/",
+					"fact": "El perfil de Sylvester Stallone en TMDB (16483) enlaza el identificador IMDb nm0000230."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvester%20Stallone%20Cannes%202019.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Statham",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/976",
+					"fact": "Jason Statham figura en The Expendables 2 (2012) como Lee Christmas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005458/",
+					"fact": "El perfil de Jason Statham en TMDB (976) enlaza el identificador IMDb nm0005458."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Statham%202018.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jet Li",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1336",
+					"fact": "Jet Li figura en The Expendables 2 (2012) como Yin Yang."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001472/",
+					"fact": "El perfil de Jet Li en TMDB (1336) enlaza el identificador IMDb nm0001472."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fd%2Fpeople%2Fda9048265fbccdd17e3b1db81840493f.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dolph Lundgren",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16644",
+					"fact": "Dolph Lundgren figura en The Expendables 2 (2012) como Gunner Jensen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000185/",
+					"fact": "El perfil de Dolph Lundgren en TMDB (16644) enlaza el identificador IMDb nm0000185."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolph%20Lundgren%202018.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chuck Norris",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51576",
+					"fact": "Chuck Norris figura en The Expendables 2 (2012) como Booker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001569/",
+					"fact": "El perfil de Chuck Norris en TMDB (51576) enlaza el identificador IMDb nm0001569."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/m3uLikdhi9qObRvGVHsKX5H93lR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jean-Claude Van Damme",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/76163/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15111",
+					"fact": "Jean-Claude Van Damme figura en The Expendables 2 (2012) como Jean Vilain."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000241/",
+					"fact": "El perfil de Jean-Claude Van Damme en TMDB (15111) enlaza el identificador IMDb nm0000241."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7DP3bm3MS0qa0L8tBLHGebbCu6H.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "titanes-del-pacifico-la-insurreccion-2018",
+	"title": "Titanes del Pacífico: La insurrección",
+	"year": 2018,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/268896/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/pacific-rim-insurreccion",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Steven S. DeKnight",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1213074",
+					"fact": "Steven S. DeKnight figura en Pacific Rim: Uprising (2018) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0215299/",
+					"fact": "El perfil de Steven S. DeKnight en TMDB (1213074) enlaza el identificador IMDb nm0215299."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/4xI7zn54omKDrKa0lshPsJZ53tK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Boyega",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/236695",
+					"fact": "John Boyega figura en Pacific Rim: Uprising (2018) como Jake Pentecost."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3915784/",
+					"fact": "El perfil de John Boyega en TMDB (236695) enlaza el identificador IMDb nm3915784."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Boyega%20by%20Gage%20Skidmore.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Scott Eastwood",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/928572",
+					"fact": "Scott Eastwood figura en Pacific Rim: Uprising (2018) como Nate Lambert."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2207222/",
+					"fact": "El perfil de Scott Eastwood en TMDB (928572) enlaza el identificador IMDb nm2207222."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Eastwood%202025.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cailee Spaeny",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1683343",
+					"fact": "Cailee Spaeny figura en Pacific Rim: Uprising (2018) como Amara Namani."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8314228/",
+					"fact": "El perfil de Cailee Spaeny en TMDB (1683343) enlaza el identificador IMDb nm8314228."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/iHC2aQL4aRNVvgAbxnpbVtBPQBp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jing Tian",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1151657",
+					"fact": "Jing Tian figura en Pacific Rim: Uprising (2018) como Liwen Shao."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1320897/",
+					"fact": "El perfil de Jing Tian en TMDB (1151657) enlaza el identificador IMDb nm1320897."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7jP3VMJOMjx90EalALHnlWKU36n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rinko Kikuchi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18054",
+					"fact": "Rinko Kikuchi figura en Pacific Rim: Uprising (2018) como Mako Mori."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0452860/",
+					"fact": "El perfil de Rinko Kikuchi en TMDB (18054) enlaza el identificador IMDb nm0452860."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lv4UuorZtC37VaFAHO205u4lS73.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Burn Gorman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/268896/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/39659",
+					"fact": "Burn Gorman figura en Pacific Rim: Uprising (2018) como Dr. Hermann Gottlieb."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1218607/",
+					"fact": "El perfil de Burn Gorman en TMDB (39659) enlaza el identificador IMDb nm1218607."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dri6CT3JlJk13cbLREUFiDwpP0M.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

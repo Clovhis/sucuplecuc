@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "kick-ass-un-superheroe-sin-superpoderes-2010",
+	"title": "Kick-Ass: Un superhéroe sin superpoderes",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/23483/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/kick-ass-listo-para-machacar",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Matthew Vaughn",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/957",
+					"fact": "Matthew Vaughn figura en Kick-Ass (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0891216/",
+					"fact": "El perfil de Matthew Vaughn en TMDB (957) enlaza el identificador IMDb nm0891216."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/Dnbz3B7yy4u0abixuD5LakZgsy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Aaron Taylor-Johnson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27428",
+					"fact": "Aaron Taylor-Johnson figura en Kick-Ass (2010) como Dave Lizewski / Kick-Ass."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1093951/",
+					"fact": "El perfil de Aaron Taylor-Johnson en TMDB (27428) enlaza el identificador IMDb nm1093951."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahm%20Emanuel%2C%20Aaron%20Taylor-Johnson%20and%20Brad%20Pitt%20at%20'Bullet%20Train'%20event%20at%20Tokyo%20Station%202022-08-23%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chloë Grace Moretz",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56734",
+					"fact": "Chloë Grace Moretz figura en Kick-Ass (2010) como Mindy Macready / Hit Girl."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1631269/",
+					"fact": "El perfil de Chloë Grace Moretz en TMDB (56734) enlaza el identificador IMDb nm1631269."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chlo%C3%AB%20Grace%20Moretz%20The%20Peripheral%20NYCC%202022%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nicolas Cage",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2963",
+					"fact": "Nicolas Cage figura en Kick-Ass (2010) como Damon Macready / Big Daddy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000115/",
+					"fact": "El perfil de Nicolas Cage en TMDB (2963) enlaza el identificador IMDb nm0000115."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Cage%20Deauville%202013%202.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lyndsy Fonseca",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/116882",
+					"fact": "Lyndsy Fonseca figura en Kick-Ass (2010) como Katie Deauxma."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0960912/",
+					"fact": "El perfil de Lyndsy Fonseca en TMDB (116882) enlaza el identificador IMDb nm0960912."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xPbbiLpUpmaHIVnyR3BAfG1tm5S.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Strong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2983",
+					"fact": "Mark Strong figura en Kick-Ass (2010) como Frank D'Amico."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0835016/",
+					"fact": "El perfil de Mark Strong en TMDB (2983) enlaza el identificador IMDb nm0835016."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/3cNmatYsoifytg7TfQhI1EHow3v.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Deborah Twiss",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/116881",
+					"fact": "Deborah Twiss figura en Kick-Ass (2010) como Mrs. Zane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0878597/",
+					"fact": "El perfil de Deborah Twiss en TMDB (116881) enlaza el identificador IMDb nm0878597."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gg4xoBRej4WcgN5bm4UUPy5g01c.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christopher Mintz-Plasse",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/23483/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54691",
+					"fact": "Christopher Mintz-Plasse figura en Kick-Ass (2010) como Chris D'Amico / Red Mist."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2395586/",
+					"fact": "El perfil de Christopher Mintz-Plasse en TMDB (54691) enlaza el identificador IMDb nm2395586."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Mintz-Plasse%202011.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

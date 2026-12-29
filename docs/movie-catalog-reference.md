@@ -2,7 +2,7 @@
 
 Generado automaticamente el 2026-12-29. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2765
+Total de peliculas: 2867
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -1022,17 +1022,22 @@ Total de peliculas: 2765
 | 2019 | El cuento de las comadrejas | el-cuento-de-las-comadrejas-2019 | Comedia | Flow | +13 |
 | 2019 | El faro | el-faro-2019 | Terror | MUBI + Prime Video | +16 |
 | 2019 | El Mercenario | el-mercenario-2019 | Accion | Prime Video + Apple TV | +17 |
+| 2019 | El rey león | el-rey-leon-2019 | Animacion | Disney Plus | ATP |
 | 2019 | El sonido del metal | el-sonido-del-metal-2019 | Drama | Prime Video | +17 |
 | 2019 | El tiempo contigo | el-tiempo-contigo-2019 | Anime | Otras plataformas | ATP |
 | 2019 | Fast & Furious Presents: Hobbs & Shaw | fast-and-furious-presents-hobbs-and-shaw-2019 | Accion | Prime Video + HBO Max | +13 |
+| 2019 | Frozen 2 | frozen-2-2019 | Animacion | Disney Plus | ATP |
 | 2019 | Glass (Cristal) | glass-cristal-2019 | Thriller | Disney Plus | +13 |
 | 2019 | Gloria Bell | gloria-bell-2019 | Drama | Otras plataformas | +13 |
+| 2019 | Godzilla 2: El rey de los monstruos | godzilla-2-el-rey-de-los-monstruos-2019 | Ciencia ficcion | HBO Max | +13 |
+| 2019 | Hombres de negro: Internacional | hombres-de-negro-internacional-2019 | Ciencia ficcion | Otras plataformas | +13 |
 | 2019 | How to Train Your Dragon: The Hidden World | how-to-train-your-dragon-the-hidden-world-2019 | Animacion | HBO Max + Netflix | ATP |
 | 2019 | Huérfanos de Brooklyn | huerfanos-de-brooklyn-2019 | Crimen | HBO Max | +17 |
 | 2019 | IT: Capítulo 2 | it-chapter-two-2019 | Terror | HBO Max | +17 |
 | 2019 | John Wick: Chapter 3 - Parabellum | john-wick-chapter-3-parabellum-2019 | Accion | Mercado Play + Netflix | +16 |
 | 2019 | Jojo Rabbit | jojo-rabbit-2019 | Comedia negra | Disney Plus | +13 |
 | 2019 | Joker | joker-2019 | Drama | HBO Max | +16 |
+| 2019 | Jumanji: El siguiente nivel | jumanji-el-siguiente-nivel-2019 | Aventura | Netflix | +13 |
 | 2019 | La cabaña siniestra | la-cabana-siniestra-2019 | Terror | Apple TV | +17 |
 | 2019 | La despedida | la-despedida-2019 | Drama | Otras plataformas | +13 |
 | 2019 | La gran aventura LEGO 2 | la-gran-aventura-lego-2-2019 | Animacion | HBO Max | ATP |
@@ -1045,6 +1050,7 @@ Total de peliculas: 2765
 | 2019 | Los dos Papas | los-dos-papas-2019 | Drama | Netflix | +13 |
 | 2019 | Los muertos no mueren | los-muertos-no-mueren-2019 | Terror | Disney Plus | +16 |
 | 2019 | Los sonámbulos | los-sonambulos-2019 | Drama | Otras plataformas | +16 |
+| 2019 | Maléfica: Dueña del mal | malefica-duena-del-mal-2019 | Fantasia | Disney Plus | ATP |
 | 2019 | Mi amigo Enzo | mi-amigo-enzo-2019 | Drama | Netflix + Disney Plus | +7 |
 | 2019 | Mi nombre es Dolemite | mi-nombre-es-dolemite-2019 | Comedia | Netflix | +18 |
 | 2019 | Midsommar: El terror no espera la noche | midsommar-el-terror-no-espera-la-noche-2019 | Terror | Apple TV | +16 |
@@ -1073,6 +1079,7 @@ Total de peliculas: 2765
 | 2019 | Velvet Buzzsaw | velvet-buzzsaw-2019 | Terror | Netflix | +16 |
 | 2019 | Venganza bajo cero | venganza-bajo-cero-2019 | Crimen | Netflix | +16 |
 | 2019 | Yesterday | yesterday-2019 | Comedia romantica | Prime Video | ATP |
+| 2019 | Zombieland: Tiro de gracia | zombieland-tiro-de-gracia-2019 | Comedia | Prime Video | +17 |
 | 2018 | 12 horas para sobrevivir: El inicio | 12-horas-para-sobrevivir-el-inicio-2018 | Terror | Netflix | +16 |
 | 2018 | Aniquilación | aniquilacion-2018 | Ciencia ficcion | Disney Plus | +16 |
 | 2018 | Ant-Man and the Wasp | ant-man-and-the-wasp-2018 | Accion | Disney Plus | +13 |
@@ -1088,6 +1095,7 @@ Total de peliculas: 2765
 | 2018 | Dragon Ball Super: Broly | dragon-ball-super-broly-2018 | Anime | Otras plataformas | +13 |
 | 2018 | El Ángel | el-angel-2018 | Crimen | Flow | +16 |
 | 2018 | El Grinch | el-grinch-2018 | Animacion | HBO Max | ATP |
+| 2018 | El justiciero 2 | el-justiciero-2-2018 | Accion | Otras plataformas | +16 |
 | 2018 | El pasajero | el-pasajero-2018 | Thriller | Apple TV + Prime Video | +13 |
 | 2018 | El primer hombre en la Luna | el-primer-hombre-en-la-luna-2018 | Drama | Netflix + HBO Max | +13 |
 | 2018 | El vicepresidente: Más allá del poder | el-vicepresidente-mas-alla-del-poder-2018 | Comedia | Otras plataformas | +17 |
@@ -1107,6 +1115,7 @@ Total de peliculas: 2765
 | 2018 | Locamente millonarios | locamente-millonarios-2018 | Romance | HBO Max | +13 |
 | 2018 | Los Increíbles 2 | los-increibles-2-2018 | Animacion | Disney Plus | ATP |
 | 2018 | Mandy | mandy-2018 | Terror | Apple TV | +16 |
+| 2018 | Maze Runner: La cura mortal | maze-runner-la-cura-mortal-2018 | Ciencia ficcion | Disney Plus | +13 |
 | 2018 | Mi obra maestra | mi-obra-maestra-2018 | Comedia | Disney Plus | +13 |
 | 2018 | Mission: Impossible - Fallout | mission-impossible-fallout-2018 | Accion | Netflix | +13 |
 | 2018 | Nace una estrella | nace-una-estrella-2018 | Drama | Prime Video + HBO Max | +13 |
@@ -1118,6 +1127,8 @@ Total de peliculas: 2765
 | 2018 | Rojo | rojo-2018 | Thriller | CINE.AR + HBO Max | +13 |
 | 2018 | Solo: A Star Wars Story | solo-a-star-wars-story-2018 | Ciencia ficcion | Disney Plus | +13 |
 | 2018 | Spider-Man: Into the Spider-Verse | spider-man-into-the-spider-verse-2018 | Animacion | Disney Plus | +13 |
+| 2018 | Titanes del Pacífico: La insurrección | titanes-del-pacifico-la-insurreccion-2018 | Accion | Prime Video + HBO Max | +13 |
+| 2018 | Un lugar en silencio | un-lugar-en-silencio-2018 | Terror | Netflix + Disney Plus | +13 |
 | 2018 | Venom | venom-2018 | Accion | HBO Max | +13 |
 | 2017 | ¡Huye! | get-out-2017 | Terror | Prime Video | +13 |
 | 2017 | 3 anuncios por un crimen | 3-anuncios-por-un-crimen-2017 | Drama | Disney Plus | +16 |
@@ -1145,7 +1156,10 @@ Total de peliculas: 2765
 | 2017 | IT (Eso) | it-2017 | Terror | HBO Max | +16 |
 | 2017 | Jigsaw | jigsaw-2017 | Gore | Mercado Play | +18 |
 | 2017 | John Wick: Chapter 2 | john-wick-chapter-2-2017 | Accion | Netflix | +16 |
+| 2017 | Jumanji: En la selva | jumanji-en-la-selva-2017 | Aventura | HBO Max | +13 |
 | 2017 | Justice League | justice-league-2017 | Accion | HBO Max | +13 |
+| 2017 | Kong: La isla Calavera | kong-la-isla-calavera-2017 | Aventura | HBO Max | +13 |
+| 2017 | La bella y la bestia | la-bella-y-la-bestia-2017 | Musical | Disney Plus | ATP |
 | 2017 | La cordillera | la-cordillera-2017 | Drama | HBO Max | +12 |
 | 2017 | La cura siniestra | la-cura-siniestra-2017 | Terror | Prime Video | +16 |
 | 2017 | Lady Bird | lady-bird-2017 | Drama | MUBI | +17 |
@@ -1174,6 +1188,7 @@ Total de peliculas: 2765
 | 2017 | The Square | the-square-2017 | Comedia | Netflix | +16 |
 | 2017 | The Strange Ones | the-strange-ones-2017 | Thriller | Prime Video | +17 |
 | 2017 | Thor: Ragnarok | thor-ragnarok-2017 | Accion | Disney Plus | +13 |
+| 2017 | Transformers: El último caballero | transformers-el-ultimo-caballero-2017 | Accion | Netflix + Disney Plus | +13 |
 | 2017 | Un amor inseparable | un-amor-inseparable-2017 | Comedia romantica | Prime Video | +13 |
 | 2017 | Un día en el Haram | un-dia-en-el-haram-2017 | Documental | Prime Video | ATP |
 | 2017 | Un golpe con estilo | un-golpe-con-estilo-2017 | Drama | HBO Max | +13 |
@@ -1216,6 +1231,8 @@ Total de peliculas: 2765
 | 2016 | La tortuga roja | la-tortuga-roja-2016 | Animacion | Apple TV | ATP |
 | 2016 | La vida secreta de tus mascotas | la-vida-secreta-de-tus-mascotas-2016 | Animacion | Prime Video + Disney Plus | ATP |
 | 2016 | Lady Bloodfight | lady-bloodfight-2016 | Accion | Apple TV | +16 |
+| 2016 | Leal | leal-2016 | Ciencia ficcion | Otras plataformas | +13 |
+| 2016 | Los ilusionistas 2 | los-ilusionistas-2-2016 | Thriller | Prime Video | +13 |
 | 2016 | Luz de luna | moonlight-2016 | Drama | Prime Video | +13 |
 | 2016 | Manchester frente al mar | manchester-frente-al-mar-2016 | Drama | HBO Max | +13 |
 | 2016 | Mi abuelo es un peligro | mi-abuelo-es-un-peligro-2016 | Comedia | Apple TV | +16 |
@@ -1223,9 +1240,11 @@ Total de peliculas: 2765
 | 2016 | Mi vida de Calabacín | mi-vida-de-calabacin-2016 | Animacion | Prime Video | ATP |
 | 2016 | Miss Peregrine's Home for Peculiar Children | miss-peregrines-home-for-peculiar-children-2016 | Fantasia | Disney Plus | +13 |
 | 2016 | Moana | moana-2016 | Animacion | Disney Plus | ATP |
+| 2016 | Pasajeros | pasajeros-2016 | Ciencia ficcion | Prime Video + HBO Max | +13 |
 | 2016 | Rogue One: A Star Wars Story | rogue-one-a-star-wars-story-2016 | Ciencia ficcion | Disney Plus | +13 |
 | 2016 | Silencio | silence-2016 | Drama | MUBI | +13 |
 | 2016 | Sing: ¡Ven y canta! | sing-ven-y-canta-2016 | Animacion | Prime Video | ATP |
+| 2016 | Star Trek: Sin límites | star-trek-sin-limites-2016 | Ciencia ficcion | Netflix + Paramount Plus | +13 |
 | 2016 | Suicide Squad | suicide-squad-2016 | Accion | HBO Max | +13 |
 | 2016 | Sully | sully-2016 | Drama | HBO Max | +13 |
 | 2016 | Swiss Army Man | swiss-army-man-2016 | Comedia | Otras plataformas | +16 |
@@ -1236,7 +1255,9 @@ Total de peliculas: 2765
 | 2016 | Triple 9 | triple-9-2016 | Accion | HBO Max + Netflix | +16 |
 | 2016 | Trolls | trolls-2016 | Animacion | Prime Video | ATP |
 | 2016 | X-Men: Apocalypse | x-men-apocalypse-2016 | Accion | Disney Plus | +13 |
+| 2016 | Yo antes de ti | yo-antes-de-ti-2016 | Romance | Otras plataformas | +13 |
 | 2016 | Your Name. | your-name-2016 | Anime | Crunchyroll | ATP |
+| 2016 | Zootopia | zootopia-2016 | Animacion | Disney Plus | ATP |
 | 2015 | Anomalisa | anomalisa-2015 | Animacion | Apple TV | +16 |
 | 2015 | Ant-Man | ant-man-2015 | Accion | Disney Plus | +13 |
 | 2015 | Avengers: Age of Ultron | avengers-age-of-ultron-2015 | Accion | Disney Plus | +20 |
@@ -1256,6 +1277,7 @@ Total de peliculas: 2765
 | 2015 | Fantastic Four | fantastic-four-2015 | Accion | Disney Plus | +13 |
 | 2015 | Furious 7 | furious-7-2015 | Accion | HBO Max | +13 |
 | 2015 | Hotel Transilvania 2 | hotel-transylvania-2-2015 | Animación | HBO Max | ATP |
+| 2015 | Insurgente | insurgente-2015 | Ciencia ficcion | Otras plataformas | +13 |
 | 2015 | Intensa-Mente | intensa-mente-2015 | Animacion | Disney Plus | ATP |
 | 2015 | Irrational Man | irrational-man-2015 | Drama | Otras plataformas | +13 |
 | 2015 | Jurassic World | jurassic-world-2015 | Aventura | Prime Video | +13 |
@@ -1270,11 +1292,13 @@ Total de peliculas: 2765
 | 2015 | Langosta | langosta-2015 | Ciencia ficcion | Apple TV | +13 |
 | 2015 | Los Juegos del Hambre: Sinsajo Parte 2 | los-juegos-del-hambre-sinsajo-parte-2-2015 | Ciencia ficcion | Prime Video | +13 |
 | 2015 | Mad Max: Fury Road | mad-max-fury-road-2015 | Accion | HBO Max | +16 |
+| 2015 | Maze Runner: Prueba de fuego | maze-runner-prueba-de-fuego-2015 | Ciencia ficcion | Disney Plus | +13 |
 | 2015 | Minions | minions-2015 | Animacion | Prime Video + Disney Plus | ATP |
 | 2015 | Misión rescate | mision-rescate-2015 | Ciencia ficcion | Disney Plus | +13 |
 | 2015 | Mission: Impossible - Rogue Nation | mission-impossible-rogue-nation-2015 | Accion | Disney Plus | +13 |
 | 2015 | Pixels | pixels-2015 | Ciencia ficcion | HBO Max | ATP |
 | 2015 | Ricki | ricki-2015 | Comedia | HBO Max | +13 |
+| 2015 | Sicario | sicario-2015 | Thriller | Otras plataformas | +16 |
 | 2015 | Snoopy y Charlie Brown: Peanuts, la película | snoopy-y-charlie-brown-peanuts-la-pelicula-2015 | Animacion | Disney Plus | ATP |
 | 2015 | Spectre | spectre-2015 | Accion | Prime Video | +12 |
 | 2015 | Spotlight | spotlight-2015 | Drama | HBO Max | +13 |
@@ -1288,28 +1312,37 @@ Total de peliculas: 2765
 | 2015 | Una dama sobre ruedas | una-dama-sobre-ruedas-2015 | Drama | Otras plataformas | +13 |
 | 2015 | Una noche para sobrevivir | una-noche-para-sobrevivir-2015 | Accion | HBO Max | +16 |
 | 2014 | 12 horas para sobrevivir | 12-horas-para-sobrevivir-2014 | Terror | HBO Max | +16 |
+| 2014 | 300: El nacimiento de un imperio | 300-el-nacimiento-de-un-imperio-2014 | Accion | HBO Max | +17 |
+| 2014 | Al filo del mañana | al-filo-del-manana-2014 | Ciencia ficcion | Prime Video + HBO Max | +13 |
 | 2014 | Así nos va | asi-nos-va-2014 | Romance | Apple TV | +13 |
 | 2014 | Babadook | babadook-2014 | Terror | Otras plataformas | +16 |
+| 2014 | Bajo la misma estrella | bajo-la-misma-estrella-2014 | Romance | Netflix + Disney Plus | +13 |
 | 2014 | Betibú | betibu-2014 | Thriller | Otras plataformas | +12 |
 | 2014 | Big Eyes | big-eyes-2014 | Drama | Prime Video | +13 |
 | 2014 | Big Hero 6 | big-hero-6-2014 | Animacion | Disney Plus | ATP |
 | 2014 | Birdman or (The Unexpected Virtue of Ignorance) | birdman-or-the-unexpected-virtue-of-ignorance-2014 | Drama | HBO Max | +16 |
 | 2014 | Boulevard | boulevard-2014 | Drama | Prime Video | +17 |
 | 2014 | Boyhood | boyhood-2014 | Drama | Otras plataformas | +17 |
+| 2014 | Búsqueda implacable 3 | busqueda-implacable-3-2014 | Accion | Disney Plus | +13 |
 | 2014 | Caminando entre las tumbas | caminando-entre-las-tumbas-2014 | Crimen | Prime Video | +16 |
 | 2014 | Captain America: The Winter Soldier | captain-america-the-winter-soldier-2014 | Accion | Disney Plus | +13 |
 | 2014 | Caza bajo el sol | caza-bajo-el-sol-2014 | Thriller | Prime Video | +16 |
+| 2014 | Comando especial 2 | comando-especial-2-2014 | Comedia | Prime Video | +13 |
 | 2014 | Con la magia en los zapatos | the-cobbler-2014 | Fantasia | Prime Video | +13 |
 | 2014 | Corazones de hierro | corazones-de-hierro-2014 | Accion | HBO Max | +16 |
 | 2014 | Dawn of the Planet of the Apes | dawn-of-the-planet-of-the-apes-2014 | Accion | Disney Plus | +13 |
+| 2014 | Divergente | divergente-2014 | Ciencia ficcion | Otras plataformas | +13 |
 | 2014 | El código enigma | el-codigo-enigma-2014 | Drama | Prime Video | ATP |
 | 2014 | El debate de los 50 años | the-50-year-argument-2014 | Documental | Otras plataformas | ATP |
+| 2014 | El hobbit: La batalla de los cinco ejércitos | el-hobbit-la-batalla-de-los-cinco-ejercitos-2014 | Aventura | Prime Video | +13 |
+| 2014 | El justiciero | el-justiciero-2014 | Accion | Prime Video + HBO Max | +16 |
 | 2014 | El libro de la vida | el-libro-de-la-vida-2014 | Animacion | Netflix + Disney Plus | ATP |
 | 2014 | El patrón, radiografía de un crimen | el-patron-radiografia-de-un-crimen-2014 | Drama | Netflix | +16 |
 | 2014 | El recuerdo de Marnie | el-recuerdo-de-marnie-2014 | Anime | Netflix | ATP |
 | 2014 | Ex Machina | ex-machina-2014 | Ciencia ficcion | HBO Max | +13 |
 | 2014 | Extraterrestrial | extraterrestrial-2014 | Terror | Prime Video | +17 |
 | 2014 | Foxcatcher | foxcatcher-2014 | Drama | Netflix | +14 |
+| 2014 | Godzilla | godzilla-2014 | Ciencia ficcion | HBO Max | +13 |
 | 2014 | Guardians of the Galaxy | guardians-of-the-galaxy-2014 | Accion | Disney Plus | +13 |
 | 2014 | Hombres, mujeres y niños | men-women-and-children-2014 | Drama | Apple TV + Prime Video | +16 |
 | 2014 | How to Train Your Dragon 2 | how-to-train-your-dragon-2-2014 | Animacion | Netflix | ATP |
@@ -1319,14 +1352,18 @@ Total de peliculas: 2765
 | 2014 | La gran aventura LEGO | la-gran-aventura-lego-2014 | Animacion | HBO Max | ATP |
 | 2014 | Las aventuras de Peabody y Sherman | las-aventuras-de-peabody-y-sherman-2014 | Animacion | Apple TV | ATP |
 | 2014 | Los Boxtrolls | los-boxtrolls-2014 | Animacion | Apple TV | +7 |
+| 2014 | Los indestructibles 3 | los-indestructibles-3-2014 | Accion | Otras plataformas | +13 |
 | 2014 | Los Juegos del Hambre: Sinsajo Parte 1 | los-juegos-del-hambre-sinsajo-parte-1-2014 | Ciencia ficcion | Prime Video | +13 |
 | 2014 | Los maratones Barkley: La carrera que devora a sus crías | the-barkley-marathons-the-race-that-eats-its-young-2014 | Documental | Prime Video | ATP |
 | 2014 | Los pingüinos de Madagascar | los-pinguinos-de-madagascar-2014 | Animacion | Prime Video + HBO Max | ATP |
 | 2014 | Luna de miel en familia | blended-2014 | Comedia | HBO Max | +13 |
 | 2014 | Magia a la luz de la luna | magic-in-the-moonlight-2014 | Romance | Otras plataformas | +13 |
+| 2014 | Maléfica | malefica-2014 | Fantasia | Disney Plus | ATP |
+| 2014 | Maze Runner: Correr o morir | maze-runner-correr-o-morir-2014 | Ciencia ficcion | Disney Plus | +13 |
 | 2014 | Noé | noe-2014 | Drama | Netflix | +13 |
 | 2014 | Non-Stop (Sin escalas) | non-stop-sin-escalas-2014 | Thriller | Apple TV | +13 |
 | 2014 | Operación Monumento | operacion-monumento-2014 | Aventura | Disney Plus | +13 |
+| 2014 | Perdida | perdida-2014 | Thriller | Prime Video | +16 |
 | 2014 | Primicia mortal | primicia-mortal-2014 | Thriller | Prime Video | +17 |
 | 2014 | Redada Asesina 2 | redada-asesina-2-2014 | Accion | Apple TV | +18 |
 | 2014 | Relatos salvajes | relatos-salvajes-2014 | Thriller | HBO Max | +16 |
@@ -1334,12 +1371,16 @@ Total de peliculas: 2765
 | 2014 | The Amazing Spider-Man 2 | the-amazing-spider-man-2-2014 | Accion | Disney Plus | +13 |
 | 2014 | The Grand Budapest Hotel | the-grand-budapest-hotel-2014 | Comedia | Disney Plus | +13 |
 | 2014 | Tonto y retonto 2 | tonto-y-retonto-2-2014 | Comedia | Otras plataformas | +13 |
+| 2014 | Transformers: La era de la extinción | transformers-la-era-de-la-extincion-2014 | Accion | Netflix + Disney Plus | +13 |
 | 2014 | Una chica vuelve a casa sola de noche | una-chica-vuelve-a-casa-sola-de-noche-2014 | Terror | Otras plataformas | +16 |
+| 2014 | Una noche en el museo 3: El secreto de la tumba | una-noche-en-el-museo-3-el-secreto-de-la-tumba-2014 | Comedia | Disney Plus | ATP |
 | 2014 | Venganza (In the Blood) | venganza-in-the-blood-2014 | Accion | Apple TV + Prime Video | +17 |
 | 2014 | Vicio propio | vicio-propio-2014 | Crimen | Apple TV | +16 |
 | 2014 | What We Do in the Shadows | what-we-do-in-the-shadows-2014 | Comedia | Otras plataformas | +17 |
 | 2014 | Whiplash: Música y obsesión | whiplash-2014 | Drama | HBO Max + Apple TV | +13 |
 | 2014 | X-Men: Days of Future Past | x-men-days-of-future-past-2014 | Accion | Disney Plus | +13 |
+| 2013 | ¿Qué pasó ayer? Parte III | que-paso-ayer-parte-iii-2013 | Comedia | HBO Max | +17 |
+| 2013 | ¿Quién *&$%! son los Miller? | quien-son-los-miller-2013 | Comedia | HBO Max | +17 |
 | 2013 | 12 Years a Slave | 12-years-a-slave-2013 | Drama | Prime Video | +17 |
 | 2013 | Bienvenidos al fin del mundo | bienvenidos-al-fin-del-mundo-2013 | Comedia | Otras plataformas | +16 |
 | 2013 | Blue Jasmine | blue-jasmine-2013 | Drama | Otras plataformas | +16 |
@@ -1348,9 +1389,11 @@ Total de peliculas: 2765
 | 2013 | Crystal Fairy y el cactus mágico | crystal-fairy-y-el-cactus-magico-2013 | Drama | Apple TV | +17 |
 | 2013 | Cuestión de tiempo | cuestion-de-tiempo-2013 | Comedia romantica | HBO Max | ATP |
 | 2013 | Dolor y dinero | dolor-y-dinero-2013 | Comedia | Prime Video + Apple TV | +17 |
+| 2013 | Duro de matar: Un buen día para morir | duro-de-matar-un-buen-dia-para-morir-2013 | Accion | Disney Plus | +17 |
 | 2013 | El arte de la guerra | el-arte-de-la-guerra-2013 | Drama | Otras plataformas | +13 |
 | 2013 | El conjuro | el-conjuro-2013 | Terror | HBO Max | +16 |
 | 2013 | El gran Gatsby | el-gran-gatsby-2013 | Drama | HBO Max | +13 |
+| 2013 | El hobbit: La desolación de Smaug | el-hobbit-la-desolacion-de-smaug-2013 | Aventura | Prime Video | +13 |
 | 2013 | El increíble Burt Wonderstone | el-increible-burt-wonderstone-2013 | Comedia | Apple TV | +13 |
 | 2013 | El lobo de Wall Street | the-wolf-of-wall-street-2013 | Crimen | Otras plataformas | ATP |
 | 2013 | El sueño de Walt Disney | el-sueno-de-walt-disney-2013 | Drama | Disney Plus | +13 |
@@ -1363,15 +1406,18 @@ Total de peliculas: 2765
 | 2013 | Frozen | frozen-2013 | Animacion | Disney Plus | ATP |
 | 2013 | Fuerza antigángster | fuerza-antigangster-2013 | Accion | Otras plataformas | +16 |
 | 2013 | Gravedad | gravedad-2013 | Drama | HBO Max | +13 |
+| 2013 | Guerra mundial Z | guerra-mundial-z-2013 | Terror | Paramount Plus | +13 |
 | 2013 | Her | her-2013 | Romance | HBO Max + Apple TV | +13 |
 | 2013 | Ida | ida-2013 | Drama | MUBI | +13 |
 | 2013 | Iron Man 3 | iron-man-3-2013 | Accion | Disney Plus | +13 |
+| 2013 | Kick-Ass 2 | kick-ass-2-2013 | Accion | Otras plataformas | +17 |
 | 2013 | La gran revancha | la-gran-revancha-2013 | Comedia | Apple TV | +13 |
 | 2013 | La increíble vida de Walter Mitty | la-increible-vida-de-walter-mitty-2013 | Aventura | Disney Plus | ATP |
 | 2013 | La maldición de Chucky | curse-of-chucky-2013 | Terror | HBO Max | +17 |
 | 2013 | La noche de la expiación | la-noche-de-la-expiacion-2013 | Terror | HBO Max | +16 |
 | 2013 | Lluvia de hamburguesas 2 | lluvia-de-hamburguesas-2-2013 | Animacion | Prime Video + HBO Max | ATP |
 | 2013 | Los Croods | los-croods-2013 | Animacion | HBO Max + Prime Video | ATP |
+| 2013 | Los ilusionistas: Nada es lo que parece | los-ilusionistas-nada-es-lo-que-parece-2013 | Thriller | Prime Video | +13 |
 | 2013 | Los Juegos del Hambre: En llamas | los-juegos-del-hambre-en-llamas-2013 | Ciencia ficcion | Prime Video | +13 |
 | 2013 | Malavita | malavita-2013 | Comedia | Apple TV | +16 |
 | 2013 | Mamá | mama-2013 | Terror | HBO Max | +13 |
@@ -1379,6 +1425,7 @@ Total de peliculas: 2765
 | 2013 | Mi villano favorito 2 | mi-villano-favorito-2-2013 | Animacion | Prime Video + Disney Plus | ATP |
 | 2013 | Monsters University | monsters-university-2013 | Animacion | Disney Plus | ATP |
 | 2013 | Oblivion | oblivion-2013 | Ciencia ficcion | Netflix + HBO Max | +13 |
+| 2013 | Percy Jackson y el mar de los monstruos | percy-jackson-y-el-mar-de-los-monstruos-2013 | Aventura | Disney Plus | ATP |
 | 2013 | Plan en Las Vegas | plan-en-las-vegas-2013 | Comedia | Apple TV | +13 |
 | 2013 | Posesión infernal | posesion-infernal-2013 | Terror | HBO Max | +18 |
 | 2013 | Prisioneros | prisioneros-2013 | Thriller | Netflix | +17 |
@@ -1389,20 +1436,26 @@ Total de peliculas: 2765
 | 2013 | Sharknado | sharknado-2013 | Terror | Prime Video | +13 |
 | 2013 | Sólo Dios perdona | solo-dios-perdona-2013 | Crimen | Otras plataformas | +16 |
 | 2013 | Son como niños 2 | grown-ups-2-2013 | Comedia | HBO Max | +13 |
+| 2013 | Star Trek: En la oscuridad | star-trek-en-la-oscuridad-2013 | Ciencia ficcion | Netflix + Paramount Plus | +13 |
 | 2013 | Tesis sobre un homicidio | tesis-sobre-un-homicidio-2013 | Thriller | HBO Max | +16 |
 | 2013 | The Human Race | the-human-race-2013 | Terror | Prime Video | +18 |
 | 2013 | The Tale of the Princess Kaguya | the-tale-of-the-princess-kaguya-2013 | Anime | Netflix | ATP |
 | 2013 | The Wolverine | the-wolverine-2013 | Accion | Disney Plus | +13 |
 | 2013 | Thor: The Dark World | thor-the-dark-world-2013 | Accion | Disney Plus | +13 |
+| 2013 | Titanes del Pacífico | titanes-del-pacifico-2013 | Accion | Prime Video + HBO Max | +13 |
 | 2013 | Under the Skin | under-the-skin-2013 | Ciencia ficcion | Otras plataformas | +18 |
 | 2012 | ¡Rompe Ralph! | rompe-ralph-2012 | Animacion | Disney Plus | ATP |
 | 2012 | A Roma con amor | to-rome-with-love-2012 | Comedia | Otras plataformas | +13 |
 | 2012 | Argo | argo-2012 | Thriller | Mercado Play + HBO Max | +17 |
+| 2012 | Búsqueda implacable 2 | busqueda-implacable-2-2012 | Accion | Disney Plus | +13 |
+| 2012 | Comando especial | comando-especial-2012 | Comedia | Prime Video + Paramount Plus | +17 |
 | 2012 | Contraband | contraband-2012 | Accion | HBO Max | +17 |
 | 2012 | Cruce de caminos | cruce-de-caminos-2012 | Drama | Otras plataformas | +18 |
 | 2012 | Dark Shadows | dark-shadows-2012 | Comedia | HBO Max | +13 |
 | 2012 | Django Unchained | django-unchained-2012 | Drama | HBO Max | +16 |
 | 2012 | El acto de matar | the-act-of-killing-2012 | Documental | Otras plataformas | +16 |
+| 2012 | El hobbit: Un viaje inesperado | el-hobbit-un-viaje-inesperado-2012 | Aventura | Prime Video | +13 |
+| 2012 | El lado luminoso de la vida | el-lado-luminoso-de-la-vida-2012 | Comedia romantica | Prime Video | +13 |
 | 2012 | El Lorax: En busca de la trúfula perdida | el-lorax-en-busca-de-la-trufula-perdida-2012 | Animacion | Prime Video | ATP |
 | 2012 | El origen de los guardianes | el-origen-de-los-guardianes-2012 | Animacion | Prime Video | ATP |
 | 2012 | El verano de sus vidas | el-verano-de-sus-vidas-2012 | Drama | Otras plataformas | ATP |
@@ -1411,6 +1464,7 @@ Total de peliculas: 2765
 | 2012 | Ese es mi hijo | thats-my-boy-2012 | Comedia | Apple TV | +16 |
 | 2012 | Frankenweenie | frankenweenie-2012 | Animacion | Disney Plus | ATP |
 | 2012 | Hitchcock | hitchcock-2012 | Drama | Disney Plus | +13 |
+| 2012 | Hombres de negro 3 | hombres-de-negro-3-2012 | Ciencia ficcion | HBO Max | +13 |
 | 2012 | Hotel Transilvania | hotel-transylvania-2012 | Animación | HBO Max + Prime Video | ATP |
 | 2012 | Infierno blanco | infierno-blanco-2012 | Thriller | Prime Video + HBO Max | +16 |
 | 2012 | Jack & Diane | jack-diane-2012 | Drama | Prime Video | +17 |
@@ -1418,11 +1472,15 @@ Total de peliculas: 2765
 | 2012 | La cabaña del terror | la-cabana-del-terror-2012 | Terror | Otras plataformas | +16 |
 | 2012 | La caza | la-caza-2012 | Drama | Prime Video | +16 |
 | 2012 | La era de hielo 4: La formación de los continentes | la-era-de-hielo-4-la-formacion-de-los-continentes-2012 | Animacion | Disney Plus | ATP |
+| 2012 | La saga Crepúsculo: Amanecer - Parte 2 | la-saga-crepusculo-amanecer-parte-2-2012 | Romance | Prime Video | +13 |
 | 2012 | La vida de Flynn | la-vida-de-flynn-2012 | Drama | Apple TV | +16 |
+| 2012 | Las ventajas de ser invisible | las-ventajas-de-ser-invisible-2012 | Drama | Otras plataformas | +13 |
 | 2012 | Lincoln | lincoln-2012 | Drama | Otras plataformas | +13 |
 | 2012 | Looper | looper-2012 | Ciencia ficcion | Otras plataformas | +17 |
+| 2012 | Los indestructibles 2 | los-indestructibles-2-2012 | Accion | Netflix + Prime Video | +16 |
 | 2012 | Los Juegos del Hambre | los-juegos-del-hambre-2012 | Ciencia ficcion | Apple TV | +13 |
 | 2012 | Los miserables | los-miserables-2012 | Musical | Otras plataformas | +13 |
+| 2012 | Madagascar 3: Los fugitivos | madagascar-3-los-fugitivos-2012 | Animacion | Prime Video | ATP |
 | 2012 | No | no-2012 | Drama | Netflix | +17 |
 | 2012 | ParaNorman | paranorman-2012 | Animacion | Otras plataformas | +7 |
 | 2012 | Prometheus | prometheus-2012 | Ciencia ficcion | Disney Plus | +17 |
@@ -1438,9 +1496,11 @@ Total de peliculas: 2765
 | 2012 | The Dark Knight Rises | the-dark-knight-rises-2012 | Accion | HBO Max | +13 |
 | 2012 | The Master | the-master-2012 | Drama | Otras plataformas | +16 |
 | 2012 | Tierra prometida | tierra-prometida-2012 | Drama | Apple TV | +17 |
+| 2012 | Una aventura extraordinaria | una-aventura-extraordinaria-2012 | Aventura | Otras plataformas | ATP |
 | 2012 | Underworld: El despertar | underworld-el-despertar-2012 | Accion | HBO Max | +17 |
 | 2012 | Valiente | valiente-2012 | Animacion | Disney Plus | ATP |
 | 2012 | Wolf Children | wolf-children-2012 | Anime | HBO Max | ATP |
+| 2011 | ¿Qué pasó ayer? Parte II | que-paso-ayer-parte-ii-2011 | Comedia | HBO Max | +17 |
 | 2011 | Amigos con beneficios | amigos-con-beneficios-2011 | Comedia romantica | HBO Max | +13 |
 | 2011 | Amigos intocables | amigos-intocables-2011 | Comedia | Prime Video | +13 |
 | 2011 | Arthur Christmas: Operación regalo | arthur-christmas-operacion-regalo-2011 | Animacion | Apple TV | ATP |
@@ -1456,6 +1516,7 @@ Total de peliculas: 2765
 | 2011 | Fast Five | fast-five-2011 | Accion | Netflix | +13 |
 | 2011 | George Harrison: Living in the Material World | george-harrison-living-in-the-material-world-2011 | Documental | Otras plataformas | ATP |
 | 2011 | Ghost Rider: Spirit of Vengeance | ghost-rider-spirit-of-vengeance-2011 | Accion | Prime Video | +13 |
+| 2011 | Gigantes de acero | gigantes-de-acero-2011 | Ciencia ficcion | Netflix | +13 |
 | 2011 | Green Lantern | green-lantern-2011 | Accion | HBO Max | +13 |
 | 2011 | Harry Potter and the Deathly Hallows: Part 2 | harry-potter-and-the-deathly-hallows-part-2-2011 | Aventura | HBO Max | +12 |
 | 2011 | Historias cruzadas | historias-cruzadas-2011 | Drama | Disney Plus | +13 |
@@ -1467,6 +1528,7 @@ Total de peliculas: 2765
 | 2011 | La colina de las amapolas | la-colina-de-las-amapolas-2011 | Anime | Netflix | ATP |
 | 2011 | La invención de Hugo | hugo-2011 | Aventura | Otras plataformas | ATP |
 | 2011 | La piel que habito | la-piel-que-habito-2011 | Terror | Netflix | +16 |
+| 2011 | La saga Crepúsculo: Amanecer - Parte 1 | la-saga-crepusculo-amanecer-parte-1-2011 | Romance | Prime Video | +13 |
 | 2011 | Las aventuras de Tintín: El secreto del unicornio | the-adventures-of-tintin-2011 | Animacion | Otras plataformas | ATP |
 | 2011 | Loco y estúpido amor | loco-y-estupido-amor-2011 | Comedia romantica | HBO Max | +13 |
 | 2011 | Los agentes del destino | los-agentes-del-destino-2011 | Ciencia ficcion | HBO Max | +13 |
@@ -1484,11 +1546,13 @@ Total de peliculas: 2765
 | 2011 | Río | rio-2011 | Animacion | Netflix + Disney Plus | ATP |
 | 2011 | Rise of the Planet of the Apes | rise-of-the-planet-of-the-apes-2011 | Accion | Disney Plus | +13 |
 | 2011 | Scream 4: grita de nuevo | scream-4-2011 | Terror | Prime Video | +17 |
+| 2011 | Sherlock Holmes: Juego de sombras | sherlock-holmes-juego-de-sombras-2011 | Aventura | HBO Max | +13 |
 | 2011 | Sin identidad | sin-identidad-2011 | Thriller | HBO Max | +13 |
 | 2011 | Tenemos que hablar de Kevin | tenemos-que-hablar-de-kevin-2011 | Drama | Prime Video | +18 |
 | 2011 | The Artist | the-artist-2011 | Comedia | Otras plataformas | ATP |
 | 2011 | The Human Centipede 2 (Full Sequence) | the-human-centipede-2-full-sequence-2011 | Terror | Otras plataformas | +18 |
 | 2011 | Thor | thor-2011 | Accion | Disney Plus | +13 |
+| 2011 | Transformers: El lado oscuro de la luna | transformers-el-lado-oscuro-de-la-luna-2011 | Accion | Netflix + Disney Plus | +13 |
 | 2011 | Un cuento chino | un-cuento-chino-2011 | Comedia | Disney Plus | ATP |
 | 2011 | Un dios salvaje | un-dios-salvaje-2011 | Comedia | Otras plataformas | +13 |
 | 2011 | Un golpe de altura | un-golpe-de-altura-2011 | Comedia | Netflix | +13 |
@@ -1509,6 +1573,7 @@ Total de peliculas: 2765
 | 2010 | Conocerás al hombre de tus sueños | you-will-meet-a-tall-dark-stranger-2010 | Drama | Prime Video | +13 |
 | 2010 | Crimen en familia | crimen-en-familia-2010 | Crimen | Otras plataformas | +16 |
 | 2010 | El americano | el-americano-2010 | Thriller | Apple TV | +13 |
+| 2010 | El cisne negro | el-cisne-negro-2010 | Thriller | Disney Plus | +16 |
 | 2010 | El equipo A | el-equipo-a-2010 | Accion | Disney Plus | +13 |
 | 2010 | El ilusionista | el-ilusionista-2010 | Animacion | Otras plataformas | ATP |
 | 2010 | El libro de Eli | el-libro-de-eli-2010 | Accion | HBO Max | +16 |
@@ -1523,10 +1588,16 @@ Total de peliculas: 2765
 | 2010 | Inception | inception-2010 | Ciencia ficcion | HBO Max | +13 |
 | 2010 | Iron Man 2 | iron-man-2-2010 | Accion | Disney Plus | +13 |
 | 2010 | Jonah Hex | jonah-hex-2010 | Accion | HBO Max | +13 |
+| 2010 | Kick-Ass: Un superhéroe sin superpoderes | kick-ass-un-superheroe-sin-superpoderes-2010 | Accion | Otras plataformas | +17 |
+| 2010 | La saga Crepúsculo: Eclipse | la-saga-crepusculo-eclipse-2010 | Romance | Prime Video | +13 |
+| 2010 | Las crónicas de Narnia: La travesía del Viajero del Alba | las-cronicas-de-narnia-la-travesia-del-viajero-del-alba-2010 | Aventura | Netflix + Disney Plus | ATP |
+| 2010 | Los indestructibles | los-indestructibles-2010 | Accion | Otras plataformas | +16 |
 | 2010 | Los otros dos | los-otros-dos-2010 | Comedia | HBO Max | +17 |
+| 2010 | Los pequeños Fockers | los-pequenos-fockers-2010 | Comedia | Disney Plus | +13 |
 | 2010 | Machete | machete-2010 | Accion | Otras plataformas | +18 |
 | 2010 | Megamente | megamente-2010 | Animacion | Prime Video + HBO Max | ATP |
 | 2010 | Mi villano favorito | mi-villano-favorito-2010 | Animacion | Prime Video + Disney Plus | ATP |
+| 2010 | Percy Jackson y el ladrón del rayo | percy-jackson-y-el-ladron-del-rayo-2010 | Aventura | Disney Plus | ATP |
 | 2010 | Pesadilla en Elm Street: El origen | a-nightmare-on-elm-street-2010 | Terror | HBO Max | +17 |
 | 2010 | Robin Hood | robin-hood-2010 | Drama | Netflix | +13 |
 | 2010 | Saw 3D | saw-3d-2010 | Gore | Otras plataformas | +18 |
@@ -1542,6 +1613,7 @@ Total de peliculas: 2765
 | 2010 | Valor de ley | valor-de-ley-2010 | Drama | Paramount Plus | +13 |
 | 2010 | Yo vi al diablo | yo-vi-al-diablo-2010 | Thriller | MUBI | +18 |
 | 2010 | Zona verde | zona-verde-2010 | Accion | Apple TV | +17 |
+| 2009 | ¿Qué pasó ayer? | que-paso-ayer-2009 | Comedia | HBO Max | +17 |
 | 2009 | 17 otra vez | 17-otra-vez-2009 | Comedia | HBO Max | +13 |
 | 2009 | 2012 | 2012-2009 | Ciencia ficcion | Netflix | +13 |
 | 2009 | 500 días con ella | 500-dias-con-ella-2009 | Comedia romantica | Disney Plus | ATP |
@@ -1574,6 +1646,7 @@ Total de peliculas: 2765
 | 2009 | La cinta blanca | la-cinta-blanca-2009 | Drama | Apple TV | +17 |
 | 2009 | La era de hielo 3: El origen de los dinosaurios | la-era-de-hielo-3-el-origen-de-los-dinosaurios-2009 | Animacion | Disney Plus | ATP |
 | 2009 | La princesa y el sapo | la-princesa-y-el-sapo-2009 | Animacion | Disney Plus | ATP |
+| 2009 | La saga Crepúsculo: Luna nueva | la-saga-crepusculo-luna-nueva-2009 | Romance | Prime Video | +13 |
 | 2009 | Lluvia de hamburguesas | lluvia-de-hamburguesas-2009 | Animacion | Netflix | ATP |
 | 2009 | Los fantasmas de Scrooge | los-fantasmas-de-scrooge-2009 | Animacion | Disney Plus | ATP |
 | 2009 | Los mundos de Coraline | los-mundos-de-coraline-2009 | Animacion | Apple TV | +13 |
@@ -1583,11 +1656,16 @@ Total de peliculas: 2765
 | 2009 | Nine | nine-2009 | Drama | Netflix | +13 |
 | 2009 | Rebelión adolescente | rebelion-adolescente-2009 | Comedia | Otras plataformas | +13 |
 | 2009 | Saw VI | saw-vi-2009 | Gore | Otras plataformas | +18 |
+| 2009 | Sherlock Holmes | sherlock-holmes-2009 | Aventura | HBO Max + Apple TV | +13 |
 | 2009 | Si la cosa funciona | whatever-works-2009 | Comedia | Prime Video | +13 |
+| 2009 | Star Trek: El futuro comienza | star-trek-el-futuro-comienza-2009 | Ciencia ficcion | Netflix + Paramount Plus | +13 |
 | 2009 | Terminator Salvation | terminator-salvation-2009 | Accion | HBO Max | +13 |
 | 2009 | The Human Centipede (First Sequence) | the-human-centipede-first-sequence-2009 | Terror | Otras plataformas | +18 |
+| 2009 | Tierra de zombies | tierra-de-zombies-2009 | Comedia | HBO Max | +17 |
 | 2009 | Todos están bien | todos-estan-bien-2009 | Drama | Apple TV | +13 |
+| 2009 | Transformers: La venganza de los caídos | transformers-la-venganza-de-los-caidos-2009 | Accion | Netflix + Disney Plus | +13 |
 | 2009 | Un sueño posible | un-sueno-posible-2009 | Drama | Netflix + HBO Max | ATP |
+| 2009 | Una noche en el museo 2 | una-noche-en-el-museo-2-2009 | Comedia | Disney Plus | ATP |
 | 2009 | Up | up-2009 | Animacion | Disney Plus | ATP |
 | 2009 | Viernes 13 | friday-the-13th-2009 | Terror | Mercado Play + Disney Plus | +17 |
 | 2009 | Watchmen | watchmen-2009 | Thriller | Mercado Play | +17 |
@@ -1602,6 +1680,7 @@ Total de peliculas: 2765
 | 2008 | Bolt: Un perro fuera de serie | bolt-un-perro-fuera-de-serie-2008 | Animacion | Disney Plus | ATP |
 | 2008 | Casi 300 | casi-300-2008 | Comedia | Prime Video + Paramount Plus | +13 |
 | 2008 | Como locos... a por el oro | como-locos-a-por-el-oro-2008 | Aventura | HBO Max | +13 |
+| 2008 | Crepúsculo | crepusculo-2008 | Romance | Prime Video | +13 |
 | 2008 | Cuentos que no son cuento | bedtime-stories-2008 | Fantasia | Disney Plus | ATP |
 | 2008 | Déjame entrar | dejame-entrar-2008 | Terror | Otras plataformas | +16 |
 | 2008 | El curioso caso de Benjamin Button | el-curioso-caso-de-benjamin-button-2008 | Drama | Prime Video | +13 |
@@ -1613,7 +1692,9 @@ Total de peliculas: 2765
 | 2008 | Iron Man | iron-man-2008 | Accion | Disney Plus | +13 |
 | 2008 | Kung Fu Panda | kung-fu-panda-2008 | Animacion | Netflix + HBO Max | ATP |
 | 2008 | La boda de Rachel | la-boda-de-rachel-2008 | Drama | HBO Max | +13 |
+| 2008 | Las crónicas de Narnia: El príncipe Caspian | las-cronicas-de-narnia-el-principe-caspian-2008 | Aventura | Disney Plus | ATP |
 | 2008 | Leonera | leonera-2008 | Drama | Netflix | +13 |
+| 2008 | Madagascar 2 | madagascar-2-2008 | Animacion | Prime Video | ATP |
 | 2008 | Mártires | martires-2008 | Gore | Otras plataformas | +18 |
 | 2008 | Nick y Norah: Una noche de música y amor | nick-y-norah-una-noche-de-musica-y-amor-2008 | Comedia | Apple TV | +17 |
 | 2008 | No te metas con Zohan | you-dont-mess-with-the-zohan-2008 | Comedia | HBO Max + Netflix | +16 |
@@ -1634,12 +1715,14 @@ Total de peliculas: 2765
 | 2008 | Venganza | venganza-2008 | Accion | Disney Plus | +16 |
 | 2008 | Vicky Cristina Barcelona | vicky-cristina-barcelona-2008 | Romance | Prime Video | +16 |
 | 2008 | WALL-E | wall-e-2008 | Animacion | Disney Plus | ATP |
+| 2007 | 300 | 300-2007 | Accion | HBO Max | +13 |
 | 2007 | Ahora son 13 | ahora-son-13-2007 | Accion | HBO Max | +13 |
 | 2007 | American Gangster | american-gangster-2007 | Crimen | Prime Video | +16 |
 | 2007 | Bee Movie: La historia de una abeja | bee-movie-la-historia-de-una-abeja-2007 | Animacion | Prime Video + Netflix | ATP |
 | 2007 | Cleaner | cleaner-2007 | Thriller | Otras plataformas | +13 |
 | 2007 | Crimen perfecto | crimen-perfecto-2007 | Thriller | Otras plataformas | +13 |
 | 2007 | Death Proof | death-proof-2007 | Thriller | Otras plataformas | +16 |
+| 2007 | Duro de matar 4.0 | duro-de-matar-4-0-2007 | Accion | Disney Plus | +13 |
 | 2007 | El asesinato de Jesse James por el cobarde Robert Ford | el-asesinato-de-jesse-james-por-el-cobarde-robert-ford-2007 | Western | HBO Max + Apple TV | +17 |
 | 2007 | El orfanato | el-orfanato-2007 | Terror | Prime Video | +13 |
 | 2007 | El sueño de Casandra | cassandra-s-dream-2007 | Drama | Prime Video | +16 |
@@ -1683,6 +1766,8 @@ Total de peliculas: 2765
 | 2007 | Sunshine | sunshine-2007 | Ciencia ficcion | Disney Plus | +13 |
 | 2007 | Superbad | supersalidos-2007 | Comedia | HBO Max | +17 |
 | 2007 | Sweeney Todd: The Demon Barber of Fleet Street | sweeney-todd-the-demon-barber-of-fleet-street-2007 | Musical | HBO Max | +17 |
+| 2007 | Transformers | transformers-2007 | Accion | Netflix + Disney Plus | +13 |
+| 2007 | Una pareja explosiva 3 | una-pareja-explosiva-3-2007 | Comedia | Prime Video + HBO Max | +13 |
 | 2007 | Yo los declaro marido y Larry | i-now-pronounce-you-chuck-and-larry-2007 | Comedia | Apple TV | +13 |
 | 2007 | Zodíaco | zodiaco-2007 | Thriller | HBO Max | +17 |
 | 2006 | Amigos con dinero | amigos-con-dinero-2006 | Comedia | Otras plataformas | +16 |
@@ -1694,6 +1779,7 @@ Total de peliculas: 2765
 | 2006 | El buen alemán | el-buen-aleman-2006 | Thriller | Apple TV | +13 |
 | 2006 | El buen pastor | el-buen-pastor-2006 | Drama | HBO Max | +17 |
 | 2006 | El código Da Vinci | el-codigo-da-vinci-2006 | Thriller | HBO Max | +17 |
+| 2006 | El diablo viste a la moda | el-diablo-viste-a-la-moda-2006 | Comedia | Disney Plus | ATP |
 | 2006 | El gran truco | the-prestige-2006 | Thriller | Apple TV | +13 |
 | 2006 | El laberinto del fauno | el-laberinto-del-fauno-2006 | Fantasia | Otras plataformas | +18 |
 | 2006 | En busca de la felicidad | en-busca-de-la-felicidad-2006 | Drama | HBO Max | +13 |
@@ -1722,6 +1808,7 @@ Total de peliculas: 2765
 | 2006 | The Girl Who Leapt Through Time | the-girl-who-leapt-through-time-2006 | Anime | Otras plataformas | +13 |
 | 2006 | Un vecino con pocas luces | un-vecino-con-pocas-luces-2006 | Comedia | Netflix + Prime Video | ATP |
 | 2006 | Una mirada en la oscuridad | una-mirada-en-la-oscuridad-2006 | Ciencia ficcion | Otras plataformas | +16 |
+| 2006 | Una noche en el museo | una-noche-en-el-museo-2006 | Comedia | Disney Plus + Apple TV | ATP |
 | 2006 | Vecinos invasores | vecinos-invasores-2006 | Animacion | Prime Video | ATP |
 | 2006 | Volver | volver-2006 | Drama | Otras plataformas | +16 |
 | 2006 | X-Men: The Last Stand | x-men-the-last-stand-2006 | Accion | Disney Plus | +13 |
@@ -1749,8 +1836,10 @@ Total de peliculas: 2765
 | 2005 | La guerra de los mundos | war-of-the-worlds-2005 | Ciencia ficcion | Netflix | +13 |
 | 2005 | La joya de la familia | la-joya-de-la-familia-2005 | Comedia | Disney Plus | +13 |
 | 2005 | La propuesta | la-propuesta-2005 | Western | Prime Video | +13 |
+| 2005 | Las crónicas de Narnia: El león, la bruja y el ropero | las-cronicas-de-narnia-el-leon-la-bruja-y-el-ropero-2005 | Aventura | Disney Plus | ATP |
 | 2005 | Las locuras de Dick y Jane | las-locuras-de-dick-y-jane-2005 | Comedia | HBO Max | +13 |
 | 2005 | Los renegados del diablo | los-renegados-del-diablo-2005 | Terror | Otras plataformas | +18 |
+| 2005 | Madagascar | madagascar-2005 | Animacion | Prime Video | ATP |
 | 2005 | Match Point | match-point-2005 | Thriller | Prime Video | +16 |
 | 2005 | Múnich | munich-2005 | Thriller | Paramount Plus | +17 |
 | 2005 | No Direction Home: Bob Dylan | no-direction-home-bob-dylan-2005 | Documental | Otras plataformas | ATP |
@@ -1769,6 +1858,7 @@ Total de peliculas: 2765
 | 2004 | Blade: Trinity | blade-trinity-2004 | Accion | Prime Video | +16 |
 | 2004 | Bridget Jones: Sobreviviré | bridget-jones-sobrevivire-2004 | Romance | Otras plataformas | +13 |
 | 2004 | Catwoman | catwoman-2004 | Accion | Netflix | +13 |
+| 2004 | Chicas pesadas | chicas-pesadas-2004 | Comedia | Otras plataformas | +13 |
 | 2004 | Como si fuera la primera vez | 50-first-dates-2004 | Comedia | Prime Video | ATP |
 | 2004 | Diario de una pasión | diario-de-una-pasion-2004 | Romance | HBO Max | +13 |
 | 2004 | Dos rubias de pelo en pecho | dos-rubias-de-pelo-en-pecho-2004 | Comedia | HBO Max | ATP |
@@ -1793,6 +1883,7 @@ Total de peliculas: 2765
 | 2004 | La supremacía de Bourne | la-supremacia-de-bourne-2004 | Accion | HBO Max | +13 |
 | 2004 | La terminal | the-terminal-2004 | Comedia | Mercado Play | +13 |
 | 2004 | Life Aquatic | life-aquatic-2004 | Comedia | Disney Plus | +13 |
+| 2004 | Los Fockers: La familia de mi esposo | la-familia-de-mi-esposo-2004 | Comedia | Disney Plus | +13 |
 | 2004 | Luna de Avellaneda | luna-de-avellaneda-2004 | Drama | Netflix | +14 |
 | 2004 | Melinda and Melinda | melinda-and-melinda-2004 | Drama | Disney Plus | +13 |
 | 2004 | Million Dollar Baby | million-dollar-baby-2004 | Drama | Prime Video | +13 |
@@ -1880,6 +1971,7 @@ Total de peliculas: 2765
 | 2002 | Harry Potter and the Chamber of Secrets | harry-potter-and-the-chamber-of-secrets-2002 | Aventura | HBO Max | ATP |
 | 2002 | Haru en el reino de los gatos | haru-en-el-reino-de-los-gatos-2002 | Anime | Netflix | ATP |
 | 2002 | Hero | hero-2002 | Accion | Apple TV | +13 |
+| 2002 | Hombres de negro 2 | hombres-de-negro-2-2002 | Ciencia ficcion | Netflix | +13 |
 | 2002 | Identidad desconocida | identidad-desconocida-2002 | Accion | HBO Max | +13 |
 | 2002 | Infiel | infiel-2002 | Drama | Paramount Plus | +18 |
 | 2002 | John Q, situación extrema | john-q-situacion-extrema-2002 | Drama | Apple TV | +13 |
@@ -1948,6 +2040,7 @@ Total de peliculas: 2765
 | 2001 | The Lord of the Rings: The Fellowship of the Ring | the-lord-of-the-rings-the-fellowship-of-the-ring-2001 | Aventura | Disney Plus | +13 |
 | 2001 | The Majestic | the-majestic-2001 | Drama | Apple TV | ATP |
 | 2001 | The Score (Un golpe maestro) | the-score-un-golpe-maestro-2001 | Thriller | Prime Video + Apple TV | +13 |
+| 2001 | Una pareja explosiva 2 | una-pareja-explosiva-2-2001 | Comedia | Prime Video + HBO Max | +13 |
 | 2001 | Vanilla Sky | vanilla-sky-2001 | Drama | Mercado Play | +13 |
 | 2001 | Yo soy Sam | yo-soy-sam-2001 | Drama | HBO Max | +13 |
 | 2000 | ¿Dónde estás, hermano? | donde-estas-hermano-2000 | Aventura | Apple TV | +13 |
@@ -1967,6 +2060,7 @@ Total de peliculas: 2765
 | 2000 | Fantasía 2000 | fantasia-2000-2000 | Animacion | Disney Plus | ATP |
 | 2000 | Gladiator | gladiator-2000 | Drama | Otras plataformas | +17 |
 | 2000 | Granujas de medio pelo | small-time-crooks-2000 | Comedia | Prime Video | +13 |
+| 2000 | La familia de mi novia | la-familia-de-mi-novia-2000 | Comedia | Disney Plus | +13 |
 | 2000 | La tormenta perfecta | la-tormenta-perfecta-2000 | Drama | HBO Max | +13 |
 | 2000 | Las locuras del emperador | las-locuras-del-emperador-2000 | Animacion | Disney Plus | ATP |
 | 2000 | Lo que la verdad esconde | lo-que-la-verdad-esconde-2000 | Terror | Disney Plus | +13 |
@@ -2036,6 +2130,7 @@ Total de peliculas: 2765
 | 1999 | Una terapia peligrosa | una-terapia-peligrosa-1999 | Comedia | HBO Max | +13 |
 | 1998 | Academia Rushmore | academia-rushmore-1998 | Comedia | Disney Plus | +17 |
 | 1998 | Algo pasa con Mary | algo-pasa-con-mary-1998 | Comedia | Disney Plus | +17 |
+| 1998 | América X | america-x-1998 | Drama | HBO Max | +16 |
 | 1998 | Antz: Hormiguitaz | antz-hormiguitaz-1998 | Animacion | Apple TV | ATP |
 | 1998 | Armageddon | armageddon-1998 | Accion | Disney Plus | +13 |
 | 1998 | Bichos: Una aventura en miniatura | bichos-una-aventura-en-miniatura-1998 | Animacion | Disney Plus | ATP |
@@ -2073,6 +2168,7 @@ Total de peliculas: 2765
 | 1998 | The Faculty | the-faculty-1998 | Terror | Mercado Play | +16 |
 | 1998 | Tienes un e-mail | tienes-un-e-mail-1998 | Romance | HBO Max | ATP |
 | 1998 | Un romance peligroso | un-romance-peligroso-1998 | Drama | Apple TV | +13 |
+| 1998 | Una pareja explosiva | una-pareja-explosiva-1998 | Comedia | HBO Max | +13 |
 | 1997 | Air Force One (El avión del presidente) | air-force-one-el-avion-del-presidente-1997 | Accion | Disney Plus | +13 |
 | 1997 | Alien Resurrection | alien-resurrection-1997 | Ciencia ficcion | Disney Plus | +17 |
 | 1997 | Amistad | amistad-1997 | Drama | Otras plataformas | +17 |
@@ -2155,6 +2251,7 @@ Total de peliculas: 2765
 | 1995 | Cómo conquistar Hollywood | como-conquistar-hollywood-1995 | Comedia | Prime Video | +17 |
 | 1995 | Copycat | copycat-1995 | Thriller | Prime Video | +17 |
 | 1995 | Días extraños | dias-extranos-1995 | Ciencia ficcion | Disney Plus | +18 |
+| 1995 | Doce monos | doce-monos-1995 | Ciencia ficcion | Apple TV | +13 |
 | 1995 | El demonio vestido de azul | el-demonio-vestido-de-azul-1995 | Crimen | Otras plataformas | +16 |
 | 1995 | El día de la bestia | el-dia-de-la-bestia-1995 | Terror | Apple TV | +18 |
 | 1995 | El odio | el-odio-1995 | Drama | Otras plataformas | +16 |
@@ -2169,6 +2266,7 @@ Total de peliculas: 2765
 | 1995 | La ciudad de los niños perdidos | la-ciudad-de-los-ninos-perdidos-1995 | Fantasia | Otras plataformas | +13 |
 | 1995 | Lancelot, el primer caballero | lancelot-el-primer-caballero-1995 | Aventura | Apple TV | +13 |
 | 1995 | Los puentes de Madison | los-puentes-de-madison-1995 | Romance | HBO Max | +13 |
+| 1995 | Los sospechosos de siempre | los-sospechosos-de-siempre-1995 | Thriller | Otras plataformas | +16 |
 | 1995 | Marea roja | marea-roja-1995 | Accion | Disney Plus | +13 |
 | 1995 | Mientras dormías | mientras-dormias-1995 | Comedia | Disney Plus | ATP |
 | 1995 | Mundo acuático | mundo-acuatico-1995 | Ciencia ficcion | Apple TV | +13 |
@@ -2223,6 +2321,7 @@ Total de peliculas: 2765
 | 1993 | En la línea de fuego | en-la-linea-de-fuego-1993 | Thriller | HBO Max | +13 |
 | 1993 | Filadelfia | filadelfia-1993 | Drama | Otras plataformas | +13 |
 | 1993 | Funes, un gran amor | funes-un-gran-amor-1993 | Drama | Otras plataformas | +18 |
+| 1993 | Hechizo del tiempo | hechizo-del-tiempo-1993 | Comedia | Otras plataformas | ATP |
 | 1993 | Jurassic Park | jurassic-park-1993 | Aventura | Prime Video | +13 |
 | 1993 | La chica del gángster | la-chica-del-gangster-1993 | Comedia | Apple TV | +16 |
 | 1993 | La edad de la inocencia | the-age-of-innocence-1993 | Drama | Otras plataformas | ATP |
@@ -2256,6 +2355,7 @@ Total de peliculas: 2765
 | 1992 | Los amigos de Peter | los-amigos-de-peter-1992 | Drama | Prime Video | +13 |
 | 1992 | Malcolm X | malcolm-x-1992 | Drama | Mercado Play | +16 |
 | 1992 | Maridos y esposas | husbands-and-wives-1992 | Drama | Otras plataformas | +16 |
+| 1992 | Mi pobre angelito 2: Perdido en Nueva York | mi-pobre-angelito-2-perdido-en-nueva-york-1992 | Comedia | Disney Plus | ATP |
 | 1992 | Porco Rosso | porco-rosso-1992 | Anime | Netflix | ATP |
 | 1992 | Reservoir Dogs | reservoir-dogs-1992 | Crimen | Otras plataformas | +18 |
 | 1992 | Tu madre se ha comido a mi perro | tu-madre-se-ha-comido-a-mi-perro-1992 | Gore | Otras plataformas | +18 |
@@ -2294,6 +2394,7 @@ Total de peliculas: 2765
 | 1990 | Desafío total | desafio-total-1990 | Ciencia ficcion | Otras plataformas | +16 |
 | 1990 | Despertares | despertares-1990 | Drama | Apple TV | +13 |
 | 1990 | Días de trueno | dias-de-trueno-1990 | Accion | Apple TV | +13 |
+| 1990 | Duro de matar 2 | duro-de-matar-2-1990 | Accion | Disney Plus | +13 |
 | 1990 | Edward Scissorhands | edward-scissorhands-1990 | Fantasia | Disney Plus | +13 |
 | 1990 | El padrino. Parte III | el-padrino-parte-iii-1990 | Drama | Paramount Plus | +17 |
 | 1990 | Extermineitors II: La venganza del dragón | extermineitors-ii-la-venganza-del-dragon-1990 | Comedia | Otras plataformas | ATP |
@@ -2408,6 +2509,7 @@ Total de peliculas: 2765
 | 1986 | Pelotón | platoon-1986 | Drama | Prime Video | +13 |
 | 1986 | Star Trek IV. Misión salvar la Tierra | star-trek-iv-mision-salvar-la-tierra-1986 | Ciencia ficcion | Netflix | +13 |
 | 1986 | Terciopelo azul | vellut-blau-1986 | Thriller | Apple TV | +13 |
+| 1986 | Top Gun: Pasión y gloria | top-gun-pasion-y-gloria-1986 | Accion | Netflix + Paramount Plus | ATP |
 | 1986 | Viernes 13. 6ª parte: Jason vive | friday-the-13th-part-vi-jason-lives-1986 | Terror | Otras plataformas | +18 |
 | 1985 | ¡qué noche! | after-hours-1985 | Comedia | HBO Max | ATP |
 | 1985 | A Nightmare on Elm Street 2: Freddy's Revenge | a-nightmare-on-elm-street-2-freddy-s-revenge-1985 | Terror | Otras plataformas | +17 |

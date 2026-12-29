@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-hobbit-un-viaje-inesperado-2012",
+	"title": "El hobbit: Un viaje inesperado",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/49051/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/el-hobbit-un-viaje-inesperado",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Peter Jackson",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/108",
+					"fact": "Peter Jackson figura en The Hobbit: An Unexpected Journey (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001392/",
+					"fact": "El perfil de Peter Jackson en TMDB (108) enlaza el identificador IMDb nm0001392."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Jackson%20ONZ%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Martin Freeman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7060",
+					"fact": "Martin Freeman figura en The Hobbit: An Unexpected Journey (2012) como Bilbo Baggins."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0293509/",
+					"fact": "El perfil de Martin Freeman en TMDB (7060) enlaza el identificador IMDb nm0293509."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Freeman-5341.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ian McKellen",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1327",
+					"fact": "Ian McKellen figura en The Hobbit: An Unexpected Journey (2012) como Gandalf the Grey."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005212/",
+					"fact": "El perfil de Ian McKellen en TMDB (1327) enlaza el identificador IMDb nm0005212."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/McKellenRichmnd040219-5%20(46275370484)%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Richard Armitage",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/30315",
+					"fact": "Richard Armitage figura en The Hobbit: An Unexpected Journey (2012) como Thorin Oakenshield."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0035514/",
+					"fact": "El perfil de Richard Armitage en TMDB (30315) enlaza el identificador IMDb nm0035514."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/oNoKjTOUNUiJ01UNQSCQDkt5EHi.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "James Nesbitt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/34715",
+					"fact": "James Nesbitt figura en The Hobbit: An Unexpected Journey (2012) como Bofur."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0626362/",
+					"fact": "El perfil de James Nesbitt en TMDB (34715) enlaza el identificador IMDb nm0626362."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lQiGZcwUXbCqpF055Ia5jxdZ2Ma.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ken Stott",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/25136",
+					"fact": "Ken Stott figura en The Hobbit: An Unexpected Journey (2012) como Balin."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0832792/",
+					"fact": "El perfil de Ken Stott en TMDB (25136) enlaza el identificador IMDb nm0832792."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ken%20Stott.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sylvester McCoy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/49051/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/80112",
+					"fact": "Sylvester McCoy figura en The Hobbit: An Unexpected Journey (2012) como Radagast the Brown."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0566809/",
+					"fact": "El perfil de Sylvester McCoy en TMDB (80112) enlaza el identificador IMDb nm0566809."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/5F5FIUhaLv91eVALiYxXZEKsLNW.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

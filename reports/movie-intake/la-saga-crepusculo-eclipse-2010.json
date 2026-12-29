@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-saga-crepusculo-eclipse-2010",
+	"title": "La saga Crepúsculo: Eclipse",
+	"year": 2010,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/24021/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-saga-crepusculo-eclipse",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "David Slade",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27571",
+					"fact": "David Slade figura en The Twilight Saga: Eclipse (2010) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1720541/",
+					"fact": "El perfil de David Slade en TMDB (27571) enlaza el identificador IMDb nm1720541."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9jL9OasecqvhQFvGYQtB4K6omGf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Stewart",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37917",
+					"fact": "Kristen Stewart figura en The Twilight Saga: Eclipse (2010) como Bella Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0829576/",
+					"fact": "El perfil de Kristen Stewart en TMDB (37917) enlaza el identificador IMDb nm0829576."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ryhCjTGqS6G6OprbR0qUEH355lA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Pattinson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11288",
+					"fact": "Robert Pattinson figura en The Twilight Saga: Eclipse (2010) como Edward Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1500155/",
+					"fact": "El perfil de Robert Pattinson en TMDB (11288) enlaza el identificador IMDb nm1500155."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Pattinson%20Venice%20Film%20Festival%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Taylor Lautner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84214",
+					"fact": "Taylor Lautner figura en The Twilight Saga: Eclipse (2010) como Jacob Black."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1210124/",
+					"fact": "El perfil de Taylor Lautner en TMDB (84214) enlaza el identificador IMDb nm1210124."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Lautner%20Comic-Con%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bryce Dallas Howard",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18997",
+					"fact": "Bryce Dallas Howard figura en The Twilight Saga: Eclipse (2010) como Victoria."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0397171/",
+					"fact": "El perfil de Bryce Dallas Howard en TMDB (18997) enlaza el identificador IMDb nm0397171."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dakota Fanning",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/501",
+					"fact": "Dakota Fanning figura en The Twilight Saga: Eclipse (2010) como Jane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0266824/",
+					"fact": "El perfil de Dakota Fanning en TMDB (501) enlaza el identificador IMDb nm0266824."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dakota%20Fanning%20SAG%20AWARDS%202020%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Billy Burke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/24021/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21029",
+					"fact": "Billy Burke figura en The Twilight Saga: Eclipse (2010) como Charlie Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0121605/",
+					"fact": "El perfil de Billy Burke en TMDB (21029) enlaza el identificador IMDb nm0121605."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AoyN5a1TNRa4OCeylcXusQM1bD4.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

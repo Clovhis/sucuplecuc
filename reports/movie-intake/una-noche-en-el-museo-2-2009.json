@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-noche-en-el-museo-2-2009",
+	"title": "Una noche en el museo 2",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/18360/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/noche-en-el-museo-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Shawn Levy",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17825",
+					"fact": "Shawn Levy figura en Night at the Museum: Battle of the Smithsonian (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0506613/",
+					"fact": "El perfil de Shawn Levy en TMDB (17825) enlaza el identificador IMDb nm0506613."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uZ40wDFzxPmzROJl9KxPgEGv9ME.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Stiller",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7399",
+					"fact": "Ben Stiller figura en Night at the Museum: Battle of the Smithsonian (2009) como Larry Daley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001774/",
+					"fact": "El perfil de Ben Stiller en TMDB (7399) enlaza el identificador IMDb nm0001774."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amy Adams",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9273",
+					"fact": "Amy Adams figura en Night at the Museum: Battle of the Smithsonian (2009) como Amelia Earhart / Tess."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0010736/",
+					"fact": "El perfil de Amy Adams en TMDB (9273) enlaza el identificador IMDb nm0010736."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy%20Adams%20UK%20Nocturnal%20Animals%20Premiere%20(cropped).jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Owen Wilson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/887",
+					"fact": "Owen Wilson figura en Night at the Museum: Battle of the Smithsonian (2009) como Jedediah Smith."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005562/",
+					"fact": "El perfil de Owen Wilson en TMDB (887) enlaza el identificador IMDb nm0005562."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Owen%20Wilson%20Cannes%202011%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hank Azaria",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5587",
+					"fact": "Hank Azaria figura en Night at the Museum: Battle of the Smithsonian (2009) como Kahmunrah / The Thinker / Abe Lincoln."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000279/",
+					"fact": "El perfil de Hank Azaria en TMDB (5587) enlaza el identificador IMDb nm0000279."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Azaria%20(15-01-2026)%20(cropped).png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robin Williams",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2157",
+					"fact": "Robin Williams figura en Night at the Museum: Battle of the Smithsonian (2009) como Theodore Roosevelt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000245/",
+					"fact": "El perfil de Robin Williams en TMDB (2157) enlaza el identificador IMDb nm0000245."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Williams%202011a%20(2).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christopher Guest",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18360/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/13524",
+					"fact": "Christopher Guest figura en Night at the Museum: Battle of the Smithsonian (2009) como Ivan the Terrible."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001302/",
+					"fact": "El perfil de Christopher Guest en TMDB (13524) enlaza el identificador IMDb nm0001302."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guest4.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

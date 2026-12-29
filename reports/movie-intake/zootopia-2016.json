@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "zootopia-2016",
+	"title": "Zootopia",
+	"year": 2016,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/269149/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/zootropolis",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Byron Howard",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/76595",
+					"fact": "Byron Howard figura en Zootopia (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0397174/",
+					"fact": "El perfil de Byron Howard en TMDB (76595) enlaza el identificador IMDb nm0397174."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Byron_Howard.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rich Moore",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/165787",
+					"fact": "Rich Moore figura en Zootopia (2016) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0601781/",
+					"fact": "El perfil de Rich Moore en TMDB (165787) enlaza el identificador IMDb nm0601781."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/oIAmkZf9LuJuMqR8zSchoD3FJT8.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ginnifer Goodwin",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/417",
+					"fact": "Ginnifer Goodwin figura en Zootopia (2016) como Judy Hopps (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0329481/",
+					"fact": "El perfil de Ginnifer Goodwin en TMDB (417) enlaza el identificador IMDb nm0329481."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/eByMpalFhQxUYuzA0srCN8rnfOZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jason Bateman",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/23532",
+					"fact": "Jason Bateman figura en Zootopia (2016) como Nick Wilde (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000867/",
+					"fact": "El perfil de Jason Bateman en TMDB (23532) enlaza el identificador IMDb nm0000867."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20Bateman.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Idris Elba",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17605",
+					"fact": "Idris Elba figura en Zootopia (2016) como Chief Bogo (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0252961/",
+					"fact": "El perfil de Idris Elba en TMDB (17605) enlaza el identificador IMDb nm0252961."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Idris%20Elba-4580%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jenny Slate",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/213001",
+					"fact": "Jenny Slate figura en Zootopia (2016) como Bellwether (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2809577/",
+					"fact": "El perfil de Jenny Slate en TMDB (213001) enlaza el identificador IMDb nm2809577."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/mMxsNO6r966ut0sordYzj2iDOb6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nate Torrence",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/41565",
+					"fact": "Nate Torrence figura en Zootopia (2016) como Clawhauser (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1535594/",
+					"fact": "El perfil de Nate Torrence en TMDB (41565) enlaza el identificador IMDb nm1535594."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yT9o149xPygdY0NsF9sNgiQwuru.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bonnie Hunt",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/269149/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5149",
+					"fact": "Bonnie Hunt figura en Zootopia (2016) como Bonnie Hopps (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001372/",
+					"fact": "El perfil de Bonnie Hunt en TMDB (5149) enlaza el identificador IMDb nm0001372."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonnie%20Hunt.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

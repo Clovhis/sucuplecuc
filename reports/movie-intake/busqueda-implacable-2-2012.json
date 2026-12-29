@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "busqueda-implacable-2-2012",
+	"title": "Búsqueda implacable 2",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/82675/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/venganza-2-conexion-estambul",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Olivier Megaton",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/75035",
+					"fact": "Olivier Megaton figura en Taken 2 (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0576298/",
+					"fact": "El perfil de Olivier Megaton en TMDB (75035) enlaza el identificador IMDb nm0576298."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rqZxRsAvHj63fEZepYo0ICt0poi.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Liam Neeson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3896",
+					"fact": "Liam Neeson figura en Taken 2 (2012) como Bryan Mills."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000553/",
+					"fact": "El perfil de Liam Neeson en TMDB (3896) enlaza el identificador IMDb nm0000553."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Liam%20Neeson%20Deauville%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Maggie Grace",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11825",
+					"fact": "Maggie Grace figura en Taken 2 (2012) como Kim Mills."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1192254/",
+					"fact": "El perfil de Maggie Grace en TMDB (11825) enlaza el identificador IMDb nm1192254."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%20Grace%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Famke Janssen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10696",
+					"fact": "Famke Janssen figura en Taken 2 (2012) como Lenore St. John."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000463/",
+					"fact": "El perfil de Famke Janssen en TMDB (10696) enlaza el identificador IMDb nm0000463."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Famke%20Janssen%20(2016)%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leland Orser",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2221",
+					"fact": "Leland Orser figura en Taken 2 (2012) como Sam Gilroy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0650702/",
+					"fact": "El perfil de Leland Orser en TMDB (2221) enlaza el identificador IMDb nm0650702."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vvVcWhActW8k2gQz95UatVP4Duf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "D. B. Sweeney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/61962",
+					"fact": "D. B. Sweeney figura en Taken 2 (2012) como Bernie Harris."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000665/",
+					"fact": "El perfil de D. B. Sweeney en TMDB (61962) enlaza el identificador IMDb nm0000665."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/enY28APVRWfyHjGAkh6VCkYCWOA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jon Gries",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/82675/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9629",
+					"fact": "Jon Gries figura en Taken 2 (2012) como Mark Casey."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0340973/",
+					"fact": "El perfil de Jon Gries en TMDB (9629) enlaza el identificador IMDb nm0340973."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/nX69eyOvpmJ0YEpm2Qz2ZISngqw.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

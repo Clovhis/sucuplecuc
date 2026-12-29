@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "bajo-la-misma-estrella-2014",
+	"title": "Bajo la misma estrella",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/222935/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/bajo-la-misma-estrella",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Josh Boone",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1053420",
+					"fact": "Josh Boone figura en The Fault in Our Stars (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1837748/",
+					"fact": "El perfil de Josh Boone en TMDB (1053420) enlaza el identificador IMDb nm1837748."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/Ak9d9uoTVIAJYOsl8vfcLICBIc5.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shailene Woodley",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/94185",
+					"fact": "Shailene Woodley figura en The Fault in Our Stars (2014) como Hazel Grace Lancaster."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0940362/",
+					"fact": "El perfil de Shailene Woodley en TMDB (94185) enlaza el identificador IMDb nm0940362."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shailene%20Woodley%202018%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ansel Elgort",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1159982",
+					"fact": "Ansel Elgort figura en The Fault in Our Stars (2014) como Augustus Waters."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5052065/",
+					"fact": "El perfil de Ansel Elgort en TMDB (1159982) enlaza el identificador IMDb nm5052065."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pbU6qz8eudly20UE6u9T7jUXTgT.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nat Wolff",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/232006",
+					"fact": "Nat Wolff figura en The Fault in Our Stars (2014) como Isaac."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1822659/",
+					"fact": "El perfil de Nat Wolff en TMDB (232006) enlaza el identificador IMDb nm1822659."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/g9noCweddwSb3VBSRpX3vo7TbuP.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Laura Dern",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4784",
+					"fact": "Laura Dern figura en The Fault in Our Stars (2014) como Frannie Lancaster."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000368/",
+					"fact": "El perfil de Laura Dern en TMDB (4784) enlaza el identificador IMDb nm0000368."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laura%20Dern%202025%20(facecrop).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sam Trammell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/131006",
+					"fact": "Sam Trammell figura en The Fault in Our Stars (2014) como Michael Lancaster."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0870794/",
+					"fact": "El perfil de Sam Trammell en TMDB (131006) enlaza el identificador IMDb nm0870794."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/nt4uogoUsX3gR3kUcxuEZzsonep.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Willem Dafoe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/222935/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5293",
+					"fact": "Willem Dafoe figura en The Fault in Our Stars (2014) como Peter van Houten."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000353/",
+					"fact": "El perfil de Willem Dafoe en TMDB (5293) enlaza el identificador IMDb nm0000353."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem%20Dafoe%20Cannes%202019.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

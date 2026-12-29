@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "guerra-mundial-z-2013",
+	"title": "Guerra mundial Z",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/72190/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/guerra-mundial-z",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Marc Forster",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12995",
+					"fact": "Marc Forster figura en World War Z (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0286975/",
+					"fact": "El perfil de Marc Forster en TMDB (12995) enlaza el identificador IMDb nm0286975."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MarcForsterColorNov08.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Brad Pitt",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/287",
+					"fact": "Brad Pitt figura en World War Z (2013) como Gerry Lane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000093/",
+					"fact": "El perfil de Brad Pitt en TMDB (287) enlaza el identificador IMDb nm0000093."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Pitt%202019%20by%20Glenn%20Francis.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mireille Enos",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/175826",
+					"fact": "Mireille Enos figura en World War Z (2013) como Karen Lane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0257969/",
+					"fact": "El perfil de Mireille Enos en TMDB (175826) enlaza el identificador IMDb nm0257969."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/zza8XezUz4I5Is55H2totMbGLeG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniella Kertesz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1180907",
+					"fact": "Daniella Kertesz figura en World War Z (2013) como Segen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2020146/",
+					"fact": "El perfil de Daniella Kertesz en TMDB (1180907) enlaza el identificador IMDb nm2020146."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/33unzDxOOz3UQ08IkAMzLbpWN4q.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "James Badge Dale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18473",
+					"fact": "James Badge Dale figura en World War Z (2013) como Captain Speke."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0197647/",
+					"fact": "El perfil de James Badge Dale en TMDB (18473) enlaza el identificador IMDb nm0197647."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lnm8Jm11btONDU7dzPk9liuMibk.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ludi Boeken",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/119297",
+					"fact": "Ludi Boeken figura en World War Z (2013) como Jurgen Warmbrunn."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0091253/",
+					"fact": "El perfil de Ludi Boeken en TMDB (119297) enlaza el identificador IMDb nm0091253."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pXtrxvMUzI5Aah7q2XFrDhGssxl.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Matthew Fox",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/72190/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/28657",
+					"fact": "Matthew Fox figura en World War Z (2013) como Parajumper."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0289142/",
+					"fact": "El perfil de Matthew Fox en TMDB (28657) enlaza el identificador IMDb nm0289142."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6VIfueb4j3GCsIhxnstsXlY5C3Y.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

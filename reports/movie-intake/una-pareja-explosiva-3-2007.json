@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-pareja-explosiva-3-2007",
+	"title": "Una pareja explosiva 3",
+	"year": 2007,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/5174/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/hora-punta-3",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Brett Ratner",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11091",
+					"fact": "Brett Ratner figura en Rush Hour 3 (2007) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0711840/",
+					"fact": "El perfil de Brett Ratner en TMDB (11091) enlaza el identificador IMDb nm0711840."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/y40YzrI2ooWiWxfisx6zCZGueEu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jackie Chan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18897",
+					"fact": "Jackie Chan figura en Rush Hour 3 (2007) como Yan Naing Lee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000329/",
+					"fact": "El perfil de Jackie Chan en TMDB (18897) enlaza el identificador IMDb nm0000329."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie%20Chan%20-%202025%20Locarno%20Film%20Festival.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Tucker",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/66",
+					"fact": "Chris Tucker figura en Rush Hour 3 (2007) como James Carter."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000676/",
+					"fact": "El perfil de Chris Tucker en TMDB (66) enlaza el identificador IMDb nm0000676."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rE5OaSWp45pNpMm2TYbAwLgYoCn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hiroyuki Sanada",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9195",
+					"fact": "Hiroyuki Sanada figura en Rush Hour 3 (2007) como Kenji."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0760796/",
+					"fact": "El perfil de Hiroyuki Sanada en TMDB (9195) enlaza el identificador IMDb nm0760796."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiro%20Sanada.png?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Max von Sydow",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2201",
+					"fact": "Max von Sydow figura en Rush Hour 3 (2007) como Varden Reynard."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001884/",
+					"fact": "El perfil de Max von Sydow en TMDB (2201) enlaza el identificador IMDb nm0001884."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/u16BsGyT6v9yuO7wWAF62NayDth.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Yvan Attal",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2245",
+					"fact": "Yvan Attal figura en Rush Hour 3 (2007) como George."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0040939/",
+					"fact": "El perfil de Yvan Attal en TMDB (2245) enlaza el identificador IMDb nm0040939."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ry7ncjRwREdzfNd1kFsrBVSS9NA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Roman Polanski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/5174/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3556",
+					"fact": "Roman Polanski figura en Rush Hour 3 (2007) como Det. Revi."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000591/",
+					"fact": "El perfil de Roman Polanski en TMDB (3556) enlaza el identificador IMDb nm0000591."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman%20Polanski%202011%202.%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

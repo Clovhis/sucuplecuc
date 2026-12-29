@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "hombres-de-negro-2-2002",
+	"title": "Hombres de negro 2",
+	"year": 2002,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/608/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/hombres-de-negro-ii",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Barry Sonnenfeld",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5174",
+					"fact": "Barry Sonnenfeld figura en Men in Black II (2002) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001756/",
+					"fact": "El perfil de Barry Sonnenfeld en TMDB (5174) enlaza el identificador IMDb nm0001756."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Sonnenfeld%202012.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tommy Lee Jones",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2176",
+					"fact": "Tommy Lee Jones figura en Men in Black II (2002) como Kay."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000169/",
+					"fact": "El perfil de Tommy Lee Jones en TMDB (2176) enlaza el identificador IMDb nm0000169."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy%20Lee%20Jones%202017.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Will Smith",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2888",
+					"fact": "Will Smith figura en Men in Black II (2002) como Jay."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000226/",
+					"fact": "El perfil de Will Smith en TMDB (2888) enlaza el identificador IMDb nm0000226."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Will%20Smith%20by%20Gage%20Skidmore%202.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rip Torn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9626",
+					"fact": "Rip Torn figura en Men in Black II (2002) como Zed."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001800/",
+					"fact": "El perfil de Rip Torn en TMDB (9626) enlaza el identificador IMDb nm0001800."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jP74MHyQl6R8mH7aZKHrrD2Qjj2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lara Flynn Boyle",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6684",
+					"fact": "Lara Flynn Boyle figura en Men in Black II (2002) como Serleena."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001223/",
+					"fact": "El perfil de Lara Flynn Boyle en TMDB (6684) enlaza el identificador IMDb nm0001223."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1VL97IlddM29sypHuI36XY2h5Z2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Johnny Knoxville",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9656",
+					"fact": "Johnny Knoxville figura en Men in Black II (2002) como Scrad / Charlie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0424216/",
+					"fact": "El perfil de Johnny Knoxville en TMDB (9656) enlaza el identificador IMDb nm0424216."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnny-Knoxville.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosario Dawson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/608/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5916",
+					"fact": "Rosario Dawson figura en Men in Black II (2002) como Laura Vasquez."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0206257/",
+					"fact": "El perfil de Rosario Dawson en TMDB (5916) enlaza el identificador IMDb nm0206257."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/siTzOI810a0K46wv1TORXMw5N7J.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

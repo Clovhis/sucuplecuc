@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "hombres-de-negro-3-2012",
+	"title": "Hombres de negro 3",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/41154/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/men-in-black-3",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Barry Sonnenfeld",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5174",
+					"fact": "Barry Sonnenfeld figura en Men in Black 3 (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001756/",
+					"fact": "El perfil de Barry Sonnenfeld en TMDB (5174) enlaza el identificador IMDb nm0001756."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Sonnenfeld%202012.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Will Smith",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2888",
+					"fact": "Will Smith figura en Men in Black 3 (2012) como Agent J."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000226/",
+					"fact": "El perfil de Will Smith en TMDB (2888) enlaza el identificador IMDb nm0000226."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Will%20Smith%20by%20Gage%20Skidmore%202.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tommy Lee Jones",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2176",
+					"fact": "Tommy Lee Jones figura en Men in Black 3 (2012) como Agent K."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000169/",
+					"fact": "El perfil de Tommy Lee Jones en TMDB (2176) enlaza el identificador IMDb nm0000169."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy%20Lee%20Jones%202017.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Brolin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16851",
+					"fact": "Josh Brolin figura en Men in Black 3 (2012) como Young Agent K."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000982/",
+					"fact": "El perfil de Josh Brolin en TMDB (16851) enlaza el identificador IMDb nm0000982."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Brolin%20TIFF%202025%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jemaine Clement",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/55936",
+					"fact": "Jemaine Clement figura en Men in Black 3 (2012) como Boris The Animal."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1318596/",
+					"fact": "El perfil de Jemaine Clement en TMDB (55936) enlaza el identificador IMDb nm1318596."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Sea%2C%20Golden%20Ladder%20album%20preview%20party%20DM1%203180-2%20-%20Jemaine%20Clement.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Thompson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7056",
+					"fact": "Emma Thompson figura en Men in Black 3 (2012) como Agent O."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000668/",
+					"fact": "El perfil de Emma Thompson en TMDB (7056) enlaza el identificador IMDb nm0000668."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Thompson%20at%20the%2078th%20Locarno%20Film%20Festival%20photocall%2001.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Stuhlbarg",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/41154/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/72873",
+					"fact": "Michael Stuhlbarg figura en Men in Black 3 (2012) como Griffin."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0836121/",
+					"fact": "El perfil de Michael Stuhlbarg en TMDB (72873) enlaza el identificador IMDb nm0836121."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Stuhlbarg%20at%20Artios.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

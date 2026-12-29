@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "perdida-2014",
+	"title": "Perdida",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/210577/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/perdida",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "David Fincher",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7467",
+					"fact": "David Fincher figura en Gone Girl (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000399/",
+					"fact": "El perfil de David Fincher en TMDB (7467) enlaza el identificador IMDb nm0000399."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TheKillerBFILFF051023%20(8%20of%2022)%20(53255176376)%20(cropped2).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Affleck",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/880",
+					"fact": "Ben Affleck figura en Gone Girl (2014) como Nick Dunne."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000255/",
+					"fact": "El perfil de Ben Affleck en TMDB (880) enlaza el identificador IMDb nm0000255."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Affleck%20at%2083rd%20Venice%20International%20Film%20Festival-1%20(cropped%203x4).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosamund Pike",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10882",
+					"fact": "Rosamund Pike figura en Gone Girl (2014) como Amy Dunne."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0683253/",
+					"fact": "El perfil de Rosamund Pike en TMDB (10882) enlaza el identificador IMDb nm0683253."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RosamundPike10TIFF.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Neil Patrick Harris",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/41686",
+					"fact": "Neil Patrick Harris figura en Gone Girl (2014) como Desi Collings."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000439/",
+					"fact": "El perfil de Neil Patrick Harris en TMDB (41686) enlaza el identificador IMDb nm0000439."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tyler Perry",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/80602",
+					"fact": "Tyler Perry figura en Gone Girl (2014) como Tanner Bolt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1347153/",
+					"fact": "El perfil de Tyler Perry en TMDB (80602) enlaza el identificador IMDb nm1347153."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TylerPerry-byPhilipRomano.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carrie Coon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1308445",
+					"fact": "Carrie Coon figura en Gone Girl (2014) como Margo Dunne."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm4689420/",
+					"fact": "El perfil de Carrie Coon en TMDB (1308445) enlaza el identificador IMDb nm4689420."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vWChiHhXFjZVKC6HbACyyRFmdW4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kim Dickens",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/210577/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21165",
+					"fact": "Kim Dickens figura en Gone Girl (2014) como Detective Rhonda Boney."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0225332/",
+					"fact": "El perfil de Kim Dickens en TMDB (21165) enlaza el identificador IMDb nm0225332."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/yr6kstI1hdLP6LXz2xyBB4ovduj.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

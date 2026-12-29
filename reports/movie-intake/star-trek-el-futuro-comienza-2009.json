@@ -1,0 +1,256 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "star-trek-el-futuro-comienza-2009",
+	"title": "Star Trek: El futuro comienza",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/13475/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 11
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/star-trek",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jeffrey Jacob Abrams",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15344",
+					"fact": "J.J. Abrams figura en Star Trek (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0009190/",
+					"fact": "El perfil de J.J. Abrams en TMDB (15344) enlaza el identificador IMDb nm0009190."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/k4IWd2RV5kY1kAL2VgKQwFvnCLP.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Pine",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62064",
+					"fact": "Chris Pine figura en Star Trek (2009) como Cadet James T. Kirk."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1517976/",
+					"fact": "El perfil de Chris Pine en TMDB (62064) enlaza el identificador IMDb nm1517976."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pine%20(Cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zachary Quinto",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17306",
+					"fact": "Zachary Quinto figura en Star Trek (2009) como Commander Spock."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0704270/",
+					"fact": "El perfil de Zachary Quinto en TMDB (17306) enlaza el identificador IMDb nm0704270."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lNRhutc6s5soEAsPAird3W3sZdy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leonard Nimoy",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1749",
+					"fact": "Leonard Nimoy figura en Star Trek (2009) como Ambassador Spock."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000559/",
+					"fact": "El perfil de Leonard Nimoy en TMDB (1749) enlaza el identificador IMDb nm0000559."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Nimoy%20Mission%20Impossible.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eric Bana",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8783",
+					"fact": "Eric Bana figura en Star Trek (2009) como Captain Nero."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0051509/",
+					"fact": "El perfil de Eric Bana en TMDB (8783) enlaza el identificador IMDb nm0051509."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric%20Bana%20at%20the%202009%20Tribeca%20Film%20Festival.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bruce Greenwood",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21089",
+					"fact": "Bruce Greenwood figura en Star Trek (2009) como Captain Christopher Pike."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0339304/",
+					"fact": "El perfil de Bruce Greenwood en TMDB (21089) enlaza el identificador IMDb nm0339304."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BruceGreenwoodTIFFSept10.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Karl Urban",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1372",
+					"fact": "Karl Urban figura en Star Trek (2009) como Dr. Leonard 'Bones' McCoy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0881631/",
+					"fact": "El perfil de Karl Urban en TMDB (1372) enlaza el identificador IMDb nm0881631."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Urban%20at%2053rd%20Saturn%20Awards%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoe Saldaña",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8691",
+					"fact": "Zoe Saldaña figura en Star Trek (2009) como Lieutenant Nyota Uhura."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0757855/",
+					"fact": "El perfil de Zoe Saldaña en TMDB (8691) enlaza el identificador IMDb nm0757855."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Simon Pegg",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11108",
+					"fact": "Simon Pegg figura en Star Trek (2009) como Lieutenant Commander Montgomery 'Scotty' Scott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0670408/",
+					"fact": "El perfil de Simon Pegg en TMDB (11108) enlaza el identificador IMDb nm0670408."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Pegg%20(54585791866)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Cho",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/68842",
+					"fact": "John Cho figura en Star Trek (2009) como Lieutenant Hikaru Sulu."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0158626/",
+					"fact": "El perfil de John Cho en TMDB (68842) enlaza el identificador IMDb nm0158626."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rpOg0d6sGdmyF7f4Plb9GNTHWbc.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Anton Yelchin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/13475/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21028",
+					"fact": "Anton Yelchin figura en Star Trek (2009) como Ensign Pavel Chekov."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0947338/",
+					"fact": "El perfil de Anton Yelchin en TMDB (21028) enlaza el identificador IMDb nm0947338."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Yelchin%202011.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

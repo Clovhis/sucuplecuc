@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "las-ventajas-de-ser-invisible-2012",
+	"title": "Las ventajas de ser invisible",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/84892/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/las-ventajas-de-ser-un-marginado",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Stephen Chbosky",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19311",
+					"fact": "Stephen Chbosky figura en The Perks of Being a Wallflower (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0154716/",
+					"fact": "El perfil de Stephen Chbosky en TMDB (19311) enlaza el identificador IMDb nm0154716."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/9PdTBjn8dJqfn3ygKvsCdl9G06J.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Logan Lerman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/33235",
+					"fact": "Logan Lerman figura en The Perks of Being a Wallflower (2012) como Charlie."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0503567/",
+					"fact": "El perfil de Logan Lerman en TMDB (33235) enlaza el identificador IMDb nm0503567."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logan%20Lerman.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Watson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10990",
+					"fact": "Emma Watson figura en The Perks of Being a Wallflower (2012) como Sam."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0914612/",
+					"fact": "El perfil de Emma Watson en TMDB (10990) enlaza el identificador IMDb nm0914612."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Watson%202013.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ezra Miller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/132157",
+					"fact": "Ezra Miller figura en The Perks of Being a Wallflower (2012) como Patrick."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3009232/",
+					"fact": "El perfil de Ezra Miller en TMDB (132157) enlaza el identificador IMDb nm3009232."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hLtxNK8eeWZkFSeaAASFWm15Qv0.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mae Whitman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52404",
+					"fact": "Mae Whitman figura en The Perks of Being a Wallflower (2012) como Mary Elizabeth."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0926165/",
+					"fact": "El perfil de Mae Whitman en TMDB (52404) enlaza el identificador IMDb nm0926165."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/y7fg9R5zvqDCZCUt3uwcyOoCOFp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kate Walsh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/61114",
+					"fact": "Kate Walsh figura en The Perks of Being a Wallflower (2012) como Mother."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005532/",
+					"fact": "El perfil de Kate Walsh en TMDB (61114) enlaza el identificador IMDb nm0005532."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jRg4pmjvI2063YnQ6PJidclOc4L.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dylan McDermott",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/84892/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/32597",
+					"fact": "Dylan McDermott figura en The Perks of Being a Wallflower (2012) como Father."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001518/",
+					"fact": "El perfil de Dylan McDermott en TMDB (32597) enlaza el identificador IMDb nm0001518."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gy0E3G6LRj699mORtOs4o0zCDfW.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

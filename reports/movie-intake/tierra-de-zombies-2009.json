@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tierra-de-zombies-2009",
+	"title": "Tierra de zombies",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/19908/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/bienvenidos-a-zombieland",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ruben Fleischer",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/91268",
+					"fact": "Ruben Fleischer figura en Zombieland (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0281508/",
+					"fact": "El perfil de Ruben Fleischer en TMDB (91268) enlaza el identificador IMDb nm0281508."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3JLxOPFTLigSy8FjFjDyMwD9GIp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jesse Eisenberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/44735",
+					"fact": "Jesse Eisenberg figura en Zombieland (2009) como Columbus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0251986/",
+					"fact": "El perfil de Jesse Eisenberg en TMDB (44735) enlaza el identificador IMDb nm0251986."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/60th%20Karlovy%20Vary%20International%20Film%20Festival%2C%20Jesse%20Eisenberg%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Woody Harrelson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57755",
+					"fact": "Woody Harrelson figura en Zombieland (2009) como Tallahassee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000437/",
+					"fact": "El perfil de Woody Harrelson en TMDB (57755) enlaza el identificador IMDb nm0000437."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Woody%20Harrelson%20191020-N-NU281-1028%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Stone",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54693",
+					"fact": "Emma Stone figura en Zombieland (2009) como Wichita."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1297015/",
+					"fact": "El perfil de Emma Stone en TMDB (54693) enlaza el identificador IMDb nm1297015."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Stone%20at%20the%202025%20Cannes%20Film%20Festival%2004.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Abigail Breslin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17140",
+					"fact": "Abigail Breslin figura en Zombieland (2009) como Little Rock."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1113550/",
+					"fact": "El perfil de Abigail Breslin en TMDB (17140) enlaza el identificador IMDb nm1113550."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abigail%20Breslin%20by%20Gage%20Skidmore.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amber Heard",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/55085",
+					"fact": "Amber Heard figura en Zombieland (2009) como 406."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1720028/",
+					"fact": "El perfil de Amber Heard en TMDB (55085) enlaza el identificador IMDb nm1720028."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Amber_Heard_(43723454772).jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Murray",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/19908/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1532",
+					"fact": "Bill Murray figura en Zombieland (2009) como Bill Murray."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000195/",
+					"fact": "El perfil de Bill Murray en TMDB (1532) enlaza el identificador IMDb nm0000195."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Murray-8882.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

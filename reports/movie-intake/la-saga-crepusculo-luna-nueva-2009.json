@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-saga-crepusculo-luna-nueva-2009",
+	"title": "La saga Crepúsculo: Luna nueva",
+	"year": 2009,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/18239/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-saga-crepusculo-luna-nueva",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Chris Weitz",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3288",
+					"fact": "Chris Weitz figura en The Twilight Saga: New Moon (2009) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0919363/",
+					"fact": "El perfil de Chris Weitz en TMDB (3288) enlaza el identificador IMDb nm0919363."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/u0zSPgtetcsRpqwUqNtVkBYPAnU.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Stewart",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37917",
+					"fact": "Kristen Stewart figura en The Twilight Saga: New Moon (2009) como Bella Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0829576/",
+					"fact": "El perfil de Kristen Stewart en TMDB (37917) enlaza el identificador IMDb nm0829576."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ryhCjTGqS6G6OprbR0qUEH355lA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Pattinson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11288",
+					"fact": "Robert Pattinson figura en The Twilight Saga: New Moon (2009) como Edward Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1500155/",
+					"fact": "El perfil de Robert Pattinson en TMDB (11288) enlaza el identificador IMDb nm1500155."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Pattinson%20Venice%20Film%20Festival%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Taylor Lautner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84214",
+					"fact": "Taylor Lautner figura en The Twilight Saga: New Moon (2009) como Jacob Black."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1210124/",
+					"fact": "El perfil de Taylor Lautner en TMDB (84214) enlaza el identificador IMDb nm1210124."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Lautner%20Comic-Con%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dakota Fanning",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/501",
+					"fact": "Dakota Fanning figura en The Twilight Saga: New Moon (2009) como Jane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0266824/",
+					"fact": "El perfil de Dakota Fanning en TMDB (501) enlaza el identificador IMDb nm0266824."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dakota%20Fanning%20SAG%20AWARDS%202020%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Sheen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3968",
+					"fact": "Michael Sheen figura en The Twilight Saga: New Moon (2009) como Aro."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0790688/",
+					"fact": "El perfil de Michael Sheen en TMDB (3968) enlaza el identificador IMDb nm0790688."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/nGxIcIcfJjdPN3k8zFabtA1gRqL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ashley Greene",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/18239/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/45827",
+					"fact": "Ashley Greene figura en The Twilight Saga: New Moon (2009) como Alice Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2230865/",
+					"fact": "El perfil de Ashley Greene en TMDB (45827) enlaza el identificador IMDb nm2230865."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7crsfr0klw5iaYvZ3n9ps6RCIhp.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

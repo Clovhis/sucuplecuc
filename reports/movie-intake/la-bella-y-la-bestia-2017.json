@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-bella-y-la-bestia-2017",
+	"title": "La bella y la bestia",
+	"year": 2017,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/321612/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-bella-y-la-bestia",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Bill Condon",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15557",
+					"fact": "Bill Condon figura en Beauty and the Beast (2017) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0174374/",
+					"fact": "El perfil de Bill Condon en TMDB (15557) enlaza el identificador IMDb nm0174374."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dk7EK0mbUxgoDr7ki9kgYHu4cZs.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emma Watson",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10990",
+					"fact": "Emma Watson figura en Beauty and the Beast (2017) como Belle."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0914612/",
+					"fact": "El perfil de Emma Watson en TMDB (10990) enlaza el identificador IMDb nm0914612."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Watson%202013.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dan Stevens",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/221018",
+					"fact": "Dan Stevens figura en Beauty and the Beast (2017) como Beast."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1405398/",
+					"fact": "El perfil de Dan Stevens en TMDB (221018) enlaza el identificador IMDb nm1405398."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Stevens%20(46801499514).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Luke Evans",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/114019",
+					"fact": "Luke Evans figura en Beauty and the Beast (2017) como Gaston."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1812656/",
+					"fact": "El perfil de Luke Evans en TMDB (114019) enlaza el identificador IMDb nm1812656."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luke%20Evans%20in%202018%20(cropped%204).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Josh Gad",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54415",
+					"fact": "Josh Gad figura en Beauty and the Beast (2017) como LeFou."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1265802/",
+					"fact": "El perfil de Josh Gad en TMDB (54415) enlaza el identificador IMDb nm1265802."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Kline",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8945",
+					"fact": "Kevin Kline figura en Beauty and the Beast (2017) como Maurice."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000177/",
+					"fact": "El perfil de Kevin Kline en TMDB (8945) enlaza el identificador IMDb nm0000177."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Kline%2C%20No%20Strings%20Attached%20Premiere.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hattie Morahan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/321612/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56103",
+					"fact": "Hattie Morahan figura en Beauty and the Beast (2017) como Agathe / Enchantress."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0602455/",
+					"fact": "El perfil de Hattie Morahan en TMDB (56103) enlaza el identificador IMDb nm0602455."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hrgiUfA0a0Lms2ZJhNIv2Xy7urP.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

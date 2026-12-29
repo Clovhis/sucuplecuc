@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "duro-de-matar-4-0-2007",
+	"title": "Duro de matar 4.0",
+	"year": 2007,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1571/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-jungla-4-0",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Len Wiseman",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3950",
+					"fact": "Len Wiseman figura en Live Free or Die Hard (2007) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0936482/",
+					"fact": "El perfil de Len Wiseman en TMDB (3950) enlaza el identificador IMDb nm0936482."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/aXsTPBb6dQ2T3PxLqy2ijf2nxrG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bruce Willis",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62",
+					"fact": "Bruce Willis figura en Live Free or Die Hard (2007) como John McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000246/",
+					"fact": "El perfil de Bruce Willis en TMDB (62) enlaza el identificador IMDb nm0000246."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Willis%20by%20Gage%20Skidmore%203.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Timothy Olyphant",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18082",
+					"fact": "Timothy Olyphant figura en Live Free or Die Hard (2007) como Thomas Gabriel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0648249/",
+					"fact": "El perfil de Timothy Olyphant en TMDB (18082) enlaza el identificador IMDb nm0648249."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Justin Long",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15033",
+					"fact": "Justin Long figura en Live Free or Die Hard (2007) como Matt Farrell."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0519043/",
+					"fact": "El perfil de Justin Long en TMDB (15033) enlaza el identificador IMDb nm0519043."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7TGXeHw4o86IBm6xknQotpludXK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cliff Curtis",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7248",
+					"fact": "Cliff Curtis figura en Live Free or Die Hard (2007) como Deputy Director Miguel Bowman."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0193295/",
+					"fact": "El perfil de Cliff Curtis en TMDB (7248) enlaza el identificador IMDb nm0193295."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cliff%20Curtis%20March%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mary Elizabeth Winstead",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17628",
+					"fact": "Mary Elizabeth Winstead figura en Live Free or Die Hard (2007) como Lucy McClane."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0935541/",
+					"fact": "El perfil de Mary Elizabeth Winstead en TMDB (17628) enlaza el identificador IMDb nm0935541."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Elizabeth%20Winstead%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonathan Sadowski",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1571/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21047",
+					"fact": "Jonathan Sadowski figura en Live Free or Die Hard (2007) como Trey."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1838070/",
+					"fact": "El perfil de Jonathan Sadowski en TMDB (21047) enlaza el identificador IMDb nm1838070."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xjH9R0xBes13OZ7H3rjrghCwQDj.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

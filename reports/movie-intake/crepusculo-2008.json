@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "crepusculo-2008",
+	"title": "Crepúsculo",
+	"year": 2008,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/8966/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/crepusculo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Catherine Hardwicke",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19850",
+					"fact": "Catherine Hardwicke figura en Twilight (2008) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0362566/",
+					"fact": "El perfil de Catherine Hardwicke en TMDB (19850) enlaza el identificador IMDb nm0362566."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AcuShXY2w2soOxgpMjRjir40rq6.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Stewart",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37917",
+					"fact": "Kristen Stewart figura en Twilight (2008) como Bella Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0829576/",
+					"fact": "El perfil de Kristen Stewart en TMDB (37917) enlaza el identificador IMDb nm0829576."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ryhCjTGqS6G6OprbR0qUEH355lA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert Pattinson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11288",
+					"fact": "Robert Pattinson figura en Twilight (2008) como Edward Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1500155/",
+					"fact": "El perfil de Robert Pattinson en TMDB (11288) enlaza el identificador IMDb nm1500155."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Pattinson%20Venice%20Film%20Festival%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Billy Burke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21029",
+					"fact": "Billy Burke figura en Twilight (2008) como Charlie Swan."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0121605/",
+					"fact": "El perfil de Billy Burke en TMDB (21029) enlaza el identificador IMDb nm0121605."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/AoyN5a1TNRa4OCeylcXusQM1bD4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Facinelli",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56857",
+					"fact": "Peter Facinelli figura en Twilight (2008) como Dr. Carlisle Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004906/",
+					"fact": "El perfil de Peter Facinelli en TMDB (56857) enlaza el identificador IMDb nm0004906."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/mmha3A5INmromiCsN8FBSLScVpZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ashley Greene",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/45827",
+					"fact": "Ashley Greene figura en Twilight (2008) como Alice Cullen."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2230865/",
+					"fact": "El perfil de Ashley Greene en TMDB (45827) enlaza el identificador IMDb nm2230865."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7crsfr0klw5iaYvZ3n9ps6RCIhp.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jackson Rathbone",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84215",
+					"fact": "Jackson Rathbone figura en Twilight (2008) como Jasper."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1717152/",
+					"fact": "El perfil de Jackson Rathbone en TMDB (84215) enlaza el identificador IMDb nm1717152."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/bTf1lKi9JpIryUgd2L5PWZaF8kZ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Taylor Lautner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8966/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/84214",
+					"fact": "Taylor Lautner figura en Twilight (2008) como Jacob Black."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1210124/",
+					"fact": "El perfil de Taylor Lautner en TMDB (84214) enlaza el identificador IMDb nm1210124."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor%20Lautner%20Comic-Con%202012.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

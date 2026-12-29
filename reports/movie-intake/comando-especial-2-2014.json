@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "comando-especial-2-2014",
+	"title": "Comando especial 2",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/187017/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/infiltrados-en-la-universidad",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Phil Lord",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/107446",
+					"fact": "Phil Lord figura en 22 Jump Street (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0520488/",
+					"fact": "El perfil de Phil Lord en TMDB (107446) enlaza el identificador IMDb nm0520488."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2MagibFHZxky3FmMubyABUnf4lw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christopher Miller",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/155267",
+					"fact": "Christopher Miller figura en 22 Jump Street (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0588087/",
+					"fact": "El perfil de Christopher Miller en TMDB (155267) enlaza el identificador IMDb nm0588087."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonah Hill",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21007",
+					"fact": "Jonah Hill figura en 22 Jump Street (2014) como Schmidt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1706767/",
+					"fact": "El perfil de Jonah Hill en TMDB (21007) enlaza el identificador IMDb nm1706767."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonah%20Hill-4939%20(cropped)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Channing Tatum",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/38673",
+					"fact": "Channing Tatum figura en 22 Jump Street (2014) como Jenko."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1475594/",
+					"fact": "El perfil de Channing Tatum en TMDB (38673) enlaza el identificador IMDb nm1475594."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Channing%20Tatum%20(35732523270)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Peter Stormare",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/53",
+					"fact": "Peter Stormare figura en 22 Jump Street (2014) como The Ghost."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001780/",
+					"fact": "El perfil de Peter Stormare en TMDB (53) enlaza el identificador IMDb nm0001780."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Stormare%202015-09-23%20001.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Wyatt Russell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/986808",
+					"fact": "Wyatt Russell figura en 22 Jump Street (2014) como Zook."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0751518/",
+					"fact": "El perfil de Wyatt Russell en TMDB (986808) enlaza el identificador IMDb nm0751518."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/tOodupCDElZitKwOy7NkmQaltDc.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Amber Stevens West",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1187106",
+					"fact": "Amber Stevens West figura en 22 Jump Street (2014) como Maya."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0828226/",
+					"fact": "El perfil de Amber Stevens West en TMDB (1187106) enlaza el identificador IMDb nm0828226."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vbL9olD9MxPeeASwniPf3qa5H7G.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jillian Bell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1226302",
+					"fact": "Jillian Bell figura en 22 Jump Street (2014) como Mercedes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3255459/",
+					"fact": "El perfil de Jillian Bell en TMDB (1226302) enlaza el identificador IMDb nm3255459."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/v3oJlWGjdV3aHNXtGjWea3X1Tov.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ice Cube",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/187017/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9778",
+					"fact": "Ice Cube figura en 22 Jump Street (2014) como Captain Dickson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001084/",
+					"fact": "El perfil de Ice Cube en TMDB (9778) enlaza el identificador IMDb nm0001084."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice-Cube%202014-01-09-Chicago-photoby-Adam-Bielawski.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

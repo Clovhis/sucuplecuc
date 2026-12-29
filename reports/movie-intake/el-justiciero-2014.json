@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-justiciero-2014",
+	"title": "El justiciero",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/156022/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/the-equalizer-el-protector",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Antoine Fuqua",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20907",
+					"fact": "Antoine Fuqua figura en The Equalizer (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0298807/",
+					"fact": "El perfil de Antoine Fuqua en TMDB (20907) enlaza el identificador IMDb nm0298807."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Fuqua%20(29682821190).jpg?width=480",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Denzel Washington",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5292",
+					"fact": "Denzel Washington figura en The Equalizer (2014) como Robert McCall."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000243/",
+					"fact": "El perfil de Denzel Washington en TMDB (5292) enlaza el identificador IMDb nm0000243."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel%20Washington%20at%20the%202025%20Cannes%20Film%20Festival.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Marton Csokas",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20982",
+					"fact": "Marton Csokas figura en The Equalizer (2014) como Teddy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0190744/",
+					"fact": "El perfil de Marton Csokas en TMDB (20982) enlaza el identificador IMDb nm0190744."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marton%20Csokas%20by%20andrew%20maccoll.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chloë Grace Moretz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56734",
+					"fact": "Chloë Grace Moretz figura en The Equalizer (2014) como Teri."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1631269/",
+					"fact": "El perfil de Chloë Grace Moretz en TMDB (56734) enlaza el identificador IMDb nm1631269."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chlo%C3%AB%20Grace%20Moretz%20The%20Peripheral%20NYCC%202022%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Harbour",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/35029",
+					"fact": "David Harbour figura en The Equalizer (2014) como Masters."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1092086/",
+					"fact": "El perfil de David Harbour en TMDB (35029) enlaza el identificador IMDb nm1092086."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Haley Bennett",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/58754",
+					"fact": "Haley Bennett figura en The Equalizer (2014) como Mandy."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2247245/",
+					"fact": "El perfil de Haley Bennett en TMDB (58754) enlaza el identificador IMDb nm2247245."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gNJN5I254ilKEH4cKT90ydjYeyJ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Pullman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/156022/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8984",
+					"fact": "Bill Pullman figura en The Equalizer (2014) como Brian Plummer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000597/",
+					"fact": "El perfil de Bill Pullman en TMDB (8984) enlaza el identificador IMDb nm0000597."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/AlLhgmcX5zh3frPT82OSPY9gqXO.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

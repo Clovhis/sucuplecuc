@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "300-el-nacimiento-de-un-imperio-2014",
+	"title": "300: El nacimiento de un imperio",
+	"year": 2014,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/53182/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/300-el-origen-de-un-imperio",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Noam Murro",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/78914",
+					"fact": "Noam Murro figura en 300: Rise of an Empire (2014) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1729171/",
+					"fact": "El perfil de Noam Murro en TMDB (78914) enlaza el identificador IMDb nm1729171."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6j021ZfF0abpaJbKWExpbWNacrk.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sullivan Stapleton",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/38664",
+					"fact": "Sullivan Stapleton figura en 300: Rise of an Empire (2014) como Themistocles."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0822982/",
+					"fact": "El perfil de Sullivan Stapleton en TMDB (38664) enlaza el identificador IMDb nm0822982."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/vWadhfczxktoYQBC6TaAk6bE6Ci.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Eva Green",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10912",
+					"fact": "Eva Green figura en 300: Rise of an Empire (2014) como Artemisia."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1200692/",
+					"fact": "El perfil de Eva Green en TMDB (10912) enlaza el identificador IMDb nm1200692."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eva%20Green%20(Headshot).jpg?width=800",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lena Headey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17286",
+					"fact": "Lena Headey figura en 300: Rise of an Empire (2014) como Queen Gorgo."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0372176/",
+					"fact": "El perfil de Lena Headey en TMDB (17286) enlaza el identificador IMDb nm0372176."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Headey%2C%20Lena%20(2007)%20(headshot).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Callan Mulvey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/208296",
+					"fact": "Callan Mulvey figura en 300: Rise of an Empire (2014) como Scylias."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0612534/",
+					"fact": "El perfil de Callan Mulvey en TMDB (208296) enlaza el identificador IMDb nm0612534."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/wJ8P1yNVmkx1PS1mc6Pi48tphfG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Wenham",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1371",
+					"fact": "David Wenham figura en 300: Rise of an Empire (2014) como Dillios."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0920992/",
+					"fact": "El perfil de David Wenham en TMDB (1371) enlaza el identificador IMDb nm0920992."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Wenham%20April%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rodrigo Santoro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/53182/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17289",
+					"fact": "Rodrigo Santoro figura en 300: Rise of an Empire (2014) como Xerxes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0763928/",
+					"fact": "El perfil de Rodrigo Santoro en TMDB (17289) enlaza el identificador IMDb nm0763928."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/d3MaF9SPHDn2PMYHuqdnO0Csik6.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

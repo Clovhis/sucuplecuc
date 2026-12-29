@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "un-lugar-en-silencio-2018",
+	"title": "Un lugar en silencio",
+	"year": 2018,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/447332/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/un-lugar-tranquilo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "John Krasinski",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17697",
+					"fact": "John Krasinski figura en A Quiet Place (2018) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1024677/",
+					"fact": "El perfil de John Krasinski en TMDB (17697) enlaza el identificador IMDb nm1024677."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Krasinski%20and%20Josh%20Wood%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emily Blunt",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5081",
+					"fact": "Emily Blunt figura en A Quiet Place (2018) como Evelyn Abbott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1289434/",
+					"fact": "El perfil de Emily Blunt en TMDB (5081) enlaza el identificador IMDb nm1289434."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily%20Blunt%20at%20WWD%20Style%20Awards%202026-02.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Krasinski",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17697",
+					"fact": "John Krasinski figura en A Quiet Place (2018) como Lee Abbott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1024677/",
+					"fact": "El perfil de John Krasinski en TMDB (17697) enlaza el identificador IMDb nm1024677."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Krasinski%20and%20Josh%20Wood%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Millicent Simmonds",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1815539",
+					"fact": "Millicent Simmonds figura en A Quiet Place (2018) como Regan Abbott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm8075925/",
+					"fact": "El perfil de Millicent Simmonds en TMDB (1815539) enlaza el identificador IMDb nm8075925."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/clNmG7JlsI5qZTVjYoXiGZ3Pvbq.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Noah Jupe",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1590759",
+					"fact": "Noah Jupe figura en A Quiet Place (2018) como Marcus Abbott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm7415871/",
+					"fact": "El perfil de Noah Jupe en TMDB (1590759) enlaza el identificador IMDb nm7415871."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TIFF%202019%20Noah%20Jupe%20(48712204537)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cade Woodward",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1924769",
+					"fact": "Cade Woodward figura en A Quiet Place (2018) como Beau Abbott."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm9330804/",
+					"fact": "El perfil de Cade Woodward en TMDB (1924769) enlaza el identificador IMDb nm9330804."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/6tXfrNe9ilHeAby6Eg5tNvq5MGY.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leon Russom",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/447332/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/169920",
+					"fact": "Leon Russom figura en A Quiet Place (2018) como Man in the Woods."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0751762/",
+					"fact": "El perfil de Leon Russom en TMDB (169920) enlaza el identificador IMDb nm0751762."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/lLBJc5ThJEMafNUlsQyYQ7x1efg.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

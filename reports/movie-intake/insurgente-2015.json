@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "insurgente-2015",
+	"title": "Insurgente",
+	"year": 2015,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/262500/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/la-serie-divergente-insurgente",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Robert Schwentke",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57270",
+					"fact": "Robert Schwentke figura en Insurgent (2015) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0777881/",
+					"fact": "El perfil de Robert Schwentke en TMDB (57270) enlaza el identificador IMDb nm0777881."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Schwentke%20(2018).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Shailene Woodley",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/94185",
+					"fact": "Shailene Woodley figura en Insurgent (2015) como Beatrice 'Tris' Prior."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0940362/",
+					"fact": "El perfil de Shailene Woodley en TMDB (94185) enlaza el identificador IMDb nm0940362."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shailene%20Woodley%202018%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Theo James",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/587020",
+					"fact": "Theo James figura en Insurgent (2015) como Tobias 'Four' Eaton."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm3772243/",
+					"fact": "El perfil de Theo James en TMDB (587020) enlaza el identificador IMDb nm3772243."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Miles Teller",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/996701",
+					"fact": "Miles Teller figura en Insurgent (2015) como Peter Hayes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1886602/",
+					"fact": "El perfil de Miles Teller en TMDB (996701) enlaza el identificador IMDb nm1886602."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles%20Teller%20March%2018%2C%202014%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kate Winslet",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/204",
+					"fact": "Kate Winslet figura en Insurgent (2015) como Jeanine Matthews."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000701/",
+					"fact": "El perfil de Kate Winslet en TMDB (204) enlaza el identificador IMDb nm0000701."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KateWinslet%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ansel Elgort",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1159982",
+					"fact": "Ansel Elgort figura en Insurgent (2015) como Caleb Prior."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5052065/",
+					"fact": "El perfil de Ansel Elgort en TMDB (1159982) enlaza el identificador IMDb nm5052065."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/pbU6qz8eudly20UE6u9T7jUXTgT.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zoë Kravitz",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/262500/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/37153",
+					"fact": "Zoë Kravitz figura en Insurgent (2015) como Christina."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2368789/",
+					"fact": "El perfil de Zoë Kravitz en TMDB (37153) enlaza el identificador IMDb nm2368789."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoe%20Kravitz%202020%20dvna%20studio.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

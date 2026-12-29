@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "madagascar-3-los-fugitivos-2012",
+	"title": "Madagascar 3: Los fugitivos",
+	"year": 2012,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/80321/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/madagascar-3-de-marcha-por-europa",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Eric Darnell",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18863",
+					"fact": "Eric Darnell figura en Madagascar 3: Europe's Most Wanted (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0201509/",
+					"fact": "El perfil de Eric Darnell en TMDB (18863) enlaza el identificador IMDb nm0201509."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric%20Darnell.png?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom McGrath",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18864",
+					"fact": "Tom McGrath figura en Madagascar 3: Europe's Most Wanted (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0569891/",
+					"fact": "El perfil de Tom McGrath en TMDB (18864) enlaza el identificador IMDb nm0569891."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/83lSBvaRShYObPvhE89UDUkUfWo.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Conrad Vernon",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12080",
+					"fact": "Conrad Vernon figura en Madagascar 3: Europe's Most Wanted (2012) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0970447/",
+					"fact": "El perfil de Conrad Vernon en TMDB (12080) enlaza el identificador IMDb nm0970447."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/2fhutx4eTBE6UR3eIRfYozKsUjk.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Stiller",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7399",
+					"fact": "Ben Stiller figura en Madagascar 3: Europe's Most Wanted (2012) como Alex (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001774/",
+					"fact": "El perfil de Ben Stiller en TMDB (7399) enlaza el identificador IMDb nm0001774."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Rock",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2632",
+					"fact": "Chris Rock figura en Madagascar 3: Europe's Most Wanted (2012) como Marty (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001674/",
+					"fact": "El perfil de Chris Rock en TMDB (2632) enlaza el identificador IMDb nm0001674."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Rock%20WE%202012%20Shankbone.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Schwimmer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/14409",
+					"fact": "David Schwimmer figura en Madagascar 3: Europe's Most Wanted (2012) como Melman (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001710/",
+					"fact": "El perfil de David Schwimmer en TMDB (14409) enlaza el identificador IMDb nm0001710."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Schwimmer%202011.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jada Pinkett Smith",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9575",
+					"fact": "Jada Pinkett Smith figura en Madagascar 3: Europe's Most Wanted (2012) como Gloria (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000586/",
+					"fact": "El perfil de Jada Pinkett Smith en TMDB (9575) enlaza el identificador IMDb nm0000586."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3RyvVVSlgRbZANDFkYiAsRMaHW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sacha Baron Cohen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6730",
+					"fact": "Sacha Baron Cohen figura en Madagascar 3: Europe's Most Wanted (2012) como Julien (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0056187/",
+					"fact": "El perfil de Sacha Baron Cohen en TMDB (6730) enlaza el identificador IMDb nm0056187."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacha%20Baron%20Cohen%20(2024)%2001.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Cedric the Entertainer",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/80321/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5726",
+					"fact": "Cedric the Entertainer figura en Madagascar 3: Europe's Most Wanted (2012) como Maurice (voice)."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0147825/",
+					"fact": "El perfil de Cedric the Entertainer en TMDB (5726) enlaza el identificador IMDb nm0147825."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedric%20the%20Entertainer%202010.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

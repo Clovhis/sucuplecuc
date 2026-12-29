@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-justiciero-2-2018",
+	"title": "El justiciero 2",
+	"year": 2018,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/345887/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/the-equalizer-2-el-protector-2",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Antoine Fuqua",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20907",
+					"fact": "Antoine Fuqua figura en The Equalizer 2 (2018) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0298807/",
+					"fact": "El perfil de Antoine Fuqua en TMDB (20907) enlaza el identificador IMDb nm0298807."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Fuqua%20(29682821190).jpg?width=480",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Denzel Washington",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/5292",
+					"fact": "Denzel Washington figura en The Equalizer 2 (2018) como Robert McCall."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000243/",
+					"fact": "El perfil de Denzel Washington en TMDB (5292) enlaza el identificador IMDb nm0000243."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel%20Washington%20at%20the%202025%20Cannes%20Film%20Festival.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Pedro Pascal",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1253360",
+					"fact": "Pedro Pascal figura en The Equalizer 2 (2018) como Dave York."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0050959/",
+					"fact": "El perfil de Pedro Pascal en TMDB (1253360) enlaza el identificador IMDb nm0050959."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ashton Sanders",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1152019",
+					"fact": "Ashton Sanders figura en The Equalizer 2 (2018) como Miles Whittaker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm5480894/",
+					"fact": "El perfil de Ashton Sanders en TMDB (1152019) enlaza el identificador IMDb nm5480894."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashton%20Sanders.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Orson Bean",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/863",
+					"fact": "Orson Bean figura en The Equalizer 2 (2018) como Sam Rubinstein."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0004730/",
+					"fact": "El perfil de Orson Bean en TMDB (863) enlaza el identificador IMDb nm0004730."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/2iz769YdycczgnGPZyXNsaN3TGR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Pullman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8984",
+					"fact": "Bill Pullman figura en The Equalizer 2 (2018) como Brian Plummer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000597/",
+					"fact": "El perfil de Bill Pullman en TMDB (8984) enlaza el identificador IMDb nm0000597."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/AlLhgmcX5zh3frPT82OSPY9gqXO.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Melissa Leo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/345887/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6832",
+					"fact": "Melissa Leo figura en The Equalizer 2 (2018) como Susan Plummer."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0502425/",
+					"fact": "El perfil de Melissa Leo en TMDB (6832) enlaza el identificador IMDb nm0502425."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/ueAIX0MH68xCei3N8vFLS0EUEjY.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

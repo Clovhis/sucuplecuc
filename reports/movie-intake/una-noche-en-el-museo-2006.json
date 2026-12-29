@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-noche-en-el-museo-2006",
+	"title": "Una noche en el museo",
+	"year": 2006,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1593/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/noche-en-el-museo",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Shawn Levy",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17825",
+					"fact": "Shawn Levy figura en Night at the Museum (2006) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0506613/",
+					"fact": "El perfil de Shawn Levy en TMDB (17825) enlaza el identificador IMDb nm0506613."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/uZ40wDFzxPmzROJl9KxPgEGv9ME.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Stiller",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7399",
+					"fact": "Ben Stiller figura en Night at the Museum (2006) como Larry Daley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001774/",
+					"fact": "El perfil de Ben Stiller en TMDB (7399) enlaza el identificador IMDb nm0001774."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carla Gugino",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17832",
+					"fact": "Carla Gugino figura en Night at the Museum (2006) como Rebecca."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001303/",
+					"fact": "El perfil de Carla Gugino en TMDB (17832) enlaza el identificador IMDb nm0001303."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carla%20Gugino%20(54515825760).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dick Van Dyke",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/61303",
+					"fact": "Dick Van Dyke figura en Night at the Museum (2006) como Cecil."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001813/",
+					"fact": "El perfil de Dick Van Dyke en TMDB (61303) enlaza el identificador IMDb nm0001813."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dick%20Van%20Dyke%20May%202024.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mickey Rooney",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1937",
+					"fact": "Mickey Rooney figura en Night at the Museum (2006) como Gus."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001682/",
+					"fact": "El perfil de Mickey Rooney en TMDB (1937) enlaza el identificador IMDb nm0001682."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/eYuayEC3xhXQf3Z1Cy6AVMEcgZb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bill Cobbs",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8854",
+					"fact": "Bill Cobbs figura en Night at the Museum (2006) como Reginald."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0167850/",
+					"fact": "El perfil de Bill Cobbs en TMDB (8854) enlaza el identificador IMDb nm0167850."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/xRBrI4rPkZuMBMDh8GPke20ZgUv.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jake Cherry",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17834",
+					"fact": "Jake Cherry figura en Night at the Museum (2006) como Nick Daley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm1544084/",
+					"fact": "El perfil de Jake Cherry en TMDB (17834) enlaza el identificador IMDb nm1544084."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/gzThT5IjkJItNV27kRCQItzXJgX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ricky Gervais",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17835",
+					"fact": "Ricky Gervais figura en Night at the Museum (2006) como Dr. McPhee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0315041/",
+					"fact": "El perfil de Ricky Gervais en TMDB (17835) enlaza el identificador IMDb nm0315041."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/z293wonhuF0aYQtg1ROOSl1LObf.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robin Williams",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1593/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2157",
+					"fact": "Robin Williams figura en Night at the Museum (2006) como Theodore Roosevelt."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000245/",
+					"fact": "El perfil de Robin Williams en TMDB (2157) enlaza el identificador IMDb nm0000245."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Williams%202011a%20(2).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

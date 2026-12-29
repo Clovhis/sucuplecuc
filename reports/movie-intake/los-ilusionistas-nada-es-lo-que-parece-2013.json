@@ -1,0 +1,214 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "los-ilusionistas-nada-es-lo-que-parece-2013",
+	"title": "Los ilusionistas: Nada es lo que parece",
+	"year": 2013,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/75656/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/ahora-me-ves",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Louis Leterrier",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18865",
+					"fact": "Louis Leterrier figura en Now You See Me (2013) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0504642/",
+					"fact": "El perfil de Louis Leterrier en TMDB (18865) enlaza el identificador IMDb nm0504642."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/bpqqRRyCLeoAup2OAv1Dtm5C8Tn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jesse Eisenberg",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/44735",
+					"fact": "Jesse Eisenberg figura en Now You See Me (2013) como J. Daniel Atlas."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0251986/",
+					"fact": "El perfil de Jesse Eisenberg en TMDB (44735) enlaza el identificador IMDb nm0251986."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/60th%20Karlovy%20Vary%20International%20Film%20Festival%2C%20Jesse%20Eisenberg%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Woody Harrelson",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/57755",
+					"fact": "Woody Harrelson figura en Now You See Me (2013) como Merritt McKinney."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000437/",
+					"fact": "El perfil de Woody Harrelson en TMDB (57755) enlaza el identificador IMDb nm0000437."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Woody%20Harrelson%20191020-N-NU281-1028%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Isla Fisher",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/52848",
+					"fact": "Isla Fisher figura en Now You See Me (2013) como Henley Reeves."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0279545/",
+					"fact": "El perfil de Isla Fisher en TMDB (52848) enlaza el identificador IMDb nm0279545."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isla%20Fisher.jpg?width=960",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dave Franco",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/54697",
+					"fact": "Dave Franco figura en Now You See Me (2013) como Jack Wilder."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm2002649/",
+					"fact": "El perfil de Dave Franco en TMDB (54697) enlaza el identificador IMDb nm2002649."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Franco%202016%20Comic%20Con.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark Ruffalo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/103",
+					"fact": "Mark Ruffalo figura en Now You See Me (2013) como Dylan Rhodes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0749263/",
+					"fact": "El perfil de Mark Ruffalo en TMDB (103) enlaza el identificador IMDb nm0749263."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Ruffalo%20(36201774756)%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mélanie Laurent",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19119",
+					"fact": "Mélanie Laurent figura en Now You See Me (2013) como Alma Dray."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0491259/",
+					"fact": "El perfil de Mélanie Laurent en TMDB (19119) enlaza el identificador IMDb nm0491259."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/i99ogEo4gQyanCmHWYYoS6hsUqL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Morgan Freeman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/192",
+					"fact": "Morgan Freeman figura en Now You See Me (2013) como Thaddeus Bradley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000151/",
+					"fact": "El perfil de Morgan Freeman en TMDB (192) enlaza el identificador IMDb nm0000151."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Academy_Award-winning_actor_Morgan_Freeman_narrates_for_the_opening_ceremony_(26904746425)_(cropped)_3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Caine",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/75656/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3895",
+					"fact": "Michael Caine figura en Now You See Me (2013) como Arthur Tressler."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000323/",
+					"fact": "El perfil de Michael Caine en TMDB (3895) enlaza el identificador IMDb nm0000323."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Caine%20-%20Viennale%202012%20a%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

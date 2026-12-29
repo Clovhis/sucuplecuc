@@ -1,0 +1,193 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-familia-de-mi-novia-2000",
+	"title": "La familia de mi novia",
+	"year": 2000,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1597/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 8
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/los-padres-de-ella",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jay Roach",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6737",
+					"fact": "Jay Roach figura en Meet the Parents (2000) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005366/",
+					"fact": "El perfil de Jay Roach en TMDB (6737) enlaza el identificador IMDb nm0005366."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/48uTxNDRlnP56quVewyByotKAen.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Stiller",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7399",
+					"fact": "Ben Stiller figura en Meet the Parents (2000) como Greg Focker."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001774/",
+					"fact": "El perfil de Ben Stiller en TMDB (7399) enlaza el identificador IMDb nm0001774."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Stiller%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert De Niro",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/380",
+					"fact": "Robert De Niro figura en Meet the Parents (2000) como Jack Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000134/",
+					"fact": "El perfil de Robert De Niro en TMDB (380) enlaza el identificador IMDb nm0000134."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20De%20Niro%20Cannes%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Teri Polo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10399",
+					"fact": "Teri Polo figura en Meet the Parents (2000) como Pam Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001632/",
+					"fact": "El perfil de Teri Polo en TMDB (10399) enlaza el identificador IMDb nm0001632."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/5xVk9bfMOeJxKmAGJddOhcNp2rX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Blythe Danner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10401",
+					"fact": "Blythe Danner figura en Meet the Parents (2000) como Dina Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001100/",
+					"fact": "El perfil de Blythe Danner en TMDB (10401) enlaza el identificador IMDb nm0001100."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blythe%20Danner%20-%201980.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jon Abrahams",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17866",
+					"fact": "Jon Abrahams figura en Meet the Parents (2000) como Denny Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0009016/",
+					"fact": "El perfil de Jon Abrahams en TMDB (17866) enlaza el identificador IMDb nm0009016."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/1gQkeDCmoJ3gjq7VbwvlYKKTKTz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nicole DeHuff",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17865",
+					"fact": "Nicole DeHuff figura en Meet the Parents (2000) como Debbie Byrnes."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0215015/",
+					"fact": "El perfil de Nicole DeHuff en TMDB (17865) enlaza el identificador IMDb nm0215015."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/hEVXu5QZmzoBSArTqeqBdQU8ovu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Owen Wilson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1597/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/887",
+					"fact": "Owen Wilson figura en Meet the Parents (2000) como Kevin Rawley."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0005562/",
+					"fact": "El perfil de Owen Wilson en TMDB (887) enlaza el identificador IMDb nm0005562."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Owen%20Wilson%20Cannes%202011%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "una-pareja-explosiva-1998",
+	"title": "Una pareja explosiva",
+	"year": 1998,
+	"createdOn": "2026-12-29",
+	"reviewedOn": "2026-12-29",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/2109/cast",
+			"kind": "TMDB, dirección y elenco completo",
+			"fullCredits": true,
+			"checkedOn": "2026-12-29",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/hora-punta",
+			"kind": "JustWatch Argentina, contraste de reparto por ID de película",
+			"checkedOn": "2026-12-29"
+		}
+	],
+	"credits": [
+		{
+			"name": "Brett Ratner",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11091",
+					"fact": "Brett Ratner figura en Rush Hour (1998) como director."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0711840/",
+					"fact": "El perfil de Brett Ratner en TMDB (11091) enlaza el identificador IMDb nm0711840."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/y40YzrI2ooWiWxfisx6zCZGueEu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jackie Chan",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/18897",
+					"fact": "Jackie Chan figura en Rush Hour (1998) como Lee."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000329/",
+					"fact": "El perfil de Jackie Chan en TMDB (18897) enlaza el identificador IMDb nm0000329."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie%20Chan%20-%202025%20Locarno%20Film%20Festival.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Tucker",
+			"role": "performer",
+			"prominence": "co-lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/66",
+					"fact": "Chris Tucker figura en Rush Hour (1998) como Carter."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0000676/",
+					"fact": "El perfil de Chris Tucker en TMDB (66) enlaza el identificador IMDb nm0000676."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rE5OaSWp45pNpMm2TYbAwLgYoCn.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tom Wilkinson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/207",
+					"fact": "Tom Wilkinson figura en Rush Hour (1998) como Griffin."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0929489/",
+					"fact": "El perfil de Tom Wilkinson en TMDB (207) enlaza el identificador IMDb nm0929489."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Wilkinson.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Philip Baker Hall",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4492",
+					"fact": "Philip Baker Hall figura en Rush Hour (1998) como Captain Diel."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001311/",
+					"fact": "El perfil de Philip Baker Hall en TMDB (4492) enlaza el identificador IMDb nm0001311."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip%20Baker%20Hall%20at%20the%202009%20Tribeca%20Film%20Festival.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Elizabeth Peña",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/7430",
+					"fact": "Elizabeth Peña figura en Rush Hour (1998) como Johnson."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001615/",
+					"fact": "El perfil de Elizabeth Peña en TMDB (7430) enlaza el identificador IMDb nm0001615."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/cTt48lhoevdMtiyXn92CTDHebe2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Penn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/2109/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2969",
+					"fact": "Chris Penn figura en Rush Hour (1998) como Clive."
+				},
+				{
+					"url": "https://www.imdb.com/name/nm0001606/",
+					"fact": "El perfil de Chris Penn en TMDB (2969) enlaza el identificador IMDb nm0001606."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/rePKftsRntg7gO8vPzDDAOddXmC.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}
