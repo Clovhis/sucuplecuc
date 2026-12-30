@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "desafio-sobre-olas-2011",
+	"title": "Desafío sobre olas",
+	"year": 2011,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/43959/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/soul-surfer",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Sean McNamara",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/129952",
+					"fact": "Sean McNamara tiene el identificador TMDB 129952 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Sean McNamara figura en Desafío sobre olas en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/iJLRIBB2P3LXsPBvzdYhf06Lful.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "AnnaSophia Robb",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1285",
+					"fact": "AnnaSophia Robb tiene el identificador TMDB 1285 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "AnnaSophia Robb figura en Desafío sobre olas en Bethany Hamilton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/okjWYbypCkPWvTxdKrv0Kyh3atX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Helen Hunt",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/9994",
+					"fact": "Helen Hunt tiene el identificador TMDB 9994 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Helen Hunt figura en Desafío sobre olas en Cheri Hamilton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HelenHunt%40ambiente2015.JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dennis Quaid",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6065",
+					"fact": "Dennis Quaid tiene el identificador TMDB 6065 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Dennis Quaid figura en Desafío sobre olas en Tom Hamilton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Quaid%202020%20by%20Glenn%20Francis.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Carrie Underwood",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/96091",
+					"fact": "Carrie Underwood tiene el identificador TMDB 96091 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Carrie Underwood figura en Desafío sobre olas en Sarah Hill."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/8ZYFDTg7qVripncGatvG7ufxeyx.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kevin Sorbo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/51965",
+					"fact": "Kevin Sorbo tiene el identificador TMDB 51965 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Kevin Sorbo figura en Desafío sobre olas en Holt Blanchard."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/a6rDi3tkNJwaVoP7VGbdGelwtYw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ross Thomas",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/77448",
+					"fact": "Ross Thomas tiene el identificador TMDB 77448 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Ross Thomas figura en Desafío sobre olas en Noah Hamilton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/fL6kfmde6c5SQJrKoDP3OJPMfsy.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chris Brochu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/146510",
+					"fact": "Chris Brochu tiene el identificador TMDB 146510 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Chris Brochu figura en Desafío sobre olas en Timmy Hamilton."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/kk6KTA0kjeyGGX650IwmCuWmZgu.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lorraine Nicholson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/966053",
+					"fact": "Lorraine Nicholson tiene el identificador TMDB 966053 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Lorraine Nicholson figura en Desafío sobre olas en Alana Blanchard."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/dmItjDoFIsDjpHccEYXVqfiumRe.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jeremy Sumpter",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/43959/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/65838",
+					"fact": "Jeremy Sumpter tiene el identificador TMDB 65838 en la filmografía de Soul Surfer."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/43959",
+					"fact": "Jeremy Sumpter figura en Desafío sobre olas en Byron."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/pycR7N2pLA1fYFdySq1fP2wW7rN.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

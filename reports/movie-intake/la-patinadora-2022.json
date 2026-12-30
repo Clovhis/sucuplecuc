@@ -1,0 +1,216 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "la-patinadora-2022",
+	"title": "La patinadora",
+	"year": 2022,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/659711/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/free-skate",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Roope Olenius",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1508756",
+					"fact": "Roope Olenius tiene el identificador TMDB 1508756 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Roope Olenius figura en La Patinadora en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/znceY5a74MjwRwzCLOb7wWyw7IF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Veera W. Vilo",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1286155",
+					"fact": "Veera W. Vilo tiene el identificador TMDB 1286155 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Veera W. Vilo figura en La Patinadora en Figure Skater."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/gX3pKoYajZwkq1WJ6Fh6mpcosSw.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Leena Uotila",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1244703",
+					"fact": "Leena Uotila tiene el identificador TMDB 1244703 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Leena Uotila figura en La Patinadora en Grandmother."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/c3AhZ75XcUap9eW6tLnCU7M1MYz.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Karoliina Blackburn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/122388",
+					"fact": "Karoliina Blackburn tiene el identificador TMDB 122388 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Karoliina Blackburn figura en La Patinadora en Finnish Coach."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/m0JtBMAmw5u0SYsrdJRAWMM3yy5.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jevgeni Haukka",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1169505",
+					"fact": "Jevgeni Haukka tiene el identificador TMDB 1169505 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Jevgeni Haukka figura en La Patinadora en Father."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/a6U6ZACUXJtThMVYCbxLai7xMFQ.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Miikka J. Anttila",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"omissionReason": "La intervención del coreógrafo es puntual frente al trabajo de las entrenadoras.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Saara Elina",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1914337",
+					"fact": "Saara Elina tiene el identificador TMDB 1914337 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Saara Elina figura en La Patinadora en Ballet Teacher."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/vUTXjH1YA49o4N7T1ZVPyx3G8Wb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Regina Launivuo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"omissionReason": "La entrenadora rusa aparece en los pasajes previos al traslado a Finlandia.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Ilona Chevakova",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2495731",
+					"fact": "Ilona Chevakova tiene el identificador TMDB 2495731 en la filmografía de Free Skate."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/659711",
+					"fact": "Ilona Chevakova figura en La Patinadora en Russian Skater."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/xVmkaZEm0sUyHwrvmK9PsOlAWMh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Slava Dugin",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/659711/cast",
+			"omissionReason": "El intermediario es un papel de apoyo dentro de la red de presiones.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"omittedRelevantCredits": [
+			{
+				"name": "Miikka J. Anttila",
+				"role": "performer"
+			},
+			{
+				"name": "Regina Launivuo",
+				"role": "performer"
+			},
+			{
+				"name": "Slava Dugin",
+				"role": "performer"
+			}
+		],
+		"rationale": "Se cubrieron la dirección y los protagonistas identificados en la ficha argentina junto al reparto habitual. Los papeles secundarios detallados tienen presencia acotada y carecen de foto individual verificable en el reparto y en sus perfiles de TMDB."
+	}
+}

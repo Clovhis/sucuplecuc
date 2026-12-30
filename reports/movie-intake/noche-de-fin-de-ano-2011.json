@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "noche-de-fin-de-ano-2011",
+	"title": "Noche de fin de año",
+	"year": 2011,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/62838/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/noche-de-fin-de-ano",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Garry Marshall",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1201",
+					"fact": "Garry Marshall tiene el identificador TMDB 1201 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Garry Marshall figura en Noche de fin de año en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garry%20Marshall%202013%20cropped.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Hilary Swank",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/448",
+					"fact": "Hilary Swank tiene el identificador TMDB 448 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Hilary Swank figura en Noche de fin de año en Claire Morgan."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/uin6aAehUGpPCiJCaSjZG8B7M7d.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michelle Pfeiffer",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1160",
+					"fact": "Michelle Pfeiffer tiene el identificador TMDB 1160 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Michelle Pfeiffer figura en Noche de fin de año en Ingrid."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Pfeiffer%20Ant-Man%20%26%20The%20Wasp%20premiere%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Zac Efron",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/29222",
+					"fact": "Zac Efron tiene el identificador TMDB 29222 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Zac Efron figura en Noche de fin de año en Paul."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zac%20Efron%2C%20Eva%20Rinaldi%20Photography%20(10)%20(34732926735).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robert De Niro",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/380",
+					"fact": "Robert De Niro tiene el identificador TMDB 380 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Robert De Niro figura en Noche de fin de año en Stan Harris."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20De%20Niro%20Cannes%202016.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Halle Berry",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/4587",
+					"fact": "Halle Berry tiene el identificador TMDB 4587 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Halle Berry figura en Noche de fin de año en Nurse Aimee."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/84HRDZodRCuBSpYGSc3ow8WucI4.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jessica Biel",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10860",
+					"fact": "Jessica Biel tiene el identificador TMDB 10860 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Jessica Biel figura en Noche de fin de año en Tess Byrne."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Biel%202012.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Seth Meyers",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62856",
+					"fact": "Seth Meyers tiene el identificador TMDB 62856 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Seth Meyers figura en Noche de fin de año en Griffin Byrne."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Til Schweiger",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1844",
+					"fact": "Til Schweiger tiene el identificador TMDB 1844 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Til Schweiger figura en Noche de fin de año en James Schwab."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/3Jk7y4sKgckrN9RzAAt0drlR0QG.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Katherine Heigl",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/62838/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/25541",
+					"fact": "Katherine Heigl tiene el identificador TMDB 25541 en la filmografía de New Year's Eve."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/62838",
+					"fact": "Katherine Heigl figura en Noche de fin de año en Laura."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/1yYJI5qtkeJMZo9JU4KMVuO2Hy9.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

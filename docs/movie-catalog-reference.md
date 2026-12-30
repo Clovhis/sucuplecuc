@@ -2,7 +2,7 @@
 
 Generado automaticamente el 2026-12-30. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2910
+Total de peliculas: 2926
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -199,6 +199,7 @@ Total de peliculas: 2910
 | 2026 | La asistente de la morgue | la-asistente-de-la-morgue-2026 | Terror | Apple TV + Prime Video | +17 |
 | 2026 | La Bestia del Pantano | la-bestia-del-pantano-2026 | Terror | Prime Video + Apple TV | +16 |
 | 2026 | La Boca del Diablo | la-boca-del-diablo-2026 | Terror | Prime Video | +16 |
+| 2026 | La brisa que vino del mar | la-brisa-que-vino-del-mar-2026 | Comedia | Prime Video | +16 |
 | 2026 | La caída de la ballena | la-caida-de-la-ballena-2026 | Thriller | Otras plataformas | +13 |
 | 2026 | La caja azul | la-caja-azul-2026 | Thriller | Prime Video | +16 |
 | 2026 | La caja del demonio | la-caja-del-demonio-2026 | Terror | Otras plataformas | +17 |
@@ -402,6 +403,7 @@ Total de peliculas: 2910
 | 2026 | Travis Barker: Más allá del miedo | travis-barker-mas-alla-del-miedo-2026 | Documental | Disney Plus | +7 |
 | 2026 | Tu corazón se romperá | tu-corazon-se-rompera-2026 | Romance | Prime Video + Apple TV | +16 |
 | 2026 | Tu corazón será destrozado | tu-corazon-sera-destrozado-2026 | Romance | Apple TV + Prime Video | +17 |
+| 2026 | Tu madre, tu madre, tu madre | tu-madre-tu-madre-tu-madre-2026 | Thriller | Prime Video | +16 |
 | 2026 | Un amor posible | un-amor-posible-2026 | Drama | Netflix | +16 |
 | 2026 | Un buen abogado | un-buen-abogado-2026 | Thriller | Netflix | +16 |
 | 2026 | Un comeback salvaje | un-comeback-salvaje-2026 | Comedia | Netflix | +13 |
@@ -432,12 +434,12 @@ Total de peliculas: 2910
 | 2025 | 28 Years Later | 28-years-later-2025 | Terror | HBO Max | +16 |
 | 2025 | 300 cartas | 300-cartas-2025 | Comedia | CINE.AR | +16 |
 | 2025 | 8 | 8-2025 | Drama | Apple TV | +13 |
-| 2025 | A Minecraft Movie | a-minecraft-movie-2025 | Accion | HBO Max | ATP |
+| 2025 | A Minecraft Movie | a-minecraft-movie-2025 | Accion | HBO Max + Netflix | ATP |
 | 2025 | A.J y su extraño colegio | a-j-y-su-extrano-colegio-2025 | Aventura | Paramount Plus | ATP |
 | 2025 | Adiós, June | adios-june-2025 | Drama | Netflix | +16 |
 | 2025 | Agente infiltrado | agente-infiltrado-2025 | Acción | Prime Video | +16 |
 | 2025 | Alpha | alpha-2025 | Drama | MUBI | +17 |
-| 2025 | Amores materialistas | amores-materialistas-2025 | Drama | HBO Max | +13 |
+| 2025 | Amores materialistas | amores-materialistas-2025 | Drama | Prime Video | +13 |
 | 2025 | Aniversario | aniversario-2025 | Thriller | Prime Video | +16 |
 | 2025 | Astronauta | astronauta-2025 | Drama | Prime Video | +13 |
 | 2025 | Autos, Mota y Rocanrol | autos-mota-y-rocanrol-2025 | Comedia | Prime Video | +15 |
@@ -657,6 +659,7 @@ Total de peliculas: 2910
 | 2024 | El Jockey | el-jockey-2024 | Crimen | Disney Plus | +13 |
 | 2024 | El maestro del crimen | el-maestro-del-crimen-2024 | Accion | Prime Video | +16 |
 | 2024 | EMILIA PÉREZ | emilia-perez-2024 | Drama | Paramount Plus | +13 |
+| 2024 | Escape explosivo | escape-explosivo-2024 | Accion | Prime Video | +13 |
 | 2024 | Frida | frida-2024 | Documental | Prime Video | +17 |
 | 2024 | Furiosa: A Mad Max Saga | furiosa-a-mad-max-saga-2024 | Accion | HBO Max | +16 |
 | 2024 | Gladiator II | gladiator-ii-2024 | Accion | Paramount Plus | +13 |
@@ -714,6 +717,7 @@ Total de peliculas: 2910
 | 2024 | Relay: El intermediario | relay-el-intermediario-2024 | Thriller | HBO Max | +17 |
 | 2024 | Road House | road-house-2024 | Accion | Prime Video | +17 |
 | 2024 | Romeo y Ofelia | romeo-y-ofelia-2024 | Drama | Otras plataformas | +13 |
+| 2024 | Salir de la oscuridad | salir-de-la-oscuridad-2024 | Terror | Netflix | +16 |
 | 2024 | Septiembre 5 | septiembre-5-2024 | Drama | Paramount Plus | +13 |
 | 2024 | Sing Sing | sing-sing-2024 | Drama | Prime Video | +13 |
 | 2024 | Smile 2 | smile-2-2024 | Terror | Paramount Plus | +16 |
@@ -770,6 +774,7 @@ Total de peliculas: 2910
 | 2023 | Embaucadores | embaucadores-2023 | Crimen | Apple TV | +13 |
 | 2023 | En tierra de santos y pecadores | en-tierra-de-santos-y-pecadores-2023 | Crimen | Netflix | +16 |
 | 2023 | Fast X | fast-x-2023 | Accion | Netflix | +13 |
+| 2023 | Fiesta en casa | fiesta-en-casa-2023 | Comedia | HBO Max | +16 |
 | 2023 | Frágil | fragil-2023 | Drama | Prime Video | +13 |
 | 2023 | Fragmentada | fragmentada-2023 | Thriller | Apple TV | +16 |
 | 2023 | Godzilla Minus One | godzilla-minus-one-2023 | Ciencia ficcion | Netflix | +13 |
@@ -782,6 +787,7 @@ Total de peliculas: 2910
 | 2023 | Killers of the Flower Moon | killers-of-the-flower-moon-2023 | Thriller | Apple TV | +16 |
 | 2023 | La inmersión | la-inmersion-2023 | Thriller | Prime Video | +16 |
 | 2023 | Leo | leo-2023 | Animación | Netflix | +7 |
+| 2023 | Llaman a la puerta | llaman-a-la-puerta-2023 | Thriller | HBO Max | +16 |
 | 2023 | Los colonos | los-colonos-2023 | Drama | HBO Max | +16 |
 | 2023 | Los delincuentes | los-delincuentes-2023 | Crimen | HBO Max | +13 |
 | 2023 | Los olvidados: Cicatrices | los-olvidados-cicatrices-2023 | Terror | Prime Video | +18 |
@@ -858,6 +864,7 @@ Total de peliculas: 2910
 | 2022 | Halloween: El final | halloween-ends-2022 | Terror | HBO Max | +17 |
 | 2022 | Jurassic World: Dominion | jurassic-world-dominion-2022 | Accion | Otras plataformas | +13 |
 | 2022 | La memoria de un asesino | la-memoria-de-un-asesino-2022 | Thriller | Prime Video + HBO Max | +16 |
+| 2022 | La patinadora | la-patinadora-2022 | Drama | Prime Video | +13 |
 | 2022 | Lightyear | lightyear-2022 | Animacion | Disney Plus | ATP |
 | 2022 | Los tipos malos | los-tipos-malos-2022 | Animacion | Apple TV | ATP |
 | 2022 | Minions: Nace un villano | minions-nace-un-villano-2022 | Animacion | Apple TV | ATP |
@@ -882,8 +889,10 @@ Total de peliculas: 2910
 | 2022 | The Batman | the-batman-2022 | Accion | HBO Max | +16 |
 | 2022 | The Fabelmans | the-fabelmans-2022 | Drama | Otras plataformas | +13 |
 | 2022 | The First Slam Dunk | the-first-slam-dunk-2022 | Anime | Netflix | ATP |
+| 2022 | The Offering | the-offering-2022 | Terror | Prime Video | +16 |
 | 2022 | The Whale | the-whale-2022 | Drama | Netflix | +17 |
 | 2022 | Thor: Love and Thunder | thor-love-and-thunder-2022 | Accion | Disney Plus | +13 |
+| 2022 | Three Day Millionaire | three-day-millionaire-2022 | Comedia | Prime Video | +16 |
 | 2022 | Todo en todas partes al mismo tiempo | everything-everywhere-all-at-once-2022 | Ciencia ficcion | Prime Video + HBO Max | +13 |
 | 2022 | Top Gun: Maverick | top-gun-maverick-2022 | Accion | Paramount Plus | +13 |
 | 2022 | Trenque Lauquen | trenque-lauquen-2022 | Drama | HBO Max | +13 |
@@ -978,12 +987,14 @@ Total de peliculas: 2910
 | 2020 | Desastre inminente | desastre-inminente-2020 | Accion | Prime Video + Apple TV | +13 |
 | 2020 | Earwig and the Witch | earwig-and-the-witch-2020 | Anime | Netflix | ATP |
 | 2020 | El Halloween de Hubie | hubie-halloween-2020 | Comedia | Netflix | +13 |
+| 2020 | El hombre invisible | el-hombre-invisible-2020 | Terror | HBO Max | +16 |
 | 2020 | El juicio de los 7 de Chicago | el-juicio-de-los-7-de-chicago-2020 | Drama | Netflix | +16 |
 | 2020 | El legado de las mentiras | el-legado-de-las-mentiras-2020 | Accion | HBO Max | +16 |
 | 2020 | El padre | el-padre-2020 | Drama | Apple TV | +13 |
 | 2020 | El prófugo | el-profugo-2020 | Thriller | Disney Plus | +13 |
 | 2020 | El robo del siglo | el-robo-del-siglo-2020 | Crimen | Flow | +16 |
 | 2020 | Estoy pensando en dejarlo | estoy-pensando-en-dejarlo-2020 | Drama | Netflix | +16 |
+| 2020 | Giro de ases | giro-de-ases-2020 | Comedia | CINE.AR | +13 |
 | 2020 | Greyhound en la mira del enemigo | greyhound-en-la-mira-del-enemigo-2020 | Accion | Apple TV | +13 |
 | 2020 | La casa oscura | la-casa-oscura-2020 | Terror | Disney Plus | +13 |
 | 2020 | La última estafa | la-ultima-estafa-2020 | Comedia | Apple TV | +13 |
@@ -1103,6 +1114,7 @@ Total de peliculas: 2910
 | 2018 | El primer hombre en la Luna | el-primer-hombre-en-la-luna-2018 | Drama | Netflix + HBO Max | +13 |
 | 2018 | El último Sharknado: Ya era hora | el-ultimo-sharknado-ya-era-hora-2018 | Terror | Prime Video | +13 |
 | 2018 | El vicepresidente: Más allá del poder | el-vicepresidente-mas-alla-del-poder-2018 | Comedia | Otras plataformas | +17 |
+| 2018 | Encuentro inesperado | encuentro-inesperado-2018 | Romance | Prime Video | ATP |
 | 2018 | Fantastic Beasts: The Crimes of Grindelwald | fantastic-beasts-the-crimes-of-grindelwald-2018 | Fantasia | HBO Max | +13 |
 | 2018 | Green Book | green-book-2018 | Drama | Prime Video | +13 |
 | 2018 | Hereditary | hereditary-2018 | Terror | Prime Video | +16 |
@@ -1518,6 +1530,7 @@ Total de peliculas: 2910
 | 2011 | Captain America: The First Avenger | captain-america-the-first-avenger-2011 | Accion | Disney Plus | +13 |
 | 2011 | Cars 2 | cars-2-2011 | Animacion | Disney Plus | ATP |
 | 2011 | Cruzadas | cruzadas-2011 | Comedia | Otras plataformas | +13 |
+| 2011 | Desafío sobre olas | desafio-sobre-olas-2011 | Drama | HBO Max | ATP |
 | 2011 | Destino final 5 | destino-final-5-2011 | Terror | HBO Max | +16 |
 | 2011 | Drive | drive-2011 | Accion | Paramount Plus + Prime Video | +13 |
 | 2011 | El castor | el-castor-2011 | Drama | Otras plataformas | +13 |
@@ -1551,6 +1564,7 @@ Total de peliculas: 2910
 | 2011 | Medianoche en París | midnight-in-paris-2011 | Fantasia | Otras plataformas | +13 |
 | 2011 | Mission: Impossible - Ghost Protocol | mission-impossible-ghost-protocol-2011 | Accion | Disney Plus | +13 |
 | 2011 | Nader y Simin. Una separación | nader-y-simin-una-separacion-2011 | Drama | Prime Video | +13 |
+| 2011 | Noche de fin de año | noche-de-fin-de-ano-2011 | Comedia | HBO Max + Netflix | +13 |
 | 2011 | Pirates of the Caribbean: On Stranger Tides | pirates-of-the-caribbean-on-stranger-tides-2011 | Aventura | Disney Plus | +13 |
 | 2011 | Rango | rango-2011 | Animacion | Netflix + Prime Video | ATP |
 | 2011 | Redada asesina (The Raid) | redada-asesina-the-raid-2011 | Accion | Apple TV | +13 |
@@ -1714,6 +1728,7 @@ Total de peliculas: 2910
 | 2008 | No te metas con Zohan | you-dont-mess-with-the-zohan-2008 | Comedia | HBO Max + Netflix | +16 |
 | 2008 | Operación Valquiria | operacion-valquiria-2008 | Drama | Otras plataformas | +13 |
 | 2008 | Ponyo y el secreto de la sirenita | ponyo-y-el-secreto-de-la-sirenita-2008 | Anime | Netflix | ATP |
+| 2008 | Protegidos por su enemigo | protegidos-por-su-enemigo-2008 | Thriller | HBO Max | +16 |
 | 2008 | Punisher: War Zone | punisher-war-zone-2008 | Accion | Otras plataformas | +17 |
 | 2008 | Quantum of Solace | quantum-of-solace-2008 | Accion | Prime Video | +12 |
 | 2008 | Quémese después de leerse | quemese-despues-de-leerse-2008 | Comedia | Apple TV | +13 |
@@ -1870,6 +1885,7 @@ Total de peliculas: 2910
 | 2005 | Wallace y Gromit: La batalla de los vegetales | wallace-y-gromit-la-batalla-de-los-vegetales-2005 | Animacion | Apple TV | ATP |
 | 2004 | ¿Bailamos? | bailamos-2004 | Comedia romántica | Netflix | ATP |
 | 2004 | 2046 | 2046-2004 | Drama | MUBI | +13 |
+| 2004 | Anacondas: La cacería por la orquídea sangrienta | anacondas-la-caceria-por-la-orquidea-sangrienta-2004 | Terror | HBO Max | +13 |
 | 2004 | Antes del atardecer | antes-del-atardecer-2004 | Romance | HBO Max | ATP |
 | 2004 | Blade: Trinity | blade-trinity-2004 | Accion | Prime Video | +16 |
 | 2004 | Bridget Jones: Sobreviviré | bridget-jones-sobrevivire-2004 | Romance | Otras plataformas | +13 |

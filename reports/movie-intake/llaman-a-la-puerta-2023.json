@@ -1,0 +1,235 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "llaman-a-la-puerta-2023",
+	"title": "Llaman a la puerta",
+	"year": 2023,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/631842/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/knock-at-the-cabin",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "M. Night Shyamalan",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/11614",
+					"fact": "M. Night Shyamalan tiene el identificador TMDB 11614 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "M. Night Shyamalan figura en Llaman a la Puerta en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Night%20Shyamalan%20(28769148857)%20(cropped%202).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dave Bautista",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/543530",
+					"fact": "Dave Bautista tiene el identificador TMDB 543530 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Dave Bautista figura en Llaman a la Puerta en Leonard."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Bautista%20by%20Gage%20Skidmore%202.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonathan Groff",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/221611",
+					"fact": "Jonathan Groff tiene el identificador TMDB 221611 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Jonathan Groff figura en Llaman a la Puerta en Eric."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ben Aldridge",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/969316",
+					"fact": "Ben Aldridge tiene el identificador TMDB 969316 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Ben Aldridge figura en Llaman a la Puerta en Andrew."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/wloTeiiydP5r2dMiPcjwXUdvdXT.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nikki Amuka-Bird",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/109319",
+					"fact": "Nikki Amuka-Bird tiene el identificador TMDB 109319 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Nikki Amuka-Bird figura en Llaman a la Puerta en Sabrina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/bbZouEqBH8lhldqYmnBxR7XxhlA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rupert Grint",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10989",
+					"fact": "Rupert Grint tiene el identificador TMDB 10989 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Rupert Grint figura en Llaman a la Puerta en Redmond."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rupert%20Grint%20at%20Berlin%20Film%20Festival%202026%2C%20(P1230675)%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Abby Quinn",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1473432",
+					"fact": "Abby Quinn tiene el identificador TMDB 1473432 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Abby Quinn figura en Llaman a la Puerta en Adriane."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/rvBCOVLxkk83JXfOZPrltq4mTXK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kristen Cui",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3645646",
+					"fact": "Kristen Cui tiene el identificador TMDB 3645646 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Kristen Cui figura en Llaman a la Puerta en Wen."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/y0M52MbyWiSuZ9s801kdIwezPmD.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "McKenna Kerrigan",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1816366",
+					"fact": "McKenna Kerrigan tiene el identificador TMDB 1816366 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "McKenna Kerrigan figura en Llaman a la Puerta en Andrew's Mom."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/cy76R67ZDJMFz2wI5moFYuK3wI1.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ian Merrill Peakes",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/631842/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/944574",
+					"fact": "Ian Merrill Peakes tiene el identificador TMDB 944574 en la filmografía de Knock at the Cabin."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/631842",
+					"fact": "Ian Merrill Peakes figura en Llaman a la Puerta en Andrew's Father."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/71TFtvHzO7qhK7rdzwGd2B6PRUV.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

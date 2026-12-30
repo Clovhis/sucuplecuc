@@ -1,0 +1,224 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "the-offering-2022",
+	"title": "The Offering",
+	"year": 2022,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/955991/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/abyzou",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Oliver Park",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/588663",
+					"fact": "Oliver Park tiene el identificador TMDB 588663 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Oliver Park figura en The Offering en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/aVVTw6qk1NiO43c5kmBziD3J5NU.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Nick Blood",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/222052",
+					"fact": "Nick Blood tiene el identificador TMDB 222052 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Nick Blood figura en The Offering en Art."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/fHUqQMIXvsiibL2X0cuwONw0OZl.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Emm Wiseman",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1421699",
+					"fact": "Emm Wiseman tiene el identificador TMDB 1421699 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Emm Wiseman figura en The Offering en Claire."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/hSFDX7wK6C6vaUexG2vOrTZwOwB.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Paul Kaye",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/71281",
+					"fact": "Paul Kaye tiene el identificador TMDB 71281 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Paul Kaye figura en The Offering en Heimish."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/bGZxKojbRrgyI3gFtRsduJnbcrm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Allan Corduner",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/78018",
+					"fact": "Allan Corduner tiene el identificador TMDB 78018 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Allan Corduner figura en The Offering en Saul."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/9bZTEBUjY02UeooNnghZXxKfiO7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Ben Zenou",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1379267",
+					"fact": "Daniel Ben Zenou tiene el identificador TMDB 1379267 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Daniel Ben Zenou figura en The Offering en Chayim."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/1Segh9FOgvFyqHuHMpjJV3BYp0f.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sofia Weldon",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"omissionReason": "Sarah aparece en el prólogo de la historia de la funeraria.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Anton Trendafilov",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"omissionReason": "Yosille interviene al comienzo del relato, antes de la llegada de Art.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Meglena Karalambova",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1197983",
+					"fact": "Meglena Karalambova tiene el identificador TMDB 1197983 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Meglena Karalambova figura en The Offering en Aida."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/dlxD02HGUqaoLSKOPo34JkCwTpE.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonathan Yunger",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/955991/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1409855",
+					"fact": "Jonathan Yunger tiene el identificador TMDB 1409855 en la filmografía de The Offering."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/955991",
+					"fact": "Jonathan Yunger figura en The Offering en Levi Siegelman."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/pnn5PwmyTJSBIjK2n8HPJn2GqtK.jpg",
+				"visuallyVerified": true
+			}
+		}
+	],
+	"coverageReview": {
+		"omittedRelevantCredits": [
+			{
+				"name": "Sofia Weldon",
+				"role": "performer"
+			},
+			{
+				"name": "Anton Trendafilov",
+				"role": "performer"
+			}
+		],
+		"rationale": "Se cubrieron la dirección y los protagonistas identificados en la ficha argentina junto al reparto habitual. Los papeles secundarios detallados tienen presencia acotada y carecen de foto individual verificable en el reparto y en sus perfiles de TMDB."
+	}
+}

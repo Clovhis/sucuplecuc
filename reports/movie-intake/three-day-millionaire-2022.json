@@ -1,0 +1,232 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "three-day-millionaire-2022",
+	"title": "Three Day Millionaire",
+	"year": 2022,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1035057/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 10
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/three-day-millionaire",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jack Spring",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2235340",
+					"fact": "Jack Spring tiene el identificador TMDB 2235340 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Jack Spring figura en Three Day Millionaire en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://images.squarespace-cdn.com/content/v1/5d08da1db102fc000106c617/1561566308644-XWXVEGA6TW73BMS3VAF8/Jack+Spring+giving+speech+at+Destination%3A+Dewsbury+premiere",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "James Burrows",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/85068",
+					"fact": "James Burrows tiene el identificador TMDB 85068 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "James Burrows figura en Three Day Millionaire en Curly."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/18/30/1532618967-soaps-coronation-street-james-burrows-ali-neeson-1.jpg?resize=640:*",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Colm Meaney",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/17782",
+					"fact": "Colm Meaney tiene el identificador TMDB 17782 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Colm Meaney figura en Three Day Millionaire en Mr. Barr."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colm%20Meaney%20at%20the%202024%20Toronto%20International%20Film%20Festival%20(cropped).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jonas Armstrong",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/119224",
+					"fact": "Jonas Armstrong tiene el identificador TMDB 119224 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Jonas Armstrong figura en Three Day Millionaire en Mr. Graham."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/7Ia8Dfhqa2bH43NeKSZiPZ9wHAF.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Kinsey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3739048",
+					"fact": "Michael Kinsey tiene el identificador TMDB 3739048 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Michael Kinsey figura en Three Day Millionaire en Codge."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/2FKLTQ0Sk6wwhiLu1TUUUS9UD8e.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Robbie Gee",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1119",
+					"fact": "Robbie Gee tiene el identificador TMDB 1119 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Robbie Gee figura en Three Day Millionaire en Wheezy."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/mzzfbA0e4DWgxvIYjaryMolkiqm.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Sam Glen",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3739046",
+					"fact": "Sam Glen tiene el identificador TMDB 3739046 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Sam Glen figura en Three Day Millionaire en Budgie."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/hLohJ59jOVrhvEq3yzqqtyxSjQX.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Grace Long",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2595103",
+					"fact": "Grace Long tiene el identificador TMDB 2595103 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Grace Long figura en Three Day Millionaire en Queenie."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/oAyaAKGVdZ5dI8qfSSVqwJ6GnU9.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lauren Foster",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"omissionReason": "Gilly tiene una aparición de reparto acotada al entorno de la banda.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Melissa Batchelor",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1035057/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1770560",
+					"fact": "Melissa Batchelor tiene el identificador TMDB 1770560 en la filmografía de Three Day Millionaire."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1035057",
+					"fact": "Melissa Batchelor figura en Three Day Millionaire en Demi."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/idQbwUtNg1gY1kwIELFuqT0av6M.jpg",
+				"visuallyVerified": true
+			}
+		}
+	],
+	"coverageReview": {
+		"omittedRelevantCredits": [
+			{
+				"name": "Lauren Foster",
+				"role": "performer"
+			}
+		],
+		"rationale": "Se cubrieron la dirección y los protagonistas identificados en la ficha argentina junto al reparto habitual. Los papeles secundarios detallados tienen presencia acotada y carecen de foto individual verificable en el reparto y en sus perfiles de TMDB."
+	}
+}

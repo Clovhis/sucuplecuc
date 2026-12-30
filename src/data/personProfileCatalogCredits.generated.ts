@@ -1687,6 +1687,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-wrecking-crew-2026",
     "afterburn-zona-cero-2025",
     "dune-part-two-2024",
+    "llaman-a-la-puerta-2023",
     "blade-runner-2049-2017",
     "guardians-of-the-galaxy-vol-2-2017",
     "guardians-of-the-galaxy-2014"
@@ -1790,6 +1791,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "war-machine-2026",
     "the-substance-2024",
     "mundo-extrano-2022",
+    "desafio-sobre-olas-2011",
     "el-dia-de-manana-2004",
     "un-domingo-cualquiera-1999",
     "wyatt-earp-1994",
@@ -2643,6 +2645,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "halle-berry": [
     "john-wick-chapter-3-parabellum-2019",
+    "noche-de-fin-de-ano-2011",
     "lo-que-perdimos-en-el-camino-2007",
     "seduciendo-a-un-extrano-2007",
     "x-men-the-last-stand-2006",
@@ -4204,7 +4207,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "apocalypse-now-1979"
   ],
   "lautaro-delgado-tymruk": [
-    "la-casaca-de-dios-2026"
+    "la-casaca-de-dios-2026",
+    "giro-de-ases-2020"
   ],
   "leonardo-dicaprio": [
     "one-battle-after-another-2025",
@@ -4376,6 +4380,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "m-night-shyamalan": [
     "la-trampa-2024",
+    "llaman-a-la-puerta-2023",
     "glass-cristal-2019",
     "el-incidente-2008",
     "senales-2002",
@@ -4406,6 +4411,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "los-olvidados-cicatrices-2023"
   ],
   "mahershala-ali": [
+    "tu-madre-tu-madre-tu-madre-2026",
     "jurassic-world-rebirth-2025",
     "battle-angel-la-ultima-guerrera-2019",
     "green-book-2018",
@@ -4965,6 +4971,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "malefica-duena-del-mal-2019",
     "malavita-2013",
     "dark-shadows-2012",
+    "noche-de-fin-de-ano-2011",
     "sinbad-la-leyenda-de-los-siete-mares-2003",
     "yo-soy-sam-2001",
     "lo-que-la-verdad-esconde-2000",
@@ -5374,7 +5381,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-pasajero-2018",
     "el-conjuro-2-2016",
     "el-conjuro-2013",
-    "watchmen-2009"
+    "watchmen-2009",
+    "protegidos-por-su-enemigo-2008"
   ],
   "paul-dano": [
     "el-mago-de-kremlin-2026",
@@ -5789,6 +5797,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "plan-en-las-vegas-2013",
     "el-lado-luminoso-de-la-vida-2012",
     "la-vida-de-flynn-2012",
+    "noche-de-fin-de-ano-2011",
     "los-pequenos-fockers-2010",
     "machete-2010",
     "todos-estan-bien-2009",
@@ -6017,6 +6026,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "rupert-grint": [
     "ebenezer-los-fantasmas-de-navidad-2026",
     "engendro-2026",
+    "llaman-a-la-puerta-2023",
     "harry-potter-and-the-deathly-hallows-part-2-2011",
     "harry-potter-and-the-deathly-hallows-part-1-2010",
     "harry-potter-and-the-half-blood-prince-2009",
@@ -6172,6 +6182,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "the-hateful-eight-2015",
     "captain-america-the-winter-soldier-2014",
     "django-unchained-2012",
+    "protegidos-por-su-enemigo-2008",
     "cleaner-2007",
     "star-wars-episode-iii-revenge-of-the-sith-2005",
     "the-incredibles-2004",
@@ -7141,6 +7152,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-clan-de-hierro-2023",
     "mi-abuelo-es-un-peligro-2016",
     "el-lorax-en-busca-de-la-trufula-perdida-2012",
+    "noche-de-fin-de-ano-2011",
     "17-otra-vez-2009"
   ],
   "zachary-levi": [

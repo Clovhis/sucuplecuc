@@ -1,0 +1,203 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "salir-de-la-oscuridad-2024",
+	"title": "Salir de la oscuridad",
+	"year": 2024,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/823491/cast",
+			"kind": "Reparto y equipo completos",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 9
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/out-of-darkness-2024",
+			"kind": "Ficha argentina y reparto",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Andrew Cumming",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3873532",
+					"fact": "Andrew Cumming tiene el identificador TMDB 3873532 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Andrew Cumming figura en Salir de la oscuridad en dirección."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://filmschoolradio.com/wp-content/uploads/2024/02/Andrew-Cumming-III-e1707317245745-298x300.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Safia Oakley-Green",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2592839",
+					"fact": "Safia Oakley-Green tiene el identificador TMDB 2592839 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Safia Oakley-Green figura en Salir de la oscuridad en Beyah."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/k4JrjdSIfwWF1Qd5KHChDfnXpF2.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kit Young",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2361755",
+					"fact": "Kit Young tiene el identificador TMDB 2361755 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Kit Young figura en Salir de la oscuridad en Geirr."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/6wL0uEnRJsY67NCAj5KpmGkgr2A.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Chuku Modu",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1610710",
+					"fact": "Chuku Modu tiene el identificador TMDB 1610710 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Chuku Modu figura en Salir de la oscuridad en Adem."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/taoknxCAJcuzn71YKbCqc4hsYyR.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Iola Evans",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2629582",
+					"fact": "Iola Evans tiene el identificador TMDB 2629582 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Iola Evans figura en Salir de la oscuridad en Avé."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/kMv8I64RhMFfM1dB64G57td90DA.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Arno Luening",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3070106",
+					"fact": "Arno Luening tiene el identificador TMDB 3070106 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Arno Luening figura en Salir de la oscuridad en Odal."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/73bMnBsZ23IsrEzOmJcI2UvxnOl.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Luna Mwezi",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2485958",
+					"fact": "Luna Mwezi tiene el identificador TMDB 2485958 en la filmografía de Out of Darkness."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/823491",
+					"fact": "Luna Mwezi figura en Salir de la oscuridad en Heron."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/iRtPItdhExFnxKgmeuotDRerxY0.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Rosebud Melarkey",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"omissionReason": "La mujer neandertal participa en el tramo final y la ficha personal carece de foto.",
+			"omissionCategory": "lesser-role"
+		},
+		{
+			"name": "Tyrell Mhlanga",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "omit",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/823491/cast",
+			"omissionReason": "El hombre neandertal tiene una aparición breve fuera del grupo de viajeros.",
+			"omissionCategory": "lesser-role"
+		}
+	],
+	"coverageReview": {
+		"omittedRelevantCredits": [
+			{
+				"name": "Rosebud Melarkey",
+				"role": "performer"
+			},
+			{
+				"name": "Tyrell Mhlanga",
+				"role": "performer"
+			}
+		],
+		"rationale": "Se cubrieron la dirección y los protagonistas identificados en la ficha argentina junto al reparto habitual. Los papeles secundarios detallados tienen presencia acotada y carecen de foto individual verificable en el reparto y en sus perfiles de TMDB."
+	}
+}
