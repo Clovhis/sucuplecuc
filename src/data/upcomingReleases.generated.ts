@@ -8,16 +8,8 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-29T12:03:34.472Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-30T11:37:01.406Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
-	{
-		"title": "Sanguine",
-		"releaseDate": "2026-12-31",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10693-sanguine/",
-		"slug": "cines-argentinos-10693",
-		"videoUrl": "https://www.youtube.com/watch?v=L-TXzml_nT4",
-		"thumbnailUrl": "https://i.ytimg.com/vi/L-TXzml_nT4/hqdefault.jpg"
-	},
 	{
 		"title": "Jumanji: En el mundo real",
 		"releaseDate": "2027-01-01",
