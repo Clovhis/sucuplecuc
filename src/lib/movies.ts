@@ -249,6 +249,13 @@ const SUBGENRE_DEFINITIONS: CanonicalSubgenreDefinition[] = [
 		matchers: ['exploitation'],
 		genreHints: ['terror'],
 	},
+	{
+		id: 'zoo-terror',
+		label: 'Zoo terror',
+		description: 'Películas donde el miedo nace del ataque de animales, desde tiburones hasta arañas e insectos.',
+		matchers: ['zoo terror', 'terror animal', 'zoo horror', 'zoohorror', 'animal horror'],
+		genreHints: ['terror'],
+	},
 ];
 
 const SUBGENRE_SORT_ORDER = SUBGENRE_DEFINITIONS.map((definition) => definition.id);
