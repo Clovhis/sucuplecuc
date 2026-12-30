@@ -6,7 +6,7 @@ Catálogo y revista digital de cine para público argentino, construidos con Ast
 
 - catálogo, fichas y búsqueda con filtros por género, año, score y disponibilidad argentina
 - perfiles de cineastas y un archivo de editoriales originales
-- Score Cine Posta del 1 al 10, además de votos del público del 1 al 10
+- Score Cine Posta del 1 al 10
 - Radar de Cine, recomendaciones semanales y próximos estrenos con trailers
 - medidores editoriales por taxonomía (`Lagrimómetro`, `Jajámetro`, `Cagazómetro`, `Explosiómetro`, `Sangrómetro`)
 - simulador interactivo de carrera actoral con tabla pública de puntajes
@@ -16,7 +16,7 @@ Catálogo y revista digital de cine para público argentino, construidos con Ast
 - Astro 7
 - TypeScript
 - CSS plano
-- Supabase para ratings, juegos y puntajes del simulador
+- Supabase para juegos y puntajes del simulador
 - Playwright para pruebas end-to-end en escritorio y emulación móvil
 
 ## Estructura
@@ -209,7 +209,7 @@ El hook `pre-push`, una vez instalado con `npm run hooks:install`, corre chequeo
 - `public/people/**` guarda retratos cacheados usados por el sitio.
 - `docs/movie-catalog-reference.md` y `docs/person-profile-catalog-reference.md` son referencias derivadas y chequeadas por scripts.
 
-## Rating con Supabase
+## Juegos con Supabase
 
 Variables públicas esperadas en `.env`:
 
@@ -220,23 +220,14 @@ PUBLIC_SUPABASE_ANON_KEY=your-public-anon-key
 
 No subas secretos reales al repositorio.
 
-Para preparar la base, ejecutá:
-
-- `supabase/sql/movie_ratings.sql`
-
-Ese script:
-
-- crea la tabla `movie_ratings`
-- mantiene los agregados compatibles `movie_rating_stats` (legado) y `movie_rating_stats_v2` (1–10)
-- expone RPCs para leer y votar
-- revoca acceso directo de `anon` a la tabla base
+El retiro de las votaciones se documenta en [Endurecimiento de CinePosta](docs/seguridad-votos-csp.md).
+Los instaladores históricos `movie_ratings.sql` y `movie_ratings_1_to_10.sql` vuelven a otorgar acceso a la votación. No los ejecutes en una instalación nueva ni después del retiro.
 
 ## MCP de Supabase
 
-El retiro del foro y su SQL pendiente de aplicar se documentan en `docs/retiro-comunidad.md`. Supabase sigue atendiendo votos, juegos y la biblioteca de redes.
+El retiro del foro se documenta en `docs/retiro-comunidad.md`. Supabase sigue atendiendo los juegos y la biblioteca de redes.
 
-Los SQL vigentes en `supabase/sql/` incluyen `movie_ratings.sql` (instalación de votos),
-`movie_ratings_1_to_10.sql` (actualización compatible de escala), `actor_high_scores.sql`
+Los SQL vigentes en `supabase/sql/` incluyen `actor_high_scores.sql`
 (simulador), y los esquemas de trivia, CineCríptico y biblioteca social. Las claves públicas
 del frontend siguen siendo necesarias para esas funciones.
 

@@ -48,11 +48,14 @@ const contentSecurityPolicy = [
 	"object-src 'none'",
 	"form-action 'self'",
 	"img-src 'self' data: https:",
-	`connect-src 'self' ${supabaseOrigin} https:`,
+	`connect-src 'self' ${supabaseOrigin} https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com${import.meta.env.DEV ? ' ws://localhost:* ws://127.0.0.1:*' : ''}`,
 	"font-src 'self' https://fonts.gstatic.com data:",
 	"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-	"script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
-	"frame-src https:",
+	import.meta.env.DEV
+		? "script-src 'self' 'unsafe-inline'"
+		: "script-src 'self' https://www.googletagmanager.com",
+	"script-src-attr 'none'",
+	"frame-src https://www.youtube.com",
 	"manifest-src 'self'",
 	'upgrade-insecure-requests',
 ].join('; ');
@@ -63,8 +66,8 @@ const contentSecurityPolicy = [
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<script is:inline defer src={`${assetBase}scripts/poster-fallback.js`} data-poster-fallback-url={posterFallbackUrl}></script>
 		<meta http-equiv="Content-Security-Policy" content={contentSecurityPolicy} />
+		<script is:inline defer src={`${assetBase}scripts/poster-fallback.js`} data-poster-fallback-url={posterFallbackUrl}></script>
 		{redirectUrl && <meta http-equiv="refresh" content={`0; url=${redirectUrl}`} />}
 		<meta
 			name="robots"
@@ -120,5 +123,13 @@ const contentSecurityPolicy = [
 		<slot />
 		<SiteFooter />
 		{import.meta.env.PROD && !redirectUrl && <GoogleAnalytics />}
+		<script>
+			// Remove only the former voting identifier, regardless of analytics consent.
+			try {
+				localStorage.removeItem('la-posta-cine-visitor-token');
+			} catch {
+				// Storage can be disabled by the browser.
+			}
+		</script>
 	</body>
 </html>

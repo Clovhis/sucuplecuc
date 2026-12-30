@@ -39,13 +39,13 @@ body.movie-edition .movie-detail__side-stack { display: grid; gap: 2rem; min-wid
 body.movie-edition :is(.movie-detail__synopsis-card, .movie-detail__review-card,
  .movie-detail__ten-second-card, .movie-detail__people-panel, .movie-detail__credits,
  .movie-detail__taxonomy, .movie-detail__editorial-card, .movie-detail__awards-card,
- .rating-card, .movie-share, .movie-editorial, .movie-reaction) {
+ .movie-share, .movie-editorial, .movie-reaction) {
  padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
 }
 body.movie-edition :is(.movie-detail__synopsis-kicker, .movie-detail__review-kicker,
  .movie-detail__ten-second-kicker, .movie-detail__editorial-kicker,
  .movie-detail__people-title, .movie-detail__awards-kicker, .movie-share__title,
- .rating-card__title, .movie-reaction__kicker, .movie-editorial__label) {
+ .movie-reaction__kicker, .movie-editorial__label) {
  color: var(--ficha-muted); font: 500 .75rem/1.4 var(--font-sans); letter-spacing: .06em; text-transform: uppercase;
 }
 body.movie-edition .movie-detail__synopsis-card,
@@ -110,12 +110,6 @@ body.movie-edition .movie-reaction__copy { padding: 0; }
 body.movie-edition .movie-reaction__copy h2 { color: var(--ficha-ink); font: 500 1.15rem/1.5 var(--font-sans); }
 body.movie-edition .movie-reaction__copy > p:last-child { max-width: 65ch; color: var(--ficha-muted); font-size: .85rem; }
 body.movie-edition .movie-detail__reader { display: grid; gap: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--ficha-line); }
-body.movie-edition .rating-card { gap: .75rem; height: auto; }
-body.movie-edition .rating-card__summary,
-body.movie-edition .rating-card__status { color: var(--ficha-muted); font-size: .85rem; }
-body.movie-edition .rating-stars { gap: .4rem; }
-body.movie-edition .rating-stars button { min-width: 44px; min-height: 44px; border: 1px solid var(--ficha-line); border-radius: 3px; background: #181d24; box-shadow: none; transform: none; }
-body.movie-edition .rating-stars button.is-active { color: var(--ficha-accent); border-color: var(--ficha-accent); }
 body.movie-edition .movie-share { gap: .65rem; }
 body.movie-edition .movie-share__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
 body.movie-edition .movie-share__button { width: auto; min-width: 44px; min-height: 44px; border: 1px solid var(--ficha-line); border-radius: 3px; background: none; color: var(--ficha-ink); box-shadow: none; transform: none; }

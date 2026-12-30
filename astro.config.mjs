@@ -6,4 +6,10 @@ export default defineConfig({
 	site: 'https://www.cineposta.com.ar',
 	base: '/',
 	compressHTML: true,
+	// Keep executable scripts external for CSP without changing other assets.
+	vite: {
+		build: {
+			assetsInlineLimit: (path) => path.endsWith('.js') ? false : undefined,
+		},
+	},
 });

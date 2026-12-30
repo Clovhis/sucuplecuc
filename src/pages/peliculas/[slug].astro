@@ -20,7 +20,6 @@ import {
 	isCultMovie,
 } from '../../lib/movies';
 import { getMoviePeopleGroups } from '../../lib/people';
-import MovieRating from '../../components/MovieRating.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import MovieEditorialLinks from '../../components/MovieEditorialLinks.astro';
 import MovieReaction from '../../components/MovieReaction.astro';
@@ -570,8 +569,7 @@ function shouldHideLivingAge(person: { birthDate?: string; birthYear?: number; d
 								</div>
 							</section>
 						)}
-						<section class="movie-detail__reader" aria-label="Tu opinión y compartir">
-							<MovieRating movieSlug={movie.slug} />
+						<section class="movie-detail__reader" aria-label="Compartir película">
 							<ShareButtons id={`share-${movie.slug}`} url={movieCanonicalUrl} title={pageTitle} label={movie.title} text={shareText} />
 						</section>
 						{shouldShowPostCreditsInfo && (

@@ -57,5 +57,22 @@ try {
 	await db.exec(install.replace('create extension if not exists pgcrypto;', ''));
 	assert.equal((await one("select * from public.get_movie_rating_v2('akira-1988', 'visitor-legacy-0001')")).rating, 8);
 
-	console.log('PostgreSQL: legacy/new votes, bounds, anon permissions, retries and alias collisions verified.');
+	const retirement = await readFile(new URL('../supabase/migrations/20261229214500_retire_movie_ratings.sql', import.meta.url), 'utf8');
+	const snapshot = () => db.query('select * from public.movie_ratings order by movie_slug, visitor_token');
+	const before = await snapshot();
+	for (let i = 0; i < 2; i++) await db.exec(`begin; ${retirement} commit;`);
+	for (const role of ['anon', 'authenticated']) {
+		await db.exec(`set role ${role};`);
+		for (const suffix of ['', '_v2']) {
+			for (const query of [
+				`select * from public.movie_rating_stats${suffix}`,
+				`select * from public.get_movie_rating${suffix}('akira-1988', 'visitor-legacy-0001')`,
+				`select public.submit_movie_rating${suffix}('akira-1988', 'visitor-legacy-0001', 4)`,
+			]) await assert.rejects(db.query(query), { code: '42501' });
+		}
+		await assert.rejects(db.query('select * from public.movie_ratings'), { code: '42501' });
+		await db.exec('reset role;');
+	}
+	assert.deepEqual((await snapshot()).rows, before.rows);
+	console.log('PostgreSQL: legacy migrations, vote retirement, permissions and preserved history verified.');
 } finally { await db.close(); }

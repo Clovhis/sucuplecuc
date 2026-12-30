@@ -2,7 +2,7 @@
 
 Trabajo del 15/11/2026 en `feat/retirar-comunidad-orden-ficha`. La branch retira el foro completo: sala principal, discusiones por película, comentarios, respuestas, apodos, spoilers y reacciones a mensajes. Se eliminan sus enlaces, imagen, scripts, estilos, entradas del sitemap y variables de build. Las URLs anteriores conservan exclusivamente una redirección sin foro ni conexión a Supabase. Las referencias históricas en reportes de tareas anteriores conservan su valor documental.
 
-Las fichas muestran primero «De qué va», después «La posta» y el medidor que corresponda (Explosiómetro, Lagrimómetro, Jajámetro, Cagazómetro o Sangrómetro). Al final de esa lectura, «El equipo dice» → «¿La miro?» → «Qué dice la gente». Los votos de películas siguen funcionando.
+Las fichas muestran primero «De qué va», después «La posta» y el medidor que corresponda (Explosiómetro, Lagrimómetro, Jajámetro, Cagazómetro o Sangrómetro). Al final de esa lectura, «El equipo dice» → «¿La miro?» → «Qué dice la gente». Los votos seguían funcionando en esa etapa. El [retiro posterior](seguridad-votos-csp.md) deja los botones para compartir en ese lugar.
 
 ## URLs históricas y Search Console
 

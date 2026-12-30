@@ -40,7 +40,7 @@ test('shared pages no longer offer forum links or initialize its anonymous sessi
   expect(forumRequests).toEqual([]);
 });
 
-test('movie reading order ends with team verdict, quick take and audience votes', async ({ page }) => {
+test('movie reading order ends with team verdict, quick take and sharing', async ({ page }) => {
   // Colony has an editorial link; the other movies cover layouts without one.
   for (const slug of ['colony-zona-cero-2026', 'digger-2026', 'heartland-2026']) {
     await page.goto(`/peliculas/${slug}/`);
@@ -61,7 +61,7 @@ test('movie reading order ends with team verdict, quick take and audience votes'
       expect(current!.y).toBeGreaterThanOrEqual(previous!.y + previous!.height - 1);
     }
     await expect(stack.getByRole('heading', { name: '¿La miro?', exact: true })).toHaveCount(1);
-    await expect(stack.locator('[data-rating-widget] button')).toHaveCount(10);
+    await expect(stack.locator('.movie-detail__reader .movie-share')).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
   }
 });

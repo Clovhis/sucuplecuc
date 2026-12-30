@@ -5,7 +5,7 @@ import { CONTACT_EMAIL, PRIVACY_PATH, SITE_LANGUAGE, SITE_NAME, SITE_URL } from 
 
 const pageTitle = `Política de Privacidad | ${SITE_NAME}`;
 const pageDescription =
-	'Política de privacidad de Cine Posta: cómo tratamos los datos técnicos, los votos y los juegos, sin publicidad personalizada.';
+	'Política de privacidad de Cine Posta: cómo tratamos los datos técnicos y los juegos, sin publicidad personalizada.';
 const privacyUrl = new URL(PRIVACY_PATH, SITE_URL).toString();
 const structuredData = [
 	{
@@ -36,7 +36,7 @@ const structuredData = [
 			<h1 class="about-page__title">Política de Privacidad</h1>
 			<p class="about-page__lead">
 				En {SITE_NAME} preferimos explicar esto corto y claro: no mostramos anuncios ni usamos plataformas publicitarias.
-				Esta página resume qué puede ocurrir cuando navegás, votás una película, jugás o seguís un enlace externo.
+				Esta página resume qué puede ocurrir cuando navegás, jugás o seguís un enlace externo.
 			</p>
 		</section>
 
@@ -67,11 +67,14 @@ const structuredData = [
 
 
 			<section class="privacy-page__section">
-				<h2>Votos y juegos</h2>
+				<h2>Juegos y votos anteriores</h2>
 				<p>
-					Los votos y las partidas usan Supabase para guardar resultados. El navegador conserva un identificador para
-					recordar tu voto y una sesión anónima para los juegos. Los rankings pueden mostrar el apodo y los datos
+					Las partidas usan Supabase para guardar resultados. El navegador conserva una sesión anónima para los juegos. Los rankings pueden mostrar el apodo y los datos
 					que elegís compartir al jugar.
+				</p>
+				<p>
+					Las fichas ya no reciben votos. Conservamos los votos anteriores en Supabase.
+					Si votaste, el sitio elimina el identificador de ese navegador cuando volvés a visitarnos.
 				</p>
 			</section>
 

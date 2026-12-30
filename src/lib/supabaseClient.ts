@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 export const DEFAULT_SUPABASE_URL = 'https://bftcrexcwktyiqsermni.supabase.co';
 export const DEFAULT_SUPABASE_ANON_KEY = 'sb_publishable_hNR05jnfp5EF3Vbduk9jnA_cywpdIOM';
 
-// Fallbacks keep rating working even if GitHub Actions PUBLIC_* env vars are missing.
+// Fallbacks keep games working even if GitHub Actions PUBLIC_* env vars are missing.
 // The anon key is publishable by design and intended for frontend use.
 const supabaseUrl =
 	import.meta.env.PUBLIC_SUPABASE_URL || DEFAULT_SUPABASE_URL;
@@ -26,7 +26,7 @@ export const supabase = isSupabaseConfigured
 	? createSupabaseBrowserClient(supabaseUrl, supabaseAnonKey)
 	: null;
 
-// Separate persistent identity for the trivia; never share ownership with movie votes.
+// Trivia and CineCríptico share a persistent session separate from the simulator.
 export const triviaSupabase = isSupabaseConfigured
 	? createClient(supabaseUrl, supabaseAnonKey, {
 		auth: { autoRefreshToken: true, persistSession: true, detectSessionInUrl: false, storageKey: 'cineposta-trivia-auth-v1' },

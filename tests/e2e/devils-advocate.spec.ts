@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import movie from '../../src/data/movies/el-abogado-del-diablo-1997.json' with { type: 'json' };
 
-test('El abogado del diablo publishes its verified score, people, poster and ten-point voting', async ({ page }) => {
+test('El abogado del diablo publishes its verified score, people and poster', async ({ page }) => {
 	await page.goto(`/peliculas/${movie.slug}/`, { waitUntil: 'load' });
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText(movie.title);
 	await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://www.cineposta.com.ar/peliculas/${movie.slug}/`);
@@ -18,8 +18,6 @@ test('El abogado del diablo publishes its verified score, people, poster and ten
 	await poster.scrollIntoViewIfNeeded();
 	const expectedSrc = new URL(`/${movie.poster}`, page.url()).href;
 	await expect.poll(() => poster.evaluate((img: HTMLImageElement, src) => img.complete && img.naturalWidth > 0 && img.naturalHeight > img.naturalWidth && img.currentSrc === src, expectedSrc)).toBe(true);
-	const widget = page.locator('[data-rating-widget]');
-	await expect(widget.getByRole('group', { name: 'Puntuar película del 1 al 10' }).getByRole('button')).toHaveCount(10);
 	await expect(page.locator('.movie-detail')).toContainText('HBO Max');
 	expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
 });

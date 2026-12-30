@@ -4885,15 +4885,6 @@ img {
 	gap: 0.9rem;
 }
 
-.movie-detail__editorial-grid > .rating-card {
-	height: 100%;
-	align-content: start;
-	border-color: rgba(117, 153, 255, 0.24);
-	background:
-		linear-gradient(180deg, rgba(117, 153, 255, 0.08), rgba(255, 255, 255, 0.02)),
-		rgba(255, 255, 255, 0.02);
-}
-
 .movie-detail__editorial-card {
 	display: grid;
 	gap: 0.55rem;
@@ -7274,83 +7265,6 @@ img {
 	line-height: 1.25;
 	letter-spacing: 0.01em;
 	min-height: 1.25em;
-}
-
-.rating-card {
-	border: 1px solid var(--line);
-	border-radius: 12px;
-	padding: 0.95rem;
-	background: rgba(255, 255, 255, 0.02);
-	display: grid;
-	gap: 0.7rem;
-	box-shadow: var(--shadow-card);
-}
-
-.rating-card__top {
-	display: grid;
-	gap: 0.2rem;
-}
-
-.rating-card__title {
-	margin: 0;
-	font-size: 0.78rem;
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
-	color: var(--muted);
-	font-family: var(--font-mono);
-}
-
-.rating-card__summary {
-	margin: 0;
-	font-size: 0.95rem;
-	display: flex;
-	align-items: center;
-	gap: 0.4rem;
-	color: #dde3ef;
-}
-
-.rating-stars {
-	display: grid;
-	grid-template-columns: repeat(5, minmax(44px, 1fr));
-	max-width: 24rem;
-	gap: 0.35rem;
-}
-
-.rating-stars button {
-	border: 0;
-	background: transparent;
-	color: #d4d7dd;
-	font-size: 1rem;
-	font-variant-numeric: tabular-nums;
-	min-width: 44px;
-	min-height: 44px;
-	line-height: 1;
-	padding: 0.1rem;
-	border-radius: 6px;
-	cursor: pointer;
-	transition: transform 0.16s ease, color 0.16s ease;
-}
-
-.rating-stars button:hover,
-.rating-stars button:focus-visible {
-	color: #f9c45a;
-	transform: translateY(-1px);
-	outline: none;
-}
-
-.rating-stars button.is-active {
-	color: #f9c45a;
-}
-
-.rating-stars button:disabled {
-	opacity: 0.65;
-	cursor: wait;
-}
-
-.rating-card__status {
-	margin: 0;
-	font-size: 0.88rem;
-	color: var(--muted);
 }
 
 .trailer-frame {
@@ -10632,19 +10546,6 @@ img {
 		font-size: clamp(1.65rem, 8vw, 2.15rem);
 	}
 
-	.rating-stars {
-		gap: 0.1rem;
-	}
-
-	.rating-stars button {
-		display: inline-grid;
-		place-items: center;
-		min-width: 3rem;
-		min-height: 3rem;
-		padding: 0;
-		font-size: 1.6rem;
-	}
-
 
 	.badge,
 	.platform-chip,
@@ -10750,8 +10651,7 @@ img {
 	.site-header__actions > a,
 	.page-action,
 	.cinema-release-carousel__arrow,
-	.cinema-release-dialog__close,
-	.rating-stars button {
+	.cinema-release-dialog__close {
 		min-width: 3rem;
 		min-height: 3rem;
 	}
