@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sting-arana-asesina-2024",
+	"title": "Sting: Araña asesina",
+	"year": 2024,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/1087388/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/sting",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Kiah Roache-Turner",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1361546",
+					"fact": "Kiah Roache-Turner figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Kiah Roache-Turner — dirección en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/qYobNJ9HstH6FzcCkCOZAoR5CeU.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Alyla Browne",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2431565",
+					"fact": "Alyla Browne figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Alyla Browne — Charlotte en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/h9qYvAqEZS6HTQhE8zLA0q3u52n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ryan Corr",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1213279",
+					"fact": "Ryan Corr figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Ryan Corr — Ethan en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/lQwMEXNbABIN8LTODkYHU33q19C.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Penelope Mitchell",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1146114",
+					"fact": "Penelope Mitchell figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Penelope Mitchell — Heather en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/2CYFr9Lv7cKkQ0475PCgkXsiHnK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kate Walsh",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/61114",
+					"fact": "Kate Walsh figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Kate Walsh — Sandy en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/jRg4pmjvI2063YnQ6PJidclOc4L.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jermaine Fowler",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/1087388/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1488960",
+					"fact": "Jermaine Fowler figura en Sting (2024)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/1087388",
+					"fact": "Jermaine Fowler — Frank en Sting: Araña asesina."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jermaine%20Fowler%20from%20Overload%20the%20Machine.jpg?width=120",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

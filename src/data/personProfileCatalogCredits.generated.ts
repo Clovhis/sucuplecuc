@@ -734,6 +734,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "shelter-2026",
     "pokemon-detective-pikachu-2019",
     "cuestion-de-tiempo-2013",
+    "furia-de-titanes-2-2012",
     "arthur-christmas-operacion-regalo-2011",
     "rango-2011",
     "harry-potter-and-the-deathly-hallows-part-1-2010",
@@ -853,6 +854,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "brendan-fraser": [
     "el-dia-d-bajo-presion-2026",
     "the-whale-2022",
+    "la-momia-la-tumba-del-emperador-dragon-2008",
     "crash-2005",
     "el-americano-impasible-2002",
     "el-regreso-de-la-momia-2001",
@@ -1691,6 +1693,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   ],
   "david-arquette": [
     "el-dolor-mas-grande-2023",
+    "el-ataque-de-las-aranas-2002",
     "scream-3-2000",
     "scream-2-1997",
     "scream-1996"
@@ -1790,7 +1793,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-dia-de-manana-2004",
     "un-domingo-cualquiera-1999",
     "wyatt-earp-1994",
-    "postales-desde-el-filo-1990"
+    "postales-desde-el-filo-1990",
+    "tiburon-3-d-1983"
   ],
   "denzel-washington": [
     "gladiator-ii-2024",
@@ -3202,6 +3206,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "looper-2012",
     "maxima-velocidad-1994",
     "tonto-y-retonto-1994",
+    "aracnofobia-1990",
     "the-purple-rose-of-cairo-1985",
     "terms-of-endearment-1983"
   ],
@@ -3565,6 +3570,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "el-gran-lebowski-1998",
     "poseidos-1998",
     "barton-fink-1991",
+    "aracnofobia-1990",
     "always-1989",
     "arizona-baby-1987"
   ],
@@ -4263,9 +4269,11 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "caminando-entre-las-tumbas-2014",
     "non-stop-sin-escalas-2014",
     "busqueda-implacable-2-2012",
+    "furia-de-titanes-2-2012",
     "infierno-blanco-2012",
     "sin-identidad-2011",
     "el-equipo-a-2010",
+    "furia-de-titanes-2010",
     "venganza-2008",
     "batman-begins-2005",
     "las-cronicas-de-narnia-el-leon-la-bruja-y-el-ropero-2005",
@@ -4378,6 +4386,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "indiana-jones-and-the-dial-of-destiny-2023",
     "otra-ronda-2020",
     "la-caza-2012",
+    "furia-de-titanes-2010",
     "casino-royale-2006"
   ],
   "maggie-cheung": [
@@ -4390,7 +4399,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "gosford-park-crimen-de-medianoche-2001",
     "harry-potter-and-the-sorcerers-stone-2001",
     "el-club-de-las-primeras-esposas-1996",
-    "hook-1991"
+    "hook-1991",
+    "furia-de-titanes-1981"
   ],
   "magui-bravi": [
     "los-olvidados-cicatrices-2023"
@@ -4855,6 +4865,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "batman-begins-2005",
     "el-hombre-del-tiempo-2005",
     "el-americano-impasible-2002",
+    "tiburon-la-venganza-1987",
     "hannah-and-her-sisters-1986"
   ],
   "michael-cera": [
@@ -4992,6 +5003,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
   "michelle-yeoh": [
     "everything-everywhere-all-at-once-2022",
     "locamente-millonarios-2018",
+    "la-momia-la-tumba-del-emperador-dragon-2008",
     "sunshine-2007",
     "tigre-y-dragon-2000"
   ],
@@ -5591,8 +5603,10 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "lego-batman-la-pelicula-2017",
     "kubo-y-la-busqueda-del-samurai-2016",
     "the-grand-budapest-hotel-2014",
+    "furia-de-titanes-2-2012",
     "skyfall-2012",
     "harry-potter-and-the-deathly-hallows-part-2-2011",
+    "furia-de-titanes-2010",
     "harry-potter-and-the-deathly-hallows-part-1-2010",
     "harry-potter-and-the-order-of-the-phoenix-2007",
     "wallace-y-gromit-la-batalla-de-los-vegetales-2005",
@@ -5992,6 +6006,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "las-damas-primero-2026",
     "saltburn-2023",
     "perdida-2014",
+    "furia-de-titanes-2-2012",
     "jack-reacher-bajo-la-mira-2012",
     "los-sustitutos-2009",
     "crimen-perfecto-2007"
@@ -6134,6 +6149,8 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "avatar-fuego-y-cenizas-2025",
     "zona-de-riesgo-2025",
     "avatar-the-way-of-water-2022",
+    "furia-de-titanes-2-2012",
+    "furia-de-titanes-2010",
     "avatar-2009",
     "terminator-salvation-2009"
   ],
@@ -6225,6 +6242,7 @@ export const personProfileCatalogCredits: Record<string, string[]> = {
     "scoop-2006",
     "match-point-2005",
     "perdidos-en-tokio-2003",
+    "el-ataque-de-las-aranas-2002",
     "ghost-world-2001"
   ],
   "sean-astin": [

@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tiburon-3-d-1983",
+	"title": "Tiburón 3-D",
+	"year": 1983,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/17692/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/tiburon-3-d-el-gran-tiburon",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Joe Alves",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8558",
+					"fact": "Joe Alves figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Joe Alves — dirección en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/4JZz6fd5TpqexJzHTXOvgUpMioK.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dennis Quaid",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6065",
+					"fact": "Dennis Quaid figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Dennis Quaid — Mike Brody en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Quaid%202020%20by%20Glenn%20Francis.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Bess Armstrong",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/29710",
+					"fact": "Bess Armstrong figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Bess Armstrong — Dr. Kathryn Morgan en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/5utEuayQe9FmpKXxRUXsS6aK4v5.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Simon MacCorkindale",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/24743",
+					"fact": "Simon MacCorkindale figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Simon MacCorkindale — Philip FitzRoyce en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/rlNnpXapxZTw3LkNcqqdbJUki2Y.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Louis Gossett Jr.",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/20959",
+					"fact": "Louis Gossett Jr. figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Louis Gossett Jr. — Calvin Bouchard en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LGJR%20in%20LA.%202017%20(33609346485)%20(cropped).jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lea Thompson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/17692/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1063",
+					"fact": "Lea Thompson figura en Jaws 3-D (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/17692",
+					"fact": "Lea Thompson — Kelly Ann Bukowski en Tiburón 3-D."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lea%20Thompson%202013%20(cropped).jpg?width=120",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tiburon-2-1978",
+	"title": "Tiburón 2",
+	"year": 1978,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/579/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/tiburon-2",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Jeannot Szwarc",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/579/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16187",
+					"fact": "Jeannot Szwarc figura en Jaws 2 (1978)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/579",
+					"fact": "Jeannot Szwarc — dirección en Tiburón 2."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/cMRLZXHEDmeiUGsci5beLTUiSUs.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Roy Scheider",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/579/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6355",
+					"fact": "Roy Scheider figura en Jaws 2 (1978)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/579",
+					"fact": "Roy Scheider — Police Chief Martin Brody en Tiburón 2."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Roy_Scheider_2007.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lorraine Gary",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/579/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8607",
+					"fact": "Lorraine Gary figura en Jaws 2 (1978)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/579",
+					"fact": "Lorraine Gary — Ellen Brody en Tiburón 2."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/6JKNdZopypnFnD9xSSlDs6YTHMC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Murray Hamilton",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/579/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8608",
+					"fact": "Murray Hamilton figura en Jaws 2 (1978)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/579",
+					"fact": "Murray Hamilton — Mayor Larry Vaughn en Tiburón 2."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Murray%20Hamilton%20%22BJ%20and%20the%20Bear%22%20(1981%20NBC%20press%20photo)%20(cropped).JPG?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Joseph Mascolo",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/579/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6769",
+					"fact": "Joseph Mascolo figura en Jaws 2 (1978)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/579",
+					"fact": "Joseph Mascolo — Len Peterson en Tiburón 2."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/emCWuicsILiYypNmkOU4BBeqJKZ.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

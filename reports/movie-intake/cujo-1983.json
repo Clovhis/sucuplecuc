@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "cujo-1983",
+	"title": "Cujo",
+	"year": 1983,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/10489/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/cujo",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Lewis Teague",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/21819",
+					"fact": "Lewis Teague figura en Cujo (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10489",
+					"fact": "Lewis Teague — dirección en Cujo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/jZt7b3bE7WODnLDJ1vKGoM4fTOb.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Dee Wallace",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/62001",
+					"fact": "Dee Wallace figura en Cujo (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10489",
+					"fact": "Dee Wallace — Donna Trenton en Cujo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dee%20Wallace%20Photo%20Op%20Nightmare%20Weekend%20Richmond%202023.jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Danny Pintauro",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/65403",
+					"fact": "Danny Pintauro figura en Cujo (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10489",
+					"fact": "Danny Pintauro — Tad Trenton en Cujo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/k3Bfzb3RCJTxkUi7cc8uM2qo32s.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Daniel Hugh Kelly",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/22111",
+					"fact": "Daniel Hugh Kelly figura en Cujo (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10489",
+					"fact": "Daniel Hugh Kelly — Vic Trenton en Cujo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/k3Bfzb3RCJTxkUi7cc8uM2qo32s.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Christopher Stone",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10489/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/65404",
+					"fact": "Christopher Stone figura en Cujo (1983)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10489",
+					"fact": "Christopher Stone — Steve Kemp en Cujo."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/lADf31ArTbNXkbpfkPYs5imJmkX.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

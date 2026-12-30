@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "sharknado-2-el-regreso-2014",
+	"title": "Sharknado 2: El regreso",
+	"year": 2014,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/248504/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/sharknado-2-el-segundo-el-regreso",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Anthony C. Ferrante",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/85822",
+					"fact": "Anthony C. Ferrante figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Anthony C. Ferrante — dirección en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20C.%20Ferrante%20by%20Gage%20Skidmore.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Ian Ziering",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/19146",
+					"fact": "Ian Ziering figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Ian Ziering — Fin Shepard en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian%20Ziering%20at%20CCR%20Ontario%202026.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Tara Reid",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1234",
+					"fact": "Tara Reid figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Tara Reid — April Wexler en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/3m75fMnLhgmRRKM9bLb9T5s75h.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Vivica A. Fox",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/2535",
+					"fact": "Vivica A. Fox figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Vivica A. Fox — Skye en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vivica%20A.%20Fox%20(33845756800)%20(cropped).jpg?width=120",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mark McGrath",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/35753",
+					"fact": "Mark McGrath figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Mark McGrath — Martin Brody en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/ocHUamPOg30w0PSOMacrlbwlKlM.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Judd Hirsch",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/248504/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6167",
+					"fact": "Judd Hirsch figura en Sharknado 2: The Second One (2014)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/248504",
+					"fact": "Judd Hirsch — Ben en Sharknado 2: El regreso."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Judd%20Hirsch%20-%201967.jpg?width=120",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

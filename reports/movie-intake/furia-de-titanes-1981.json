@@ -1,0 +1,172 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "furia-de-titanes-1981",
+	"title": "Furia de titanes",
+	"year": 1981,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/10323/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 7
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/furia-de-titanes-1981",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Desmond Davis",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64823",
+					"fact": "Desmond Davis figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Desmond Davis — dirección en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/eR4RqmckRfeYsBOrCGAPhHvojoh.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Harry Hamlin",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/64825",
+					"fact": "Harry Hamlin figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Harry Hamlin — Perseus en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/fJZcgqLemEURV5r69XdTgjueghN.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Judi Bowker",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/26256",
+					"fact": "Judi Bowker figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Judi Bowker — Andromeda en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/qlqf6nrC6WwbTpubKbSgYEvVBSL.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Burgess Meredith",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16523",
+					"fact": "Burgess Meredith figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Burgess Meredith — Ammon en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/original/2ozNyIbHChcqIBANwvCDpUZGA9b.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Maggie Smith",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/10978",
+					"fact": "Maggie Smith figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Maggie Smith — Thetis en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%20Smith%20-%20Vintage%20(trim).jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Claire Bloom",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/29545",
+					"fact": "Claire Bloom figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Claire Bloom — Hera en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claire%20Bloom%20-%20Karamazov-1.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Laurence Olivier",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/10323/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3359",
+					"fact": "Laurence Olivier figura en Clash of the Titans (1981)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/10323",
+					"fact": "Laurence Olivier — Zeus en Furia de titanes."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord%20Olivier%206%20Allan%20Warren.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

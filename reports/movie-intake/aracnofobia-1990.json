@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "aracnofobia-1990",
+	"title": "Aracnofobia",
+	"year": 1990,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/6488/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/buscar?q=Aracnofobia",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Frank Marshall",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/6488/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/664",
+					"fact": "Frank Marshall figura en Arachnophobia (1990)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/6488",
+					"fact": "Frank Marshall — dirección en Aracnofobia."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/lt2aBdnfDRJI4hvBu4733ZPGaCa.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Jeff Daniels",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/6488/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8447",
+					"fact": "Jeff Daniels figura en Arachnophobia (1990)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/6488",
+					"fact": "Jeff Daniels — Ross Jennings en Aracnofobia."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Daniels%20at%20PaleyFest%202013.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Harley Jane Kozak",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/6488/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/27106",
+					"fact": "Harley Jane Kozak figura en Arachnophobia (1990)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/6488",
+					"fact": "Harley Jane Kozak — Molly Jennings en Aracnofobia."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/9BMCJq4owniBRXkf8y8kEN12JTS.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "John Goodman",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/6488/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1230",
+					"fact": "John Goodman figura en Arachnophobia (1990)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/6488",
+					"fact": "John Goodman — Delbert McClintock en Aracnofobia."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Goodman%202014.jpg?width=640",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Julian Sands",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/6488/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/6104",
+					"fact": "Julian Sands figura en Arachnophobia (1990)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/6488",
+					"fact": "Julian Sands — Dr. James Atherton en Aracnofobia."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JulianSandsJune2011.jpg?width=640",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

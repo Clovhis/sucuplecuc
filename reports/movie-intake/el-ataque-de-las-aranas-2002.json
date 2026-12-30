@@ -1,0 +1,130 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "el-ataque-de-las-aranas-2002",
+	"title": "El ataque de las arañas",
+	"year": 2002,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/8869/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 5
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/arac-attack",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Ellory Elkayem",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8869/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56150",
+					"fact": "Ellory Elkayem figura en Eight Legged Freaks (2002)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8869",
+					"fact": "Ellory Elkayem — dirección en El ataque de las arañas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/Ad1h4tzvq27oK63Ua2n6RrgYA8n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "David Arquette",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8869/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15234",
+					"fact": "David Arquette figura en Eight Legged Freaks (2002)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8869",
+					"fact": "David Arquette — Chris McCormick en El ataque de las arañas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://image.tmdb.org/t/p/w500/74wJjoywG7zCrNMWbRxwoyOj7Ub.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Kari Wührer",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8869/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/56152",
+					"fact": "Kari Wührer figura en Eight Legged Freaks (2002)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8869",
+					"fact": "Kari Wührer — Samantha Parker en El ataque de las arañas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/sTWVUK4WBcSpuIotCjlU7sRaEH7.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Doug E. Doug",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8869/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/12975",
+					"fact": "Doug E. Doug figura en Eight Legged Freaks (2002)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8869",
+					"fact": "Doug E. Doug — Harlan Griffith en El ataque de las arañas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/cDsdCJXNtBMeeyHfLgHqbATIPP3.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Scarlett Johansson",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/8869/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/1245",
+					"fact": "Scarlett Johansson figura en Eight Legged Freaks (2002)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/8869",
+					"fact": "Scarlett Johansson — Ashley Parker en El ataque de las arañas."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett%20Johansson-8588.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		}
+	]
+}

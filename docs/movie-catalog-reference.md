@@ -1,8 +1,8 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-29. Fuente: src/data/movies/*.json
+Generado automaticamente el 2026-12-30. Fuente: src/data/movies/*.json
 
-Total de peliculas: 2894
+Total de peliculas: 2910
 
 | Año | Titulo | Slug | Categoria | Plataforma | Clasificación |
 | --- | --- | --- | --- | --- | --- |
@@ -719,6 +719,7 @@ Total de peliculas: 2894
 | 2024 | Smile 2 | smile-2-2024 | Terror | Paramount Plus | +16 |
 | 2024 | Sombras del pasado | sombras-del-pasado-2024 | Thriller | Prime Video | +16 |
 | 2024 | Sonic 3: La película | sonic-3-la-pelicula-2024 | Accion | Paramount Plus | +13 |
+| 2024 | Sting: Araña asesina | sting-arana-asesina-2024 | Terror | Prime Video | +16 |
 | 2024 | Sueños en Oslo | suenos-de-oslo-2024 | Drama | Otras plataformas | +13 |
 | 2024 | Super/Man: La Historia De Christopher Reeve | super-man-the-christopher-reeve-story-2024 | Documental | HBO Max | +13 |
 | 2024 | Tarot de la muerte | tarot-de-la-muerte-2024 | Terror | Netflix | +16 |
@@ -1100,6 +1101,7 @@ Total de peliculas: 2894
 | 2018 | El justiciero 2 | el-justiciero-2-2018 | Accion | Otras plataformas | +16 |
 | 2018 | El pasajero | el-pasajero-2018 | Thriller | Apple TV + Prime Video | +13 |
 | 2018 | El primer hombre en la Luna | el-primer-hombre-en-la-luna-2018 | Drama | Netflix + HBO Max | +13 |
+| 2018 | El último Sharknado: Ya era hora | el-ultimo-sharknado-ya-era-hora-2018 | Terror | Prime Video | +13 |
 | 2018 | El vicepresidente: Más allá del poder | el-vicepresidente-mas-alla-del-poder-2018 | Comedia | Otras plataformas | +17 |
 | 2018 | Fantastic Beasts: The Crimes of Grindelwald | fantastic-beasts-the-crimes-of-grindelwald-2018 | Fantasia | HBO Max | +13 |
 | 2018 | Green Book | green-book-2018 | Drama | Prime Video | +13 |
@@ -1180,6 +1182,7 @@ Total de peliculas: 2894
 | 2017 | Pirates of the Caribbean: Dead Men Tell No Tales | pirates-of-the-caribbean-dead-men-tell-no-tales-2017 | Aventura | Disney Plus | +13 |
 | 2017 | Sandy Wexler | sandy-wexler-2017 | Comedia | Netflix | +16 |
 | 2017 | Sequía | sequia-2017 | Drama | Prime Video | +13 |
+| 2017 | Sharknado 5: Aletamiento global | sharknado-5-aletamiento-global-2017 | Terror | Prime Video | +13 |
 | 2017 | Spider-Man: Homecoming | spider-man-homecoming-2017 | Accion | HBO Max | +13 |
 | 2017 | Star Wars: The Last Jedi | star-wars-episode-viii-the-last-jedi-2017 | Ciencia ficcion | Disney Plus | +13 |
 | 2017 | Suburbicon | suburbicon-2017 | Thriller | Otras plataformas | +17 |
@@ -1245,6 +1248,7 @@ Total de peliculas: 2894
 | 2016 | Moana | moana-2016 | Animacion | Disney Plus | ATP |
 | 2016 | Pasajeros | pasajeros-2016 | Ciencia ficcion | Prime Video + HBO Max | +13 |
 | 2016 | Rogue One: A Star Wars Story | rogue-one-a-star-wars-story-2016 | Ciencia ficcion | Disney Plus | +13 |
+| 2016 | Sharknado 4: El cuarto despertar | sharknado-4-el-cuarto-despertar-2016 | Terror | Prime Video | +13 |
 | 2016 | Silencio | silence-2016 | Drama | MUBI | +13 |
 | 2016 | Sing: ¡Ven y canta! | sing-ven-y-canta-2016 | Animacion | Prime Video | ATP |
 | 2016 | Star Trek: Sin límites | star-trek-sin-limites-2016 | Ciencia ficcion | Netflix + Paramount Plus | +13 |
@@ -1301,6 +1305,7 @@ Total de peliculas: 2894
 | 2015 | Mission: Impossible - Rogue Nation | mission-impossible-rogue-nation-2015 | Accion | Disney Plus | +13 |
 | 2015 | Pixels | pixels-2015 | Ciencia ficcion | HBO Max | ATP |
 | 2015 | Ricki | ricki-2015 | Comedia | HBO Max | +13 |
+| 2015 | Sharknado 3: ¡Oh, no! | sharknado-3-oh-no-2015 | Terror | Prime Video | +13 |
 | 2015 | Sicario | sicario-2015 | Thriller | Otras plataformas | +16 |
 | 2015 | Snoopy y Charlie Brown: Peanuts, la película | snoopy-y-charlie-brown-peanuts-la-pelicula-2015 | Animacion | Disney Plus | ATP |
 | 2015 | Spectre | spectre-2015 | Accion | Prime Video | +12 |
@@ -1371,6 +1376,7 @@ Total de peliculas: 2894
 | 2014 | Redada Asesina 2 | redada-asesina-2-2014 | Accion | Apple TV | +18 |
 | 2014 | Relatos salvajes | relatos-salvajes-2014 | Thriller | HBO Max | +16 |
 | 2014 | Río 2 | rio-2-2014 | Animacion | Netflix + Disney Plus | ATP |
+| 2014 | Sharknado 2: El regreso | sharknado-2-el-regreso-2014 | Terror | Prime Video | +13 |
 | 2014 | The Amazing Spider-Man 2 | the-amazing-spider-man-2-2014 | Accion | Disney Plus | +13 |
 | 2014 | The Grand Budapest Hotel | the-grand-budapest-hotel-2014 | Comedia | Disney Plus | +13 |
 | 2014 | Tonto y retonto 2 | tonto-y-retonto-2-2014 | Comedia | Otras plataformas | +13 |
@@ -1467,6 +1473,7 @@ Total de peliculas: 2894
 | 2012 | Elefante blanco | elefante-blanco-2012 | Drama | Disney Plus | +16 |
 | 2012 | Ese es mi hijo | thats-my-boy-2012 | Comedia | Apple TV | +16 |
 | 2012 | Frankenweenie | frankenweenie-2012 | Animacion | Disney Plus | ATP |
+| 2012 | Furia de titanes 2 | furia-de-titanes-2-2012 | Aventura | Prime Video | +13 |
 | 2012 | Hitchcock | hitchcock-2012 | Drama | Disney Plus | +13 |
 | 2012 | Hombres de negro 3 | hombres-de-negro-3-2012 | Ciencia ficcion | HBO Max | +13 |
 | 2012 | Hotel Transilvania | hotel-transylvania-2012 | Animación | HBO Max + Prime Video | ATP |
@@ -1584,6 +1591,7 @@ Total de peliculas: 2894
 | 2010 | El padre de los inventos | el-padre-de-los-inventos-2010 | Comedia | Apple TV | +13 |
 | 2010 | El príncipe de Persia: Las arenas del tiempo | el-principe-de-persia-las-arenas-del-tiempo-2010 | Acción | Disney Plus | +13 |
 | 2010 | Enredados | enredados-2010 | Animacion | Disney Plus | ATP |
+| 2010 | Furia de titanes | furia-de-titanes-2010 | Aventura | Apple TV | +13 |
 | 2010 | Hablar en público | public-speaking-2010 | Documental | Otras plataformas | ATP |
 | 2010 | Harry Potter and the Deathly Hallows: Part 1 | harry-potter-and-the-deathly-hallows-part-1-2010 | Aventura | HBO Max | +12 |
 | 2010 | How to Train Your Dragon | how-to-train-your-dragon-2010 | Animacion | Netflix | ATP |
@@ -1696,6 +1704,7 @@ Total de peliculas: 2894
 | 2008 | Iron Man | iron-man-2008 | Accion | Disney Plus | +13 |
 | 2008 | Kung Fu Panda | kung-fu-panda-2008 | Animacion | Netflix + HBO Max | ATP |
 | 2008 | La boda de Rachel | la-boda-de-rachel-2008 | Drama | HBO Max | +13 |
+| 2008 | La momia: La tumba del emperador dragón | la-momia-la-tumba-del-emperador-dragon-2008 | Aventura | Netflix | +13 |
 | 2008 | La mujer sin cabeza | la-mujer-sin-cabeza-2008 | Drama | Otras plataformas | +13 |
 | 2008 | Las crónicas de Narnia: El príncipe Caspian | las-cronicas-de-narnia-el-principe-caspian-2008 | Aventura | Disney Plus | ATP |
 | 2008 | Leonera | leonera-2008 | Drama | Netflix | +13 |
@@ -1969,6 +1978,7 @@ Total de peliculas: 2894
 | 2002 | Condenado | condenado-2002 | Drama | Otras plataformas | +16 |
 | 2002 | Daño colateral | dano-colateral-2002 | Accion | Netflix | +16 |
 | 2002 | El americano impasible | el-americano-impasible-2002 | Drama | Apple TV | +16 |
+| 2002 | El ataque de las arañas | el-ataque-de-las-aranas-2002 | Terror | Apple TV | +13 |
 | 2002 | El bonaerense | el-bonaerense-2002 | Crimen | Netflix | +13 |
 | 2002 | El dragón rojo | el-dragon-rojo-2002 | Crimen | HBO Max | +16 |
 | 2002 | El pianista | el-pianista-2002 | Drama | Otras plataformas | +15 |
@@ -2402,6 +2412,7 @@ Total de peliculas: 2894
 | 1991 | Thelma y Louise | thelma-y-louise-1991 | Drama | Apple TV | +16 |
 | 1991 | Una segunda oportunidad | una-segunda-oportunidad-1991 | Drama | Otras plataformas | +13 |
 | 1990 | Alice | alice-1990 | Fantasia | Prime Video | +13 |
+| 1990 | Aracnofobia | aracnofobia-1990 | Terror | Otras plataformas | +13 |
 | 1990 | Back to the Future Part III | back-to-the-future-part-iii-1990 | Ciencia ficcion | HBO Max | ATP |
 | 1990 | Buenos muchachos | goodfellas-1990 | Crimen | HBO Max | +13 |
 | 1990 | Calda emoción | calda-emocion-1990 | Drama | Otras plataformas | +16 |
@@ -2512,6 +2523,7 @@ Total de peliculas: 2894
 | 1987 | Superman IV: The Quest for Peace | superman-iv-the-quest-for-peace-1987 | Accion | HBO Max | ATP |
 | 1987 | Terroríficamente muertos | terrorificamente-muertos-1987 | Comedia | Apple TV | +17 |
 | 1987 | The Last Emperor | the-last-emperor-1987 | Drama | Otras plataformas | +13 |
+| 1987 | Tiburón: La venganza | tiburon-la-venganza-1987 | Terror | Apple TV | +13 |
 | 1987 | Wall Street | wall-street-1987 | Drama | Disney Plus | +16 |
 | 1986 | Aliens | aliens-1986 | Ciencia ficcion | Disney Plus | +17 |
 | 1986 | Basil, el gran detective | basil-el-gran-detective-1986 | Animacion | Disney Plus | ATP |
@@ -2581,6 +2593,7 @@ Total de peliculas: 2894
 | 1984 | The Toxic Avenger | the-toxic-avenger-1984 | Terror | Otras plataformas | +18 |
 | 1984 | This Is Spinal Tap | this-is-spinal-tap-1984 | Comedia | Otras plataformas | +17 |
 | 1984 | Viernes 13. Último capítulo | friday-the-13th-the-final-chapter-1984 | Terror | Otras plataformas | +16 |
+| 1983 | Cujo | cujo-1983 | Terror | Apple TV | +16 |
 | 1983 | El ansia | el-ansia-1983 | Terror | Otras plataformas | +16 |
 | 1983 | El precio del poder | el-precio-del-poder-1983 | Crimen | Prime Video | +18 |
 | 1983 | La zona muerta | la-zona-muerta-1983 | Terror | Mercado Play | +17 |
@@ -2588,6 +2601,7 @@ Total de peliculas: 2894
 | 1983 | Star Wars: Episode VI - Return of the Jedi | star-wars-episode-vi-return-of-the-jedi-1983 | Ciencia ficcion | Disney Plus | ATP |
 | 1983 | Superman III | superman-iii-1983 | Accion | HBO Max | ATP |
 | 1983 | Terms of Endearment | terms-of-endearment-1983 | Drama | Otras plataformas | ATP |
+| 1983 | Tiburón 3-D | tiburon-3-d-1983 | Terror | Apple TV | +13 |
 | 1983 | Videodrome | videodrome-1983 | Terror | MUBI | +18 |
 | 1983 | Zelig | zelig-1983 | Comedia | Otras plataformas | +13 |
 | 1982 | Basket Case | basket-case-1982 | Terror | Otras plataformas | +18 |
@@ -2617,6 +2631,7 @@ Total de peliculas: 2894
 | 1981 | El cartero siempre llama dos veces | el-cartero-siempre-llama-dos-veces-1981 | Thriller | Apple TV | +18 |
 | 1981 | El más allá | el-mas-alla-1981 | Terror | Otras plataformas | +18 |
 | 1981 | El zorro y el sabueso | el-zorro-y-el-sabueso-1981 | Animacion | Disney Plus | ATP |
+| 1981 | Furia de titanes | furia-de-titanes-1981 | Aventura | Apple TV | +13 |
 | 1981 | Halloween II: Sanguinario | halloween-ii-1981 | Terror | Otras plataformas | +17 |
 | 1981 | Heavy Metal | heavy-metal-1981 | Animacion | Otras plataformas | +18 |
 | 1981 | Impacto | impacto-1981 | Thriller | Otras plataformas | +18 |
@@ -2663,6 +2678,7 @@ Total de peliculas: 2894
 | 1978 | La noche de Halloween | halloween-1978 | Terror | Otras plataformas | +17 |
 | 1978 | Sin anestesia | sin-anestesia-1978 | Drama | MUBI | +13 |
 | 1978 | Superman | superman-1978 | Ciencia ficcion | HBO Max | ATP |
+| 1978 | Tiburón 2 | tiburon-2-1978 | Terror | Apple TV | +13 |
 | 1978 | Watership Down | watership-down-1978 | Animacion | Otras plataformas | +13 |
 | 1977 | Annie Hall | annie-hall-1977 | Comedia | Prime Video | ATP |
 | 1977 | Cabeza borradora | cabeza-borradora-1977 | Terror | MUBI | +18 |

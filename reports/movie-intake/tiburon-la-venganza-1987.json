@@ -1,0 +1,151 @@
+{
+	"schemaVersion": 1,
+	"status": "reviewed",
+	"movieSlug": "tiburon-la-venganza-1987",
+	"title": "Tiburón: La venganza",
+	"year": 1987,
+	"reviewedOn": "2026-12-30",
+	"createdOn": "2026-12-30",
+	"billingSources": [
+		{
+			"url": "https://www.themoviedb.org/movie/580/cast",
+			"kind": "Créditos completos de reparto y dirección",
+			"fullCredits": true,
+			"checkedOn": "2026-12-30",
+			"relevantCreditCount": 6
+		},
+		{
+			"url": "https://www.justwatch.com/ar/pelicula/tiburon-la-venganza",
+			"kind": "Ficha argentina y elenco",
+			"checkedOn": "2026-12-30"
+		}
+	],
+	"credits": [
+		{
+			"name": "Joseph Sargent",
+			"role": "director",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/15663",
+					"fact": "Joseph Sargent figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Joseph Sargent — dirección en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Director%20Joseph%20Sargent%20in%201980.jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lorraine Gary",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/8607",
+					"fact": "Lorraine Gary figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Lorraine Gary — Ellen Brody en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/w500/6JKNdZopypnFnD9xSSlDs6YTHMC.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lance Guest",
+			"role": "performer",
+			"prominence": "lead",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16213",
+					"fact": "Lance Guest figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Lance Guest — Michael Brody en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/rfLT0dxqWcAsN5rcEia6tHt2UpW.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Mario Van Peebles",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16214",
+					"fact": "Mario Van Peebles figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Mario Van Peebles — Jake en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/fiExKjVttfePRwmfVvMHPjC7F9n.jpg",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Michael Caine",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/3895",
+					"fact": "Michael Caine figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Michael Caine — Hoagie Newcombe en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Caine%20-%20Viennale%202012%20a%20(cropped).jpg?width=1200",
+				"visuallyVerified": true
+			}
+		},
+		{
+			"name": "Lynn Whitfield",
+			"role": "performer",
+			"prominence": "supporting",
+			"decision": "include",
+			"creditSourceUrl": "https://www.themoviedb.org/movie/580/cast",
+			"identitySources": [
+				{
+					"url": "https://www.themoviedb.org/person/16217",
+					"fact": "Lynn Whitfield figura en Jaws: The Revenge (1987)."
+				},
+				{
+					"url": "https://www.themoviedb.org/movie/580",
+					"fact": "Lynn Whitfield — Louisa en Tiburón: La venganza."
+				}
+			],
+			"portrait": {
+				"sourceUrl": "https://media.themoviedb.org/t/p/original/eZEXQw3N6bNYx5vJRUayhkTibjj.jpg",
+				"visuallyVerified": true
+			}
+		}
+	]
+}
