@@ -8,32 +8,8 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-30T11:37:01.406Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-31T11:58:23.001Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
-	{
-		"title": "Jumanji: En el mundo real",
-		"releaseDate": "2027-01-01",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10692-jumanji-en-el-mundo-real/",
-		"slug": "cines-argentinos-10692",
-		"videoUrl": "https://www.youtube.com/watch?v=Q8Y5wdjjszw",
-		"thumbnailUrl": "https://i.ytimg.com/vi/Q8Y5wdjjszw/hqdefault.jpg"
-	},
-	{
-		"title": "El ser querido",
-		"releaseDate": "2027-01-01",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10695-el-ser-querido/",
-		"slug": "cines-argentinos-10695",
-		"videoUrl": "https://www.youtube.com/watch?v=ApdPm1KWUcc",
-		"thumbnailUrl": "https://i.ytimg.com/vi/ApdPm1KWUcc/hqdefault.jpg"
-	},
-	{
-		"title": "Cobarde",
-		"releaseDate": "2027-01-01",
-		"sourceUrl": "https://www.cinesargentinos.com.ar/pelicula/10694-cobarde/",
-		"slug": "cines-argentinos-10694",
-		"videoUrl": "https://www.youtube.com/watch?v=L0Q-pUT5U-4",
-		"thumbnailUrl": "https://i.ytimg.com/vi/L0Q-pUT5U-4/hqdefault.jpg"
-	},
 	{
 		"title": "Angry Birds 3",
 		"releaseDate": "2027-01-07",
