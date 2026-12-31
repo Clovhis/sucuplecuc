@@ -90,6 +90,10 @@ test('mobile garland preserves artwork, layout, text, and navigation', async ({ 
 	});
 	for (const width of [320, 390, 768]) {
 		await page.setViewportSize({ width, height: 844 });
+		// Let responsive layout settle before comparing the two header states.
+		await page.evaluate(() => new Promise<void>(resolve => {
+			requestAnimationFrame(() => requestAnimationFrame(() => resolve()));
+		}));
 		const active = await measure();
 		expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBeTruthy();
 		// Map the original lettering area to screen coordinates and reject decoration overlaps.

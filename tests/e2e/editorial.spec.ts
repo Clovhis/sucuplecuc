@@ -171,7 +171,20 @@ test('story cards navigate by keyboard, fit narrow screens and link to the compl
   expect(await page.locator('.editorial-card > a').evaluateAll(nodes => nodes.map(node => node.getAttribute('href'))))
     .toEqual(publications.map(entry => `/editorial/${entry.slug}/`));
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
-  await page.locator('.editorial-index').screenshot({ ...screenshotOptions, path: testInfo.outputPath('stories-archive-320.png') });
+  // Firefox and WebKit cap screenshots at 32,767 pixels per dimension.
+  const archive = await page.locator('.editorial-index').evaluate(element => {
+    const rect = element.getBoundingClientRect();
+    return { x: rect.left + scrollX, y: rect.top + scrollY, width: rect.width, height: rect.height };
+  });
+  const sliceHeight = 8000;
+  for (let offset = 0; offset < archive.height; offset += sliceHeight) {
+    await page.screenshot({
+      ...screenshotOptions,
+      fullPage: true,
+      clip: { ...archive, y: archive.y + offset, height: Math.min(sliceHeight, archive.height - offset) },
+      path: testInfo.outputPath(`stories-archive-320-${offset}.png`),
+    });
+  }
   expect(errors).toEqual([]);
 });
 

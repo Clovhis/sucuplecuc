@@ -24,11 +24,21 @@ document.querySelectorAll<HTMLElement>('[data-cinema-release-carousel]').forEach
 		const gap = list ? parseFloat(getComputedStyle(list).columnGap) || 0 : 0;
 		const distance = firstCard ? firstCard.getBoundingClientRect().width + gap : viewport.clientWidth * 0.8;
 		const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-		viewport.scrollBy({ left: direction * distance * 2, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+		viewport.scrollBy({ left: direction * distance * 2, behavior: prefersReducedMotion ? 'instant' : 'smooth' });
+		if (prefersReducedMotion) updateControls();
 	};
 
 	previousButton?.addEventListener('click', () => scrollCards(-1));
 	nextButton?.addEventListener('click', () => scrollCards(1));
+	// WebKit can keep scrolling toward the previous card after focus moves.
+	viewport?.addEventListener('focusin', (event) => {
+		if (!(event.target instanceof HTMLAnchorElement)) return;
+		const link = event.target.getBoundingClientRect();
+		const strip = viewport.getBoundingClientRect();
+		if (link.left < strip.left || link.right > strip.right) {
+			event.target.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'instant' });
+		}
+	});
 	viewport?.addEventListener('scroll', updateControls, { passive: true });
 	if (viewport) new ResizeObserver(updateControls).observe(viewport);
 	updateControls();

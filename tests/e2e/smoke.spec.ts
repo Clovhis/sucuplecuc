@@ -205,7 +205,8 @@ test('movie detail reaction follows the CinePosta score', async ({ page }) => {
 		{ path: '/peliculas/akira-1988/', label: '8 · Excelente' },
 		{ path: '/peliculas/abyss-1989/', label: '6 · Buena' },
 		{ path: '/peliculas/1941-1979/', label: '5 · Regular' },
-		{ path: '/peliculas/a-minecraft-movie-2025/', label: '3 · Muy mala' },
+		{ path: '/peliculas/a-minecraft-movie-2025/', label: '8 · Excelente' },
+		{ path: '/peliculas/72-hours-2026/', label: '3 · Muy mala' },
 	];
 
 	for (const reaction of cases) {

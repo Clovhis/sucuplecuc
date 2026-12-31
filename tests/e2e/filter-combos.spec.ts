@@ -156,7 +156,7 @@ test.describe('home catalog filters', () => {
     await expect(page.locator('.home-score-filter__footer').getByRole('link', { name: /Encontrá qué ver/i })).toHaveAttribute('href', '/que-miro-hoy/');
   });
 
-	test('score presets stay touch-safe and visible in two rows on mobile', async ({ page }, testInfo) => {
+	test('score presets stay touch-safe and visible in one row on mobile', async ({ page }, testInfo) => {
     test.skip(!testInfo.project.name.startsWith('mobile-'), 'Mobile layout assertion');
     await gotoHome(page, { openAdvanced: false });
 
@@ -174,7 +174,7 @@ test.describe('home catalog filters', () => {
       };
     });
 
-		expect(layout).toEqual({ count: 5, rows: 2, touchSafe: true, canScroll: false, noPageOverflow: true });
+		expect(layout).toEqual({ count: 5, rows: 1, touchSafe: true, canScroll: false, noPageOverflow: true });
     await expect(page.locator('.home-score-filter__footer').getByRole('link', { name: /Encontrá qué ver/i })).toBeVisible();
   });
 
