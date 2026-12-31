@@ -56,6 +56,7 @@
     "test:review-audit": "node ./scripts/review-audit.test.cjs",
     "images:people:optimize": "node ./scripts/optimize-people-images.mjs --write",
     "images:people:check": "node ./scripts/optimize-people-images.mjs --check",
+    "images:budget": "node ./scripts/check-image-budget.mjs",
     "posters:localize": "node ./scripts/localize-movie-posters.mjs",
     "posters:migrate": "node ./scripts/localize-movie-posters.mjs --all --concurrency 8 --report reports/local-posters-migration.json",
     "posters:check": "node ./skills/la-posta-cine-auditor/scripts/verify_posters.cjs --all",

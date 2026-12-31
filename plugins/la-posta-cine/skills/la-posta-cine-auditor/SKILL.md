@@ -5,6 +5,13 @@ description: Audit recent, revalidated, or bulk-loaded La Posta Cine movie JSON 
 
 # la-posta-cine-auditor
 
+## Peso de fotos y pósters en GitHub Pages
+
+- Para cada alta o reemplazo medí los bytes locales y publicados. Retratos en `public/people`: si el original optimizado de reparto supera 200 KiB, avisá y aceptalo si la copia publicada cumple el tope. Para biografías el máximo de origen es 250 KiB. En `dist/people` apuntá a 30–60 KiB, máximo 100 KiB por foto de reparto y 250 KiB para las que aparecen en grande en biografías. Revisá también el peso de la foto existente si pasa a ser portada de un perfil. Conservá nitidez a 2×, proporciones, identidad y URLs de Trivia. No agrandes ni recortes para cumplir el peso.
+- Usá el optimizador canónico de personas. El `postbuild` de `npm run build` reduce sólo las copias JPEG de reparto que lo permiten, con encuadre de referencia 480×600 sin recorte. Las biografías, PNG y fotos chicas pueden conservar todo su peso. Para pósters usá `npm run posters:localize -- --movie <slug>`: WebP vertical dentro de 480×720, meta 40–80 KiB, máximo 100 KiB. No guardes descargas crudas en `public`.
+- Antes del commit, tras el build final del lote, exigí `npm run images:budget` desde la raíz. Incluye cambios preparados, pendientes y archivos nuevos. Si ya hay commits del lote, usá `npm run images:budget -- <SHA-anterior-al-lote>`. Verificá que incluya cada imagen nueva o reemplazada. Los rangos orientativos y avisos no bloquean la carga. Si excede un máximo obligatorio, buscá una fuente más liviana y nítida, repetí el flujo y bloqueá la entrega si persiste. No recomprimas todo el catálogo ni edites `dist` a mano.
+- Informá peso de origen y publicado, total de `dist` en MB y alerta si supera 900 MB. Es un margen preventivo local. El tamaño del artefacto de Pages se mide en Actions. Conservá los controles de identidad, resolución y calidad visual.
+
 Use the bundled audit as the primary signal. Work quietly and edit only movie data, people cache/portraits, and generated catalogs; never auto-fix site code. Verify every explicit candidate's `cinepostaScore` against current public rating evidence using the protocol below. The only code exception is an explicit user request for a title-specific editorial-meter score: keep that score in the central meter override map plus a regression test, never in movie JSON.
 
 ## Home editions are independent of movie loads
@@ -119,6 +126,7 @@ npm run catalog:movies
 npm run catalog:movies:check
 npm run validate:content
 npm run build
+npm run images:budget
 node skills/la-posta-cine-auditor/scripts/audit_recent_movies.cjs --candidate <path> --skip-youtube --verify-reaction-build --verify-cinema-carousel-build --verify-streaming-carousel-build
 npm run validate:public-output
 npm run validate:sitemap-indexability
