@@ -7,9 +7,15 @@ const aliases = [
 
 for (const [legacyPath, destination, title] of [
 	['/trailers/the-fly-1986/', '/peliculas/la-mosca-1986/', 'La mosca'],
+	['/peliculas/the-fly-1986/', '/peliculas/la-mosca-1986/', 'La mosca'],
+	['/trailers/anora-2024/', '/peliculas/anora-2024/', 'Anora'],
+	['/personas/catherine-ohara/', '/personas/catherine-o-hara/', /Catherine O['’]Hara/],
+	['/personas/peter-otoole/', '/personas/peter-o-toole/', /Peter O['’]Toole/],
+	['/personas/lupita-nyongo/', '/personas/lupita-nyong-o/', /Lupita Nyong['’]o/],
+	['/editor/leonardo-vargas/', '/equipo/', 'El equipo de Cine Posta'],
 	['/peliculas/the-odyssey-2026/', '/peliculas/la-odisea-2026/', 'La Odisea'],
 ] as const) {
-	test(`Search Console legacy URL ${legacyPath} resolves to its current movie`, async ({ page, request }) => {
+	test(`Search Console legacy URL ${legacyPath} resolves to its current page`, async ({ page, request }) => {
 		const response = await request.get(legacyPath);
 		expect(response.status()).toBe(200);
 		const html = await response.text();

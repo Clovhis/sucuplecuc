@@ -1,0 +1,21 @@
+---
+import { SITE_URL } from '../lib/seo';
+
+interface Props {
+	destination: string;
+	label: string;
+}
+
+const { destination, label } = Astro.props;
+---
+<!doctype html>
+<html lang="es-AR">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{label} | Cine Posta</title>
+		<link rel="canonical" href={new URL(destination, SITE_URL).href} />
+		<meta http-equiv="refresh" content={`0;url=${destination}`} />
+	</head>
+	<body><p>Continuá en <a href={destination}>{label}</a>.</p></body>
+</html>

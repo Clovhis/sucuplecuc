@@ -1,5 +1,5 @@
 import type { Movie } from '../types/movie';
-import type { PersonFilmographyEntry, PersonProfile } from '../types/person';
+import type { MoviePersonCredit, PersonFilmographyEntry, PersonProfile } from '../types/person';
 import { getCinePostaScore, getMoviePath, getPosterUrl } from './movies';
 import { getPersonPath } from './people';
 
@@ -30,7 +30,19 @@ export const EDITORIAL_TEAM_PATH = '/equipo/';
 export const QUE_MIRO_HOY_PATH = '/que-miro-hoy/';
 export const PEOPLE_PATH = '/personas/';
 
-export function getMovieSeoDescription(movie: Pick<Movie, 'title' | 'year' | 'director' | 'mainCast'>): string {
+export function getMovieSeoDescription(
+	movie: Pick<Movie, 'title' | 'year' | 'director' | 'mainCast'>,
+	castCredits: MoviePersonCredit[],
+): string {
+	const leads = castCredits.slice(0, 2);
+	// Keep the plain cast list for composite roles and untranslated credit qualifiers.
+	if (leads.length === 2 && leads.every(({ character }) =>
+		character?.trim() && !/[()\/]|\b(?:self|himself|herself|uncredited|narrator|voice)\b/i.test(character)
+	)) {
+		const roles = leads.map(({ creditedName, character }) => `${creditedName} (${character})`).join(' y ');
+		const summary = `${movie.title} (${movie.year}): ${roles}. Dirección: ${movie.director}. Reparto, sinopsis y reseña.`;
+		if (summary.length <= 175) return summary;
+	}
 	const intro = `Reseña y sinopsis de ${movie.title} (${movie.year}).`;
 	const direction = ` Dirección: ${movie.director}.`;
 	const cast = movie.mainCast.slice(0, 2).join(', ');
@@ -47,7 +59,9 @@ export function getPersonSeoDescription(profile: PersonProfile, filmography: Per
 		.map((slug) => filmography.find((movie) => movie.movieSlug === slug)?.title)
 		.filter(Boolean)
 		.slice(0, 2);
-	return `${profile.name}: biografía, trayectoria y películas.${knownFor.length ? ` Su trabajo en ${knownFor.join(' y ')} y su filmografía en Cine Posta.` : ' Conocé su carrera y su filmografía en Cine Posta.'}`;
+	const films = knownFor.length ? knownFor : filmography.slice(0, 2).map((movie) => movie.title);
+	if (films.length) return `${profile.name}: su trabajo en ${films.join(' y ')}. Biografía y filmografía en Cine Posta.`;
+	return `${profile.name}: biografía y trayectoria en Cine Posta.`;
 }
 
 type StructuredDataValue = Record<string, unknown>;

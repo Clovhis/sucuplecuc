@@ -54,7 +54,6 @@ export function getStaticPaths() {
 const { movie } = Astro.props as { movie: Movie };
 const allMovies = getMovies();
 const pageTitle = `${movie.title} (${movie.year}): reseña y reparto | Cine Posta`;
-const pageDescription = getMovieSeoDescription(movie);
 const posterUrl = getPosterUrl(movie.poster);
 const verdictClass = getVerdictBadgeClass(movie);
 const showAbsoluteCinemaSticker = isAbsoluteCinemaMovie(movie);
@@ -77,6 +76,7 @@ const relatedRecommendations = editorialSummary.related.map((recommendation) => 
 }));
 const tenSecondTake = getMovieTenSecondTake(movie);
 const peopleGroups = getMoviePeopleGroups(movie);
+const pageDescription = getMovieSeoDescription(movie, peopleGroups.cast);
 const moviePlatforms = getMoviePlatforms(movie);
 const moviePlatformLabel = getMoviePlatformLabel(movie);
 const movieGenreLabels = getMovieGenreLabels(movie);

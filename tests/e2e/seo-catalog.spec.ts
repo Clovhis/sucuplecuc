@@ -48,6 +48,9 @@ test('catalog navigation works without JavaScript and fits narrow screens', asyn
 });
 
 test('movie and person snippets describe existing page content', async ({ page }) => {
+	await page.goto('/peliculas/atrapada-en-las-vacaciones-2026/');
+	await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Maddie Ziegler \(Mae\) y Graham Phillips \(Andrew\)/);
+	await expect(page.getByText('Como Mae', { exact: true })).toHaveCount(1);
 	await page.goto('/peliculas/el-turno-del-papa-2026/');
 	await expect(page).toHaveTitle('El turno del papá (2026): reseña y reparto | Cine Posta');
 	const description = await page.locator('meta[name="description"]').getAttribute('content');
