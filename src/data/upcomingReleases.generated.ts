@@ -8,7 +8,7 @@ export interface GeneratedUpcomingRelease {
 	synopsis?: string;
 	sourceUrl: string;
 }
-export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2026-12-31T11:58:23.001Z";
+export const GENERATED_UPCOMING_RELEASES_UPDATED_AT = "2027-01-01T12:15:41.891Z";
 export const GENERATED_UPCOMING_RELEASES: GeneratedUpcomingRelease[] = [
 	{
 		"title": "Angry Birds 3",
