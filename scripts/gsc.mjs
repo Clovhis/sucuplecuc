@@ -16,7 +16,8 @@ function printUsage() {
   node scripts/gsc.mjs pages [--site <site-url>] [--days <n>] [--limit <n>] [--json] [--with-queries]
   Analytics filters: --start-date YYYY-MM-DD --end-date YYYY-MM-DD --country arg --page <absolute-url>
   node scripts/gsc.mjs inspect --url <absolute-url> [--site <site-url>] [--language <code>]
-  node scripts/gsc.mjs inspect-sitemap [--site <site-url>] [--sitemap <sitemap-url>] [--path-prefix <pathname>] [--limit <n>] [--concurrency <n>] [--compact]
+  node scripts/gsc.mjs inspect-sitemap [--site <site-url>] [--sitemap <sitemap-url>] [--path-prefix <pathname> | --urls-file <file>] [--limit <n>] [--concurrency <n>] [--compact]
+  --urls-file: one absolute URL per line. Only exact matches in the sitemap are inspected.
   Inspection output includes all results; --compact omits full results and preserves API errors.
 
 Auth env:
@@ -310,7 +311,23 @@ async function inspectSitemap(args) {
 	}
 
 	const sitemapXml = await sitemapResponse.text();
-	const urls = getSitemapUrls(sitemapXml, siteUrl)
+	const sitemapUrls = getSitemapUrls(sitemapXml, siteUrl);
+	let requested;
+	let missingFromSitemap;
+	if (args['urls-file'] !== undefined) {
+		if (typeof args['urls-file'] !== 'string' || args['path-prefix'] !== undefined) {
+			throw new Error('Provide --urls-file <file> without --path-prefix.');
+		}
+		const lines = await fs.readFile(args['urls-file'], 'utf8');
+		requested = [...new Set(lines.split(/\r?\n/).map((line) => line.trim()).filter(Boolean))];
+		if (!requested.length || requested.some((url) => !url.startsWith(siteUrl) || /[?#\s]/.test(url))) {
+			throw new Error('Expected absolute URLs from the selected site without parameters or fragments.');
+		}
+		const available = new Set(sitemapUrls);
+		missingFromSitemap = requested.filter((url) => !available.has(url));
+		requested = requested.filter((url) => available.has(url));
+	}
+	const urls = (requested ?? sitemapUrls)
 		.filter((value) => {
 			if (!args['path-prefix']) {
 				return true;
@@ -319,7 +336,7 @@ async function inspectSitemap(args) {
 			return new URL(value).pathname.startsWith(String(args['path-prefix']));
 		})
 		.slice(0, limit);
-	if (urls.length === 0) {
+	if (urls.length === 0 && !missingFromSitemap?.length) {
 		throw new Error(`No canonical ${new URL(siteUrl).origin} URLs found in ${sitemapUrl}.`);
 	}
 
@@ -415,6 +432,7 @@ async function inspectSitemap(args) {
 				generatedAt: new Date().toISOString(),
 				siteUrl,
 				sitemapUrl,
+				...(missingFromSitemap ? { missingFromSitemap } : {}),
 				inspected: results.length,
 				summary: {
 					verdicts,

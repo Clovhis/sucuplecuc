@@ -30,8 +30,11 @@ const knownForEntries = profile.knownFor
 	.map((slug) => filmography.find((entry) => entry.movieSlug === slug))
 	.filter((entry): entry is (typeof filmography)[number] => Boolean(entry));
 const showcaseEntries = (knownForEntries.length > 0 ? knownForEntries : filmography).slice(0, 4);
+const age = getAge(profile.birthDate, profile.deathDate, profile.deathYear);
+const showsAge = typeof age === 'number' && !profile.deathDate && !profile.deathYear;
+const titleDetail = showsAge ? 'edad, biografía y películas' : 'biografía y películas';
 const pageTitle = isIndexable
-	? `${profile.name}: biografía, películas y premios | Cine Posta`
+	? `${profile.name}: ${titleDetail} | Cine Posta`
 	: `Ficha de ${profile.name}: películas y premios | Cine Posta`;
 const pageDescription = isIndexable
 	? getPersonSeoDescription(profile, filmography)
@@ -39,7 +42,6 @@ const pageDescription = isIndexable
 const profileImage =
 	profile.profileImage ?? profile.image ?? profile.remoteImageUrl ?? '/posters/poster-no-disponible.svg';
 const structuredData = createPersonStructuredData(profile, filmography, pageTitle, pageDescription);
-const age = getAge(profile.birthDate, profile.deathDate, profile.deathYear);
 const birthLabel = formatPersonDate(profile.birthDate) ?? profile.birthYear;
 const deathDateLabel = formatPersonDate(profile.deathDate) ?? profile.deathYear;
 const lifeFactLabel = deathDateLabel ? 'Fallecimiento' : 'Edad';

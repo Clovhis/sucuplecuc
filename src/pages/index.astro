@@ -90,7 +90,7 @@ const latestReviewCards = getLatestReviewMovies(movies, 3).map((movie) => {
 const weeklyRecommendations = WEEKLY_RECOMMENDATION_CARDS;
 const movieCountLabel = new Intl.NumberFormat('es-AR').format(movies.length);
 const personCountLabel = new Intl.NumberFormat('es-AR').format(featuredPeople.length);
-const pageTitle = 'Cine Posta (Cineposta) | Reseñas cortas y sin chamuyo de películas';
+const pageTitle = 'CinePosta | Estrenos de cine y streaming en Argentina';
 const pageDescription = SITE_DESCRIPTION;
 const structuredData = createHomeStructuredData(movies, pageTitle, pageDescription);
 const actorCareerGameArt = `${import.meta.env.BASE_URL}images/home/cineposta-simulador-rodaje-editorial.webp`;

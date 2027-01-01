@@ -49,6 +49,7 @@ test('catalog navigation works without JavaScript and fits narrow screens', asyn
 
 test('movie and person snippets describe existing page content', async ({ page }) => {
 	await page.goto('/peliculas/atrapada-en-las-vacaciones-2026/');
+	await expect(page).toHaveTitle('Atrapada en las vacaciones (2026): reparto y personajes | Cine Posta');
 	await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Maddie Ziegler \(Mae\) y Graham Phillips \(Andrew\)/);
 	await expect(page.getByText('Como Mae', { exact: true })).toHaveCount(1);
 	await page.goto('/peliculas/el-turno-del-papa-2026/');
@@ -59,10 +60,16 @@ test('movie and person snippets describe existing page content', async ({ page }
 	const data = await page.locator('script[type="application/ld+json"]').allTextContents();
 	expect(data.map((entry) => JSON.parse(entry)).find((entry) => entry['@type'] === 'WebPage').description).toBe(description);
 	await page.goto('/personas/paul-dano/');
-	await expect(page).toHaveTitle('Paul Dano: biografía, películas y premios | Cine Posta');
+	await expect(page).toHaveTitle('Paul Dano: edad, biografía y películas | Cine Posta');
+	await expect(page.locator('.person-page__facts')).toContainText('Edad');
 	const personDescription = await page.locator('meta[name="description"]').getAttribute('content');
 	expect(personDescription).toBeTruthy();
 	expect(personDescription).not.toContain('datos verificables');
+	await page.goto('/personas/alan-rickman/');
+	await expect(page).toHaveTitle('Alan Rickman: biografía y películas | Cine Posta');
+	await expect(page.locator('.person-page__facts')).toContainText('Fallecimiento');
 	await page.goto('/');
+	await expect(page).toHaveTitle('CinePosta | Estrenos de cine y streaming en Argentina');
+	await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /buscá películas por plataforma/);
 	await expect(page.getByRole('link', { name: 'Ver el catálogo completo de películas' })).toHaveAttribute('href', '/catalogo/');
 });

@@ -16,7 +16,7 @@ export const EDITORIAL_TEAM_NAME = 'El equipo de Cine Posta';
 export const EDITORIAL_TEAM_DESCRIPTION =
 	'El equipo de Cine Posta es una mesa editorial argentina que selecciona, revisa y publica reseñas breves y datos de películas para ayudarte a decidir qué mirar.';
 export const SITE_DESCRIPTION =
-	'Cine Posta, también conocido como Cineposta, es un sitio argentino con reseñas cortas y al hueso para decidir qué mirar. Sin login, sin anuncios y con filtros al final del catálogo.';
+	'Descubrí qué ver en Argentina. Consultá los estrenos de cine y streaming, buscá películas por plataforma y leé reseñas cortas. Sin anuncios ni cuenta.';
 export const SITE_LOGO_PATH = '/brand/cineposta-logo-mark.png';
 export const SITE_IMAGE_PATH = '/brand/cineposta-logo-full.png';
 export const ABOUT_PATH = '/sobre-cine-posta/';
