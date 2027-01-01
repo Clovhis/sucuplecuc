@@ -147,8 +147,25 @@ async function main() {
 		return { slug, html: normalize(html), rawHtml: html, status };
 	}));
 	const approvedPaths = [];
+	const redirects = new Map([
+		['catherine-ohara', 'catherine-o-hara'],
+		['peter-otoole', 'peter-o-toole'],
+		['lupita-nyongo', 'lupita-nyong-o'],
+	]);
+	for (const [legacy, target] of redirects) {
+		const page = pages.find(({ slug }) => slug === legacy);
+		const destination = `/personas/${target}/`;
+		if (personProfiles[legacy] || !personProfiles[target] || page?.status ||
+			!pages.some(({ slug, status }) => slug === target && status === 'approved') ||
+			!page?.rawHtml.includes(`rel="canonical" href="https://www.cineposta.com.ar${destination}"`) ||
+			!page.rawHtml.includes(`http-equiv="refresh" content="0;url=${destination}"`) ||
+			!page.rawHtml.includes(`<a href="${destination}"`)) {
+			failures.push(`${legacy}: redirección inválida al perfil aprobado ${target}.`);
+		}
+	}
 
 	for (const page of pages) {
+		if (redirects.has(page.slug)) continue;
 		if (!page.status) {
 			failures.push(`${page.slug}: falta data-person-editorial-status en la salida.`);
 			continue;
@@ -181,7 +198,7 @@ async function main() {
 	}
 
 	if (failures.length) fail(failures);
-	console.log(`Person-profile originality validation passed: ${approvedPaths.length} approved, ${pages.length - approvedPaths.length} non-indexable.`);
+	console.log(`Person-profile originality validation passed: ${approvedPaths.length} approved, ${pages.length - approvedPaths.length - redirects.size} non-indexable, ${redirects.size} redirects.`);
 }
 
 main().catch((error) => fail([error instanceof Error ? error.message : String(error)]));
