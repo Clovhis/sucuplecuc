@@ -19,7 +19,7 @@
 	"poster": "assets/posters/2022/sonic-2-la-pelicula-2022.webp",
 	"screenshots": [],
 	"trailerYoutubeId": "G5kzUpWAusI",
-	"releasePlatform": "Paramount Plus",
+	"releasePlatform": "Netflix",
 	"director": "Jeff Fowler",
 	"mainCast": [
 		"Jim Carrey",
@@ -29,7 +29,7 @@
 		"Idris Elba"
 	],
 	"productionCompany": "Paramount Pictures, Sega Sammy Group",
-	"cinepostaScore": 7,
+	"cinepostaScore": 8,
 	"awards": {
 		"wins": []
 	},
@@ -92,5 +92,10 @@
 			"tmdbPersonId": 17605,
 			"verifiedAt": "2026-11-08"
 		}
+	],
+	"releaseDate": "2026-12-31",
+	"releasePlatforms": [
+		"Netflix",
+		"Prime Video"
 	]
 }

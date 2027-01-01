@@ -1,6 +1,6 @@
 # Catalogo de peliculas del sitio
 
-Generado automaticamente el 2026-12-30. Fuente: src/data/movies/*.json
+Generado automaticamente el 2027-01-01. Fuente: src/data/movies/*.json
 
 Total de peliculas: 2926
 
@@ -309,7 +309,7 @@ Total de peliculas: 2926
 | 2026 | Papi Ricky: La película | papi-ricky-la-pelicula-2026 | Comedia | Prime Video | +7 |
 | 2026 | Paralizada por la esperanza: La historia de Maria Bamford | paralizada-por-la-esperanza-la-historia-de-maria-bamford-2026 | Documental | Netflix | +16 |
 | 2026 | Parque Lezama | parque-lezama-2026 | Comedia | Netflix | +16 |
-| 2026 | PAW Patrol: La Dino Película | paw-patrol-la-dino-pelicula-2026 | Animacion | Prime Video | ATP |
+| 2026 | PAW Patrol: La Dino Película | paw-patrol-la-dino-pelicula-2026 | Animacion | Paramount Plus | ATP |
 | 2026 | Peaky Blinders: El hombre inmortal | peaky-blinders-the-immortal-man-2026 | Drama | Netflix | +16 |
 | 2026 | Pepita la pistolera | pepita-la-pistolera-2026 | Crimen | Disney Plus | +17 |
 | 2026 | Perfectos mentirosos | perfectos-mentirosos-2026 | Thriller | Prime Video | +16 |
@@ -881,7 +881,7 @@ Total de peliculas: 2926
 | 2022 | Saint Omer, el pueblo contra Laurence Coly | saint-omer-el-pueblo-contra-laurence-coly-2022 | Drama | Otras plataformas | +16 |
 | 2022 | Scream | scream-2022 | Terror | Paramount Plus | +16 |
 | 2022 | Sociedad de Honor | sociedad-de-honor-2022 | Comedia | Paramount Plus | +13 |
-| 2022 | Sonic 2: La película | sonic-2-la-pelicula-2022 | Accion | Paramount Plus | ATP |
+| 2022 | Sonic 2: La película | sonic-2-la-pelicula-2022 | Accion | Netflix + Prime Video | ATP |
 | 2022 | Suzume | suzume-2022 | Anime | Crunchyroll | ATP |
 | 2022 | Tár | tar-2022 | Drama | Otras plataformas | +17 |
 | 2022 | Terrifier 2 | terrifier-2-2022 | Gore | Prime Video | +18 |
@@ -894,7 +894,7 @@ Total de peliculas: 2926
 | 2022 | Thor: Love and Thunder | thor-love-and-thunder-2022 | Accion | Disney Plus | +13 |
 | 2022 | Three Day Millionaire | three-day-millionaire-2022 | Comedia | Prime Video | +16 |
 | 2022 | Todo en todas partes al mismo tiempo | everything-everywhere-all-at-once-2022 | Ciencia ficcion | Prime Video + HBO Max | +13 |
-| 2022 | Top Gun: Maverick | top-gun-maverick-2022 | Accion | Paramount Plus | +13 |
+| 2022 | Top Gun: Maverick | top-gun-maverick-2022 | Accion | Disney Plus + Netflix | +13 |
 | 2022 | Trenque Lauquen | trenque-lauquen-2022 | Drama | HBO Max | +13 |
 | 2022 | Tu forma de ver el mundo | tu-forma-de-ver-el-mundo-2022 | Drama | Prime Video + CINE.AR | +13 |
 | 2022 | Un extraño en la boda de mi hermano | un-extrano-en-la-boda-de-mi-hermano-2022 | Romance | Prime Video | ATP |
@@ -1240,7 +1240,7 @@ Total de peliculas: 2926
 | 2016 | El vacío | el-vacio-2016 | Terror | Prime Video | +18 |
 | 2016 | Estación zombie | estacion-zombie-2016 | Terror | Netflix + Prime Video | +16 |
 | 2016 | Fantastic Beasts and Where to Find Them | fantastic-beasts-and-where-to-find-them-2016 | Fantasia | HBO Max | +12 |
-| 2016 | Jack Reacher: Nunca vuelvas atrás | jack-reacher-nunca-vuelvas-atras-2016 | Accion | Paramount Plus | +13 |
+| 2016 | Jack Reacher: Nunca vuelvas atrás | jack-reacher-nunca-vuelvas-atras-2016 | Accion | Disney Plus + Prime Video | +13 |
 | 2016 | Kubo y la búsqueda del samurái | kubo-y-la-busqueda-del-samurai-2016 | Animacion | Apple TV | +7 |
 | 2016 | Kung Fu Panda 3 | kung-fu-panda-3-2016 | Animacion | Netflix + Prime Video | ATP |
 | 2016 | La doncella | la-doncella-2016 | Thriller | Otras plataformas | +18 |
@@ -1491,7 +1491,7 @@ Total de peliculas: 2926
 | 2012 | Hotel Transilvania | hotel-transylvania-2012 | Animación | HBO Max + Prime Video | ATP |
 | 2012 | Infierno blanco | infierno-blanco-2012 | Thriller | Prime Video + HBO Max | +16 |
 | 2012 | Jack & Diane | jack-diane-2012 | Drama | Prime Video | +17 |
-| 2012 | Jack Reacher: bajo la mira | jack-reacher-bajo-la-mira-2012 | Accion | Paramount Plus | +13 |
+| 2012 | Jack Reacher: bajo la mira | jack-reacher-bajo-la-mira-2012 | Accion | Disney Plus + Prime Video | +13 |
 | 2012 | La cabaña del terror | la-cabana-del-terror-2012 | Terror | Otras plataformas | +16 |
 | 2012 | La caza | la-caza-2012 | Drama | Prime Video | +16 |
 | 2012 | La era de hielo 4: La formación de los continentes | la-era-de-hielo-4-la-formacion-de-los-continentes-2012 | Animacion | Disney Plus | ATP |
@@ -1629,7 +1629,7 @@ Total de peliculas: 2926
 | 2010 | Saw 3D | saw-3d-2010 | Gore | Otras plataformas | +18 |
 | 2010 | Scott Pilgrim contra el mundo | scott-pilgrim-contra-el-mundo-2010 | Accion | HBO Max | +13 |
 | 2010 | Shrek, felices para siempre | shrek-felices-para-siempre-2010 | Animacion | Prime Video | ATP |
-| 2010 | Shutter Island | shutter-island-2010 | Thriller | Netflix | +17 |
+| 2010 | Shutter Island | shutter-island-2010 | Thriller | Prime Video + Netflix | +17 |
 | 2010 | Son como niños | grown-ups-2010 | Comedia | Prime Video | ATP |
 | 2010 | The Fighter | the-fighter-2010 | Drama | Otras plataformas | +16 |
 | 2010 | The King's Speech | the-king-s-speech-2010 | Drama | Otras plataformas | +12 |
@@ -2022,7 +2022,7 @@ Total de peliculas: 2926
 | 2002 | La llamada | la-llamada-2002 | Terror | Otras plataformas | +16 |
 | 2002 | Lilo & Stitch | lilo-stitch-2002 | Animacion | Disney Plus | ATP |
 | 2002 | Lugares comunes | lugares-comunes-2002 | Drama | Otras plataformas | ATP |
-| 2002 | Minority Report | minority-report-2002 | Ciencia ficcion | Disney Plus + Apple TV | +13 |
+| 2002 | Minority Report | minority-report-2002 | Ciencia ficcion | Prime Video + Disney Plus | +13 |
 | 2002 | Noches blancas (Insomnia) | insomnia-2002 | Thriller | Otras plataformas | +13 |
 | 2002 | Ocho noches de locura | eight-crazy-nights-2002 | Animación | Apple TV | +13 |
 | 2002 | Resident Evil: El huésped maldito | resident-evil-el-huesped-maldito-2002 | Accion | HBO Max | +18 |
@@ -2202,7 +2202,7 @@ Total de peliculas: 2926
 | 1998 | Prácticamente magia | practicamente-magia-1998 | Fantasia | HBO Max | +13 |
 | 1998 | Quédate a mi lado | quedate-a-mi-lado-1998 | Drama | Otras plataformas | +13 |
 | 1998 | Ronin | ronin-1998 | Acción | Prime Video + Apple TV | +16 |
-| 1998 | Saving Private Ryan | saving-private-ryan-1998 | Drama | Paramount Plus | +16 |
+| 1998 | Saving Private Ryan | saving-private-ryan-1998 | Drama | Disney Plus + Paramount Plus | +16 |
 | 1998 | Seis días y siete noches | seis-dias-y-siete-noches-1998 | Comedia romántica | Disney Plus | +13 |
 | 1998 | Shakespeare in Love | shakespeare-in-love-1998 | Romance | Otras plataformas | +17 |
 | 1998 | The Faculty | the-faculty-1998 | Terror | Mercado Play | +16 |
@@ -2309,7 +2309,7 @@ Total de peliculas: 2926
 | 1995 | La ciudad de los niños perdidos | la-ciudad-de-los-ninos-perdidos-1995 | Fantasia | Otras plataformas | +13 |
 | 1995 | Lancelot, el primer caballero | lancelot-el-primer-caballero-1995 | Aventura | Apple TV | +13 |
 | 1995 | Los puentes de Madison | los-puentes-de-madison-1995 | Romance | HBO Max | +13 |
-| 1995 | Los sospechosos de siempre | los-sospechosos-de-siempre-1995 | Thriller | Otras plataformas | +16 |
+| 1995 | Los sospechosos de siempre | los-sospechosos-de-siempre-1995 | Thriller | Prime Video | +16 |
 | 1995 | Marea roja | marea-roja-1995 | Accion | Disney Plus | +13 |
 | 1995 | Mientras dormías | mientras-dormias-1995 | Comedia | Disney Plus | ATP |
 | 1995 | Mundo acuático | mundo-acuatico-1995 | Ciencia ficcion | Apple TV | +13 |
@@ -2752,7 +2752,7 @@ Total de peliculas: 2926
 | 1972 | Pink Flamingos | pink-flamingos-1972 | Comedia | Otras plataformas | +18 |
 | 1972 | Solaris | solaris-1972 | Ciencia ficcion | Otras plataformas | +13 |
 | 1972 | Sueños de un seductor | suenos-de-un-seductor-1972 | Comedia | Apple TV | ATP |
-| 1972 | The Godfather | the-godfather-1972 | Drama | Paramount Plus | +17 |
+| 1972 | The Godfather | the-godfather-1972 | Drama | Prime Video + Paramount Plus | +17 |
 | 1972 | Todo lo que usted siempre quiso saber sobre el sexo (pero nunca se atrevió a preguntar) | everything-you-always-wanted-to-know-about-sex-but-were-afraid-to-ask-1972 | Comedia | Prime Video | +16 |
 | 1971 | Bananas | bananas-1971 | Comedia | Prime Video | ATP |
 | 1971 | La naranja mecánica | la-naranja-mecanica-1971 | Crimen | HBO Max | +13 |
