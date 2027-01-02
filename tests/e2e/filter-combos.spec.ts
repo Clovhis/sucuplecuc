@@ -102,13 +102,37 @@ test.describe('home catalog filters', () => {
 		expect(layout.quickChipRows).toBe(1);
   });
 
+  test('advanced filters match search height and keep descriptions inside the panel', async ({ page }) => {
+    await gotoHome(page, { openAdvanced: false });
+    const panel = page.locator('[data-home-advanced-filters]');
+    const height = await panel.locator('summary').evaluate(element => element.getBoundingClientRect().height);
+    const searchHeight = await page.locator('#movie-search-input').evaluate(element => element.getBoundingClientRect().height);
+    expect(Math.abs(height - searchHeight)).toBeLessThanOrEqual(1);
+    if (!await page.evaluate(() => matchMedia('(min-width: 721px) and (hover: hover) and (pointer: fine)').matches)) return;
+
+    await openAdvancedFilters(page);
+    const clipped = await panel.evaluate(async element => {
+      await Promise.all(element.getAnimations({ subtree: true }).filter(animation => animation instanceof CSSTransition).map(animation => animation.finished));
+      const bounds = element.getBoundingClientRect();
+      return Array.from(element.querySelectorAll<HTMLButtonElement>('[data-filter-description]')).filter(chip => {
+        chip.focus({ preventScroll: true });
+        const tooltip = getComputedStyle(chip, '::before');
+        const center = chip.getBoundingClientRect().left + chip.clientLeft + parseFloat(tooltip.left);
+        const half = parseFloat(tooltip.width) / 2;
+        return center - half < bounds.left || center + half > bounds.right;
+      }).map(chip => chip.textContent);
+    });
+    expect(clipped).toEqual([]);
+  });
+
   test('advanced filters are closed by default, summarize active facets, and preserve URL state', async ({ page }) => {
     await gotoHome(page, { openAdvanced: false });
 
     const advancedFilters = page.locator('[data-home-advanced-filters]');
     const summary = advancedFilters.locator('summary');
     await expect(advancedFilters).not.toHaveAttribute('open', '');
-    await expect(summary).toHaveText('Filtros avanzados');
+    await expect(summary.locator('[data-home-advanced-filter-label]')).toHaveText('Filtros avanzados');
+    await expect(summary.getByText('Plataforma, género, año y más')).toBeVisible();
     await expect(page.locator('[data-home-filter-panel="platform"]')).toBeHidden();
 
     await openAdvancedFilters(page);
@@ -118,14 +142,14 @@ test.describe('home catalog filters', () => {
 
     await summary.click();
     await expect(advancedFilters).not.toHaveAttribute('open', '');
-    await expect(summary).toHaveText('Filtros avanzados · 2');
+    await expect(summary.locator('[data-home-advanced-filter-label]')).toHaveText('Filtros avanzados · 2');
     await expect(page.locator('[data-home-advanced-active-filter-list] button')).toHaveCount(2);
     await expect(page.getByRole('button', { name: /Quitar Plataforma: Netflix/i })).toBeVisible();
     await expect(page.getByRole('button', { name: /Quitar Género: Terror/i })).toBeVisible();
     expect(page.url()).toBe(selectedUrl);
 
     await page.getByRole('button', { name: /Quitar Plataforma: Netflix/i }).click();
-    await expect(summary).toHaveText('Filtros avanzados · 1');
+    await expect(summary.locator('[data-home-advanced-filter-label]')).toHaveText('Filtros avanzados · 1');
     expect(new URL(page.url()).searchParams.get('plataforma')).toBeNull();
     expect(new URL(page.url()).searchParams.get('genero')).toBe('terror');
   });

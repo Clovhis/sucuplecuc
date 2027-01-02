@@ -1725,6 +1725,19 @@ function initHomeCatalog(searchRoot: HTMLElement, records: HomeMovieRecord[], mo
 	activeFiltersList?.addEventListener('click', removeActiveFilter);
 	advancedActiveFiltersList?.addEventListener('click', removeActiveFilter);
 	advancedFilters?.addEventListener('toggle', renderActiveFilters);
+	// Keep each description inside the animated panel, including the outermost chips.
+	function positionFilterDescription(event: Event) {
+		const chip = event.target;
+		if (!(chip instanceof HTMLButtonElement) || !chip.hasAttribute('data-filter-description') || !advancedFilters) return;
+		const half = parseFloat(getComputedStyle(chip, '::before').width) / 2;
+		if (!half) return;
+		const panel = advancedFilters.getBoundingClientRect();
+		const button = chip.getBoundingClientRect();
+		const center = Math.max(panel.left + half + 4, Math.min(button.left + button.width / 2, panel.right - half - 4));
+		chip.style.setProperty('--description-center', `${center - button.left - chip.clientLeft}px`);
+	}
+	advancedFilters?.addEventListener('pointerover', positionFilterDescription);
+	advancedFilters?.addEventListener('focusin', positionFilterDescription);
 
 	applyGenreUI();
 	applySubgenreUI();

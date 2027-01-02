@@ -104,9 +104,18 @@ const specificYearOptions = Array.from(new Set(movies.map((movie) => movie.year)
 					</div>
 				<details class="home-advanced-filters" data-home-advanced-filters>
 					<summary class="home-advanced-filters__summary">
-						<span class="home-advanced-filters__label" data-home-advanced-filter-label>Filtros avanzados</span>
+						<svg class="home-advanced-filters__icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+							<path d="M3 7h18M3 17h18" />
+							<circle cx="8.5" cy="7" r="2.5" />
+							<circle cx="15.5" cy="17" r="2.5" />
+						</svg>
+						<span class="home-advanced-filters__copy">
+							<span class="home-advanced-filters__label" data-home-advanced-filter-label>Filtros avanzados</span>
+							<span class="home-advanced-filters__hint">Plataforma, género, año y más</span>
+						</span>
 						<span class="home-advanced-filters__indicator" aria-hidden="true"></span>
 					</summary>
+					<div class="home-advanced-filters__curtain">
 					<div
 						class="home-results-tools__filters"
 						data-home-filter-carousel
@@ -250,6 +259,7 @@ const specificYearOptions = Array.from(new Set(movies.map((movie) => movie.year)
 								</section>
 							)
 						}
+					</div>
 					</div>
 					</div>
 				</details>

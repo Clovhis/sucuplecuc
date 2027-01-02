@@ -69,7 +69,7 @@ const items = getLatestCatalogAdditions(Astro.props.movies).map((movie) => ({
 		gap: .5rem;
 		flex-shrink: 0;
 		padding-right: 1rem;
-		font: 500 .66rem/1 var(--font-sans);
+		font: 500 .7rem/1 var(--font-sans);
 		letter-spacing: .055em;
 		text-transform: uppercase;
 	}
@@ -127,7 +127,7 @@ const items = getLatestCatalogAdditions(Astro.props.movies).map((movie) => ({
 	}
 	@media (prefers-reduced-motion: reduce) { .catalog-marquee__toggle { display: none; } }
 	@media (max-width: 540px) {
-		.catalog-marquee__label { gap: .35rem; padding-right: .5rem; font-size: .58rem; letter-spacing: .015em; }
+		.catalog-marquee__label { gap: .35rem; padding-right: .5rem; letter-spacing: .015em; }
 		.catalog-marquee__list a { font-size: .68rem; }
 	}
 </style>

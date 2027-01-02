@@ -1820,7 +1820,7 @@ img {
 		content: attr(data-filter-description);
 		position: absolute;
 		z-index: 2;
-		inset-inline-start: 50%;
+		inset-inline-start: var(--description-center, 50%);
 		inset-block-end: calc(100% + 0.55rem);
 		width: max-content;
 		max-width: min(17rem, calc(100vw - 2rem));
@@ -11411,6 +11411,16 @@ img {
 	overflow: hidden;
 }
 
+.about-page__hero:not(:has(> .about-page__hero-art)) {
+	display: block;
+}
+
+@media (max-width: 32rem) {
+	.about-page__hero:has(> .about-page__hero-art) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 .about-page__hero-copy {
 	position: relative;
 	z-index: 1;
@@ -11442,7 +11452,9 @@ img {
 .about-page__title {
 	margin: 0;
 	font-size: clamp(2rem, 5vw, 3.6rem);
-	line-height: 0.98;
+	line-height: 1.1;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
 }
 
 .about-page__lead {
